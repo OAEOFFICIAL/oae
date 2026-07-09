@@ -925,6 +925,48 @@
   } else {
     new QuizDarkModeManager();
   }
+
+  // ── STATS COUNTER ANIMATION ──
+  function animateCounter(element, target, suffix = '', duration = 2000) {
+    const start = 0;
+    const increment = target / (duration / 16);
+    let current = start;
+    
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      
+      // Format number with commas
+      let displayValue;
+      if (suffix === '%') {
+        displayValue = Math.floor(current) + suffix;
+      } else {
+        displayValue = Math.floor(current).toLocaleString() + suffix;
+      }
+      
+      element.textContent = displayValue;
+    }, 16);
+  }
+
+  // Initialize counters when page loads
+  function initCounters() {
+    const statElements = document.querySelectorAll('.prep-hero-stat strong');
+    
+    // 30+ Universities
+    animateCounter(statElements[0], 30, '+', 2000);
+    
+    // 30,000+ Questions
+    animateCounter(statElements[1], 30000, '+', 2500);
+    
+    // 100% Free Access
+    animateCounter(statElements[2], 100, '%', 1500);
+  }
+
+  // Run counters after a short delay for visual effect
+  setTimeout(initCounters, 500);
 </script>
 </body>
 </html>

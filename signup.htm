@@ -65,6 +65,439 @@
                     </div>
                 </div>
 
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <i class="fas fa-birthday-cake"></i>
+                        <input type="number" id="age" name="age" placeholder="Age" min="10" max="100" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <i class="fas fa-graduation-cap"></i>
+                        <select id="education" name="education" required onchange="showEducationFields()">
+                            <option value="">-- Education Level --</option>
+                            <option value="primary">Primary School</option>
+                            <option value="secondary">Secondary School</option>
+                            <option value="tertiary">Tertiary Institution</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Primary School Fields -->
+                <div class="input-group" id="primaryFields" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-school"></i>
+                        <select id="primaryClass" name="primaryClass">
+                            <option value="">-- Select Class --</option>
+                            <option value="pry1">Primary 1</option>
+                            <option value="pry2">Primary 2</option>
+                            <option value="pry3">Primary 3</option>
+                            <option value="pry4">Primary 4</option>
+                            <option value="pry5">Primary 5</option>
+                            <option value="pry6">Primary 6</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Secondary School Fields -->
+                <div class="input-group" id="secondaryFields" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-school"></i>
+                        <select id="secondaryClass" name="secondaryClass" onchange="showSecondaryDept()">
+                            <option value="">-- Select Class --</option>
+                            <option value="jss1">JSS 1</option>
+                            <option value="jss2">JSS 2</option>
+                            <option value="jss3">JSS 3</option>
+                            <option value="ss1">SS 1</option>
+                            <option value="ss2">SS 2</option>
+                            <option value="ss3">SS 3</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Secondary Department Field (for SS1-SS3 only) -->
+                <div class="input-group" id="secondaryDeptField" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-building"></i>
+                        <select id="secondaryDept" name="secondaryDept">
+                            <option value="">-- Select Department --</option>
+                            <option value="Art">Art</option>
+                            <option value="Science">Science</option>
+                            <option value="Commercial">Commercial</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Tertiary Institution Fields -->
+                <div class="input-group" id="tertiaryFields" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-university"></i>
+                        <select id="institution" name="institution">
+                            <option value="">-- Select Institution --</option>
+                            <option value="Abia State University, Uturu">Abia State University, Uturu</option>
+                            <option value="Abubakar Tafawa Balewa University, Bauchi">Abubakar Tafawa Balewa University, Bauchi</option>
+                            <option value="Achievers University">Achievers University</option>
+                            <option value="Adamawa State University, Mubi">Adamawa State University, Mubi</option>
+                            <option value="Adekunle Ajasin University, Akungba">Adekunle Ajasin University, Akungba</option>
+                            <option value="Admiralty University of Nigeria, Delta State">Admiralty University of Nigeria, Delta State</option>
+                            <option value="African University of Science and Technology, Abuja">African University of Science and Technology, Abuja</option>
+                            <option value="Ahmadu Bello University, Zaria">Ahmadu Bello University, Zaria</option>
+                            <option value="Air Force Institute of Technology, Kaduna">Air Force Institute of Technology, Kaduna</option>
+                            <option value="Ajayi Crowther University, Oyo">Ajayi Crowther University, Oyo</option>
+                            <option value="Akwa Ibom State University, Ikot Akpaden">Akwa Ibom State University, Ikot Akpaden</option>
+                            <option value="Al-Hikmah University, Ilorin">Al-Hikmah University, Ilorin</option>
+                            <option value="Al-Qalam University, Katsina">Al-Qalam University, Katsina</option>
+                            <option value="Alex Ekwueme Federal University, Ndufu-Alike, Ebonyi State">Alex Ekwueme Federal University, Ndufu-Alike, Ebonyi State</option>
+                            <option value="Ambrose Alli University, Ekpoma">Ambrose Alli University, Ekpoma</option>
+                            <option value="American University of Nigeria, Yola">American University of Nigeria, Yola</option>
+                            <option value="Anchor University, Ayobo, Lagos State">Anchor University, Ayobo, Lagos State</option>
+                            <option value="Augustine University, Ilara-Epe">Augustine University, Ilara-Epe</option>
+                            <option value="Babcock University, Ilishan-Remo">Babcock University, Ilishan-Remo</option>
+                            <option value="Bauchi State University, Gadau">Bauchi State University, Gadau</option>
+                            <option value="Bayero University, Kano">Bayero University, Kano</option>
+                            <option value="Bayelsa Medical University">Bayelsa Medical University</option>
+                            <option value="Baze University, Abuja">Baze University, Abuja</option>
+                            <option value="Benson Idahosa University, Benin City">Benson Idahosa University, Benin City</option>
+                            <option value="Benue State University, Makurdi">Benue State University, Makurdi</option>
+                            <option value="Bingham University, Karu">Bingham University, Karu</option>
+                            <option value="Bowen University, Iwo">Bowen University, Iwo</option>
+                            <option value="Caleb University, Imota">Caleb University, Imota</option>
+                            <option value="Canadian University of Nigeria, Abuja">Canadian University of Nigeria, Abuja</option>
+                            <option value="Caritas University, Enugu">Caritas University, Enugu</option>
+                            <option value="Chrisland University, Owode">Chrisland University, Owode</option>
+                            <option value="Christopher University, Mowe">Christopher University, Mowe</option>
+                            <option value="Chukwuemeka Odumegwu Ojukwu University, Uli">Chukwuemeka Odumegwu Ojukwu University, Uli</option>
+                            <option value="Coal City University, Enugu">Coal City University, Enugu</option>
+                            <option value="Covenant University, Ota">Covenant University, Ota</option>
+                            <option value="Crawford University, Igbesa">Crawford University, Igbesa</option>
+                            <option value="Crescent University, Abeokuta">Crescent University, Abeokuta</option>
+                            <option value="Cross River State University of Technology, Calabar">Cross River State University of Technology, Calabar</option>
+                            <option value="Delta State University, Abraka">Delta State University, Abraka</option>
+                            <option value="Dennis Osadebe University, Asaba">Dennis Osadebe University, Asaba</option>
+                            <option value="Dominion University, Ibadan">Dominion University, Ibadan</option>
+                            <option value="Ebonyi State University, Abakaliki">Ebonyi State University, Abakaliki</option>
+                            <option value="Edo State University, Uzairue">Edo State University, Uzairue</option>
+                            <option value="Edwin Clark University, Kaigbodo">Edwin Clark University, Kaigbodo</option>
+                            <option value="Ekiti State University, Ado Ekiti">Ekiti State University, Ado Ekiti</option>
+                            <option value="Elizade University, Ilara-Mokin">Elizade University, Ilara-Mokin</option>
+                            <option value="Enugu State University of Science and Technology, Enugu">Enugu State University of Science and Technology, Enugu</option>
+                            <option value="Evangel University, Akaeze">Evangel University, Akaeze</option>
+                            <option value="Federal University of Agriculture, Abeokuta">Federal University of Agriculture, Abeokuta</option>
+                            <option value="Federal University of Health Sciences, Azare, Bauchi State">Federal University of Health Sciences, Azare, Bauchi State</option>
+                            <option value="Federal University of Petroleum Resources, Effurun">Federal University of Petroleum Resources, Effurun</option>
+                            <option value="Federal University of Technology, Akure">Federal University of Technology, Akure</option>
+                            <option value="Federal University of Technology, Minna">Federal University of Technology, Minna</option>
+                            <option value="Federal University of Technology, Owerri">Federal University of Technology, Owerri</option>
+                            <option value="Federal University, Birnin Kebbi">Federal University, Birnin Kebbi</option>
+                            <option value="Federal University, Dutse, Jigawa State">Federal University, Dutse, Jigawa State</option>
+                            <option value="Federal University, Dutsin-Ma, Katsina">Federal University, Dutsin-Ma, Katsina</option>
+                            <option value="Federal University, Gashua, Yobe State">Federal University, Gashua, Yobe State</option>
+                            <option value="Federal University, Gusau, Zamfara">Federal University, Gusau, Zamfara</option>
+                            <option value="Federal University, Kashere, Gombe State">Federal University, Kashere, Gombe State</option>
+                            <option value="Federal University, Lafia, Nasarawa State">Federal University, Lafia, Katsina</option>
+                            <option value="Federal University, Lokoja, Kogi State">Federal University, Lokoja, Kogi State</option>
+                            <option value="Federal University, Otuoke, Bayelsa">Federal University, Otuoke, Bayelsa</option>
+                            <option value="Federal University, Oye-Ekiti, Ekiti State">Federal University, Oye-Ekiti, Ekiti State</option>
+                            <option value="Federal University, Wukari, Taraba State">Federal University, Wukari, Taraba State</option>
+                            <option value="Godfrey Okoye University, Ugwuomu-Nike, Enugu">Godfrey Okoye University, Ugwuomu-Nike, Enugu</option>
+                            <option value="Gombe State University, Gombe">Gombe State University, Gombe</option>
+                            <option value="Gregory University, Uturu">Gregory University, Uturu</option>
+                            <option value="Hallmark University, Ijebi Itele, Ogun State">Hallmark University, Ijebi Itele, Ogun State</option>
+                            <option value="Hezekiah University, Umudi">Hezekiah University, Umudi</option>
+                            <option value="Igbinedion University, Okada">Igbinedion University, Okada</option>
+                            <option value="Imo State University, Owerri">Imo State University, Owerri</option>
+                            <option value="Joseph Ayo Babalola University, Ikeji-Arakeji">Joseph Ayo Babalola University, Ikeji-Arakeji</option>
+                            <option value="Joseph Sarwuan Tarka University, Makurdi">Joseph Sarwuan Tarka University, Makurdi</option>
+                            <option value="Kaduna State University, Kaduna">Kaduna State University, Kaduna</option>
+                            <option value="Kano University of Science and Technology, Wudil">Kano University of Science and Technology, Wudil</option>
+                            <option value="Kebbi State University of Science and Technology, Aliero">Kebbi State University of Science and Technology, Aliero</option>
+                            <option value="Kogi State University, Anyigba">Kogi State University, Anyigba</option>
+                            <option value="Kwara State University, Ilorin">Kwara State University, Ilorin</option>
+                            <option value="Ladoke Akintola University of Technology, Ogbomoso">Ladoke Akintola University of Technology, Ogbomoso</option>
+                            <option value="Lagos State University, Ojo">Lagos State University, Ojo</option>
+                            <option value="Landmark University, Omu-Aran">Landmark University, Omu-Aran</option>
+                            <option value="Lead City University, Ibadan">Lead City University, Ibadan</option>
+                            <option value="Madonna University, Okija">Madonna University, Okija</option>
+                            <option value="Mcpherson University, Seriki Sotayo">Mcpherson University, Seriki Sotayo</option>
+                            <option value="Michael Okpara University of Agriculture, Umudike">Michael Okpara University of Agriculture, Umudike</option>
+                            <option value="Modibbo Adama University, Yola">Modibbo Adama University, Yola</option>
+                            <option value="Mountain Top University">Mountain Top University</option>
+                            <option value="Nasarawa State University, Keffi">Nasarawa State University, Keffi</option>
+                            <option value="National Open University of Nigeria, Abuja">National Open University of Nigeria, Abuja</option>
+                            <option value="Niger Delta University, Yenagoa">Niger Delta University, Yenagoa</option>
+                            <option value="Nigerian Army University, Biu">Nigerian Army University, Biu</option>
+                            <option value="Nigerian Defence Academy, Kaduna">Nigerian Defence Academy, Kaduna</option>
+                            <option value="Nigerian Maritime University, Delta State">Nigerian Maritime University, Delta State</option>
+                            <option value="Nigerian Police Academy, Wudil">Nigerian Police Academy, Wudil</option>
+                            <option value="Nile University of Nigeria, Abuja">Nile University of Nigeria, Abuja</option>
+                            <option value="Nnamdi Azikiwe University, Awka">Nnamdi Azikiwe University, Awka</option>
+                            <option value="Novena University, Ogume">Novena University, Ogume</option>
+                            <option value="Obafemi Awolowo University, Ile-Ife">Obafemi Awolowo University, Ile-Ife</option>
+                            <option value="Obong University, Obong Ntak">Obong University, Obong Ntak</option>
+                            <option value="Oduduwa University, Ipetumodu">Oduduwa University, Ipetumodu</option>
+                            <option value="Olabisi Onabanjo University, Ago-Iwoye">Olabisi Onabanjo University, Ago-Iwoye</option>
+                            <option value="Ondo State University of Science and Technology, Okitipupa">Ondo State University of Science and Technology, Okitipupa</option>
+                            <option value="Osun State University, Osogbo">Osun State University, Osogbo</option>
+                            <option value="PAMO University of Medical Sciences, Port Harcourt">PAMO University of Medical Sciences, Port Harcourt</option>
+                            <option value="Pan-Atlantic University, Lagos">Pan-Atlantic University, Lagos</option>
+                            <option value="Paul University, Awka">Paul University, Awka</option>
+                            <option value="Plateau State University, Bokkos">Plateau State University, Bokkos</option>
+                            <option value="Precious Cornerstone University, Oyo">Precious Cornerstone University, Oyo</option>
+                            <option value="Prince Abubakar Audu University, Anyigba">Prince Abubakar Audu University, Anyigba</option>
+                            <option value="Redeemer's University, Ede">Redeemer's University, Ede</option>
+                            <option value="Renaissance University, Enugu">Renaissance University, Enugu</option>
+                            <option value="Rhema University, Obeama-Asa">Rhema University, Obeama-Asa</option>
+                            <option value="Ritman University, Ikot Ekpene">Ritman University, Ikot Ekpene</option>
+                            <option value="Rivers State University, Port Harcourt">Rivers State University, Port Harcourt</option>
+                            <option value="Salem University, Lokoja">Salem University, Lokoja</option>
+                            <option value="Skyline University Nigeria, Kano">Skyline University Nigeria, Kano</option>
+                            <option value="Sokoto State University">Sokoto State University</option>
+                            <option value="Southwestern University, Oku Owa">Southwestern University, Oku Owa</option>
+                            <option value="Summit University, Offa">Summit University, Offa</option>
+                            <option value="Tai Solarin University of Education, Ijebu Ode">Tai Solarin University of Education, Ijebu Ode</option>
+                            <option value="Tansian University, Umunya">Tansian University, Umunya</option>
+                            <option value="Taraba State University, Jalingo">Taraba State University, Jalingo</option>
+                            <option value="Technical University, Ibadan">Technical University, Ibadan</option>
+                            <option value="Umaru Musa Yar'Adua University, Katsina">Umaru Musa Yar'Adua University, Katsina</option>
+                            <option value="University of Abuja, Gwagwalada">University of Abuja, Gwagwalada</option>
+                            <option value="University of Africa, Toru Orua, Bayelsa">University of Africa, Toru Orua, Bayelsa</option>
+                            <option value="University of Benin">University of Benin</option>
+                            <option value="University of Calabar">University of Calabar</option>
+                            <option value="University of Ibadan">University of Ibadan</option>
+                            <option value="University of Ilorin">University of Ilorin</option>
+                            <option value="University of Jos">University of Jos</option>
+                            <option value="University of Lagos">University of Lagos</option>
+                            <option value="University of Maiduguri">University of Maiduguri</option>
+                            <option value="University of Mkar, Mkar">University of Mkar, Mkar</option>
+                            <option value="University of Nigeria, Nsukka">University of Nigeria, Nsukka</option>
+                            <option value="University of Port Harcourt">University of Port Harcourt</option>
+                            <option value="University of Uyo">University of Uyo</option>
+                            <option value="Usmanu Danfodiyo University, Sokoto">Usmanu Danfodiyo University, Sokoto</option>
+                            <option value="Veritas University, Abuja">Veritas University, Abuja</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group" id="tertiaryFields2" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-book"></i>
+                        <select id="course" name="course">
+                            <option value="">-- Select Course --</option>
+                            <option value="ACCOUNTING">ACCOUNTING</option>
+                            <option value="ACCOUNTING TECHNOLOGY">ACCOUNTING TECHNOLOGY</option>
+                            <option value="ACTUARIAL SCIENCE">ACTUARIAL SCIENCE</option>
+                            <option value="ADULT EDUCATION">ADULT EDUCATION</option>
+                            <option value="AGRIBUSINESS MANAGEMENT">AGRIBUSINESS MANAGEMENT</option>
+                            <option value="AGRIC-ECONOMICS AND EXTENSION">AGRIC-ECONOMICS AND EXTENSION</option>
+                            <option value="AGRICULTURAL AND BIO-ENVIRONMENTAL ENGINEERING TECHNOLOGY">AGRICULTURAL AND BIO-ENVIRONMENTAL ENGINEERING TECHNOLOGY</option>
+                            <option value="AGRICULTURAL ENGINEERING">AGRICULTURAL ENGINEERING</option>
+                            <option value="AGRICULTURAL EXTENSION AND MANAGEMENT">AGRICULTURAL EXTENSION AND MANAGEMENT</option>
+                            <option value="AGRICULTURAL SCIENCE AND EDUCATION">AGRICULTURAL SCIENCE AND EDUCATION</option>
+                            <option value="AGRICULTURAL TECHNOLOGY">AGRICULTURAL TECHNOLOGY</option>
+                            <option value="AGRICULTURE">AGRICULTURE</option>
+                            <option value="ANIMAL PRODUCTION">ANIMAL PRODUCTION</option>
+                            <option value="ANIMAL PRODUCTION TECHNOLOGY">ANIMAL PRODUCTION TECHNOLOGY</option>
+                            <option value="APPLIED BOTANY">APPLIED BOTANY</option>
+                            <option value="APPLIED ECOLOGY">APPLIED ECOLOGY</option>
+                            <option value="APPLIED GEOLOGY">APPLIED GEOLOGY</option>
+                            <option value="APPLIED ZOOLOGY">APPLIED ZOOLOGY</option>
+                            <option value="ARCHITECTURAL TECHNOLOGY">ARCHITECTURAL TECHNOLOGY</option>
+                            <option value="ARCHITECTURE">ARCHITECTURE</option>
+                            <option value="ARTIFICIAL INTELLIGENCE">ARTIFICIAL INTELLIGENCE</option>
+                            <option value="AUTOMOBILE ENGINEERING">AUTOMOBILE ENGINEERING</option>
+                            <option value="AUTOMOBILE TECHNOLOGY EDUCATION">AUTOMOBILE TECHNOLOGY EDUCATION</option>
+                            <option value="BANKING AND FINANCE">BANKING AND FINANCE</option>
+                            <option value="BIOCHEMISTRY">BIOCHEMISTRY</option>
+                            <option value="BIOLOGY">BIOLOGY</option>
+                            <option value="BIOMEDICAL ENGINEERING">BIOMEDICAL ENGINEERING</option>
+                            <option value="BOTANY">BOTANY</option>
+                            <option value="BUILDING">BUILDING</option>
+                            <option value="BUILDING TECHNOLOGY">BUILDING TECHNOLOGY</option>
+                            <option value="BUILDING TECHNOLOGY EDUCATION">BUILDING TECHNOLOGY EDUCATION</option>
+                            <option value="BUSINESS ADMINISTRATION">BUSINESS ADMINISTRATION</option>
+                            <option value="BUSINESS ADMINISTRATION AND MANAGEMENT">BUSINESS ADMINISTRATION AND MANAGEMENT</option>
+                            <option value="BUSINESS EDUCATION">BUSINESS EDUCATION</option>
+                            <option value="BUSINESS MANAGEMENT">BUSINESS MANAGEMENT</option>
+                            <option value="CELL BIOLOGY & GENETICS">CELL BIOLOGY & GENETICS</option>
+                            <option value="CHEMICAL ENGINEERING">CHEMICAL ENGINEERING</option>
+                            <option value="CHEMISTRY">CHEMISTRY</option>
+                            <option value="CHINESE STUDIES">CHINESE STUDIES</option>
+                            <option value="CHRISTIAN RELIGIOUS STUDIES">CHRISTIAN RELIGIOUS STUDIES</option>
+                            <option value="CHRISTIAN THEOLOGY">CHRISTIAN THEOLOGY</option>
+                            <option value="CIVIL ENGINEERING">CIVIL ENGINEERING</option>
+                            <option value="CIVIL ENGINEERING TECHNOLOGY">CIVIL ENGINEERING TECHNOLOGY</option>
+                            <option value="CLASSICAL CHRISTIAN EDUCATION">CLASSICAL CHRISTIAN EDUCATION</option>
+                            <option value="COMMUNICATIONS TECHNOLOGY">COMMUNICATIONS TECHNOLOGY</option>
+                            <option value="COMPUTER AND COMMUNICATION ENGINEERING">COMPUTER AND COMMUNICATION ENGINEERING</option>
+                            <option value="COMPUTER ENGINEERING">COMPUTER ENGINEERING</option>
+                            <option value="COMPUTER SCIENCE">COMPUTER SCIENCE</option>
+                            <option value="CONFLICT AND PEACE RESOLUTION">CONFLICT AND PEACE RESOLUTION</option>
+                            <option value="COOPERATIVE ECONOMICS AND MANAGEMENT">COOPERATIVE ECONOMICS AND MANAGEMENT</option>
+                            <option value="COOPERATIVE MANAGEMENT">COOPERATIVE MANAGEMENT</option>
+                            <option value="CREATIVE ARTS">CREATIVE ARTS</option>
+                            <option value="CRIMINOLOGY AND SECURITY STUDIES">CRIMINOLOGY AND SECURITY STUDIES</option>
+                            <option value="CROP PRODUCTION">CROP PRODUCTION</option>
+                            <option value="CROP PRODUCTION TECHNOLOGY">CROP PRODUCTION TECHNOLOGY</option>
+                            <option value="DATA MANAGEMENT">DATA MANAGEMENT</option>
+                            <option value="DENTAL TECHNOLOGY">DENTAL TECHNOLOGY</option>
+                            <option value="EARLY CHILDHOOD EDUCATION">EARLY CHILDHOOD EDUCATION</option>
+                            <option value="ECOLOGY">ECOLOGY</option>
+                            <option value="ECONOMICS">ECONOMICS</option>
+                            <option value="EDUCATION ADMINISTRATION">EDUCATION ADMINISTRATION</option>
+                            <option value="EDUCATION AND BIOLOGY">EDUCATION AND BIOLOGY</option>
+                            <option value="EDUCATION AND CHEMISTRY">EDUCATION AND CHEMISTRY</option>
+                            <option value="EDUCATION AND CHRISTIAN RELIGIOUS STUDIES">EDUCATION AND CHRISTIAN RELIGIOUS STUDIES</option>
+                            <option value="EDUCATION AND COMPUTER SCIENCE">EDUCATION AND COMPUTER SCIENCE</option>
+                            <option value="EDUCATION AND ECONOMICS">EDUCATION AND ECONOMICS</option>
+                            <option value="EDUCATION AND ENGLISH LANGUAGE">EDUCATION AND ENGLISH LANGUAGE</option>
+                            <option value="EDUCATION AND FRENCH">EDUCATION AND FRENCH</option>
+                            <option value="EDUCATION AND GEOGRAPHY">EDUCATION AND GEOGRAPHY</option>
+                            <option value="EDUCATION AND HISTORY">EDUCATION AND HISTORY</option>
+                            <option value="EDUCATION AND IGBO">EDUCATION AND IGBO</option>
+                            <option value="EDUCATION AND INTEGRATED SCIENCE">EDUCATION AND INTEGRATED SCIENCE</option>
+                            <option value="EDUCATION AND ISLAMIC STUDIES">EDUCATION AND ISLAMIC STUDIES</option>
+                            <option value="EDUCATION AND MATHEMATICS">EDUCATION AND MATHEMATICS</option>
+                            <option value="EDUCATION AND PHYSICS">EDUCATION AND PHYSICS</option>
+                            <option value="EDUCATION AND SCIENCE">EDUCATION AND SCIENCE</option>
+                            <option value="EDUCATION AND YORUBA">EDUCATION AND YORUBA</option>
+                            <option value="ELECTRICAL/ELECTRONICS EDUCATION">ELECTRICAL/ELECTRONICS EDUCATION</option>
+                            <option value="ELECTRICAL/ELECTRONICS ENGINEERING">ELECTRICAL/ELECTRONICS ENGINEERING</option>
+                            <option value="ENGLISH LANGUAGE">ENGLISH LANGUAGE</option>
+                            <option value="ENTREPRENEURSHIP AND BUSINESS MANAGEMENT">ENTREPRENEURSHIP AND BUSINESS MANAGEMENT</option>
+                            <option value="ENVIRONMENTAL SCIENCE RESOURCES MANAGEMENT">ENVIRONMENTAL SCIENCE RESOURCES MANAGEMENT</option>
+                            <option value="ESTATE MANAGEMENT">ESTATE MANAGEMENT</option>
+                            <option value="FINANCE">FINANCE</option>
+                            <option value="FISHERIES">FISHERIES</option>
+                            <option value="FOOD SCIENCE AND TECHNOLOGY">FOOD SCIENCE AND TECHNOLOGY</option>
+                            <option value="FOOD TECHNOLOGY">FOOD TECHNOLOGY</option>
+                            <option value="FORENSIC SCIENCE">FORENSIC SCIENCE</option>
+                            <option value="FRENCH">FRENCH</option>
+                            <option value="FRENCH AND INTERNATIONAL RELATIONS">FRENCH AND INTERNATIONAL RELATIONS</option>
+                            <option value="GEOGRAPHY">GEOGRAPHY</option>
+                            <option value="GEOLOGY">GEOLOGY</option>
+                            <option value="GEOMATICS ENGINEERING">GEOMATICS ENGINEERING</option>
+                            <option value="GEOPHYSICS">GEOPHYSICS</option>
+                            <option value="GUIDANCE AND COUNSELLING">GUIDANCE AND COUNSELLING</option>
+                            <option value="HEALTH EDUCATION">HEALTH EDUCATION</option>
+                            <option value="HISTORY AND STRATEGIC STUDIES">HISTORY AND STRATEGIC STUDIES</option>
+                            <option value="HOME AND RURAL ECONOMICS">HOME AND RURAL ECONOMICS</option>
+                            <option value="HOME ECONOMICS AND EDUCATION">HOME ECONOMICS AND EDUCATION</option>
+                            <option value="HORTICULTURAL TECHNOLOGY">HORTICULTURAL TECHNOLOGY</option>
+                            <option value="HOTEL AND CATERING MANAGEMENT">HOTEL AND CATERING MANAGEMENT</option>
+                            <option value="HOTEL AND TOURISM MANAGEMENT">HOTEL AND TOURISM MANAGEMENT</option>
+                            <option value="HUMAN KINETICS">HUMAN KINETICS</option>
+                            <option value="IGBO">IGBO</option>
+                            <option value="INDUSTRIAL CHEMISTRY">INDUSTRIAL CHEMISTRY</option>
+                            <option value="INDUSTRIAL DESIGN">INDUSTRIAL DESIGN</option>
+                            <option value="INDUSTRIAL MATHEMATICS">INDUSTRIAL MATHEMATICS</option>
+                            <option value="INDUSTRIAL RELATIONS AND PERSONNEL MANAGEMENT">INDUSTRIAL RELATIONS AND PERSONNEL MANAGEMENT</option>
+                            <option value="INFORMATION TECHNOLOGY">INFORMATION TECHNOLOGY</option>
+                            <option value="INSURANCE">INSURANCE</option>
+                            <option value="ISLAMIC STUDIES">ISLAMIC STUDIES</option>
+                            <option value="LAW">LAW</option>
+                            <option value="LIBRARY AND INFORMATION SCIENCE">LIBRARY AND INFORMATION SCIENCE</option>
+                            <option value="LOGISTICS & SUPPLY CHAIN MANAGEMENT">LOGISTICS & SUPPLY CHAIN MANAGEMENT</option>
+                            <option value="MANAGEMENT TECHNOLOGY">MANAGEMENT TECHNOLOGY</option>
+                            <option value="MARINE BIOLOGY">MARINE BIOLOGY</option>
+                            <option value="MASS COMMUNICATION">MASS COMMUNICATION</option>
+                            <option value="MATHEMATICS">MATHEMATICS</option>
+                            <option value="MATHEMATICS WITH COMPUTER SCIENCE">MATHEMATICS WITH COMPUTER SCIENCE</option>
+                            <option value="MECHANICAL ENGINEERING">MECHANICAL ENGINEERING</option>
+                            <option value="MECHANICAL/PRODUCTION ENGINEERING">MECHANICAL/PRODUCTION ENGINEERING</option>
+                            <option value="MECHATRONICS AND SYSTEM ENGINEERING">MECHATRONICS AND SYSTEM ENGINEERING</option>
+                            <option value="MEDICAL LABORATORY SCIENCE">MEDICAL LABORATORY SCIENCE</option>
+                            <option value="MEDICINE AND SURGERY">MEDICINE AND SURGERY</option>
+                            <option value="METALLURGICAL AND MATERIAL ENGINEERING">METALLURGICAL AND MATERIAL ENGINEERING</option>
+                            <option value="METAL WORK TECHNOLOGY EDUCATION">METAL WORK TECHNOLOGY EDUCATION</option>
+                            <option value="MICROBIOLOGY">MICROBIOLOGY</option>
+                            <option value="MULTIMEDIA TECHNOLOGY">MULTIMEDIA TECHNOLOGY</option>
+                            <option value="NURSING SCIENCE">NURSING SCIENCE</option>
+                            <option value="OFFICE MANAGEMENT TECHNOLOGY">OFFICE MANAGEMENT TECHNOLOGY</option>
+                            <option value="ORGANIC AGRICULTURAL TECHNOLOGY">ORGANIC AGRICULTURAL TECHNOLOGY</option>
+                            <option value="PEACE AND DEVELOPMENT STUDIES">PEACE AND DEVELOPMENT STUDIES</option>
+                            <option value="PEST MANAGEMENT TECHNOLOGY">PEST MANAGEMENT TECHNOLOGY</option>
+                            <option value="PETROCHEMICAL ENGINEERING">PETROCHEMICAL ENGINEERING</option>
+                            <option value="PETROLEUM AND GAS ENGINEERING">PETROLEUM AND GAS ENGINEERING</option>
+                            <option value="PETROLEUM ECONOMICS AND POLICY STUDIES">PETROLEUM ECONOMICS AND POLICY STUDIES</option>
+                            <option value="PETROLEUM ENGINEERING">PETROLEUM ENGINEERING</option>
+                            <option value="PHARMACOLOGY">PHARMACOLOGY</option>
+                            <option value="PHARMACY">PHARMACY</option>
+                            <option value="PHILOSOPHY">PHILOSOPHY</option>
+                            <option value="PHYSICS">PHYSICS</option>
+                            <option value="PHYSICS AND APPLIED PHYSICS">PHYSICS AND APPLIED PHYSICS</option>
+                            <option value="PHYSIOLOGY">PHYSIOLOGY</option>
+                            <option value="PHYSIOTHERAPY">PHYSIOTHERAPY</option>
+                            <option value="POLITICAL SCIENCE">POLITICAL SCIENCE</option>
+                            <option value="PRIMARY EDUCATION STUDIES">PRIMARY EDUCATION STUDIES</option>
+                            <option value="PSYCHOLOGY">PSYCHOLOGY</option>
+                            <option value="PUBLIC ADMINISTRATION">PUBLIC ADMINISTRATION</option>
+                            <option value="PUBLIC HEALTH">PUBLIC HEALTH</option>
+                            <option value="PUBLIC HEALTH SCIENCE">PUBLIC HEALTH SCIENCE</option>
+                            <option value="QUANTITY SURVEYING">QUANTITY SURVEYING</option>
+                            <option value="RADIOGRAPHY">RADIOGRAPHY</option>
+                            <option value="RUSSIAN">RUSSIAN</option>
+                            <option value="SCIENCE LABORATORY TECHNOLOGY">SCIENCE LABORATORY TECHNOLOGY</option>
+                            <option value="SECRETARIAL EDUCATION">SECRETARIAL EDUCATION</option>
+                            <option value="SHIPPING AND MARITIME TECHNOLOGY">SHIPPING AND MARITIME TECHNOLOGY</option>
+                            <option value="SOCIAL WORK">SOCIAL WORK</option>
+                            <option value="SOCIOLOGY">SOCIOLOGY</option>
+                            <option value="STATISTICS">STATISTICS</option>
+                            <option value="SURVEYING AND GEOINFORMATICS">SURVEYING AND GEOINFORMATICS</option>
+                            <option value="SYSTEMS ENGINEERING">SYSTEMS ENGINEERING</option>
+                            <option value="TECHNICAL EDUCATION">TECHNICAL EDUCATION</option>
+                            <option value="TOURISM STUDIES">TOURISM STUDIES</option>
+                            <option value="URBAN AND REGIONAL PLANNING">URBAN AND REGIONAL PLANNING</option>
+                            <option value="VOCATIONAL EDUCATION">VOCATIONAL EDUCATION</option>
+                            <option value="WOODWORK TECHNOLOGY EDUCATION">WOODWORK TECHNOLOGY EDUCATION</option>
+                            <option value="YORUBA">YORUBA</option>
+                            <option value="ZOOLOGY">ZOOLOGY</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group" id="tertiaryFields3" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-building"></i>
+                        <input type="text" id="department" name="department" placeholder="Department">
+                    </div>
+                </div>
+
+                <div class="input-group" id="tertiaryFields4" style="display: none;">
+                    <div class="input-wrapper">
+                        <i class="fas fa-layer-group"></i>
+                        <select id="level" name="level">
+                            <option value="">-- Select Level --</option>
+                            <option value="100">100 Level</option>
+                            <option value="200">200 Level</option>
+                            <option value="300">300 Level</option>
+                            <option value="400">400 Level</option>
+                            <option value="500">500 Level</option>
+                            <option value="600">600 Level</option>
+                            <option value="postgrad">Postgraduate</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <i class="fas fa-calendar"></i>
+                        <input type="date" id="birthdate" name="birthdate" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" id="phone" name="phone" placeholder="Phone Number (Optional)">
+                    </div>
+                </div>
+
+                <div class="terms-checkbox">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the <a href="#" onclick="showTermsModal(); return false;">Terms and Conditions</a></label>
+                </div>
+
                 <button type="submit" class="auth-btn">Create Account</button>
 
                 <div id="signup-msg" class="auth-msg"></div>
@@ -77,6 +510,72 @@
         </div>
     </div>
 
+    <!-- Terms Modal -->
+    <div class="terms-modal" id="termsModal">
+        <div class="terms-modal-content">
+            <h2>Terms and Conditions</h2>
+            <p>Welcome to OAE (Oluwatosin Academy of Excellence). By creating an account, you agree to the following terms:</p>
+            <ul>
+                <li><strong>Account Usage:</strong> You are responsible for maintaining the confidentiality of your account credentials.</li>
+                <li><strong>Age Requirement:</strong> You must be at least 10 years old to use this platform.</li>
+                <li><strong>Educational Purpose:</strong> This platform is designed for educational purposes only. Cheating or academic dishonesty is prohibited.</li>
+                <li><strong>Data Privacy:</strong> Your personal information will be stored securely and used only for account management and improving your learning experience.</li>
+                <li><strong>Content:</strong> All quiz questions, study materials, and resources are provided for educational use. Redistribution without permission is prohibited.</li>
+                <li><strong>Accuracy:</strong> While we strive for accuracy, we are not responsible for any errors in the content that may affect your academic decisions.</li>
+                <li><strong>Termination:</strong> We reserve the right to suspend or terminate accounts that violate these terms.</li>
+            </ul>
+            <p>By clicking "Create Account" and agreeing to these terms, you acknowledge that you have read, understood, and agree to be bound by these conditions.</p>
+            <p style="margin-top: 15px;"><a href="/legal/terms-and-conditions.html" target="_blank" style="color: #10b981; text-decoration: underline; font-weight: 600;">Read Full Terms & Conditions</a></p>
+            <button class="terms-modal-close" onclick="closeTermsModal()">I Understand</button>
+        </div>
+    </div>
+
     <script src="Assets/js/signup.js"></script>
+    <script>
+        function showTermsModal() {
+            document.getElementById('termsModal').classList.add('active');
+        }
+        function closeTermsModal() {
+            document.getElementById('termsModal').classList.remove('active');
+        }
+        
+        function showEducationFields() {
+            const education = document.getElementById('education').value;
+            
+            // Hide all fields first
+            document.getElementById('primaryFields').style.display = 'none';
+            document.getElementById('secondaryFields').style.display = 'none';
+            document.getElementById('secondaryDeptField').style.display = 'none';
+            document.getElementById('tertiaryFields').style.display = 'none';
+            document.getElementById('tertiaryFields2').style.display = 'none';
+            document.getElementById('tertiaryFields3').style.display = 'none';
+            document.getElementById('tertiaryFields4').style.display = 'none';
+            
+            // Show relevant fields based on selection
+            if (education === 'primary') {
+                document.getElementById('primaryFields').style.display = 'block';
+            } else if (education === 'secondary') {
+                document.getElementById('secondaryFields').style.display = 'block';
+            } else if (education === 'tertiary') {
+                document.getElementById('tertiaryFields').style.display = 'block';
+                document.getElementById('tertiaryFields2').style.display = 'block';
+                document.getElementById('tertiaryFields3').style.display = 'block';
+                document.getElementById('tertiaryFields4').style.display = 'block';
+            }
+        }
+        
+        function showSecondaryDept() {
+            const secondaryClass = document.getElementById('secondaryClass').value;
+            const secondaryDeptField = document.getElementById('secondaryDeptField');
+            
+            // Show department field only for SS1-SS3
+            if (secondaryClass === 'ss1' || secondaryClass === 'ss2' || secondaryClass === 'ss3') {
+                secondaryDeptField.style.display = 'block';
+            } else {
+                secondaryDeptField.style.display = 'none';
+                document.getElementById('secondaryDept').value = '';
+            }
+        }
+    </script>
 </body>
 </html>

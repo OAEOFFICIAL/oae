@@ -99,6 +99,33 @@ body {
     margin-bottom: 12px;
 }
 
+/* User Details Section */
+.user-details-section {
+    text-align: left;
+}
+
+.user-detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 0.85rem;
+}
+
+.detail-label {
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.detail-value {
+    color: var(--text-body);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
 .user-avatar {
     width: 72px;
     height: 72px;

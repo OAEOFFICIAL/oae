@@ -40,11 +40,44 @@ document.addEventListener('DOMContentLoaded', function(){
     const validUser = users.find(u => u.email === email && u.password === password);
     
     if (validUser) { 
+        // Check if user accepted terms
+        if (!validUser.termsAccepted) {
+            setMsg('Please sign up again and accept the Terms and Conditions to continue.', false);
+            setTimeout(() => {
+                window.location.href = 'signup.htm';
+            }, 2000);
+            return;
+        }
+        
         setMsg('Login successful. Redirecting to your Dashboard...', true); 
-        localStorage.setItem('oae_user', JSON.stringify({ name: validUser.name, email: validUser.email }));
+        const sessionData = {
+            name: validUser.name, 
+            email: validUser.email,
+            age: validUser.age,
+            education: validUser.education,
+            birthdate: validUser.birthdate,
+            phone: validUser.phone
+        };
+        
+        // Add education-specific fields to session
+        if (validUser.education === 'primary') {
+            sessionData.primaryClass = validUser.primaryClass;
+        } else if (validUser.education === 'secondary') {
+            sessionData.secondaryClass = validUser.secondaryClass;
+            if (validUser.secondaryClass === 'ss1' || validUser.secondaryClass === 'ss2' || validUser.secondaryClass === 'ss3') {
+                sessionData.secondaryDept = validUser.secondaryDept;
+            }
+        } else if (validUser.education === 'tertiary') {
+            sessionData.institution = validUser.institution;
+            sessionData.course = validUser.course;
+            sessionData.department = validUser.department;
+            sessionData.level = validUser.level;
+        }
+        
+        localStorage.setItem('oae_user', JSON.stringify(sessionData));
         setTimeout(()=> window.location='dashboard.html', 800); 
     } else { 
-        setMsg('Invalid email or password. Please try again.', false); 
+        setMsg('<i class="fas fa-exclamation-triangle"></i> Invalid email or password. Please try again.', false); 
     }
   });
 });

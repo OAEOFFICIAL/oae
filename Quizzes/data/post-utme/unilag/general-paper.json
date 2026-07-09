@@ -2119,8 +2119,8 @@
       "Can be sent at any time",
       "None of the above"
     ],
-    "answer": "None of the above",
-    "explanation": "All are features of email. Broadband is not strictly necessary (dial‑up works), but the statement \"broadband communication is needed\" is false? Actually email can work with any internet connection. So (a) is not necessarily true.",
+    "answer": "Broadband communication is needed",
+    "explanation": "Email does not require broadband - it can work with any internet connection including dial-up, mobile data, or even slow connections. The other options (very cheap, quick delivery, can be sent anytime) are genuine features of email. Therefore option (a) is NOT a feature of email, making it the correct answer.",
     "tag": "general"
   },
   {

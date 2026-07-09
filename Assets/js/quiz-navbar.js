@@ -63,46 +63,44 @@
             }
         });
         
-        // Join/Dashboard Button Toggle (Demo)
+        // Join/Dashboard Button - Check Auth State
         const quizJoinBtn = document.getElementById('quizJoinBtn');
         const quizJoinMobile = document.getElementById('quizJoinMobile');
-        let isLoggedIn = false;
+        const userDataStr = localStorage.getItem('oae_user');
         
-        quizJoinBtn.addEventListener('click', function() {
-            if (!isLoggedIn) {
-                // User is joining
-                alert('Join OAE form would open here. For demo: Click again to simulate login.');
-                // For demo purposes, toggle to Dashboard
-                setTimeout(() => {
-                    isLoggedIn = true;
+        function updateQuizJoinUI() {
+            if (userDataStr) {
+                if (quizJoinBtn) {
                     quizJoinBtn.textContent = 'Dashboard';
-                    quizJoinBtn.style.background = '#218838';
-                    
-                    // Update mobile button too
+                    quizJoinBtn.style.background = '#059669';
+                }
+                if (quizJoinMobile) {
                     quizJoinMobile.innerHTML = '<i class="fas fa-tachometer-alt"></i> Dashboard';
-                    quizJoinMobile.style.background = '#218838';
-                }, 1000);
-            } else {
-                // User is accessing dashboard
-                alert('Opening Quiz Dashboard with: My Progress, Attempt History, Score Analytics');
+                    quizJoinMobile.style.background = '#059669';
+                }
             }
-        });
+        }
+        updateQuizJoinUI();
         
-        // Mobile join button
-        quizJoinMobile.addEventListener('click', function() {
-            if (!isLoggedIn) {
-                alert('Join OAE form would open here.');
-                setTimeout(() => {
-                    isLoggedIn = true;
-                    quizJoinBtn.textContent = 'Dashboard';
-                    quizJoinBtn.style.background = '#218838';
-                    this.innerHTML = '<i class="fas fa-tachometer-alt"></i> Dashboard';
-                    this.style.background = '#218838';
-                }, 1000);
-            } else {
-                alert('Opening Quiz Dashboard');
-            }
-        });
+        if (quizJoinBtn) {
+            quizJoinBtn.addEventListener('click', function() {
+                if (!userDataStr) {
+                    window.location.href = '/signup.htm';
+                } else {
+                    window.location.href = '/dashboard.html';
+                }
+            });
+        }
+        
+        if (quizJoinMobile) {
+            quizJoinMobile.addEventListener('click', function() {
+                if (!userDataStr) {
+                    window.location.href = '/signup.htm';
+                } else {
+                    window.location.href = '/dashboard.html';
+                }
+            });
+        }
         
         // Demo dashboard link
         document.getElementById('quizDemo').addEventListener('click', function(e) {

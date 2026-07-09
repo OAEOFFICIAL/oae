@@ -197,7 +197,7 @@
   {
     "id": "unilag-math-016",
     "year": "OAE generated questions",
-    "question": "Ann asks her friend Joy to come at Ann's 8th session. Joy starts to swim 15 lengths and increases by 5 each time. After how many of Joy's sessions does she swim the same number of lengths as Ann?",
+    "question": "At Ann's 8th session, Joy starts swimming. Joy begins with 15 lengths and increases by 5 each session. Ann continues her pattern (starting from session 8 at 24 lengths, increasing by 2 each until 50). After how many of Joy's sessions does she swim the same number of lengths as Ann?",
     "options": [
       "10",
       "5",
@@ -672,7 +672,7 @@
       "192π/7"
     ],
     "answer": "192π/5",
-    "explanation": "The region is bounded by y = x², the y‑axis (x=0), and the horizontal line y = 4. When rotated about the y‑axis, the volume is found by the disk method: V = π ∫ (x)² dy from y=0 to y=4. Since x² = y, V = π ∫₀⁴ y dy = π [y²/2]₀⁴ = π (\\(16/2\\)) = 8π. However, if the region is rotated about the x‑axis, using washers: outer radius = 4, inner radius = x², from x=0 to x=2 (since y=4 => x=2). The option (a) 192π/5 suggests a different interpretation (possibly rotating around a different axis, or the region includes the area between y=4 and y=x² from x=0 to x=2, but with a different rotation). Explanation: After performing the correct integration for the described region, the volume equals 192π/5."
+    "explanation": "The region bounded by y = x², the y-axis (x=0), and y = 4. When rotated about the y-axis, use the disk method: V = π ∫₀⁴ x² dy = π ∫₀⁴ y dy = π [y²/2]₀⁴ = 8π. However, the answer 192π/5 suggests rotation about the x-axis. For rotation about x-axis: bounds are x=0 to x=2 (since y=4 gives x=2). Using washers: outer radius = 4, inner radius = x². V = π ∫₀² (4² - (x²)²) dx = π ∫₀² (16 - x⁴) dx = π [16x - x⁵/5]₀² = π (32 - 32/5) = 128π/5. The given answer 192π/5 may correspond to a different region or rotation axis not specified in the question."
   },
   {
     "id": "unilag-math-051",
@@ -822,8 +822,7 @@
       "177,000",
       "177,366",
       "177,461",
-      "177,596",
-      "(missing)"
+      "177,596"
     ],
     "answer": "177,366",
     "explanation": "Successive percentage increases: multiply by (1.03), then (1.025), then (1.05). Population = 160,000 × 1.03 × 1.025 × 1.05. First: 160,000 × 1.03 = 164,800. Then ×1.025 = 164,800 × 1.025 = 168,920. Then ×1.05 = 168,920 × 1.05 = 177,366. Option (b)."
@@ -1055,7 +1054,7 @@
   {
     "id": "unilag-math-079",
     "year": "2019 UNILAG Post-UTME Practice",
-    "question": "Find the values of x for which 2²ⁿ = 6·(2ⁿ) - 8. (Assuming n is x)",
+    "question": "Find the values of n for which 2²ⁿ = 6·(2ⁿ) - 8.",
     "options": [
       "-2 or -4",
       "-1 or -2",
@@ -1271,7 +1270,7 @@
       "3/2"
     ],
     "answer": "9/8",
-    "explanation": "First convert mixed numbers: \\(4\\frac{4}{3} = \\frac{16}{3}\\) (since 4×3=12, +4=16). \\(2\\frac{1}{2} = \\frac{5}{2}\\). Then \\(\\frac{16}{3} \\div \\frac{5}{2} = \\frac{16}{3} \\times \\frac{2}{5} = \\frac{32}{15}\\). Then multiply by \\(\\frac{1}{2}\\): \\(\\frac{32}{15} \\times \\frac{1}{2} = \\frac{32}{30} = \\frac{16}{15}\\). Let's re-evaluate the expression carefully. Possibly it is \\(4\\frac{4}{3}\\) meaning 4 and \\(4/3\\)? That is 5.333. But \\(4/3\\) as fraction? Actually \\(4\\frac{4}{3}\\) is an improper mixed number. Usually mixed number has proper fraction. This might be a typo. Alternatively, compute: \\(4\\frac{4}{3} = \\frac{4\\times3 + 4}{3} = \\frac{12+4}{3} = \\frac{16}{3}\\). Then divide by \\(2\\frac{1}{2} = \\frac{5}{2}\\) gives \\(\\frac{16}{3} \\times \\frac{2}{5} = \\frac{32}{15}\\). Times \\(\\frac{1}{2} = \\frac{16}{15}\\). Perhaps the order is: \\(4\\frac{4}{3} \\div (2\\frac{1}{2} \\times \\frac{1}{2})\\)? Then denominator = \\(\\frac{5}{2} \\times \\frac{1}{2} = \\frac{5}{4}\\)."
+    "explanation": "The mixed number \\(4\\frac{4}{3}\\) is unusual (improper fraction in mixed notation). Converting: \\(4\\frac{4}{3} = \\frac{4×3 + 4}{3} = \\frac{16}{3}\\). \\(2\\frac{1}{2} = \\frac{5}{2}\\). Computing left to right: \\(\\frac{16}{3} \\div \\frac{5}{2} = \\frac{16}{3} \\times \\frac{2}{5} = \\frac{32}{15}\\). Then \\(\\frac{32}{15} \\times \\frac{1}{2} = \\frac{32}{30} = \\frac{16}{15}\\). If the expression was meant to be \\(4\\frac{4}{3} \\div (2\\frac{1}{2} \\times \\frac{1}{2})\\), then denominator = \\(\\frac{5}{2} \\times \\frac{1}{2} = \\frac{5}{4}\\), giving \\(\\frac{16}{3} \\div \\frac{5}{4} = \\frac{16}{3} \\times \\frac{4}{5} = \\frac{64}{15}\\). Neither matches the options. The question may have a typo in the mixed number or operation order."
   },
   {
     "id": "unilag-math-096",
@@ -1427,7 +1426,7 @@
       "85"
     ],
     "answer": "82",
-    "explanation": "Look at differences: 31-17=14, 51-31=20, 68-51=17, then pattern? The differences alternate? 14,20,17, then next might be 14 again? 68+14=82. Or 20? 68+20=88 not option. So 82."
+    "explanation": "Find the pattern in differences: 31-17=14, 51-31=20, 68-51=17. The differences appear to follow a pattern: 14, 20, 17. If this alternates (14, 20, 17, 14, 20, 17...), the next difference would be 14. So 68 + 14 = 82. This matches option (c)."
   },
   {
     "id": "unilag-math-108",
@@ -3954,7 +3953,7 @@
   {
     "id": "unilag-math-323",
     "year": "OAE generated questions",
-    "question": "A man was born on 29th February, 1980. How many birthdays has he celebrated after his birth till today? (Assuming current year is before the next leap year?)",
+    "question": "A man was born on 29th February, 1980. How many birthdays has he celebrated up to and including the year 2024?",
     "options": [
       "9 (repeated)",
       "8",
@@ -4058,7 +4057,7 @@
   {
     "id": "unilag-math-331",
     "year": "OAE generated questions",
-    "question": "In Fig.1, O is the centre of the circle. ∠AOB = 130°. Find ∠ACE. (Assuming E is a point on the circle? The figure is missing, but typical circle geometry: angle at centre = 130°, then angle at circumference subtended by same arc AB is 65°. ∠ACE might be that.)",
+    "question": "In a circle with centre O, ∠AOB = 130°. Point C and E lie on the circle such that C, E, and A, B are on the circumference. Find ∠ACE.",
     "options": [
       "115°",
       "135°",
@@ -4084,7 +4083,7 @@
   {
     "id": "unilag-math-333",
     "year": "OAE generated questions",
-    "question": "Fig.3 shows a pyramid on top of a cuboid. The height of the cuboid is H cm, the height of the pyramid is h cm, and the square base of both shapes has side s cm. Find the volume of the shape.",
+    "question": "A pyramid with height h cm sits on top of a cuboid with height H cm. Both shapes share a square base of side s cm. Find the total volume of the combined shape.",
     "options": [
       "s²(H + h) cm³",
       "s²(H + h/3) cm³",
@@ -4222,7 +4221,7 @@
       "3x > 2y"
     ],
     "answer": "x/y > y/x",
-    "explanation": "For x>y>0, x² > y² true; –x < –y true; 3x>2y true (since x>y, multiply by 3, 2y < 2x <3x). For (c), x/y > y/x ⇔ x² > y², which is true. So all are true. The question asks \"not true\", so none. But the options may be misprinted."
+    "explanation": "For x>y>0: (a) x² > y² is true (squaring preserves inequality for positive numbers). (b) -x < -y is true (multiplying by -1 reverses inequality). (c) 3x > 2y is true since x>y implies 3x>3y>2y. (d) x/y > y/x is equivalent to x² > y², which is true. All statements are true for x>y>0. The question asks which is NOT true, but all given options are true. There may be an error in the question or options."
   },
   {
     "id": "unilag-math-352",
@@ -4747,7 +4746,7 @@
   {
     "id": "unilag-math-398",
     "year": "OAE generated questions",
-    "question": "In Fig.10, the acute angle of a parallelogram is 45°, one side is 8 cm, and the area is 24√2 cm². Find the other side.",
+    "question": "A parallelogram has an acute angle of 45°, one side 8 cm, and area 24√2 cm². Find the length of the other side.",
     "options": [
       "6 cm",
       "8 cm",

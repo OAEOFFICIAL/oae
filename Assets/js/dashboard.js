@@ -55,6 +55,121 @@ document.addEventListener('DOMContentLoaded', () => {
     const dashNameDisplay = document.getElementById('dashNameDisplay');
     if (dashNameDisplay) dashNameDisplay.innerText = realName;
 
+    // Populate additional user details
+    const dashAge = document.getElementById('dashAge');
+    const dashEducation = document.getElementById('dashEducation');
+    const dashBirthdate = document.getElementById('dashBirthdate');
+    const dashPhone = document.getElementById('dashPhone');
+    const dashPhoneRow = document.getElementById('dashPhoneRow');
+    const dashClassRow = document.getElementById('dashClassRow');
+    const dashClass = document.getElementById('dashClass');
+    const dashSecondaryDeptRow = document.getElementById('dashSecondaryDeptRow');
+    const dashSecondaryDept = document.getElementById('dashSecondaryDept');
+    const dashInstitutionRow = document.getElementById('dashInstitutionRow');
+    const dashInstitution = document.getElementById('dashInstitution');
+    const dashCourseRow = document.getElementById('dashCourseRow');
+    const dashCourse = document.getElementById('dashCourse');
+    const dashDeptRow = document.getElementById('dashDeptRow');
+    const dashDepartment = document.getElementById('dashDepartment');
+    const dashLevelRow = document.getElementById('dashLevelRow');
+    const dashLevel = document.getElementById('dashLevel');
+
+    // Helper function to safely get string value
+    const safeString = (val) => {
+        if (val === null || val === undefined) return '--';
+        if (typeof val === 'object') return '--';
+        return String(val);
+    };
+
+    if (dashAge) dashAge.innerText = safeString(user.age);
+    if (dashEducation && user.education) {
+        const educationLabels = {
+            'primary': 'Primary School',
+            'secondary': 'Secondary School',
+            'tertiary': 'Tertiary Institution'
+        };
+        const eduValue = safeString(user.education);
+        dashEducation.innerText = educationLabels[eduValue] || eduValue;
+    }
+    
+    // Education-specific details
+    if (user.education === 'primary' && user.primaryClass) {
+        const classLabels = {
+            'pry1': 'Primary 1',
+            'pry2': 'Primary 2',
+            'pry3': 'Primary 3',
+            'pry4': 'Primary 4',
+            'pry5': 'Primary 5',
+            'pry6': 'Primary 6'
+        };
+        if (dashClass) {
+            dashClass.innerText = classLabels[user.primaryClass] || user.primaryClass;
+            if (dashClassRow) dashClassRow.style.display = 'flex';
+        }
+    } else if (user.education === 'secondary' && user.secondaryClass) {
+        const classLabels = {
+            'jss1': 'JSS 1',
+            'jss2': 'JSS 2',
+            'jss3': 'JSS 3',
+            'ss1': 'SS 1',
+            'ss2': 'SS 2',
+            'ss3': 'SS 3'
+        };
+        if (dashClass) {
+            dashClass.innerText = classLabels[user.secondaryClass] || user.secondaryClass;
+            if (dashClassRow) dashClassRow.style.display = 'flex';
+        }
+        // Show department for SS1-SS3
+        if (user.secondaryClass === 'ss1' || user.secondaryClass === 'ss2' || user.secondaryClass === 'ss3') {
+            if (dashSecondaryDept && user.secondaryDept) {
+                dashSecondaryDept.innerText = safeString(user.secondaryDept);
+                if (dashSecondaryDeptRow) dashSecondaryDeptRow.style.display = 'flex';
+            }
+        }
+    } else if (user.education === 'tertiary') {
+        if (dashInstitution && user.institution) {
+            dashInstitution.innerText = safeString(user.institution);
+            if (dashInstitutionRow) dashInstitutionRow.style.display = 'flex';
+        }
+        if (dashCourse && user.course) {
+            dashCourse.innerText = safeString(user.course);
+            if (dashCourseRow) dashCourseRow.style.display = 'flex';
+        }
+        if (dashDepartment && user.department) {
+            dashDepartment.innerText = safeString(user.department);
+            if (dashDeptRow) dashDeptRow.style.display = 'flex';
+        }
+        if (dashLevel && user.level) {
+            const levelLabels = {
+                '100': '100 Level',
+                '200': '200 Level',
+                '300': '300 Level',
+                '400': '400 Level',
+                '500': '500 Level',
+                '600': '600 Level',
+                'postgrad': 'Postgraduate'
+            };
+            dashLevel.innerText = levelLabels[user.level] || user.level;
+            if (dashLevelRow) dashLevelRow.style.display = 'flex';
+        }
+    }
+    
+    if (dashBirthdate && user.birthdate) {
+        const date = new Date(user.birthdate);
+        if (!isNaN(date.getTime())) {
+            dashBirthdate.innerText = date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+        } else {
+            dashBirthdate.innerText = '--';
+        }
+    }
+    if (dashPhone) {
+        const phoneValue = safeString(user.phone);
+        if (phoneValue !== '--') {
+            dashPhone.innerText = phoneValue;
+            if (dashPhoneRow) dashPhoneRow.style.display = 'flex';
+        }
+    }
+
     // Profile Editing Logic
     const editProfileBtn = document.getElementById('editProfileBtn');
     const editProfileForm = document.getElementById('editProfileForm');
@@ -67,6 +182,17 @@ document.addEventListener('DOMContentLoaded', () => {
             editProfileForm.style.display = 'block';
             editProfileBtn.style.display = 'none';
             editNameInput.value = realName;
+            
+            // Populate additional fields
+            const editAgeInput = document.getElementById('editAgeInput');
+            const editEducationInput = document.getElementById('editEducationInput');
+            const editBirthdateInput = document.getElementById('editBirthdateInput');
+            const editPhoneInput = document.getElementById('editPhoneInput');
+            
+            if (editAgeInput && user.age) editAgeInput.value = user.age;
+            if (editEducationInput && user.education) editEducationInput.value = user.education;
+            if (editBirthdateInput && user.birthdate) editBirthdateInput.value = user.birthdate;
+            if (editPhoneInput && user.phone) editPhoneInput.value = user.phone;
         });
 
         cancelProfileBtn.addEventListener('click', () => {
@@ -76,9 +202,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
         saveProfileBtn.addEventListener('click', () => {
             const newName = editNameInput.value.trim();
+            const newAge = document.getElementById('editAgeInput').value;
+            const newEducation = document.getElementById('editEducationInput').value;
+            const newBirthdate = document.getElementById('editBirthdateInput').value;
+            const newPhone = document.getElementById('editPhoneInput').value.trim();
+            
             if (newName) {
                 // Update active session
                 user.name = newName;
+                user.age = newAge;
+                user.education = newEducation;
+                user.birthdate = newBirthdate;
+                user.phone = newPhone;
                 localStorage.setItem('oae_user', JSON.stringify(user));
                 
                 // Update database
@@ -88,6 +223,10 @@ document.addEventListener('DOMContentLoaded', () => {
                     let dbUser = dbUsers.find(u => u.email === user.email);
                     if (dbUser) {
                         dbUser.name = newName;
+                        dbUser.age = newAge;
+                        dbUser.education = newEducation;
+                        dbUser.birthdate = newBirthdate;
+                        dbUser.phone = newPhone;
                         localStorage.setItem('oae_registered_users', JSON.stringify(dbUsers));
                     }
                 }
@@ -96,6 +235,29 @@ document.addEventListener('DOMContentLoaded', () => {
                 dashNameDisplay.innerText = newName;
                 dashAvatar.innerText = newName.charAt(0).toUpperCase();
                 dashGreeting.innerText = `Welcome back, ${newName}!`;
+                
+                // Refresh details
+                if (dashAge) dashAge.innerText = newAge || '--';
+                if (dashEducation) {
+                    const educationLabels = {
+                        'primary': 'Primary School',
+                        'secondary': 'Secondary School',
+                        'tertiary': 'Tertiary Institution'
+                    };
+                    dashEducation.innerText = educationLabels[newEducation] || newEducation || '--';
+                }
+                if (dashBirthdate && newBirthdate) {
+                    const date = new Date(newBirthdate);
+                    if (!isNaN(date.getTime())) {
+                        dashBirthdate.innerText = date.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+                    } else {
+                        dashBirthdate.innerText = '--';
+                    }
+                }
+                if (dashPhone) {
+                    dashPhone.innerText = newPhone || '--';
+                    if (dashPhoneRow) dashPhoneRow.style.display = newPhone ? 'flex' : 'none';
+                }
                 
                 editProfileForm.style.display = 'none';
                 editProfileBtn.style.display = 'inline-block';
@@ -292,96 +454,6 @@ document.addEventListener('DOMContentLoaded', () => {
             highScoreVal.innerText = '0%';
             streakVal.innerHTML = '0 Days <i class="fas fa-fire" style="color:#f59e0b; margin-left:5px;"></i>';
             if (chartsSectionWrapper) chartsSectionWrapper.style.display = 'none';
-            
-            const loadDemoBtn = document.getElementById('loadDemoBtn');
-            if (loadDemoBtn) {
-                loadDemoBtn.addEventListener('click', () => {
-                    const mockHistory = [
-                      {
-                        id: "quiz_1",
-                        timestamp: new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString(),
-                        mode: "quiz",
-                        percentage: 58.5,
-                        totalCorrect: 23,
-                        totalQuestions: 40,
-                        totalMarks: 230,
-                        maxMarks: 400,
-                        subjects: [
-                          { id: "math", name: "Mathematics", correct: 7, total: 10, marks: 70, totalMarks: 100 },
-                          { id: "english", name: "English Language", correct: 6, total: 10, marks: 60, totalMarks: 100 },
-                          { id: "physics", name: "Physics", correct: 5, total: 10, marks: 50, totalMarks: 100 },
-                          { id: "chem", name: "Chemistry", correct: 5, total: 10, marks: 50, totalMarks: 100 }
-                        ]
-                      },
-                      {
-                        id: "quiz_2",
-                        timestamp: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(),
-                        mode: "exam",
-                        percentage: 67.5,
-                        totalCorrect: 27,
-                        totalQuestions: 40,
-                        totalMarks: 270,
-                        maxMarks: 400,
-                        subjects: [
-                          { id: "math", name: "Mathematics", correct: 8, total: 10, marks: 80, totalMarks: 100 },
-                          { id: "english", name: "English Language", correct: 7, total: 10, marks: 70, totalMarks: 100 },
-                          { id: "physics", name: "Physics", correct: 6, total: 10, marks: 60, totalMarks: 100 },
-                          { id: "chem", name: "Chemistry", correct: 6, total: 10, marks: 60, totalMarks: 100 }
-                        ]
-                      },
-                      {
-                        id: "quiz_3",
-                        timestamp: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString(),
-                        mode: "quiz",
-                        percentage: 75.0,
-                        totalCorrect: 30,
-                        totalQuestions: 40,
-                        totalMarks: 300,
-                        maxMarks: 400,
-                        subjects: [
-                          { id: "math", name: "Mathematics", correct: 9, total: 10, marks: 90, totalMarks: 100 },
-                          { id: "english", name: "English Language", correct: 8, total: 10, marks: 80, totalMarks: 100 },
-                          { id: "physics", name: "Physics", correct: 7, total: 10, marks: 70, totalMarks: 100 },
-                          { id: "chem", name: "Chemistry", correct: 6, total: 10, marks: 60, totalMarks: 100 }
-                        ]
-                      },
-                      {
-                        id: "quiz_4",
-                        timestamp: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000).toISOString(),
-                        mode: "study",
-                        percentage: 82.5,
-                        totalCorrect: 33,
-                        totalQuestions: 40,
-                        totalMarks: 330,
-                        maxMarks: 400,
-                        subjects: [
-                          { id: "math", name: "Mathematics", correct: 9, total: 10, marks: 90, totalMarks: 100 },
-                          { id: "english", name: "English Language", correct: 9, total: 10, marks: 90, totalMarks: 100 },
-                          { id: "physics", name: "Physics", correct: 8, total: 10, marks: 80, totalMarks: 100 },
-                          { id: "chem", name: "Chemistry", correct: 7, total: 10, marks: 70, totalMarks: 100 }
-                        ]
-                      },
-                      {
-                        id: "quiz_5",
-                        timestamp: new Date().toISOString(),
-                        mode: "exam",
-                        percentage: 87.5,
-                        totalCorrect: 35,
-                        totalQuestions: 40,
-                        totalMarks: 350,
-                        maxMarks: 400,
-                        subjects: [
-                          { id: "math", name: "Mathematics", correct: 10, total: 10, marks: 100, totalMarks: 100 },
-                          { id: "english", name: "English Language", correct: 9, total: 10, marks: 90, totalMarks: 100 },
-                          { id: "physics", name: "Physics", correct: 8, total: 10, marks: 80, totalMarks: 100 },
-                          { id: "chem", name: "Chemistry", correct: 8, total: 10, marks: 80, totalMarks: 100 }
-                        ]
-                      }
-                    ];
-                    localStorage.setItem('oae_quiz_history', JSON.stringify(mockHistory));
-                    window.location.reload();
-                });
-            }
             return;
         }
         

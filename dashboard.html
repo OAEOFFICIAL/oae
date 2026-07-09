@@ -53,13 +53,67 @@
                 <div class="user-avatar" id="dashAvatar">U</div>
                 <div id="dashNameDisplay" style="font-weight:bold; color:var(--text-heading, #0f172a); margin-bottom:5px;">User Name</div>
                 <div class="user-email" id="dashEmail" style="margin-bottom:10px;">student@example.com</div>
-                <button id="editProfileBtn" style="background:transparent; border:1px solid var(--border-light, #e2e8f0); border-radius:5px; padding:4px 8px; font-size:0.8rem; cursor:pointer; color:var(--text-secondary, #64748b);">
-                    <i class="fas fa-edit"></i> Edit Name
+                
+                <!-- User Details Section -->
+                <div class="user-details-section" id="userDetailsSection" style="margin-top:15px; padding-top:15px; border-top:1px solid var(--border-light, #e2e8f0);">
+                    <div class="user-detail-item">
+                        <span class="detail-label">Age:</span>
+                        <span class="detail-value" id="dashAge">--</span>
+                    </div>
+                    <div class="user-detail-item">
+                        <span class="detail-label">Education:</span>
+                        <span class="detail-value" id="dashEducation">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashClassRow" style="display:none;">
+                        <span class="detail-label">Class:</span>
+                        <span class="detail-value" id="dashClass">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashSecondaryDeptRow" style="display:none;">
+                        <span class="detail-label">Department:</span>
+                        <span class="detail-value" id="dashSecondaryDept">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashInstitutionRow" style="display:none;">
+                        <span class="detail-label">Institution:</span>
+                        <span class="detail-value" id="dashInstitution">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashCourseRow" style="display:none;">
+                        <span class="detail-label">Course:</span>
+                        <span class="detail-value" id="dashCourse">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashDeptRow" style="display:none;">
+                        <span class="detail-label">Department:</span>
+                        <span class="detail-value" id="dashDepartment">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashLevelRow" style="display:none;">
+                        <span class="detail-label">Level:</span>
+                        <span class="detail-value" id="dashLevel">--</span>
+                    </div>
+                    <div class="user-detail-item">
+                        <span class="detail-label">Birth Date:</span>
+                        <span class="detail-value" id="dashBirthdate">--</span>
+                    </div>
+                    <div class="user-detail-item" id="dashPhoneRow" style="display:none;">
+                        <span class="detail-label">Phone:</span>
+                        <span class="detail-value" id="dashPhone">--</span>
+                    </div>
+                </div>
+                
+                <button id="editProfileBtn" style="background:transparent; border:1px solid var(--border-light, #e2e8f0); border-radius:5px; padding:4px 8px; font-size:0.8rem; cursor:pointer; color:var(--text-secondary, #64748b); margin-top:10px;">
+                    <i class="fas fa-edit"></i> Edit Profile
                 </button>
                 
                 <!-- Edit Mode Hidden by Default -->
                 <div id="editProfileForm" style="display:none; margin-top:10px; text-align:left;">
                     <input type="text" id="editNameInput" style="width:100%; padding:5px; margin-bottom:5px; border:1px solid var(--border-light, #e2e8f0); border-radius:4px; box-sizing:border-box; background:var(--bg-input, #f8fafc); color:var(--text-body, #334155);" placeholder="New Name">
+                    <input type="number" id="editAgeInput" style="width:100%; padding:5px; margin-bottom:5px; border:1px solid var(--border-light, #e2e8f0); border-radius:4px; box-sizing:border-box; background:var(--bg-input, #f8fafc); color:var(--text-body, #334155);" placeholder="Age" min="10" max="100">
+                    <select id="editEducationInput" style="width:100%; padding:5px; margin-bottom:5px; border:1px solid var(--border-light, #e2e8f0); border-radius:4px; box-sizing:border-box; background:var(--bg-input, #f8fafc); color:var(--text-body, #334155);">
+                        <option value="">-- Education Level --</option>
+                        <option value="primary">Primary School</option>
+                        <option value="secondary">Secondary School</option>
+                        <option value="tertiary">Tertiary Institution</option>
+                    </select>
+                    <input type="date" id="editBirthdateInput" style="width:100%; padding:5px; margin-bottom:5px; border:1px solid var(--border-light, #e2e8f0); border-radius:4px; box-sizing:border-box; background:var(--bg-input, #f8fafc); color:var(--text-body, #334155);">
+                    <input type="tel" id="editPhoneInput" style="width:100%; padding:5px; margin-bottom:5px; border:1px solid var(--border-light, #e2e8f0); border-radius:4px; box-sizing:border-box; background:var(--bg-input, #f8fafc); color:var(--text-body, #334155);" placeholder="Phone (Optional)">
                     <button id="saveProfileBtn" style="background:#10b981; color:white; border:none; padding:4px 8px; border-radius:4px; cursor:pointer; font-size:0.8rem;">Save</button>
                     <button id="cancelProfileBtn" style="background:#ef4444; color:white; border:none; padding:4px 8px; border-radius:4px; cursor:pointer; font-size:0.8rem;">Cancel</button>
                 </div>
