@@ -154,3 +154,42 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* Links to pages that are not ready yet */
+a.is-soon {
+    cursor: default;
+}
+
+.soon-tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    background: #e8f5e9;
+    color: #1b5e20;
+    font-size: 0.7rem;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+}
+
+/* The desktop menu runs right to left, so this keeps the label after the name */
+.nav-links .soon-tag {
+    order: -1;
+    margin-left: 0;
+    flex-shrink: 0;
+}
+
+/* Top bar: hang the label under the name so the menu stays the same width */
+.nav-links > li > a.is-soon {
+    position: relative;
+}
+
+.nav-links > li > a.is-soon > .soon-tag {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -6px);
+    padding: 0 6px;
+    font-size: 0.6rem;
+}
