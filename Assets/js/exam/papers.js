@@ -16,11 +16,12 @@
     <div class="paper"></div>`;
   const f = app.querySelector('form'), out = app.querySelector('.paper'); f.elements.exam.value = exam; f.onsubmit = e => e.preventDefault();
 
+  // Years without a paper show as locked. A year opens by itself once its file is in quizzes/data/papers
+  const YEARS = Array.from({ length: 10 }, (_, i) => new Date().getFullYear() - i);
   const real = () => index.papers.filter(p => p.exam === exam && p.subject === subject).sort((a, b) => b.year - a.year);
   async function load() {
     const turn = ++loading, papers = real(), one = papers.find(p => String(p.year) === String(year)); if (!one) year = '';
-    f.elements.year.innerHTML = papers.map(p => opt(p.year, `${EXAMS[exam]} ${p.year}`, p === one)).join('') + opt('', 'OAE practice paper', !one);
-    app.querySelector('.py').hidden = !papers.length;
+    f.elements.year.innerHTML = opt('', 'OAE practice paper', !one) + [...new Set([...papers.map(p => p.year), ...YEARS])].sort((a, b) => b - a).map(y => { const p = papers.find(x => x.year === y); return p ? opt(y, `${EXAMS[exam]} ${y}`, p === one) : `<option disabled>${EXAMS[exam]} ${y} (coming soon)</option>`; }).join('');
     app.querySelector('h1').textContent = `${EXAMS[exam]} ${say(subject)}`; document.title = `${EXAMS[exam]} ${say(subject)} questions and answers | OAE`;
     history.replaceState(null, '', `?exam=${exam}&subject=${subject}${year ? '&year=' + year : ''}`);
     out.innerHTML = '<p class="xm-lead">Loading the questions</p>';
@@ -34,10 +35,10 @@
 
   function draw(one) {
     one = one === undefined ? year : one;
-    out.innerHTML = `${one ? '' : `<p class="xm-say">These are OAE practice questions. Most come from JAMB past questions on the same topics, because we don't have full ${EXAMS[exam]} papers yet.</p>`}
+    out.innerHTML = `${one ? '' : `<p class="xm-say">These are OAE practice questions. Most come from JAMB past questions on the same topics, because ${real().length ? `this is not a real ${EXAMS[exam]} paper. Choose a year above for the real ones` : `we don't have full ${EXAMS[exam]} papers yet. Each year will open here when it is ready`}.</p>`}
       <div class="xm-tools"><button type="button" class="xm-btn mode">${test ? 'Back to reading' : 'Test myself'}</button><button type="button" class="xm-btn all"></button>${data.theory.length ? '<a class="xm-btn" href="#theory">Go to theory</a>' : ''}</div>
       <h2 id="objective">Objective questions</h2><div class="score"></div><div class="obj"></div>
-      <h2 id="theory" ${data.theory.length ? '' : 'hidden'}>Theory questions</h2><p class="xm-lead" ${data.theory.length ? '' : 'hidden'}>Try each one on paper before you open the answer.</p><div class="th"></div>`;
+      <h2 id="theory" ${data.theory.length ? '' : 'hidden'}>Theory questions</h2><p class="xm-lead" ${data.theory.length ? '' : 'hidden'}>Try each one on paper before you open the answer.</p><div class="th"></div>${data.theory.length ? '' : `<h2>Theory questions</h2><p class="xm-say">Coming soon for ${C.esc(say(subject))}.</p>`}`;
     out.querySelector('.mode').onclick = () => { test = !test; marked = all = false; picked = {}; open = new Set(); page = 0; draw(); };
     out.querySelector('.all').onclick = () => { all = !all; if (!all) open = new Set(); drawObj(); drawTheory(); };
     drawObj(); drawTheory();

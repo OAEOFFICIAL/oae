@@ -11,6 +11,8 @@
   let index;
   try { index = await X.load('index'); } catch (e) { app.innerHTML = '<p class="xm-say">The questions could not load. Check your internet connection, then refresh this page.</p>'; return; }
   const subs = index.subjects, ids = Object.keys(subs).filter(id => id !== 'general-paper'), others = ids.filter(id => id !== 'english');
+  // Opens by itself once 10 novel questions are in the bank
+  const novelCount = subs.english.topics['Reading text'] || 0, novelOpen = novelCount >= 10;
   const opt = (v, t, on) => `<option value="${v}"${on ? ' selected' : ''}>${t}</option>`;
 
   // What the address asks for
@@ -28,7 +30,8 @@
       <fieldset><legend>What do you want to do?</legend><div class="xm-ways">
         <label><input type="radio" name="way" value="mock"><b>Full JAMB mock</b><span>4 subjects, 180 questions, 2 hours</span></label>
         <label><input type="radio" name="way" value="subject"><b>One subject</b><span>A timed test in the subject you choose</span></label>
-        <label><input type="radio" name="way" value="study"><b>Study</b><span>No timer. See the answer after each question</span></label></div></fieldset>
+        <label><input type="radio" name="way" value="study"><b>Study</b><span>No timer. See the answer after each question</span></label>
+        <label${novelOpen ? '' : ' class="locked"'}><input type="radio" name="way" value="novel"${novelOpen ? '' : ' disabled'}><b>JAMB novel${novelOpen ? '' : ' <i>Coming soon</i>'}</b><span>${index.novel.title} by ${index.novel.author}</span></label></div></fieldset>
       <div data-for="mock" class="xm-form" style="margin:0"><label><span class="lab">What do you want to study?</span><select name="preset">${Object.entries(GROUP_NAMES).map(([k, v]) => opt(k, v, k === preset)).join('')}</select></label>
         <div><span class="lab">Your subjects</span><div class="xm-pickers"><select disabled aria-label="Subject 1">${opt('english', 'Use of English')}</select>${[0, 1, 2].map(i => `<select name="s${i}" aria-label="Subject ${i + 2}"></select>`).join('')}</div>
         <p class="xm-lead">Check the JAMB brochure for the exact subjects your course needs.</p></div></div>
@@ -50,17 +53,19 @@
     f.elements.topic.innerHTML = opt('', 'All topics') + Object.entries(s.topics).map(([t, n]) => opt(C.esc(t), `${C.esc(t)} (${n})`, t === keep.topic)).join('');
     f.elements.year.innerHTML = opt('', 'All years') + s.years.map(y => opt(y, y, String(y) === keep.year)).join('');
     const full = v('subject') === 'english' ? 60 : 40;
-    f.elements.n.innerHTML = [10, 20, 40, 60].filter(n => n < full && n < s.count).concat(Math.min(full, s.count)).map((n, i, a) => opt(n, n === full ? `${n} (like JAMB)` : n, i === a.length - 1)).join('');
+    f.elements.n.innerHTML = [10, 20, 40, 60].filter(n => n < full && n < s.count).concat(Math.min(full, s.count)).map((n, i, a) => opt(n, n === full ? `${n} (like JAMB)` : n, i === a.length - 1)).join('')
+      + (s.count < full ? `<option disabled>${full} (opens when we have ${full} questions)</option>` : '');
   }
   function describe() {
     const w = f.elements.way.value;
     app.querySelectorAll('[data-for]').forEach(n => { n.hidden = !n.dataset.for.split(' ').includes(w); });
-    const novel = subs.english.topics['Reading text'] >= 10, eng = w === 'mock' || (w === 'subject' && v('subject') === 'english' && +v('n') === 60 && !v('level'));
+    const novel = novelOpen, eng = w === 'mock' || (w === 'subject' && v('subject') === 'english' && +v('n') === 60 && !v('level'));
     const plan = X.JAMB_ENGLISH.reduce((o, s) => { const k = s.label.split(':')[0]; let n = s.n; if (!novel) { if (s.part === 'novel') return o; if (s.part === 'comprehension' || s.part === 'grammar') n += 5; } o[k] = (o[k] || 0) + n; return o; }, {});
-    const small = (w === 'mock' ? [0, 1, 2].map(i => v('s' + i)) : [v('subject')]).filter(id => id !== 'english' && subs[id].count < 40);
+    const small = (w === 'mock' ? [0, 1, 2].map(i => v('s' + i)) : w === 'novel' ? [] : [v('subject')]).filter(id => id !== 'english' && subs[id].count < 40);
     about.innerHTML = (eng ? `<details class="xm-say"><summary>How your 60 English questions are shared</summary><ul class="xm-plan">${Object.entries(plan).map(([k, n]) => `<li><span>${k}</span><b>${n}</b></li>`).join('')}</ul>${novel ? '' : `<p class="xm-lead">JAMB also asks 10 questions from the ${index.novel.exam} novel, ${index.novel.title} by ${index.novel.author}. We don't have those yet, so you get extra comprehension and grammar questions in their place.</p>`}</details>` : '')
-      + small.map(id => `<p class="xm-say">${subs[id].name} has only ${subs[id].count} questions for now.</p>`).join('');
+      + small.map(id => `<p class="xm-say">${subs[id].name} has only ${subs[id].count} questions for now. More are coming.</p>`).join('');
   }
+  if (P.get('mode') === 'novel' && novelOpen) f.elements.way.value = 'novel';
   fillFour(); fillTopic(true); describe();
   f.addEventListener('change', e => {
     if (e.target.name === 'preset' && e.target.value !== 'own') { four = X.GROUPS[e.target.value].slice(1); fillFour(); }
@@ -73,17 +78,17 @@
   f.addEventListener('submit', async e => {
     e.preventDefault(); err();
     const w = v('way'), go = f.querySelector('.go');
-    const list = w === 'mock' ? ['english', v('s0'), v('s1'), v('s2')] : [v('subject')];
+    const list = w === 'mock' ? ['english', v('s0'), v('s1'), v('s2')] : w === 'novel' ? ['english'] : [v('subject')];
     if (new Set(list).size < list.length) return err('Choose three different subjects.');
     go.disabled = true; go.textContent = 'Setting your questions';
     try {
       const used = X.seen(), n = +v('n');
       const want = id => w === 'mock' ? { n: id === 'english' ? 60 : 40, pattern: 'jamb', level: group && level && id !== 'english' ? level : '' }
-        : w === 'study' ? { n, topic: v('topic'), year: v('year') } : { n, level: v('level'), pattern: n === 60 ? 'jamb' : '' };
+        : w === 'novel' ? { n: Math.min(40, novelCount), topic: 'Reading text' } : w === 'study' ? { n, topic: v('topic'), year: v('year') } : { n, level: v('level'), pattern: n === 60 ? 'jamb' : '' };
       const set = (await Promise.all(list.map(id => X.load(id)))).map((b, i) => X.setSubject(b, want(list[i]), Math.random, used));
       if (!set[0].items.length) throw new Error('empty');
       const total = set.reduce((t, s) => t + s.items.length, 0);
-      C.start({ title: w === 'mock' ? 'JAMB mock exam' : `${set[0].name} ${w === 'study' ? 'study' : 'test'}`, mode: w === 'mock' ? 'exam' : w === 'study' ? 'study' : 'quiz', minutes: w === 'mock' ? X.JAMB.minutes : Math.max(5, Math.ceil(total * 2 / 3)), subjects: set, again: location.pathname + location.search });
+      C.start({ title: w === 'mock' ? 'JAMB mock exam' : w === 'novel' ? `JAMB novel: ${index.novel.title}` : `${set[0].name} ${w === 'study' ? 'study' : 'test'}`, mode: w === 'mock' ? 'exam' : w === 'study' ? 'study' : 'quiz', minutes: w === 'mock' ? X.JAMB.minutes : Math.max(5, Math.ceil(total * 2 / 3)), subjects: set, again: location.pathname + location.search });
     } catch (x) { err(x.message === 'empty' ? 'There are no questions for that topic and year together. Change one of them.' : 'The questions could not load. Check your internet connection, then try again.'); }
     go.disabled = false; go.textContent = 'Start';
   });
