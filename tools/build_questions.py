@@ -8,7 +8,7 @@ Writes  quizzes/bank/        (what the website loads; never edit by hand)
         tools/question-report.md  (what was left out, and why)
 Stops with an error if any question in the finished bank is broken.
 """
-import collections, difflib, glob, json, os, re, shutil, sys
+import collections, difflib, glob, hashlib, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, OUT = os.path.join(ROOT, 'quizzes/data'), os.path.join(ROOT, 'quizzes/bank')
@@ -64,6 +64,29 @@ DOUBT = re.compile(r"\bnot match(?:ing)?\b(?! the RMM| in administrative)|\bgive
                    r"none correctly|cannot determine|\?\s*(?:actually|but|no,|if|the answer|jamb|convert|a straight|assum)|= ?[^=?]{1,20}\? |likely an error|if his name|both .{3,40} are correct\?", re.I)
 
 report = []
+
+# ---- questions typed in the OAE Questions Google Sheet (tools/sync_sheet.py brings them here) ----
+SHEET = {'objective': [], 'theory': []}
+PART_BY_TOPIC = {'synonyms': 'synonym', 'antonyms': 'antonym', 'sentence interpretation': 'interpretation', 'basic grammar': 'grammar', 'vowels': 'vowel', 'consonants': 'consonant',
+                 'rhymes': 'rhyme', 'word stress': 'stress', 'emphatic stress': 'emphatic'}
+def slug(name): return re.sub(r'[^a-z]+', '-', str(name).lower()).strip('-')
+
+def sheet_questions(want, subject, passages):
+    """Clean Sheet questions that match: want(question) is true and the subject fits."""
+    for q in SHEET['objective']:
+        novel = q['exam'] == 'JAMB novel'; sid = 'english' if novel else slug(q['subject'])
+        if sid != subject or not want(q): continue
+        c = clean({**q, 'id': 'S-' + q['id'], 'image': q.get('picture')}, subject, checked=True)
+        if not c: continue
+        if q.get('passage'):
+            pid = 'SP-' + hashlib.sha256(q['passage'].encode()).hexdigest()[:10]
+            passages[pid] = {'title': '', 'text': text(q['passage'])}; c['passage'] = pid
+        if subject == 'english':
+            c['part'] = 'novel' if novel else 'comprehension' if c.get('passage') else PART_BY_TOPIC.get(str(q.get('topic')).strip().lower(), 'grammar')
+            c['topic'] = PART_TOPIC[c['part']]
+        elif not c.get('topic'): c.pop('topic', None)
+        c['sheet'] = True
+        yield c
 def leave(subject, q, why): report.append((subject, str(q.get('id')), why, re.sub(r'\s+', ' ', str(q.get('question', '')))[:90]))
 
 def read(path):
@@ -106,7 +129,7 @@ def year(value):
     m = re.search(r'(19|20)\d\d', str(value or ''))
     return int(m[0]) if m else None
 
-def clean(q, subject, prefix=''):
+def clean(q, subject, prefix='', checked=False):
     """One raw question -> one clean question, or None with a reason in the report."""
     raw, o, a = str(q.get('question') or ''), q.get('options'), q.get('answer')
     if q.get('id') in LEAVE_OUT: return leave(subject, q, LEAVE_OUT[q['id']])
@@ -118,7 +141,7 @@ def clean(q, subject, prefix=''):
     if not 0 <= a < len(o): return leave(subject, q, 'the saved answer matches no option')
     if len({key(x) or x for x in o}) < len(o) and len(set(o)) < len(o): return leave(subject, q, 'two options are the same')
     why = str(q.get('explanation') or '')
-    if subject != 'english' and DOUBT.search(why) or subject == 'english' and re.search(r'incorrect\. but|\bwait\b|not in options', why, re.I): return leave(subject, q, 'the explanation says the saved answer does not fit')
+    if not checked and (subject != 'english' and DOUBT.search(why) or subject == 'english' and re.search(r'incorrect\. but|\bwait\b|not in options', why, re.I)): return leave(subject, q, 'the explanation says the saved answer does not fit')
     chem, und = subject in ('chemistry', 'biology'), 'underlin' in raw.lower()
     c = {'id': prefix + str(q.get('id')), 'q': text(raw, chem, und, subject not in ('mathematics', 'further-mathematics', 'physics', 'chemistry', 'accounting')), 'o': [text(x, chem) for x in o], 'a': a, 'e': text(re.sub(r'^\[Explanation needed.*?\]$', '', str(q.get('explanation') or '')), chem)}
     t = re.split(r' - |: ', str(q.get('topic') or ''))[0].strip()
@@ -145,6 +168,13 @@ def unique(items, subject):
             twins = [n for n in same if len(mine & {key(x) for x in items[n]['o']}) * 2 >= len(mine)] or same[:1]
             same = [n for n in same if n not in twins]
             if len(twins) < 2: continue
+            mine = [n for n in twins if items[n].get('sheet')]
+            if mine and len(mine) < len(twins):
+                for n in twins:
+                    if n not in mine: gone.add(n); report.append((subject, items[n]['id'], 'repeat of ' + items[mine[0]]['id'], items[n]['q'][:90]))
+                twins = mine
+                if len(twins) < 2: continue
+                first = items[twins[0]]
             if not all(same_answer(first, items[n]) for n in twins):
                 for n in twins:
                     gone.add(n); report.append((subject, items[n]['id'], 'saved with two different answers', f"{items[n]['q'][:80]} -> {items[n]['o'][items[n]['a']][:60]}"))
@@ -216,9 +246,15 @@ def check(name, questions, passages):
 
 def write(path, data):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, 'w', encoding='utf-8') as f: json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    def tidy(x):
+        if isinstance(x, dict): return {k: tidy(v) for k, v in x.items() if k != 'sheet'}
+        return [tidy(v) for v in x] if isinstance(x, list) else x
+    with open(path, 'w', encoding='utf-8') as f: json.dump(tidy(data), f, ensure_ascii=False, separators=(',', ':'))
+
+def sheet_theory(t): return {'id': 'S-' + t['id'], 'q': t['question'], 'a': t['answer'], 'marks': t.get('marks') or None, 'topic': t.get('topic') or None}
 
 def main():
+    if os.path.exists(f'{SRC}/sheet/questions.json'): SHEET.update(json.load(open(f'{SRC}/sheet/questions.json', encoding='utf-8')))
     shutil.rmtree(OUT, ignore_errors=True)
     theory = json.load(open(f'{SRC}/extra/theory-practice.json', encoding='utf-8'))
     index = {'novel': NOVEL, 'subjects': {}, 'schools': {}, 'papers': []}
@@ -234,21 +270,27 @@ def main():
         else: qs = [c for c in (clean(q, sid) for q in opened(read(f'{SRC}/{sid}.json'))) if c]
         for c in qs:
             if c.get('part'): c['topic'] = PART_TOPIC[c['part']]
+        qs += sheet_questions(lambda q: q['exam'] in ('JAMB', 'JAMB novel'), sid, passages)
         qs = unique(qs, sid); check(sid, qs, passages)
         th = [{'id': f'{sid}-T{i}', 'oae': True, **t} for i, t in enumerate(theory.get(sid, []), 1)]
+        th += [sheet_theory(t) for t in SHEET['theory'] if slug(t['subject']) == sid and not t.get('year')]
         write(f'{OUT}/{sid}.json', {'subject': sid, 'name': name, 'passages': passages, 'questions': qs, 'theory': th})
         index['subjects'][sid] = {'name': name, 'count': len(qs), 'theory': len(th), 'levels': dict(collections.Counter(c['level'] for c in qs)),
                                   'topics': dict(collections.Counter(c['topic'] for c in qs if c.get('topic')).most_common()),
                                   'years': sorted({c['year'] for c in qs if c.get('year')}, reverse=True)}
-    for folder in sorted(glob.glob(f'{SRC}/post-utme/*/')):
-        school, subjects = os.path.basename(folder[:-1]), {}
-        for path in sorted(glob.glob(folder + '*.json')):
-            sid = os.path.basename(path)[:-5]; qs = []
+    folders = {os.path.basename(f[:-1]): f for f in glob.glob(f'{SRC}/post-utme/*/')}
+    typed = [q for q in SHEET['objective'] if q['exam'] == 'Post-UTME']
+    for school in sorted(set(folders) | {q['school'].lower() for q in typed}):
+        raw, subjects = {}, {}
+        for path in sorted(glob.glob(folders[school] + '*.json')) if school in folders else []:
+            sid = os.path.basename(path)[:-5]; raw[sid] = []
             for q in opened(read(path)):
                 c = clean(q, sid, f'{school}-{sid}-')
                 if c and q.get('tag'): c['tag'] = str(q['tag']).lower()
-                if c: qs.append(c)
-            subjects[sid] = unique(qs, sid); check(path, subjects[sid], {})
+                if c: raw[sid].append(c)
+        for sid in {slug(q['subject']) for q in typed if q['school'].lower() == school}:
+            raw.setdefault(sid, []).extend(c for c in sheet_questions(lambda q: q['exam'] == 'Post-UTME' and q['school'].lower() == school and not q.get('passage'), sid, {}))
+        for sid, qs in raw.items(): subjects[sid] = unique(qs, sid); check(f'{school} {sid}', subjects[sid], {})
         if subjects:
             write(f'{OUT}/post-utme/{school}.json', {'school': school, 'subjects': subjects})
             index['schools'][school] = {k: len(v) for k, v in subjects.items()}
@@ -260,6 +302,14 @@ def main():
         th = [{'id': f'{exam}-{sid}-{y}-T{i}', 'q': str(t['question']), 'a': str(t.get('answer') or ''), 'marks': t.get('marks'), 'topic': t.get('topic')} for i, t in enumerate(d.get('theory', []), 1)]
         name = f'papers/{exam}-{sid}-{y}.json'; write(f'{OUT}/{name}', {'exam': exam, 'subject': sid, 'year': y, 'passages': {}, 'questions': qs, 'theory': th})
         index['papers'].append({'exam': exam, 'subject': sid, 'year': y, 'file': name, 'count': len(qs), 'theory': len(th)})
+    have = {p['file'] for p in index['papers']}                    # papers typed in the Sheet
+    for exam, sid, y in sorted({(q['exam'], slug(q['subject']), int(q['year'])) for q in SHEET['objective'] + SHEET['theory'] if q['exam'] in ('WAEC', 'NECO', 'GCE', 'NABTEB') and q.get('year')}):
+        passages = {}; same = lambda q: q['exam'] == exam and str(q.get('year')) == str(y)
+        qs = unique(list(sheet_questions(same, sid, passages)), sid); th = [sheet_theory(t) for t in SHEET['theory'] if same(t) and slug(t['subject']) == sid]
+        name = f'papers/{exam.lower()}-{sid}-{y}.json'
+        if name in have or len(qs) < 10 and len(th) < 3: continue       # a year opens when there is enough to practise
+        check(name, qs, passages); write(f'{OUT}/{name}', {'exam': exam.lower(), 'subject': sid, 'year': y, 'passages': passages, 'questions': qs, 'theory': th})
+        index['papers'].append({'exam': exam.lower(), 'subject': sid, 'year': y, 'file': name, 'count': len(qs), 'theory': len(th)})
     write(f'{OUT}/index.json', index)
     by = collections.defaultdict(list)
     for r in report: by['Repeats' if r[2].startswith('repeat') else r[2][0].upper() + r[2][1:]].append(r)
