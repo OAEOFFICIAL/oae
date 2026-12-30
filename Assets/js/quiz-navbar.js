@@ -171,9 +171,9 @@
             'gce': 'gce',
             'post-utme practice': 'post-utme',
             'post-utme': 'post-utme',
-            'mock exams': 'semester-exam',
-            'nabteb': 'semester-exam',
-            'semester exams': 'semester-exam'
+            'mock exams': 'jamb',
+            'nabteb': 'nabteb',
+            'semester exams': 'jamb'
         };
 
         document.querySelectorAll('.quiz-navbar a, .quiz-mobile-menu a').forEach(link => {
@@ -187,7 +187,7 @@
                 let matched = false;
                 for (const [key, value] of Object.entries(navbarExamNameMap)) {
                     if (text === key || text.includes(key)) {
-                        link.href = `/quizzes/practice/?exam=${value}`;
+                        link.href = ['waec', 'neco', 'gce', 'nabteb'].includes(value) ? `/quizzes/papers/?exam=${value}` : `/quizzes/practice/?exam=${value}`;
                         matched = true;
                         break;
                     }

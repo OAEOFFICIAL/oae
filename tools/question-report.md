@@ -1,0 +1,796 @@
+# Questions left out of the website
+
+Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it again to bring it back.
+
+## Asks about text that is not in the passage (1)
+
+- english `ENG-JAMB-021`: When the author said 'My anti-Western revolt was gaining momentum' (line 7, not in this ex
+
+## The saved answer looks wrong (2)
+
+- english `ENG-JAMB-041`: Mr. Jack could be a successful businessman if he paid more attention to the more intricate
+- english `ENG-JAMB-166`: In spite of the loud music, John soon managed to fall asleep
+
+## The marked word was never recorded (1)
+
+- english `ENG-JAMB-095`: Substitute for the underlined word in the following sentence the word that most closely ex
+
+## Two options are the same (9)
+
+- english `ENG-JAMB-280`: Ogedengbe kept goal for his club team because there wasn't .... to do it
+- mathematics `MATH-JAMB-174`: Simplify 1/(x-2) + 1/(x+2) + 2x/(x²-4).
+- physics `PHY-JAMB-038`: An electric current of 3 A flowing through an electric heating element of resistance 20 Ω 
+- physics `PHY-JAMB-243`: Two forces whose resultant is 100 N are at right angles to each other. If one of them make
+- chemistry `CHEM-JAMB-0019`: C2H5—C=CH2 with CH3 attached to the C of the double bond. The correct name of the compound
+- biology `BIO-JAMB-282`: The correct sequence of the movement of urea during formation is
+- accounting `ACC-JAMB-036`: Kayode, Akpan and Kachalla are in partnership. Their respective capital accounts had the f
+- mathematics `oau-mat-005`: Simplify: (3x² - 12) / (x - 2)
+- english `ui-eng-007`: Choose the correctly spelled word:
+
+## The passage was never saved (5)
+
+- english `ENG-COMP-1985-D-16`: The author is
+- english `ENG-COMP-1985-D-17`: Constituent in the passage means
+- english `ENG-COMP-1985-D-18`: Accosted in the passage means
+- english `ENG-COMP-1985-D-19`: It appears that the 50,000
+- english `ENG-COMP-1985-D-20`: Abu O. Abu is portrayed as
+
+## Saved with two different answers (26)
+
+- english `ENG-JAMB-008`: 'Insidious' (line 2) means -> subtle
+- english `ENG-COMP-1978-B-08`: 'Insidious' (line 2) means -> wicked
+- english `ENG-JAMB-014`: The term 'our sister developing countries' implies -> Liberia, Sierra-Leone and Gabon
+- english `ENG-COMP-1978-C-15`: the term 'our sister developing countries' implies -> Ghana, Germany and Togo
+- english `ENG-JAMB-022`: It would appear that the marriage had turned him into -> an incurable debtor
+- english `ENG-COMP-1978-E-23`: It would appear that the marriage had turned him into -> a proud husband
+- english `ENG-JAMB-024`: 'Swelling' (line 6) means -> growing
+- english `ENG-COMP-1978-E-25`: 'swelling' (line 6) means -> great
+- english `ENG-JAMB-109`: It is said in the passage that Noel Barber has -> visited all the earthly paradises
+- english `ENG-COMP-1979-C-10`: It is said in the passage that Noel Barber has -> Visited Hunza in the Himalayas
+- english `ENG-JAMB-110`: The civilizations of Burma and Nicobar Islands are -> not alike because Burma has been described but the Nicobar I
+- english `ENG-COMP-1979-C-11`: The civilizations of Burma and Nicobar Islands are -> alike because both operate at low cultural level
+- english `ENG-JAMB-120`: Which of the following statements is true of the buffaloes? -> They are allowed to rest during the heat of the day
+- english `ENG-COMP-1979-E-22`: Which of the following statements is true of the buffaloes? -> They drive the waterwheels in the day time
+- english `ENG-JAMB-123`: Which of the following statements is true of the traveler in this passage -> He would like to see temples in ruins
+- english `ENG-COMP-1979-E-25`: Which of the following statements is true of the traveler in this passage -> He would not like to live in the villages
+- english `ENG-JAMB-210`: Boeta Dick spat in the bucket because -> he was sick
+- english `ENG-COMP-1980-D-17`: Boeta Dick spat in the bucket because -> he coughed
+- english `ENG-JAMB-213`: Sulphur powder was added to -> ensure that the lead took easily
+- english `ENG-COMP-1980-D-20`: Sulphur powder was added to -> complete the manufacture
+- english `ENG-JAMB-216`: The reference to Okeke's 'bright future' in Port-Harcourt can be described as be -> true
+- english `ENG-COMP-1980-E-23`: the reference to Okeke's 'bright future' in Port-Harcourt can be described as be -> sarcastic
+- english `ENG-JAMB-298`: Max and his friends met to launch a new political party because -> they thought they could solve their country's problems
+- english `ENG-COMP-1981-B-06`: Max and his friends met to launch a new political party because -> it was the only way they could combat the corrupt politician
+- government `GOV-JAMB-599`: The major strategy used by OPEC to influence oil price is by -> determining the quantity of oil to be produced at any given 
+- government `GOV-JAMB-794`: The major strategy used by OPEC to influence oil price is by -> allocating production quotas to members
+
+## The explanation says the saved answer does not fit (162)
+
+- mathematics `MATH-JAMB-007`: In a right triangle PQR, angle QPR = 90°, angle PQR = 60°, and QR = 12 cm. A point S lies 
+- mathematics `MATH-JAMB-008`: Given that sin θ = 3/5 and θ is acute, find the value of (cos θ + tan θ) / (sec θ + cot θ)
+- mathematics `MATH-JAMB-016`: A rectangular desk of length 2 m and width 0.8 m is inclined at 30° to the horizontal. Fin
+- mathematics `MATH-JAMB-026`: If (2/3)^m × (3/4)^n = 256/729, find m and n.
+- mathematics `MATH-JAMB-036`: In triangle PQR, QR = 3 cm, PR = 3 cm, and angle PQR = 30°. Find angles P and R.
+- mathematics `MATH-JAMB-040`: The 3rd term of an arithmetic progression is 11 and the 9th term is 31. Find the 31st term
+- mathematics `MATH-JAMB-065`: In a racing competition, Musa covered 5 km in the first hour and (x+10) km in the next hou
+- mathematics `MATH-JAMB-068`: Find a common factor of: 4a² - 9b², a³ + 27b³, and (4a+6b)².
+- mathematics `MATH-JAMB-074`: Find the area of the shaded segment of a semicircle of radius r, given that the segment is
+- mathematics `MATH-JAMB-075`: If pq + 1 = q² and t = 1/p - 1/(pq), express t in terms of q.
+- mathematics `MATH-JAMB-103`: Simplify 1/2 + 1/(2 + 1/(2 + 1/(4 + 1/5))).
+- mathematics `MATH-JAMB-122`: Find the area of triangle XYZ with XK perpendicular to YZ, XK=15 cm, XZ=17 cm, YK=8 cm. (R
+- mathematics `MATH-JAMB-123`: Find the value of 1 + sec²30° without using tables.
+- mathematics `MATH-JAMB-126`: If cos α = 3/2? That's impossible since cos ≤ 1. (REPLACEMENT - Original #38 had impossibl
+- mathematics `MATH-JAMB-129`: Two points X and Y on latitude 60°S have longitudes 147°E and 153°W. Find the distance bet
+- mathematics `MATH-JAMB-137`: Simplify (0.03 × 4 × 0.00064) / (0.48 × 0.012).
+- mathematics `MATH-JAMB-142`: Simplify 1/(√5 + √3 - √5 - √3). (REPLACEMENT - Original #13 had confusing expression)
+- mathematics `MATH-JAMB-143`: Find n if log₂4 + log₂Z - log₂n = -1. (REPLACEMENT - Original #14 had unclear log)
+- mathematics `MATH-JAMB-144`: Simplify (9^⅓ × 27^-½) / (3^⅙ × 3^⅔).
+- mathematics `MATH-JAMB-146`: Factorize completely 3a + 125ax³.
+- mathematics `MATH-JAMB-157`: If P = 18, Q = 21, R = -6, S = -4, calculate (P - Q)² / S².
+- mathematics `MATH-JAMB-163`: Find n if log₂4 + log₂Z - log₂n = -1. (REPLACEMENT - assuming Z=20 from typical JAMB)
+- mathematics `MATH-JAMB-164`: Simplify (9^⅓ × 27^-½) / (3^⅙ × 3^⅔).
+- mathematics `MATH-JAMB-177`: If a/b - c/d = k, find (3a² - ac + c²)/(3b² - bd + d²) in terms of k.
+- mathematics `MATH-JAMB-182`: A girl walks 45 m on bearing 050° from Q to X, then 24 m on bearing 140° from X to Y. How 
+- mathematics `MATH-JAMB-185`: Find the cosine of angle Z in triangle XYZ with sides XY=5, YZ=6, XZ=7. (REPLACEMENT - Ori
+- mathematics `MATH-JAMB-186`: Find the total surface area of a solid cone of radius 2/3 cm and slant height 4√3 cm.
+- mathematics `MATH-JAMB-187`: If U and V are two distinct fixed points and W is a variable point such that ∠UWV is a str
+- mathematics `MATH-JAMB-211`: Four boys and ten girls can cut a field in 5 hours. If the boys work at 1/4 the rate of th
+- mathematics `MATH-JAMB-213`: If p = 2/3(1 - r²)/n², find n when r = 1/3 and p = 1.
+- mathematics `MATH-JAMB-214`: If a = u² - 3v² and b = 2uv + v², evaluate (2a - b)(a - b²) when u = 1 and v = -1.
+- mathematics `MATH-JAMB-219`: Factorize 6^(2x+1) + 7(6^x) - 5.
+- mathematics `MATH-JAMB-221`: An (n-2)² sided figure has n diagonals. Find the number of diagonals for a 25-sided figure
+- mathematics `MATH-JAMB-230`: If tan θ = (m² - n²)/(2mn), find sec θ.
+- mathematics `MATH-JAMB-236`: The goals scored by 40 football teams: Goals 0(4),1(3),2(15),3(16),4(10),5(1),6(0). Find t
+- mathematics `MATH-JAMB-240`: Simplify (1½ of 2⅛) ÷ 3/2? (REPLACEMENT - Original #1 of 1988 had unclear fraction)
+- mathematics `MATH-JAMB-247`: Evaluate (8^⅓ × 5^⅔) / 10^⅔.
+- mathematics `MATH-JAMB-248`: If log₁₀2 = 0.3010 and log₁₀3 = 0.4771, evaluate log₁₀4.5.
+- mathematics `MATH-JAMB-249`: The thickness of an 800-page book is 18 mm. Calculate the thickness of one leaf of the boo
+- mathematics `MATH-JAMB-301`: Simplify 3^(1/3) - 1^(1/4) × 2^(1/3) + 1^(2/5). (REPLACEMENT - Original had unclear expres
+- mathematics `MATH-JAMB-306`: Simplify 2 log(2/5) - log(72/125) + log 9.
+- mathematics `MATH-JAMB-308`: Multiply (x² - 3x - 1) by (x - a).
+- mathematics `MATH-JAMB-309`: Evaluate (xy² - x²y)/(x² - xy) when x = -2 and y = 3.
+- mathematics `MATH-JAMB-313`: Factorize m³ - m² - m + 2.
+- mathematics `MATH-JAMB-326`: One angle of a rhombus is 60°. The shorter diagonal is 8 cm. Find the length of the longer
+- mathematics `MATH-JAMB-333`: 3% of a family's income is spent on electricity, 9% on food, 20% on transport, 11% on educ
+- mathematics `MATH-JAMB-334`: The mean and median of the distribution: defective per box 4(2),5(7),6(10),7(17),8(8),9(6)
+- mathematics `MATH-JAMB-340`: What is the value of x satisfying 4^(2y)/4^(3x) = 2?
+- mathematics `MATH-JAMB-346`: Factorize 9p² - q² + 6pr - 9r².
+- mathematics `MATH-JAMB-354`: What is the value of x satisfying 4^(2y)/4^(3x) = 2? (REPLACEMENT - Original had insuffici
+- mathematics `MATH-JAMB-358`: If U = {0,2,3,6,7,8,9,10} is the universal set, E = {0,4,6,8} and F = {x: x² = 2^6, x is o
+- mathematics `MATH-JAMB-360`: Factorize 9p² - q² + 6pr - 9r².
+- mathematics `MATH-JAMB-376`: If the heights of two circular cylinders are in the ratio 2:3 and their base radii are in 
+- mathematics `MATH-JAMB-382`: Find the probability that a number selected at random from 41 to 56 is a multiple of 9.
+- mathematics `MATH-JAMB-383`: Simplify 3^(1/3) - 1^(1/4) × 2^(1/3) + 1^(2/5). (REPLACEMENT - Original had unclear expres
+- mathematics `MATH-JAMB-388`: Simplify 2 log(2/5) - log(72/125) + log 9.
+- mathematics `MATH-JAMB-354`: What is the value of x satisfying 4^(2y)/4^(3x) = 2? (REPLACEMENT - Original had insuffici
+- mathematics `MATH-JAMB-358`: If U = {0,2,3,6,7,8,9,10} is the universal set, E = {0,4,6,8} and F = {x: x² = 2^6, x is o
+- mathematics `MATH-JAMB-360`: Factorize 9p² - q² + 6pr - 9r².
+- mathematics `MATH-JAMB-376`: If the heights of two circular cylinders are in the ratio 2:3 and their base radii are in 
+- mathematics `MATH-JAMB-382`: Find the probability that a number selected at random from 41 to 56 is a multiple of 9.
+- mathematics `MATH-JAMB-383`: Simplify 3^(1/3) - 1^(1/4) × 2^(1/3) + 1^(2/5). (REPLACEMENT - Original had unclear expres
+- mathematics `MATH-JAMB-388`: Simplify 2 log(2/5) - log(72/125) + log 9.
+- physics `PHY-JAMB-031`: 1000 identical drops of oil of density 5000 kg/m³ have a total mass of 5 × 10⁻⁴ kg. One of
+- physics `PHY-JAMB-065`: Two identical tuning forks with natural frequency 256 Hz are sounded together. One is load
+- physics `PHY-JAMB-075`: A particle moves in a circular orbit of radius 0.02 m. If the speed of the particle is 0.8
+- physics `PHY-JAMB-076`: Heat is supplied uniformly at the rate of 100 W to 1.0 × 10⁻³ kg of a liquid for 20 second
+- physics `PHY-JAMB-083`: Calculate the effective capacitance between X and Y for capacitors of 3 μF, 4 μF, and 5 μF
+- physics `PHY-JAMB-094`: In a circuit diagram, resistances X = 45 Ω and Y = 65 Ω are connected in parallel. If powe
+- physics `PHY-JAMB-095`: What is the cost of running five 50 W lamps and four 100 W lamps for 10 hours if electrica
+- physics `PHY-JAMB-108`: A uniform metre rule is pivoted at the 80 cm mark. A load of mass 3.0 kg is suspended at t
+- physics `PHY-JAMB-131`: A charge of one coulomb liberates 0.0033 g of copper in an electrolytic process. How long 
+- physics `PHY-JAMB-152`: A uniform metre rule is balanced on a knife edge which is 55 cm from one end. When a mass 
+- physics `PHY-JAMB-155`: In a block-and-tackle pulley system, an effort of W Newtons supports a load of 120.0 N. If
+- physics `PHY-JAMB-169`: Which of the following is true of sound?
+- physics `PHY-JAMB-171`: A lens of focal length 12.0 cm forms an upright image three times the size of a real objec
+- physics `PHY-JAMB-182`: In a circuit with a 9V battery of negligible internal resistance, resistors of 10 Ω, 20 Ω,
+- physics `PHY-JAMB-191`: If the inclination at Ibadan is 7°S, this means that:
+- physics `PHY-JAMB-207`: A cube of side 10 cm and mass 0.5 kg floats in a liquid with only half of its height above
+- physics `PHY-JAMB-213`: Calculate the amount of heat required to convert 2 kg of ice at -20°C to water at 0°C. (Sp
+- physics `PHY-JAMB-253`: When one arm of a U-tube manometer is connected to a gas supply, the levels of mercury in 
+- physics `PHY-JAMB-267`: To obtain a magnification of 2.5, how far should an object be placed from the pole of a th
+- physics `PHY-JAMB-294`: A block-and-tackle system is used to lift a load of 20 N through a vertical height of 10 c
+- physics `PHY-JAMB-298`: The pressure on the gas of a constant gas thermometer at the ice point is 325 mm of mercur
+- physics `PHY-JAMB-300`: A mass of gas at 7°C and 70 cm of mercury has a volume of 1200 cm³. Determine its volume a
+- physics `PHY-JAMB-322`: Three 2 μF capacitors are arranged as shown in a circuit. The effective capacitance betwee
+- physics `PHY-JAMB-346`: 40 cm³ of liquid P is mixed with 60 cm³ of another liquid Q. If the density of P and Q are
+- chemistry `CHEM-JAMB-0015`: In the reaction M + N → P; ΔH = + Q kJ. Which of the following would increase the concentr
+- chemistry `CHEM-JAMB-0044`: Liquid X, reacts with sodium trioxocarbonate (IV) (Na2CO3) to give a gas which turns calci
+- biology `BIO-JAMB-109`: In an experiment to determine the percentage of humus and water in a soil sample, the foll
+- biology `BIO-JAMB-135`: An arthropod that is destructive at the early stage of its life cycle is
+- biology `BIO-JAMB-161`: Which of the following is true in blood transfusion?
+- biology `BIO-JAMB-162`: A yellow maize is planted and all the fruits obtained are of yellow seeds. When they are c
+- biology `BIO-JAMB-231`: I. Growth is mainly apical II. Growth is specific with definite shape III. Growth is throu
+- biology `BIO-JAMB-257`: An example of a poikilothermic organism is a
+- biology `BIO-JAMB-259`: Adaptive radiation is illustrated in
+- biology `BIO-JAMB-296`: I. Tissues II. System III. Cell IV. Organs. Which of the above is the level of organizatio
+- biology `BIO-JAMB-316`: The most important biotic factors which affect plants and animals in the habitat are
+- accounting `ACC-JAMB-020`: A trial balance shows provision for doubtful debts, N190 and debtors, N6,000. It is requir
+- accounting `ACC-JAMB-024`: Chukwuma Okeke did not keep his books based on the double entry principle. On 1 January 19
+- accounting `ACC-JAMB-025`: Using the same information for Chukwuma Okeke: On 1 January 1993: Cash N60, Bank overdraft
+- accounting `ACC-JAMB-027`: The following inventory data is available: Beginning inventory: 20 units at N6 each = N120
+- accounting `ACC-JAMB-028`: Using the same inventory data (Beginning: 20 units @ N6; Purchase 1: 30 units @ N8; Purcha
+- accounting `ACC-JAMB-030`: The following information relates to a hockey club: Subscription owing at the beginning N4
+- accounting `ACC-JAMB-032`: Ada and Udo are lawyers who went into partnership as Ado & Co. Ada brought cash of N12,000
+- accounting `ACC-JAMB-033`: Using the same partnership information (Ada: N100,000 total; Udo: N128,000 total), what is
+- accounting `ACC-JAMB-040`: Using the same company information (Authorized: N50m/100m shares; 80m shares issued at 60k
+- accounting `ACC-JAMB-043`: The accounts of Buba (Nig.) Plc showed the following for the year ended December 31, 1993:
+- accounting `ACC-JAMB-045`: Perebeni Enterprises has two departments A and B with the following information: Departmen
+- accounting `ACC-JAMB-046`: Using the same departmental information for Perebeni Enterprises, what is the net profit (
+- accounting `ACC-JAMB-063`: The following represents extracts from the trading account of a retail outlet for a given 
+- accounting `ACC-JAMB-066`: Given: Historical cost N5,000,000, Estimated useful life 20 years, Residual value N25,000,
+- accounting `ACC-JAMB-067`: Using the same depreciation information (Cost N5,000,000, Useful life 20 years, Residual v
+- accounting `ACC-JAMB-068`: The following is a draft balance sheet as at 31/12/92: Fixed Assets (Cost N200,000, Accumu
+- accounting `ACC-JAMB-069`: Using the same balance sheet information (Creditors = 25% of Capital, Total Assets N247,00
+- accounting `ACC-JAMB-076`: Given: Prime cost N?, Factory cost N?, Working in progress at beginning N18,000, Working i
+- accounting `ACC-JAMB-078`: Amusa Company Ltd: Prime cost N999,000, Manufacturing Overhead N132,000, Closing work in p
+- accounting `ACC-JAMB-081`: A charitable club has the following figures: Subscriptions received in 1991 N2,800, Subscr
+- accounting `ACC-JAMB-086`: Halidu and Hamed are business partners with N30,000 and N20,000 capital respectively. At t
+- accounting `ACC-JAMB-089`: Yakubu (Nigeria) Limited Balance Sheet extract: Authorized: Ordinary shares N100,000, 10% 
+- accounting `ACC-JAMB-092`: A total of N400,000 shares of N1 each are to be issued by Sariki Company Ltd. at a price o
+- accounting `ACC-JAMB-095`: The Asa branch of Emene Company Ltd. made a sale of N549,000 from the goods sent from the 
+- accounting `ACC-JAMB-113`: An examination of the cash book on 3rd August 1993 showed a different balance from the ban
+- accounting `ACC-JAMB-114`: On 30/05/93 Tolu & Co. paid 2 years rent of N50,000 which was debited to the rent account.
+- accounting `ACC-JAMB-117`: At the end of a financial period, the trading profit and loss account of a company showed 
+- accounting `ACC-JAMB-118`: Given Net profit N? Cost of sales N? Sales N? Determine the total expenses.
+- accounting `ACC-JAMB-126`: Given Capital at the beginning N?, Drawings N?, Capital at end N?, New capital introduced 
+- accounting `ACC-JAMB-130`: The understatement of closing value of work-in-process would have the effect of
+- accounting `ACC-JAMB-131`: Emeka Manufacturing Company (Extract) Manufacturing Account: Direct material N5,000, Direc
+- accounting `ACC-JAMB-134`: Gbagada Social Club Receipts and Payments Account for the year 1993 showed: Balance b/d N7
+- accounting `ACC-JAMB-135`: Using the same Gbagada Social Club information, accumulated fund on 1 January 1993 is
+- accounting `ACC-JAMB-136`: Adamu, Babaji and Chukwu are in partnership and they share profit and losses in ratio 3:2:
+- government `GOV-JAMB-846`: How many countries constitute the Economic Community of West African States?
+- general-paper `unilag-gen-063`: The current Governor of the Central Bank of Nigeria is (as at 2014):
+- general-paper `unilag-gen-125`: What is the name of the immediate past Speaker of the Nigeria House of Representatives (as
+- general-paper `unilag-gen-158`: The first grammar school in Nigeria was opened by the C.M.S. in 1869 in:
+- general-paper `unilag-gen-167`: Ambassador Gbenga Asiru is the current minister of (as at 2014):
+- general-paper `unilag-gen-504`: A credit balance in the cash book means:
+- general-paper `unilag-gen-547`: The political system in which only one political party is legally allowed to operate is ca
+- mathematics `oau-mat-009`: If (2, -1) is a solution to ax + by = 5, and (1, 2) is a solution to ax + by = 5, find a a
+- general-paper `unilag-gen-063`: The current Governor of the Central Bank of Nigeria is (as at 2014):
+- general-paper `unilag-gen-125`: What is the name of the immediate past Speaker of the Nigeria House of Representatives (as
+- general-paper `unilag-gen-158`: The first grammar school in Nigeria was opened by the C.M.S. in 1869 in:
+- general-paper `unilag-gen-167`: Ambassador Gbenga Asiru is the current minister of (as at 2014):
+- general-paper `unilag-gen-504`: A credit balance in the cash book means:
+- general-paper `unilag-gen-547`: The political system in which only one political party is legally allowed to operate is ca
+- mathematics `unilag-math-052`: The heights in cm of 12 children are 145, 163, 159, 162, 167, 149, 150, 160, 170, and 155.
+- mathematics `unilag-math-063`: A man owns 2/3 of a business and sells 1/4 of his shares for ₦75,000. The value of the bus
+- mathematics `unilag-math-080`: If Log m base 25 = r · Log m base 5, find the value of r.
+- mathematics `unilag-math-081`: All logs in base 4. Evaluate Log 0.3 - Log 0.48 + Log 0.05.
+- mathematics `unilag-math-091`: If the polynomial x³ - 5x² + px - 1 is divided by (x + 1), the remainder is -4. Find the v
+- mathematics `unilag-math-104`: A girl has 98 beads, and all but 14 are lost. How many beads did she lose?
+- mathematics `unilag-math-128`: A town P is on bearing 315° from town Q while town R is South of town P and West of town Q
+- mathematics `unilag-math-136`: Solve the simultaneous equations: x + y = 10 and x² + y² = 68.
+- mathematics `unilag-math-155`: If log₂(3x - 1) = 4, find x.
+- mathematics `unilag-math-197`: If a = 4 and b = -2, evaluate (a² - b²) / (a - b).
+- mathematics `unilag-math-307`: Solve the simultaneous equations: x + y = 10, x² + y² = 38.
+- mathematics `unilag-math-324`: 17, 31, 51, 68, __? (Next term)
+- mathematics `unilag-math-351`: Suppose x and y are positive numbers for which x > y. Which of the following is not true?
+- mathematics `unilag-math-354`: If dy/dx = 5x² + 15x⁴ and y = 7 when x = 2, find y.
+- mathematics `unilag-math-362`: The nth term of a sequence is given by Uₙ = 2 + 3Uₙ₋₁. If U₄ = 36, find U₃.
+- mathematics `unilag-math-364`: If x – 2 and x + 1 are factors of x³ + px² – 4x + q = 0? Actually PDF: x² + px² – 4xq = 0,
+
+## The saved answer is wrong (another copy is right) (8)
+
+- mathematics `MATH-JAMB-088`: Factorize abx² + 8y - 4bx - 2axy.
+- mathematics `MATH-JAMB-304`: Musa borrows #10.00 at 2% per month interest and repays #8.00 after 4 months. How much doe
+- mathematics `MATH-JAMB-311`: If w varies inversely as uv/(u+v) and is equal to 8 when u=2 and v=6, find a relationship 
+- mathematics `MATH-JAMB-317`: Find the range of values of x which satisfy x/2 + x/3 + x/4 < 1.
+- mathematics `MATH-JAMB-339`: Evaluate log_b aⁿ if b = 1/aⁿ.
+- mathematics `MATH-JAMB-344`: If U = {0,2,3,6,7,8,9,10} is the universal set, E = {0,4,6,8} and F = {x: x² = 2^6, x is o
+- mathematics `MATH-JAMB-348`: A man invested #280 partly at 5% and partly at 4%. If the total interest is #12.80 per ann
+- mathematics `unilag-math-037`: The graph of cumulative frequency distribution is called:
+
+## Needs a diagram we do not have (8)
+
+- mathematics `MATH-JAMB-183`: Find the volume of a solid with trapezium PQRS as uniform cross-section. (REPLACEMENT - Or
+- physics `PHY-JAMB-183`: In a circuit diagram, the value of R is to be determined. With a 9V battery and resistors 
+- physics `PHY-JAMB-190`: The direction of induced current in a coil due to relative motion between the coil and a b
+- physics `PHY-JAMB-198`: Two connected bodies of masses m₁ and m₂ are in equilibrium under gravity as shown in a di
+- physics `PHY-JAMB-240`: Which of the following diagrams correctly represents the relationship between the time T o
+- physics `PHY-JAMB-289`: A uniform circular object has centre R and diameter PS. A circular section, centre Q and d
+- physics `PHY-JAMB-321`: In a circuit diagram, which of the circuits is correct for finding the value of the resist
+- physics `PHY-JAMB-324`: The total power drawn from the cell in a circuit diagram is:
+
+## The working gives 8.1, not the saved answer (1)
+
+- mathematics `MATH-JAMB-243`: Find correct to one decimal place: 0.24633/0.0306.
+
+## No answer saved (2)
+
+- chemistry `CHEM-JAMB-0013`: In the above experiment (fig1) the litmus paper will initially
+- chemistry `CHEM-JAMB-0017`: In the above experiment (fig.2), a current was passed for 10 minutes and 0.63 g of copper 
+
+## No options (1)
+
+- accounting `ACC-JAMB-083`: Which of the following is a strong feature of partnership?
+
+## The other copy is more exact (1)
+
+- government `GOV-JAMB-714`: In a democracy, franchise is given to all
+
+## The saved answer matches no option (1)
+
+- crs `CRS-JAMB-213`: When Joshua burned Ai, how did he also put to death the king of Ai?
+
+## Repeats (520)
+
+- english `ENG-COMP-1978-A-01`: The author observes that (repeat of ENG-JAMB-001)
+- english `ENG-COMP-1978-A-03`: Humane, as used in the passage means (repeat of ENG-JAMB-003)
+- english `ENG-COMP-1978-A-04`: 'We must consciously try to establish an equilibrium, implies that mankind must (repeat of ENG-JAMB-004)
+- english `ENG-COMP-1978-A-05`: The main idea of this passage is that (repeat of ENG-JAMB-005)
+- english `ENG-COMP-1978-B-06`: When may a journalist have to act against his own inclination? (repeat of ENG-JAMB-006)
+- english `ENG-COMP-1978-B-07`: A journalist would be able to uphold the tenets of his profession if (repeat of ENG-JAMB-007)
+- english `ENG-COMP-1978-B-09`: A dutiful journalist must (repeat of ENG-JAMB-009)
+- english `ENG-COMP-1978-B-10`: The duty of the journalist to the public entails (repeat of ENG-JAMB-010)
+- english `ENG-COMP-1978-C-11`: frame of reference in this passage means (repeat of ENG-JAMB-011)
+- english `ENG-COMP-1978-C-12`: The writer apparently believes that through science and technology our country can achieve (repeat of ENG-JAMB-012)
+- english `ENG-COMP-1978-C-13`: According to the passage, the basic consideration for developing science and technology sh (repeat of ENG-JAMB-013)
+- english `ENG-COMP-1978-D-16`: The author believes that to overcome the problem of altitude and weather, the climber need (repeat of ENG-JAMB-015)
+- english `ENG-COMP-1978-D-17`: 'conspires' (line 3) means (repeat of ENG-JAMB-016)
+- english `ENG-COMP-1978-D-18`: regardless of terrain' (line 5) means (repeat of ENG-JAMB-017)
+- english `ENG-COMP-1978-D-19`: to live and have our being above the limit of natural acclimatization' (line 7) means (repeat of ENG-JAMB-018)
+- english `ENG-COMP-1978-D-20`: Which ONE of the following was NOT a reason for using oxygen? (repeat of ENG-JAMB-019)
+- english `ENG-COMP-1978-E-21`: The evidence would seem to indicate that (repeat of ENG-JAMB-020)
+- english `ENG-COMP-1978-E-24`: Which one of the following is NOT true of the passage? (repeat of ENG-JAMB-023)
+- english `ENG-COMP-1979-A-01`: An appropriate title for the article from which this passage is taken could be: (repeat of ENG-JAMB-100)
+- english `ENG-COMP-1979-A-02`: According to the passage, the main reward for a foreign language learner is (repeat of ENG-JAMB-101)
+- english `ENG-COMP-1979-A-03`: Which of the following statements is not made in the passage? (repeat of ENG-JAMB-102)
+- english `ENG-COMP-1979-A-04`: 'Discipline' as used in the above passage means (repeat of ENG-JAMB-103)
+- english `ENG-COMP-1979-B-05`: St. Alban's College was founded because (repeat of ENG-JAMB-104)
+- english `ENG-COMP-1979-B-08`: Which of the following statements about Mr. Anokye is false? (repeat of ENG-JAMB-107)
+- english `ENG-COMP-1979-B-09`: Mr. Anokye would shout 'Eureka!' (repeat of ENG-JAMB-108)
+- english `ENG-COMP-1979-C-13`: Why is toothache a joke in Hunza? (repeat of ENG-JAMB-112)
+- english `ENG-COMP-1979-C-14`: To say that the Hunza people have serenity means they are (repeat of ENG-JAMB-113)
+- english `ENG-COMP-1979-D-16`: The Igbos often use corrugated iron for the roofs of their Mbari houses (repeat of ENG-JAMB-114)
+- english `ENG-COMP-1979-D-17`: Different materials are chosen because (repeat of ENG-JAMB-115)
+- english `ENG-COMP-1979-D-18`: Basically' as used in the above passage means (repeat of ENG-JAMB-116)
+- english `ENG-COMP-1979-D-19`: The durability of a carving (repeat of ENG-JAMB-117)
+- english `ENG-COMP-1979-D-20`: It seems probable that mud is used for sculpture primarily because (repeat of ENG-JAMB-118)
+- english `ENG-COMP-1979-E-21`: The journey up the Nile is very soothing because (repeat of ENG-JAMB-119)
+- english `ENG-COMP-1979-E-23`: The presence of people on the shore (repeat of ENG-JAMB-121)
+- english `ENG-COMP-1979-E-24`: Which of the following suggests that the country is a land of ancient civilization? (repeat of ENG-JAMB-122)
+- english `ENG-COMP-1980-A-01`: Ezekiel was a great herald of things to come because (repeat of ENG-JAMB-199)
+- english `ENG-COMP-1980-A-02`: in his work, Ezekiel (repeat of ENG-JAMB-200)
+- english `ENG-COMP-1980-A-03`: By and large critics of Ezekiel and his work were (repeat of ENG-JAMB-201)
+- english `ENG-COMP-1980-C-13`: migration in large number is said to result in (repeat of ENG-JAMB-206)
+- english `ENG-COMP-1980-C-14`: one suggested solution to the problem is to (repeat of ENG-JAMB-207)
+- english `ENG-COMP-1980-C-15`: the consequences of the rural-urban drift are shown in the above passages as being (repeat of ENG-JAMB-208)
+- english `ENG-COMP-1980-D-16`: the boss Boeta Dick, can be described as being (repeat of ENG-JAMB-209)
+- english `ENG-COMP-1980-D-18`: without the soldiers in the smithy (repeat of ENG-JAMB-211)
+- english `ENG-COMP-1980-D-19`: the soldiers received (repeat of ENG-JAMB-212)
+- english `ENG-COMP-1980-E-21`: Rufus Okeke was very popular with people because he (repeat of ENG-JAMB-214)
+- english `ENG-COMP-1980-E-22`: a village tout can be described as being (repeat of ENG-JAMB-215)
+- english `ENG-COMP-1980-E-24`: The writer is saying indirectly that political parties in power could be (repeat of ENG-JAMB-217)
+- english `ENG-COMP-1981-A-01`: the brothers thought it was odd for the post office to be open because (repeat of ENG-JAMB-293)
+- english `ENG-COMP-1981-A-02`: The narrator kept his younger brother behind him because (repeat of ENG-JAMB-294)
+- english `ENG-COMP-1981-A-03`: The brothers decided to call the police because (repeat of ENG-JAMB-295)
+- english `ENG-COMP-1981-A-04`: The robbers could not escape because (repeat of ENG-JAMB-296)
+- english `ENG-COMP-1981-A-05`: the leader of the robbers was angry because (repeat of ENG-JAMB-297)
+- english `ENG-COMP-1981-B-08`: The speaker ______ to Max's introduction of him (repeat of ENG-JAMB-300)
+- english `ENG-COMP-1981-B-09`: would you say that Chief Nanga, according to the people in that gathering was (repeat of ENG-JAMB-301)
+- english `ENG-COMP-1981-B-10`: The speaker was attentive to the European because (repeat of ENG-JAMB-302)
+- english `ENG-COMP-1981-C-13`: The writer dislikes Fakirs because (repeat of ENG-JAMB-305)
+- english `ENG-COMP-1981-C-14`: With which of the following do Yoga have something in common? (repeat of ENG-JAMB-306)
+- english `ENG-COMP-1981-C-15`: On what ground does the writer describe Yoga as universal? (repeat of ENG-JAMB-307)
+- english `ENG-COMP-1981-D-17`: the author says that writers on language are (repeat of ENG-JAMB-309)
+- english `ENG-COMP-1981-D-18`: in the author's opinion, a book on style (repeat of ENG-JAMB-310)
+- english `ENG-COMP-1981-D-20`: our understanding of the last sentence in the passage is that we (repeat of ENG-JAMB-312)
+- english `ENG-COMP-1981-E-21`: John deserves to pass his examinations because (repeat of ENG-JAMB-313)
+- english `ENG-COMP-1981-E-22`: You will regard Osman during term time as a student who reads (repeat of ENG-JAMB-314)
+- english `ENG-COMP-1981-E-23`: Osman couldn't do most of what he had planned for the holiday because (repeat of ENG-JAMB-315)
+- english `ENG-COMP-1981-E-24`: From the passage, we can see that Osman intends to become (repeat of ENG-JAMB-316)
+- mathematics `MATH-JAMB-102`: A sum of money invested at 8% simple interest amounts to ₦330 after 4 years. Find the orig (repeat of MATH-JAMB-082)
+- mathematics `MATH-JAMB-104`: If three numbers p, q, r are in ratio 6:4:5, find (3p - q)/(4q + r). (repeat of MATH-JAMB-084)
+- mathematics `MATH-JAMB-105`: John gives 1/3 of his money to Janet who has ₦105. He then has 1/4 of what Janet now has.  (repeat of MATH-JAMB-085)
+- mathematics `MATH-JAMB-106`: Find x if log<sub>x</sub> 216 = 1.5. (repeat of MATH-JAMB-086)
+- mathematics `MATH-JAMB-110`: At what real value of x do y = x³ + x and y = x² + 1 intersect? (repeat of MATH-JAMB-089)
+- mathematics `MATH-JAMB-111`: If 3x² - 7x + R is a perfect square, find R. (repeat of MATH-JAMB-090)
+- mathematics `MATH-JAMB-112`: Solve 2/(2r-1) - 5/3 = 1/(r+2). (repeat of MATH-JAMB-091)
+- mathematics `MATH-JAMB-113`: Solve: 2x + y = 4 and x² + xy = -12. (repeat of MATH-JAMB-092)
+- mathematics `MATH-JAMB-114`: Solve: 2x - 3y + 10 = 10x - 6y = 5. (repeat of MATH-JAMB-093)
+- mathematics `MATH-JAMB-115`: If f(x-2) = 4x² + x + 7, find f(1). (repeat of MATH-JAMB-094)
+- mathematics `MATH-JAMB-116`: In triangle XYZ, XY=13 cm, YZ=9 cm, XZ=11 cm. Find cos of angle XYZ. (repeat of MATH-JAMB-095)
+- mathematics `MATH-JAMB-117`: Find the mean and mode of goals scored: Goals 0(3),1(5),2(7),3(4),4(1),5(0). (repeat of MATH-JAMB-096)
+- mathematics `MATH-JAMB-118`: If the hypotenuse of a right-angle isosceles triangle is 2, find the length of each leg. (repeat of MATH-JAMB-097)
+- mathematics `MATH-JAMB-119`: If two fair coins are tossed, find the probability of at least one head. (repeat of MATH-JAMB-098)
+- mathematics `MATH-JAMB-120`: The ratio of lengths of two similar rectangular blocks is 2:3. If the volume of the larger (repeat of MATH-JAMB-099)
+- mathematics `MATH-JAMB-121`: The bearing of a bird from a hunter is N72°E. Find the bearing of the hunter from the bird (repeat of MATH-JAMB-100)
+- mathematics `MATH-JAMB-151`: Simplify (212)₃ - (121)₃ + (222)₃. (repeat of MATH-JAMB-131)
+- mathematics `MATH-JAMB-152`: If Musa scored 75 in Biology instead of 57, his average in four subjects would have been 6 (repeat of MATH-JAMB-132)
+- mathematics `MATH-JAMB-153`: Divide the LCM of 48, 64, and 80 by their HCF. (repeat of MATH-JAMB-133)
+- mathematics `MATH-JAMB-154`: Find the smallest number by which 252 can be multiplied to obtain a perfect square. (repeat of MATH-JAMB-134)
+- mathematics `MATH-JAMB-155`: Find the reciprocal of (2/3) / (1/2 + 1/3). (repeat of MATH-JAMB-135)
+- mathematics `MATH-JAMB-156`: Three boys shared oranges. First received 1/3, second received 2/3 of the remainder, third (repeat of MATH-JAMB-136)
+- mathematics `MATH-JAMB-159`: Udoh deposited ₦15,000. After 5 years, simple interest was ₦5,500. Find the rate per annum (repeat of MATH-JAMB-138)
+- mathematics `MATH-JAMB-160`: Pencils shared among Bisi, Sola, Tunde in ratio 2:3:5. If Bisi got 5, how many were shared (repeat of MATH-JAMB-139)
+- mathematics `MATH-JAMB-161`: The ages of Tosan and Isa differ by 6 and their product is 187. Find their ages (x,y) with (repeat of MATH-JAMB-140)
+- mathematics `MATH-JAMB-162`: In 1984, Ike was 24 and his father 45. In what year was Ike exactly half his father's age? (repeat of MATH-JAMB-141)
+- mathematics `MATH-JAMB-165`: If x varies directly as y³ and x=2 when y=1, find x when y=5. (repeat of MATH-JAMB-145)
+- mathematics `MATH-JAMB-166`: If y = x/(x-3) + x/(x+4), find y when x = -2. (repeat of MATH-JAMB-147)
+- mathematics `MATH-JAMB-167`: Find all numbers x satisfying ⅓(x+1) - 1 > ⅕(x+4). (repeat of MATH-JAMB-148)
+- mathematics `MATH-JAMB-168`: Factorize x² + 2a + ax + 2x. (repeat of MATH-JAMB-149)
+- mathematics `MATH-JAMB-169`: Solve 3x² + 6x - 2 = 0. (repeat of MATH-JAMB-150)
+- mathematics `MATH-JAMB-201`: Convert 241 in base 5 to base 8. (repeat of MATH-JAMB-194)
+- mathematics `MATH-JAMB-384`: If 2257 is the result of subtracting 4577 from 7056 in base n, find n. (repeat of MATH-JAMB-302)
+- mathematics `MATH-JAMB-384`: If 2257 is the result of subtracting 4577 from 7056 in base n, find n. (repeat of MATH-JAMB-302)
+- mathematics `MATH-JAMB-385`: Factory P produces 20,000 bags of cement per day while factory Q produces 15,000 bags per  (repeat of MATH-JAMB-303)
+- mathematics `MATH-JAMB-385`: Factory P produces 20,000 bags of cement per day while factory Q produces 15,000 bags per  (repeat of MATH-JAMB-303)
+- mathematics `MATH-JAMB-387`: If 3 gallons of spirit containing 20% water are added to 5 gallons of another spirit conta (repeat of MATH-JAMB-305)
+- mathematics `MATH-JAMB-387`: If 3 gallons of spirit containing 20% water are added to 5 gallons of another spirit conta (repeat of MATH-JAMB-305)
+- mathematics `MATH-JAMB-389`: Rationalize (2√3 + 3√2)/(3√2 - 2√3). (repeat of MATH-JAMB-307)
+- mathematics `MATH-JAMB-389`: Rationalize (2√3 + 3√2)/(3√2 - 2√3). (repeat of MATH-JAMB-307)
+- mathematics `MATH-JAMB-390`: A car travels from Calabar to Enugu, a distance of p km with average speed u km/h and cont (repeat of MATH-JAMB-310)
+- mathematics `MATH-JAMB-390`: A car travels from Calabar to Enugu, a distance of p km with average speed u km/h and cont (repeat of MATH-JAMB-310)
+- mathematics `MATH-JAMB-392`: If g(x) = x² + 3x, find g(x+1) - g(x). (repeat of MATH-JAMB-312)
+- mathematics `MATH-JAMB-392`: If g(x) = x² + 3x, find g(x+1) - g(x). (repeat of MATH-JAMB-312)
+- mathematics `MATH-JAMB-393`: Factorize 1 - (a - b)². (repeat of MATH-JAMB-314)
+- mathematics `MATH-JAMB-393`: Factorize 1 - (a - b)². (repeat of MATH-JAMB-314)
+- mathematics `MATH-JAMB-394`: Which of the following is a factor of rs + tr - pt - ps? (repeat of MATH-JAMB-315)
+- mathematics `MATH-JAMB-394`: Which of the following is a factor of rs + tr - pt - ps? (repeat of MATH-JAMB-315)
+- mathematics `MATH-JAMB-395`: Find the two values of y which satisfy 3x + y = 8 and x² + xy = 6. (repeat of MATH-JAMB-316)
+- mathematics `MATH-JAMB-395`: Find the two values of y which satisfy 3x + y = 8 and x² + xy = 6. (repeat of MATH-JAMB-316)
+- mathematics `MATH-JAMB-397`: Find the positive number n such that thrice its square is equal to twelve times the number (repeat of MATH-JAMB-318)
+- mathematics `MATH-JAMB-397`: Find the positive number n such that thrice its square is equal to twelve times the number (repeat of MATH-JAMB-318)
+- mathematics `MATH-JAMB-398`: Solve (x-2)(x-3) = 12. (repeat of MATH-JAMB-319)
+- mathematics `MATH-JAMB-398`: Solve (x-2)(x-3) = 12. (repeat of MATH-JAMB-319)
+- mathematics `MATH-JAMB-399`: Find the gradient of the line passing through (-2,0) and (0,-4). (repeat of MATH-JAMB-320)
+- mathematics `MATH-JAMB-399`: Find the gradient of the line passing through (-2,0) and (0,-4). (repeat of MATH-JAMB-320)
+- mathematics `MATH-JAMB-400`: At what value of x is y = x² - 2x - 3 minimum? (repeat of MATH-JAMB-321)
+- mathematics `MATH-JAMB-400`: At what value of x is y = x² - 2x - 3 minimum? (repeat of MATH-JAMB-321)
+- mathematics `MATH-JAMB-351`: Find n if 34ₙ = 10011₂. (repeat of MATH-JAMB-337)
+- mathematics `MATH-JAMB-351`: Find n if 34ₙ = 10011₂. (repeat of MATH-JAMB-337)
+- mathematics `MATH-JAMB-352`: The radius of a circle is given as 5 cm subject to an error of 0.1 cm. What is the percent (repeat of MATH-JAMB-352)
+- mathematics `MATH-JAMB-355`: Simplify 5√18 - 3√72 + 4√50. (repeat of MATH-JAMB-341)
+- mathematics `MATH-JAMB-355`: Simplify 5√18 - 3√72 + 4√50. (repeat of MATH-JAMB-341)
+- mathematics `MATH-JAMB-356`: If x = 3 - √3, find x² + 36/x². (repeat of MATH-JAMB-342)
+- mathematics `MATH-JAMB-356`: If x = 3 - √3, find x² + 36/x². (repeat of MATH-JAMB-342)
+- mathematics `MATH-JAMB-357`: If x = {all prime factors of 44} and y = {all prime factors of 60}, find the elements of x (repeat of MATH-JAMB-343)
+- mathematics `MATH-JAMB-357`: If x = {all prime factors of 44} and y = {all prime factors of 60}, find the elements of x (repeat of MATH-JAMB-343)
+- mathematics `MATH-JAMB-359`: Make t the subject of s = ut + ½ at². (repeat of MATH-JAMB-345)
+- mathematics `MATH-JAMB-359`: Make t the subject of s = ut + ½ at². (repeat of MATH-JAMB-345)
+- mathematics `MATH-JAMB-361`: Solve y - 11√y + 24 = 0. (repeat of MATH-JAMB-347)
+- mathematics `MATH-JAMB-361`: Solve y - 11√y + 24 = 0. (repeat of MATH-JAMB-347)
+- mathematics `MATH-JAMB-363`: If x+1 is a factor of x³ + 3x² + kx + 4, find k. (repeat of MATH-JAMB-349)
+- mathematics `MATH-JAMB-363`: If x+1 is a factor of x³ + 3x² + kx + 4, find k. (repeat of MATH-JAMB-349)
+- mathematics `MATH-JAMB-364`: Resolve 3/(x² + x - 2) into partial fractions. (repeat of MATH-JAMB-350)
+- mathematics `MATH-JAMB-364`: Resolve 3/(x² + x - 2) into partial fractions. (repeat of MATH-JAMB-350)
+- mathematics `MATH-JAMB-353`: Evaluate log<sub>b</sub> aⁿ if b = 1/aⁿ. (repeat of MATH-JAMB-353)
+- mathematics `MATH-JAMB-362`: A man invested ₦280 partly at 5% and partly at 4%. If the total interest is ₦12.80 per ann (repeat of MATH-JAMB-362)
+- mathematics `MATH-JAMB-365`: Find the sum of the first 20 terms of the arithmetic progression log a, log a², log a³, .. (repeat of MATH-JAMB-365)
+- mathematics `MATH-JAMB-366`: Find the sum of the first 18 terms of the progression 3, 6, 12, ... (repeat of MATH-JAMB-366)
+- mathematics `MATH-JAMB-367`: Find the equation of the quadratic function represented by the graph with x-intercepts at  (repeat of MATH-JAMB-367)
+- mathematics `MATH-JAMB-368`: At what value of x is the function x² + x + 1 minimum? (repeat of MATH-JAMB-368)
+- mathematics `MATH-JAMB-369`: The area of trapezium PQRS is 73.5 cm² and its height is 10.5 cm. Find the length of PS if (repeat of MATH-JAMB-369)
+- mathematics `MATH-JAMB-370`: The angle of a sector of a circle, radius 10.5 cm, is 48°. Calculate the perimeter of the  (repeat of MATH-JAMB-370)
+- mathematics `MATH-JAMB-371`: Find the length of a side of a rhombus whose diagonals are 6 cm and 8 cm. (repeat of MATH-JAMB-371)
+- mathematics `MATH-JAMB-372`: Each interior angle of a regular polygon is 140°. How many sides has the polygon? (repeat of MATH-JAMB-372)
+- mathematics `MATH-JAMB-373`: In a regular pentagon PQRST, PR intersects QS at O. Calculate angle RQS. (repeat of MATH-JAMB-373)
+- mathematics `MATH-JAMB-374`: If cos θ = 12/13, find 1 + cot² θ. (repeat of MATH-JAMB-374)
+- mathematics `MATH-JAMB-375`: A cylindrical pipe, made of metal, is 3 cm thick. If the internal radius of the pipe is 10 (repeat of MATH-JAMB-375)
+- mathematics `MATH-JAMB-377`: The locus of a point which moves so that it is equidistant from two intersecting straight  (repeat of MATH-JAMB-377)
+- mathematics `MATH-JAMB-378`: 4, 16, 30, 20, 10, 14, and 26 are represented on a pie chart. Find the sum of the angles o (repeat of MATH-JAMB-378)
+- mathematics `MATH-JAMB-379`: The mean of ten positive numbers is 16. When another number is added, the mean becomes 18. (repeat of MATH-JAMB-379)
+- mathematics `MATH-JAMB-380`: Below are the scores of a group of students: Scores 1(1),2(4),3(5),4(6),5(x),6(2). If the  (repeat of MATH-JAMB-380)
+- mathematics `MATH-JAMB-381`: Two numbers are removed at random from the numbers 1, 2, 3, and 4. What is the probability (repeat of MATH-JAMB-381)
+- mathematics `MATH-JAMB-386`: Musa borrows ₦10.00 at 2% per month interest and repays ₦8.00 after 4 months. How much doe (repeat of MATH-JAMB-386)
+- mathematics `MATH-JAMB-391`: If w varies inversely as uv/(u+v) and is equal to 8 when u=2 and v=6, find a relationship  (repeat of MATH-JAMB-391)
+- mathematics `MATH-JAMB-396`: Find the range of values of x which satisfy x/2 + x/3 + x/4 &lt; 1. (repeat of MATH-JAMB-396)
+- government `GOV-JAMB-753`: In a presidential system of government, ministers are (repeat of GOV-JAMB-060)
+- government `GOV-JAMB-334`: Southern Nigeria was divided into Eastern and Western Provinces for administrative purpose (repeat of GOV-JAMB-091)
+- government `GOV-JAMB-404`: Case-laws are made by the (repeat of GOV-JAMB-111)
+- government `GOV-JAMB-868`: The political neutrality of civil servants implies that they (repeat of GOV-JAMB-122)
+- government `GOV-JAMB-151`: Aristocracy is the system of government in which the few rule for (repeat of GOV-JAMB-150)
+- general-paper `unilag-gen-301`: A low land between two hills is called: (repeat of unilag-gen-074)
+- general-paper `unilag-gen-303`: The process in which the food we eat is broken down into substances that can be used by th (repeat of unilag-gen-109)
+- general-paper `unilag-gen-304`: A frightening dream is called: (repeat of unilag-gen-110)
+- general-paper `unilag-gen-305`: Which of these is not a type of eagle? (repeat of unilag-gen-111)
+- general-paper `unilag-gen-306`: What was the former name of present‑day Zimbabwe? (repeat of unilag-gen-112)
+- english `abu-english-abu-eng-006`: The word <i>ephemeral</i> means ______ (repeat of abu-english-abu-eng-001)
+- english `abu-english-abu-eng-011`: The word <i>ephemeral</i> means ______ (repeat of abu-english-abu-eng-001)
+- english `abu-english-abu-eng-007`: Choose correct: "He dont go to school" (repeat of abu-english-abu-eng-002)
+- english `abu-english-abu-eng-012`: Choose correct: "He dont go to school" (repeat of abu-english-abu-eng-002)
+- english `abu-english-abu-eng-008`: "Break a leg" means ______ (repeat of abu-english-abu-eng-003)
+- english `abu-english-abu-eng-013`: "Break a leg" means ______ (repeat of abu-english-abu-eng-003)
+- english `abu-english-abu-eng-009`: Antonym of "benevolent": (repeat of abu-english-abu-eng-004)
+- english `abu-english-abu-eng-014`: Antonym of "benevolent": (repeat of abu-english-abu-eng-004)
+- english `abu-english-abu-eng-010`: What does "ubiquitous" mean? (repeat of abu-english-abu-eng-005)
+- english `abu-english-abu-eng-015`: What does "ubiquitous" mean? (repeat of abu-english-abu-eng-005)
+- general-paper `abu-general-paper-abu-gen-006`: What year did Nigeria gain independence? (repeat of abu-general-paper-abu-gen-001)
+- general-paper `abu-general-paper-abu-gen-007`: Nigeria's capital is ______ (repeat of abu-general-paper-abu-gen-002)
+- general-paper `abu-general-paper-abu-gen-008`: How many states in Nigeria? (repeat of abu-general-paper-abu-gen-003)
+- general-paper `abu-general-paper-abu-gen-009`: First president of Nigeria: (repeat of abu-general-paper-abu-gen-004)
+- general-paper `abu-general-paper-abu-gen-010`: Largest river in Nigeria: (repeat of abu-general-paper-abu-gen-005)
+- mathematics `abu-mathematics-abu-mat-006`: Solve: 2x + 5 = 15 (repeat of abu-mathematics-abu-mat-001)
+- mathematics `abu-mathematics-abu-mat-011`: Solve: 2x + 5 = 15 (repeat of abu-mathematics-abu-mat-001)
+- mathematics `abu-mathematics-abu-mat-007`: What is 25% of 80? (repeat of abu-mathematics-abu-mat-002)
+- mathematics `abu-mathematics-abu-mat-012`: What is 25% of 80? (repeat of abu-mathematics-abu-mat-002)
+- mathematics `abu-mathematics-abu-mat-008`: If a=3 and b=4, find a²+b² (repeat of abu-mathematics-abu-mat-003)
+- mathematics `abu-mathematics-abu-mat-013`: If a=3 and b=4, find a²+b² (repeat of abu-mathematics-abu-mat-003)
+- mathematics `abu-mathematics-abu-mat-009`: Simplify: 3x + 2x - x (repeat of abu-mathematics-abu-mat-004)
+- mathematics `abu-mathematics-abu-mat-014`: Simplify: 3x + 2x - x (repeat of abu-mathematics-abu-mat-004)
+- mathematics `abu-mathematics-abu-mat-010`: What is the area of a circle with radius 5? (repeat of abu-mathematics-abu-mat-005)
+- mathematics `abu-mathematics-abu-mat-015`: What is the area of a circle with radius 5? (repeat of abu-mathematics-abu-mat-005)
+- physics `abu-physics-abu-phy-006`: Speed of light in vacuum: (repeat of abu-physics-abu-phy-001)
+- physics `abu-physics-abu-phy-007`: SI unit of force: (repeat of abu-physics-abu-phy-002)
+- physics `abu-physics-abu-phy-008`: Newtons second law states: (repeat of abu-physics-abu-phy-003)
+- physics `abu-physics-abu-phy-009`: What is acceleration due to gravity? (repeat of abu-physics-abu-phy-004)
+- physics `abu-physics-abu-phy-010`: Which is a scalar quantity? (repeat of abu-physics-abu-phy-005)
+- biology `buk-biology-buk-bio-006`: What is the basic unit of life? (repeat of buk-biology-buk-bio-001)
+- biology `buk-biology-buk-bio-007`: Which organelle produces energy? (repeat of buk-biology-buk-bio-002)
+- biology `buk-biology-buk-bio-008`: Process of plant food production: (repeat of buk-biology-buk-bio-003)
+- biology `buk-biology-buk-bio-009`: How many chromosomes in humans? (repeat of buk-biology-buk-bio-004)
+- biology `buk-biology-buk-bio-010`: Function of red blood cells: (repeat of buk-biology-buk-bio-005)
+- chemistry `buk-chemistry-buk-che-006`: Atomic number of Carbon: (repeat of buk-chemistry-buk-che-001)
+- chemistry `buk-chemistry-buk-che-007`: H₂O is which type compound? (repeat of buk-chemistry-buk-che-002)
+- chemistry `buk-chemistry-buk-che-008`: pH of neutral solution: (repeat of buk-chemistry-buk-che-003)
+- chemistry `buk-chemistry-buk-che-009`: Zn + H₂SO₄ produces: (repeat of buk-chemistry-buk-che-004)
+- chemistry `buk-chemistry-buk-che-010`: Formula for calcium carbonate: (repeat of buk-chemistry-buk-che-005)
+- english `buk-english-buk-eng-006`: The word <i>ephemeral</i> means ______ (repeat of buk-english-buk-eng-001)
+- english `buk-english-buk-eng-011`: The word <i>ephemeral</i> means ______ (repeat of buk-english-buk-eng-001)
+- english `buk-english-buk-eng-007`: Choose correct: "He dont go to school" (repeat of buk-english-buk-eng-002)
+- english `buk-english-buk-eng-012`: Choose correct: "He dont go to school" (repeat of buk-english-buk-eng-002)
+- english `buk-english-buk-eng-008`: "Break a leg" means ______ (repeat of buk-english-buk-eng-003)
+- english `buk-english-buk-eng-013`: "Break a leg" means ______ (repeat of buk-english-buk-eng-003)
+- english `buk-english-buk-eng-009`: Antonym of "benevolent": (repeat of buk-english-buk-eng-004)
+- english `buk-english-buk-eng-014`: Antonym of "benevolent": (repeat of buk-english-buk-eng-004)
+- english `buk-english-buk-eng-010`: What does "ubiquitous" mean? (repeat of buk-english-buk-eng-005)
+- english `buk-english-buk-eng-015`: What does "ubiquitous" mean? (repeat of buk-english-buk-eng-005)
+- mathematics `buk-mathematics-buk-mat-006`: Solve: 2x + 5 = 15 (repeat of buk-mathematics-buk-mat-001)
+- mathematics `buk-mathematics-buk-mat-011`: Solve: 2x + 5 = 15 (repeat of buk-mathematics-buk-mat-001)
+- mathematics `buk-mathematics-buk-mat-007`: What is 25% of 80? (repeat of buk-mathematics-buk-mat-002)
+- mathematics `buk-mathematics-buk-mat-012`: What is 25% of 80? (repeat of buk-mathematics-buk-mat-002)
+- mathematics `buk-mathematics-buk-mat-008`: If a=3 and b=4, find a²+b² (repeat of buk-mathematics-buk-mat-003)
+- mathematics `buk-mathematics-buk-mat-013`: If a=3 and b=4, find a²+b² (repeat of buk-mathematics-buk-mat-003)
+- mathematics `buk-mathematics-buk-mat-009`: Simplify: 3x + 2x - x (repeat of buk-mathematics-buk-mat-004)
+- mathematics `buk-mathematics-buk-mat-014`: Simplify: 3x + 2x - x (repeat of buk-mathematics-buk-mat-004)
+- mathematics `buk-mathematics-buk-mat-010`: What is the area of a circle with radius 5? (repeat of buk-mathematics-buk-mat-005)
+- mathematics `buk-mathematics-buk-mat-015`: What is the area of a circle with radius 5? (repeat of buk-mathematics-buk-mat-005)
+- biology `funaab-biology-funaab-bio-006`: What is the basic unit of life? (repeat of funaab-biology-funaab-bio-001)
+- biology `funaab-biology-funaab-bio-011`: What is the basic unit of life? (repeat of funaab-biology-funaab-bio-001)
+- biology `funaab-biology-funaab-bio-007`: Which organelle produces energy? (repeat of funaab-biology-funaab-bio-002)
+- biology `funaab-biology-funaab-bio-012`: Which organelle produces energy? (repeat of funaab-biology-funaab-bio-002)
+- biology `funaab-biology-funaab-bio-008`: Process of plant food production: (repeat of funaab-biology-funaab-bio-003)
+- biology `funaab-biology-funaab-bio-013`: Process of plant food production: (repeat of funaab-biology-funaab-bio-003)
+- biology `funaab-biology-funaab-bio-009`: How many chromosomes in humans? (repeat of funaab-biology-funaab-bio-004)
+- biology `funaab-biology-funaab-bio-014`: How many chromosomes in humans? (repeat of funaab-biology-funaab-bio-004)
+- biology `funaab-biology-funaab-bio-010`: Function of red blood cells: (repeat of funaab-biology-funaab-bio-005)
+- biology `funaab-biology-funaab-bio-015`: Function of red blood cells: (repeat of funaab-biology-funaab-bio-005)
+- chemistry `funaab-chemistry-funaab-che-006`: Atomic number of Carbon: (repeat of funaab-chemistry-funaab-che-001)
+- chemistry `funaab-chemistry-funaab-che-011`: Atomic number of Carbon: (repeat of funaab-chemistry-funaab-che-001)
+- chemistry `funaab-chemistry-funaab-che-007`: H₂O is which type compound? (repeat of funaab-chemistry-funaab-che-002)
+- chemistry `funaab-chemistry-funaab-che-012`: H₂O is which type compound? (repeat of funaab-chemistry-funaab-che-002)
+- chemistry `funaab-chemistry-funaab-che-008`: pH of neutral solution: (repeat of funaab-chemistry-funaab-che-003)
+- chemistry `funaab-chemistry-funaab-che-013`: pH of neutral solution: (repeat of funaab-chemistry-funaab-che-003)
+- chemistry `funaab-chemistry-funaab-che-009`: Zn + H₂SO₄ produces: (repeat of funaab-chemistry-funaab-che-004)
+- chemistry `funaab-chemistry-funaab-che-014`: Zn + H₂SO₄ produces: (repeat of funaab-chemistry-funaab-che-004)
+- chemistry `funaab-chemistry-funaab-che-010`: Formula for calcium carbonate: (repeat of funaab-chemistry-funaab-che-005)
+- chemistry `funaab-chemistry-funaab-che-015`: Formula for calcium carbonate: (repeat of funaab-chemistry-funaab-che-005)
+- english `funaab-english-funaab-eng-006`: The word <i>ephemeral</i> means ______ (repeat of funaab-english-funaab-eng-001)
+- english `funaab-english-funaab-eng-011`: The word <i>ephemeral</i> means ______ (repeat of funaab-english-funaab-eng-001)
+- english `funaab-english-funaab-eng-007`: Choose correct: "He dont go to school" (repeat of funaab-english-funaab-eng-002)
+- english `funaab-english-funaab-eng-012`: Choose correct: "He dont go to school" (repeat of funaab-english-funaab-eng-002)
+- english `funaab-english-funaab-eng-008`: "Break a leg" means ______ (repeat of funaab-english-funaab-eng-003)
+- english `funaab-english-funaab-eng-013`: "Break a leg" means ______ (repeat of funaab-english-funaab-eng-003)
+- english `funaab-english-funaab-eng-009`: Antonym of "benevolent": (repeat of funaab-english-funaab-eng-004)
+- english `funaab-english-funaab-eng-014`: Antonym of "benevolent": (repeat of funaab-english-funaab-eng-004)
+- english `funaab-english-funaab-eng-010`: What does "ubiquitous" mean? (repeat of funaab-english-funaab-eng-005)
+- english `funaab-english-funaab-eng-015`: What does "ubiquitous" mean? (repeat of funaab-english-funaab-eng-005)
+- mathematics `funaab-mathematics-funaab-mat-006`: Solve: 2x + 5 = 15 (repeat of funaab-mathematics-funaab-mat-001)
+- mathematics `funaab-mathematics-funaab-mat-011`: Solve: 2x + 5 = 15 (repeat of funaab-mathematics-funaab-mat-001)
+- mathematics `funaab-mathematics-funaab-mat-007`: What is 25% of 80? (repeat of funaab-mathematics-funaab-mat-002)
+- mathematics `funaab-mathematics-funaab-mat-012`: What is 25% of 80? (repeat of funaab-mathematics-funaab-mat-002)
+- mathematics `funaab-mathematics-funaab-mat-008`: If a=3 and b=4, find a²+b² (repeat of funaab-mathematics-funaab-mat-003)
+- mathematics `funaab-mathematics-funaab-mat-013`: If a=3 and b=4, find a²+b² (repeat of funaab-mathematics-funaab-mat-003)
+- mathematics `funaab-mathematics-funaab-mat-009`: Simplify: 3x + 2x - x (repeat of funaab-mathematics-funaab-mat-004)
+- mathematics `funaab-mathematics-funaab-mat-014`: Simplify: 3x + 2x - x (repeat of funaab-mathematics-funaab-mat-004)
+- mathematics `funaab-mathematics-funaab-mat-010`: What is the area of a circle with radius 5? (repeat of funaab-mathematics-funaab-mat-005)
+- mathematics `funaab-mathematics-funaab-mat-015`: What is the area of a circle with radius 5? (repeat of funaab-mathematics-funaab-mat-005)
+- chemistry `futa-chemistry-futa-che-006`: Atomic number of Carbon: (repeat of futa-chemistry-futa-che-001)
+- chemistry `futa-chemistry-futa-che-007`: H₂O is which type compound? (repeat of futa-chemistry-futa-che-002)
+- chemistry `futa-chemistry-futa-che-008`: pH of neutral solution: (repeat of futa-chemistry-futa-che-003)
+- chemistry `futa-chemistry-futa-che-009`: Zn + H₂SO₄ produces: (repeat of futa-chemistry-futa-che-004)
+- chemistry `futa-chemistry-futa-che-010`: Formula for calcium carbonate: (repeat of futa-chemistry-futa-che-005)
+- english `futa-english-futa-eng-006`: The word <i>ephemeral</i> means ______ (repeat of futa-english-futa-eng-001)
+- english `futa-english-futa-eng-011`: The word <i>ephemeral</i> means ______ (repeat of futa-english-futa-eng-001)
+- english `futa-english-futa-eng-007`: Choose correct: "He dont go to school" (repeat of futa-english-futa-eng-002)
+- english `futa-english-futa-eng-012`: Choose correct: "He dont go to school" (repeat of futa-english-futa-eng-002)
+- english `futa-english-futa-eng-008`: "Break a leg" means ______ (repeat of futa-english-futa-eng-003)
+- english `futa-english-futa-eng-013`: "Break a leg" means ______ (repeat of futa-english-futa-eng-003)
+- english `futa-english-futa-eng-009`: Antonym of "benevolent": (repeat of futa-english-futa-eng-004)
+- english `futa-english-futa-eng-014`: Antonym of "benevolent": (repeat of futa-english-futa-eng-004)
+- english `futa-english-futa-eng-010`: What does "ubiquitous" mean? (repeat of futa-english-futa-eng-005)
+- english `futa-english-futa-eng-015`: What does "ubiquitous" mean? (repeat of futa-english-futa-eng-005)
+- mathematics `futa-mathematics-futa-mat-006`: Solve: 2x + 5 = 15 (repeat of futa-mathematics-futa-mat-001)
+- mathematics `futa-mathematics-futa-mat-011`: Solve: 2x + 5 = 15 (repeat of futa-mathematics-futa-mat-001)
+- mathematics `futa-mathematics-futa-mat-007`: What is 25% of 80? (repeat of futa-mathematics-futa-mat-002)
+- mathematics `futa-mathematics-futa-mat-012`: What is 25% of 80? (repeat of futa-mathematics-futa-mat-002)
+- mathematics `futa-mathematics-futa-mat-008`: If a=3 and b=4, find a²+b² (repeat of futa-mathematics-futa-mat-003)
+- mathematics `futa-mathematics-futa-mat-013`: If a=3 and b=4, find a²+b² (repeat of futa-mathematics-futa-mat-003)
+- mathematics `futa-mathematics-futa-mat-009`: Simplify: 3x + 2x - x (repeat of futa-mathematics-futa-mat-004)
+- mathematics `futa-mathematics-futa-mat-014`: Simplify: 3x + 2x - x (repeat of futa-mathematics-futa-mat-004)
+- mathematics `futa-mathematics-futa-mat-010`: What is the area of a circle with radius 5? (repeat of futa-mathematics-futa-mat-005)
+- mathematics `futa-mathematics-futa-mat-015`: What is the area of a circle with radius 5? (repeat of futa-mathematics-futa-mat-005)
+- physics `futa-physics-futa-phy-006`: Speed of light in vacuum: (repeat of futa-physics-futa-phy-001)
+- physics `futa-physics-futa-phy-007`: SI unit of force: (repeat of futa-physics-futa-phy-002)
+- physics `futa-physics-futa-phy-008`: Newtons second law states: (repeat of futa-physics-futa-phy-003)
+- physics `futa-physics-futa-phy-009`: What is acceleration due to gravity? (repeat of futa-physics-futa-phy-004)
+- physics `futa-physics-futa-phy-010`: Which is a scalar quantity? (repeat of futa-physics-futa-phy-005)
+- english `lasu-english-lasu-eng-006`: The word <i>ephemeral</i> means ______ (repeat of lasu-english-lasu-eng-001)
+- english `lasu-english-lasu-eng-011`: The word <i>ephemeral</i> means ______ (repeat of lasu-english-lasu-eng-001)
+- english `lasu-english-lasu-eng-007`: Choose correct: "He dont go to school" (repeat of lasu-english-lasu-eng-002)
+- english `lasu-english-lasu-eng-012`: Choose correct: "He dont go to school" (repeat of lasu-english-lasu-eng-002)
+- english `lasu-english-lasu-eng-008`: "Break a leg" means ______ (repeat of lasu-english-lasu-eng-003)
+- english `lasu-english-lasu-eng-013`: "Break a leg" means ______ (repeat of lasu-english-lasu-eng-003)
+- english `lasu-english-lasu-eng-009`: Antonym of "benevolent": (repeat of lasu-english-lasu-eng-004)
+- english `lasu-english-lasu-eng-014`: Antonym of "benevolent": (repeat of lasu-english-lasu-eng-004)
+- english `lasu-english-lasu-eng-010`: What does "ubiquitous" mean? (repeat of lasu-english-lasu-eng-005)
+- english `lasu-english-lasu-eng-015`: What does "ubiquitous" mean? (repeat of lasu-english-lasu-eng-005)
+- general-paper `lasu-general-paper-lasu-gen-006`: What year did Nigeria gain independence? (repeat of lasu-general-paper-lasu-gen-001)
+- general-paper `lasu-general-paper-lasu-gen-011`: What year did Nigeria gain independence? (repeat of lasu-general-paper-lasu-gen-001)
+- general-paper `lasu-general-paper-lasu-gen-016`: What year did Nigeria gain independence? (repeat of lasu-general-paper-lasu-gen-001)
+- general-paper `lasu-general-paper-lasu-gen-007`: Nigeria's capital is ______ (repeat of lasu-general-paper-lasu-gen-002)
+- general-paper `lasu-general-paper-lasu-gen-012`: Nigeria's capital is ______ (repeat of lasu-general-paper-lasu-gen-002)
+- general-paper `lasu-general-paper-lasu-gen-017`: Nigeria's capital is ______ (repeat of lasu-general-paper-lasu-gen-002)
+- general-paper `lasu-general-paper-lasu-gen-008`: How many states in Nigeria? (repeat of lasu-general-paper-lasu-gen-003)
+- general-paper `lasu-general-paper-lasu-gen-013`: How many states in Nigeria? (repeat of lasu-general-paper-lasu-gen-003)
+- general-paper `lasu-general-paper-lasu-gen-018`: How many states in Nigeria? (repeat of lasu-general-paper-lasu-gen-003)
+- general-paper `lasu-general-paper-lasu-gen-009`: First president of Nigeria: (repeat of lasu-general-paper-lasu-gen-004)
+- general-paper `lasu-general-paper-lasu-gen-014`: First president of Nigeria: (repeat of lasu-general-paper-lasu-gen-004)
+- general-paper `lasu-general-paper-lasu-gen-019`: First president of Nigeria: (repeat of lasu-general-paper-lasu-gen-004)
+- general-paper `lasu-general-paper-lasu-gen-010`: Largest river in Nigeria: (repeat of lasu-general-paper-lasu-gen-005)
+- general-paper `lasu-general-paper-lasu-gen-015`: Largest river in Nigeria: (repeat of lasu-general-paper-lasu-gen-005)
+- general-paper `lasu-general-paper-lasu-gen-020`: Largest river in Nigeria: (repeat of lasu-general-paper-lasu-gen-005)
+- mathematics `lasu-mathematics-lasu-mat-006`: Solve: 2x + 5 = 15 (repeat of lasu-mathematics-lasu-mat-001)
+- mathematics `lasu-mathematics-lasu-mat-011`: Solve: 2x + 5 = 15 (repeat of lasu-mathematics-lasu-mat-001)
+- mathematics `lasu-mathematics-lasu-mat-007`: What is 25% of 80? (repeat of lasu-mathematics-lasu-mat-002)
+- mathematics `lasu-mathematics-lasu-mat-012`: What is 25% of 80? (repeat of lasu-mathematics-lasu-mat-002)
+- mathematics `lasu-mathematics-lasu-mat-008`: If a=3 and b=4, find a²+b² (repeat of lasu-mathematics-lasu-mat-003)
+- mathematics `lasu-mathematics-lasu-mat-013`: If a=3 and b=4, find a²+b² (repeat of lasu-mathematics-lasu-mat-003)
+- mathematics `lasu-mathematics-lasu-mat-009`: Simplify: 3x + 2x - x (repeat of lasu-mathematics-lasu-mat-004)
+- mathematics `lasu-mathematics-lasu-mat-014`: Simplify: 3x + 2x - x (repeat of lasu-mathematics-lasu-mat-004)
+- mathematics `lasu-mathematics-lasu-mat-010`: What is the area of a circle with radius 5? (repeat of lasu-mathematics-lasu-mat-005)
+- mathematics `lasu-mathematics-lasu-mat-015`: What is the area of a circle with radius 5? (repeat of lasu-mathematics-lasu-mat-005)
+- biology `uniben-biology-uniben-bio-006`: What is the basic unit of life? (repeat of uniben-biology-uniben-bio-001)
+- biology `uniben-biology-uniben-bio-011`: What is the basic unit of life? (repeat of uniben-biology-uniben-bio-001)
+- biology `uniben-biology-uniben-bio-016`: What is the basic unit of life? (repeat of uniben-biology-uniben-bio-001)
+- biology `uniben-biology-uniben-bio-021`: What is the basic unit of life? (repeat of uniben-biology-uniben-bio-001)
+- biology `uniben-biology-uniben-bio-026`: What is the basic unit of life? (repeat of uniben-biology-uniben-bio-001)
+- biology `uniben-biology-uniben-bio-031`: What is the basic unit of life? (repeat of uniben-biology-uniben-bio-001)
+- biology `uniben-biology-uniben-bio-007`: Which organelle produces energy? (repeat of uniben-biology-uniben-bio-002)
+- biology `uniben-biology-uniben-bio-012`: Which organelle produces energy? (repeat of uniben-biology-uniben-bio-002)
+- biology `uniben-biology-uniben-bio-017`: Which organelle produces energy? (repeat of uniben-biology-uniben-bio-002)
+- biology `uniben-biology-uniben-bio-022`: Which organelle produces energy? (repeat of uniben-biology-uniben-bio-002)
+- biology `uniben-biology-uniben-bio-027`: Which organelle produces energy? (repeat of uniben-biology-uniben-bio-002)
+- biology `uniben-biology-uniben-bio-032`: Which organelle produces energy? (repeat of uniben-biology-uniben-bio-002)
+- biology `uniben-biology-uniben-bio-008`: Process of plant food production: (repeat of uniben-biology-uniben-bio-003)
+- biology `uniben-biology-uniben-bio-013`: Process of plant food production: (repeat of uniben-biology-uniben-bio-003)
+- biology `uniben-biology-uniben-bio-018`: Process of plant food production: (repeat of uniben-biology-uniben-bio-003)
+- biology `uniben-biology-uniben-bio-023`: Process of plant food production: (repeat of uniben-biology-uniben-bio-003)
+- biology `uniben-biology-uniben-bio-028`: Process of plant food production: (repeat of uniben-biology-uniben-bio-003)
+- biology `uniben-biology-uniben-bio-033`: Process of plant food production: (repeat of uniben-biology-uniben-bio-003)
+- biology `uniben-biology-uniben-bio-009`: How many chromosomes in humans? (repeat of uniben-biology-uniben-bio-004)
+- biology `uniben-biology-uniben-bio-014`: How many chromosomes in humans? (repeat of uniben-biology-uniben-bio-004)
+- biology `uniben-biology-uniben-bio-019`: How many chromosomes in humans? (repeat of uniben-biology-uniben-bio-004)
+- biology `uniben-biology-uniben-bio-024`: How many chromosomes in humans? (repeat of uniben-biology-uniben-bio-004)
+- biology `uniben-biology-uniben-bio-029`: How many chromosomes in humans? (repeat of uniben-biology-uniben-bio-004)
+- biology `uniben-biology-uniben-bio-034`: How many chromosomes in humans? (repeat of uniben-biology-uniben-bio-004)
+- biology `uniben-biology-uniben-bio-010`: Function of red blood cells: (repeat of uniben-biology-uniben-bio-005)
+- biology `uniben-biology-uniben-bio-015`: Function of red blood cells: (repeat of uniben-biology-uniben-bio-005)
+- biology `uniben-biology-uniben-bio-020`: Function of red blood cells: (repeat of uniben-biology-uniben-bio-005)
+- biology `uniben-biology-uniben-bio-025`: Function of red blood cells: (repeat of uniben-biology-uniben-bio-005)
+- biology `uniben-biology-uniben-bio-030`: Function of red blood cells: (repeat of uniben-biology-uniben-bio-005)
+- biology `uniben-biology-uniben-bio-035`: Function of red blood cells: (repeat of uniben-biology-uniben-bio-005)
+- english `uniben-english-uniben-eng-006`: The word <i>ephemeral</i> means ______ (repeat of uniben-english-uniben-eng-001)
+- english `uniben-english-uniben-eng-011`: The word <i>ephemeral</i> means ______ (repeat of uniben-english-uniben-eng-001)
+- english `uniben-english-uniben-eng-007`: Choose correct: "He dont go to school" (repeat of uniben-english-uniben-eng-002)
+- english `uniben-english-uniben-eng-012`: Choose correct: "He dont go to school" (repeat of uniben-english-uniben-eng-002)
+- english `uniben-english-uniben-eng-008`: "Break a leg" means ______ (repeat of uniben-english-uniben-eng-003)
+- english `uniben-english-uniben-eng-013`: "Break a leg" means ______ (repeat of uniben-english-uniben-eng-003)
+- english `uniben-english-uniben-eng-009`: Antonym of "benevolent": (repeat of uniben-english-uniben-eng-004)
+- english `uniben-english-uniben-eng-014`: Antonym of "benevolent": (repeat of uniben-english-uniben-eng-004)
+- english `uniben-english-uniben-eng-010`: What does "ubiquitous" mean? (repeat of uniben-english-uniben-eng-005)
+- english `uniben-english-uniben-eng-015`: What does "ubiquitous" mean? (repeat of uniben-english-uniben-eng-005)
+- general-paper `uniben-general-paper-uniben-gen-006`: What year did Nigeria gain independence? (repeat of uniben-general-paper-uniben-gen-001)
+- general-paper `uniben-general-paper-uniben-gen-011`: What year did Nigeria gain independence? (repeat of uniben-general-paper-uniben-gen-001)
+- general-paper `uniben-general-paper-uniben-gen-007`: Nigeria's capital is ______ (repeat of uniben-general-paper-uniben-gen-002)
+- general-paper `uniben-general-paper-uniben-gen-012`: Nigeria's capital is ______ (repeat of uniben-general-paper-uniben-gen-002)
+- general-paper `uniben-general-paper-uniben-gen-008`: How many states in Nigeria? (repeat of uniben-general-paper-uniben-gen-003)
+- general-paper `uniben-general-paper-uniben-gen-013`: How many states in Nigeria? (repeat of uniben-general-paper-uniben-gen-003)
+- general-paper `uniben-general-paper-uniben-gen-009`: First president of Nigeria: (repeat of uniben-general-paper-uniben-gen-004)
+- general-paper `uniben-general-paper-uniben-gen-014`: First president of Nigeria: (repeat of uniben-general-paper-uniben-gen-004)
+- general-paper `uniben-general-paper-uniben-gen-010`: Largest river in Nigeria: (repeat of uniben-general-paper-uniben-gen-005)
+- general-paper `uniben-general-paper-uniben-gen-015`: Largest river in Nigeria: (repeat of uniben-general-paper-uniben-gen-005)
+- mathematics `uniben-mathematics-uniben-mat-006`: Solve: 2x + 5 = 15 (repeat of uniben-mathematics-uniben-mat-001)
+- mathematics `uniben-mathematics-uniben-mat-011`: Solve: 2x + 5 = 15 (repeat of uniben-mathematics-uniben-mat-001)
+- mathematics `uniben-mathematics-uniben-mat-016`: Solve: 2x + 5 = 15 (repeat of uniben-mathematics-uniben-mat-001)
+- mathematics `uniben-mathematics-uniben-mat-021`: Solve: 2x + 5 = 15 (repeat of uniben-mathematics-uniben-mat-001)
+- mathematics `uniben-mathematics-uniben-mat-026`: Solve: 2x + 5 = 15 (repeat of uniben-mathematics-uniben-mat-001)
+- mathematics `uniben-mathematics-uniben-mat-031`: Solve: 2x + 5 = 15 (repeat of uniben-mathematics-uniben-mat-001)
+- mathematics `uniben-mathematics-uniben-mat-007`: What is 25% of 80? (repeat of uniben-mathematics-uniben-mat-002)
+- mathematics `uniben-mathematics-uniben-mat-012`: What is 25% of 80? (repeat of uniben-mathematics-uniben-mat-002)
+- mathematics `uniben-mathematics-uniben-mat-017`: What is 25% of 80? (repeat of uniben-mathematics-uniben-mat-002)
+- mathematics `uniben-mathematics-uniben-mat-022`: What is 25% of 80? (repeat of uniben-mathematics-uniben-mat-002)
+- mathematics `uniben-mathematics-uniben-mat-027`: What is 25% of 80? (repeat of uniben-mathematics-uniben-mat-002)
+- mathematics `uniben-mathematics-uniben-mat-032`: What is 25% of 80? (repeat of uniben-mathematics-uniben-mat-002)
+- mathematics `uniben-mathematics-uniben-mat-008`: If a=3 and b=4, find a²+b² (repeat of uniben-mathematics-uniben-mat-003)
+- mathematics `uniben-mathematics-uniben-mat-013`: If a=3 and b=4, find a²+b² (repeat of uniben-mathematics-uniben-mat-003)
+- mathematics `uniben-mathematics-uniben-mat-018`: If a=3 and b=4, find a²+b² (repeat of uniben-mathematics-uniben-mat-003)
+- mathematics `uniben-mathematics-uniben-mat-023`: If a=3 and b=4, find a²+b² (repeat of uniben-mathematics-uniben-mat-003)
+- mathematics `uniben-mathematics-uniben-mat-028`: If a=3 and b=4, find a²+b² (repeat of uniben-mathematics-uniben-mat-003)
+- mathematics `uniben-mathematics-uniben-mat-033`: If a=3 and b=4, find a²+b² (repeat of uniben-mathematics-uniben-mat-003)
+- mathematics `uniben-mathematics-uniben-mat-009`: Simplify: 3x + 2x - x (repeat of uniben-mathematics-uniben-mat-004)
+- mathematics `uniben-mathematics-uniben-mat-014`: Simplify: 3x + 2x - x (repeat of uniben-mathematics-uniben-mat-004)
+- mathematics `uniben-mathematics-uniben-mat-019`: Simplify: 3x + 2x - x (repeat of uniben-mathematics-uniben-mat-004)
+- mathematics `uniben-mathematics-uniben-mat-024`: Simplify: 3x + 2x - x (repeat of uniben-mathematics-uniben-mat-004)
+- mathematics `uniben-mathematics-uniben-mat-029`: Simplify: 3x + 2x - x (repeat of uniben-mathematics-uniben-mat-004)
+- mathematics `uniben-mathematics-uniben-mat-034`: Simplify: 3x + 2x - x (repeat of uniben-mathematics-uniben-mat-004)
+- mathematics `uniben-mathematics-uniben-mat-010`: What is the area of a circle with radius 5? (repeat of uniben-mathematics-uniben-mat-005)
+- mathematics `uniben-mathematics-uniben-mat-015`: What is the area of a circle with radius 5? (repeat of uniben-mathematics-uniben-mat-005)
+- mathematics `uniben-mathematics-uniben-mat-020`: What is the area of a circle with radius 5? (repeat of uniben-mathematics-uniben-mat-005)
+- mathematics `uniben-mathematics-uniben-mat-025`: What is the area of a circle with radius 5? (repeat of uniben-mathematics-uniben-mat-005)
+- mathematics `uniben-mathematics-uniben-mat-030`: What is the area of a circle with radius 5? (repeat of uniben-mathematics-uniben-mat-005)
+- mathematics `uniben-mathematics-uniben-mat-035`: What is the area of a circle with radius 5? (repeat of uniben-mathematics-uniben-mat-005)
+- general-paper `unilag-general-paper-unilag-gen-301`: A low land between two hills is called: (repeat of unilag-general-paper-unilag-gen-074)
+- general-paper `unilag-general-paper-unilag-gen-303`: The process in which the food we eat is broken down into substances that can be used by th (repeat of unilag-general-paper-unilag-gen-109)
+- general-paper `unilag-general-paper-unilag-gen-304`: A frightening dream is called: (repeat of unilag-general-paper-unilag-gen-110)
+- general-paper `unilag-general-paper-unilag-gen-305`: Which of these is not a type of eagle? (repeat of unilag-general-paper-unilag-gen-111)
+- general-paper `unilag-general-paper-unilag-gen-306`: What was the former name of present‑day Zimbabwe? (repeat of unilag-general-paper-unilag-gen-112)
+- mathematics `unilag-mathematics-unilag-math-325`: A car travels at 120 km/h. How long would it take to get to Jebba which is 2,400 km away? (repeat of unilag-mathematics-unilag-math-108)
+- mathematics `unilag-mathematics-unilag-math-326`: A man buys 6 books and 3 bags. If a book costs N17 and a bag costs N25, how much has he sp (repeat of unilag-mathematics-unilag-math-109)
+- mathematics `unilag-mathematics-unilag-math-328`: If it takes 15 men 6½ days to build a house, how many houses can they build in 45 days? (repeat of unilag-mathematics-unilag-math-111)
+- mathematics `unilag-mathematics-unilag-math-330`: How many bottles are in a dozen crates containing 24 bottles each? (repeat of unilag-mathematics-unilag-math-113)
+- english `unilorin-english-unilorin-eng-006`: The word <i>ephemeral</i> means ______ (repeat of unilorin-english-unilorin-eng-001)
+- english `unilorin-english-unilorin-eng-011`: The word <i>ephemeral</i> means ______ (repeat of unilorin-english-unilorin-eng-001)
+- english `unilorin-english-unilorin-eng-007`: Choose correct: "He dont go to school" (repeat of unilorin-english-unilorin-eng-002)
+- english `unilorin-english-unilorin-eng-012`: Choose correct: "He dont go to school" (repeat of unilorin-english-unilorin-eng-002)
+- english `unilorin-english-unilorin-eng-008`: "Break a leg" means ______ (repeat of unilorin-english-unilorin-eng-003)
+- english `unilorin-english-unilorin-eng-013`: "Break a leg" means ______ (repeat of unilorin-english-unilorin-eng-003)
+- english `unilorin-english-unilorin-eng-009`: Antonym of "benevolent": (repeat of unilorin-english-unilorin-eng-004)
+- english `unilorin-english-unilorin-eng-014`: Antonym of "benevolent": (repeat of unilorin-english-unilorin-eng-004)
+- english `unilorin-english-unilorin-eng-010`: What does "ubiquitous" mean? (repeat of unilorin-english-unilorin-eng-005)
+- english `unilorin-english-unilorin-eng-015`: What does "ubiquitous" mean? (repeat of unilorin-english-unilorin-eng-005)
+- general-paper `unilorin-general-paper-unilorin-gen-006`: What year did Nigeria gain independence? (repeat of unilorin-general-paper-unilorin-gen-001)
+- general-paper `unilorin-general-paper-unilorin-gen-007`: Nigeria's capital is ______ (repeat of unilorin-general-paper-unilorin-gen-002)
+- general-paper `unilorin-general-paper-unilorin-gen-008`: How many states in Nigeria? (repeat of unilorin-general-paper-unilorin-gen-003)
+- general-paper `unilorin-general-paper-unilorin-gen-009`: First president of Nigeria: (repeat of unilorin-general-paper-unilorin-gen-004)
+- general-paper `unilorin-general-paper-unilorin-gen-010`: Largest river in Nigeria: (repeat of unilorin-general-paper-unilorin-gen-005)
+- mathematics `unilorin-mathematics-unilorin-mat-006`: Solve: 2x + 5 = 15 (repeat of unilorin-mathematics-unilorin-mat-001)
+- mathematics `unilorin-mathematics-unilorin-mat-011`: Solve: 2x + 5 = 15 (repeat of unilorin-mathematics-unilorin-mat-001)
+- mathematics `unilorin-mathematics-unilorin-mat-007`: What is 25% of 80? (repeat of unilorin-mathematics-unilorin-mat-002)
+- mathematics `unilorin-mathematics-unilorin-mat-012`: What is 25% of 80? (repeat of unilorin-mathematics-unilorin-mat-002)
+- mathematics `unilorin-mathematics-unilorin-mat-008`: If a=3 and b=4, find a²+b² (repeat of unilorin-mathematics-unilorin-mat-003)
+- mathematics `unilorin-mathematics-unilorin-mat-013`: If a=3 and b=4, find a²+b² (repeat of unilorin-mathematics-unilorin-mat-003)
+- mathematics `unilorin-mathematics-unilorin-mat-009`: Simplify: 3x + 2x - x (repeat of unilorin-mathematics-unilorin-mat-004)
+- mathematics `unilorin-mathematics-unilorin-mat-014`: Simplify: 3x + 2x - x (repeat of unilorin-mathematics-unilorin-mat-004)
+- mathematics `unilorin-mathematics-unilorin-mat-010`: What is the area of a circle with radius 5? (repeat of unilorin-mathematics-unilorin-mat-005)
+- mathematics `unilorin-mathematics-unilorin-mat-015`: What is the area of a circle with radius 5? (repeat of unilorin-mathematics-unilorin-mat-005)
+- chemistry `uniport-chemistry-uniport-che-006`: Atomic number of Carbon: (repeat of uniport-chemistry-uniport-che-001)
+- chemistry `uniport-chemistry-uniport-che-007`: H₂O is which type compound? (repeat of uniport-chemistry-uniport-che-002)
+- chemistry `uniport-chemistry-uniport-che-008`: pH of neutral solution: (repeat of uniport-chemistry-uniport-che-003)
+- chemistry `uniport-chemistry-uniport-che-009`: Zn + H₂SO₄ produces: (repeat of uniport-chemistry-uniport-che-004)
+- chemistry `uniport-chemistry-uniport-che-010`: Formula for calcium carbonate: (repeat of uniport-chemistry-uniport-che-005)
+- english `uniport-english-uniport-eng-006`: The word <i>ephemeral</i> means ______ (repeat of uniport-english-uniport-eng-001)
+- english `uniport-english-uniport-eng-011`: The word <i>ephemeral</i> means ______ (repeat of uniport-english-uniport-eng-001)
+- english `uniport-english-uniport-eng-007`: Choose correct: "He dont go to school" (repeat of uniport-english-uniport-eng-002)
+- english `uniport-english-uniport-eng-012`: Choose correct: "He dont go to school" (repeat of uniport-english-uniport-eng-002)
+- english `uniport-english-uniport-eng-008`: "Break a leg" means ______ (repeat of uniport-english-uniport-eng-003)
+- english `uniport-english-uniport-eng-013`: "Break a leg" means ______ (repeat of uniport-english-uniport-eng-003)
+- english `uniport-english-uniport-eng-009`: Antonym of "benevolent": (repeat of uniport-english-uniport-eng-004)
+- english `uniport-english-uniport-eng-014`: Antonym of "benevolent": (repeat of uniport-english-uniport-eng-004)
+- english `uniport-english-uniport-eng-010`: What does "ubiquitous" mean? (repeat of uniport-english-uniport-eng-005)
+- english `uniport-english-uniport-eng-015`: What does "ubiquitous" mean? (repeat of uniport-english-uniport-eng-005)
+- mathematics `uniport-mathematics-uniport-mat-006`: Solve: 2x + 5 = 15 (repeat of uniport-mathematics-uniport-mat-001)
+- mathematics `uniport-mathematics-uniport-mat-011`: Solve: 2x + 5 = 15 (repeat of uniport-mathematics-uniport-mat-001)
+- mathematics `uniport-mathematics-uniport-mat-007`: What is 25% of 80? (repeat of uniport-mathematics-uniport-mat-002)
+- mathematics `uniport-mathematics-uniport-mat-012`: What is 25% of 80? (repeat of uniport-mathematics-uniport-mat-002)
+- mathematics `uniport-mathematics-uniport-mat-008`: If a=3 and b=4, find a²+b² (repeat of uniport-mathematics-uniport-mat-003)
+- mathematics `uniport-mathematics-uniport-mat-013`: If a=3 and b=4, find a²+b² (repeat of uniport-mathematics-uniport-mat-003)
+- mathematics `uniport-mathematics-uniport-mat-009`: Simplify: 3x + 2x - x (repeat of uniport-mathematics-uniport-mat-004)
+- mathematics `uniport-mathematics-uniport-mat-014`: Simplify: 3x + 2x - x (repeat of uniport-mathematics-uniport-mat-004)
+- mathematics `uniport-mathematics-uniport-mat-010`: What is the area of a circle with radius 5? (repeat of uniport-mathematics-uniport-mat-005)
+- mathematics `uniport-mathematics-uniport-mat-015`: What is the area of a circle with radius 5? (repeat of uniport-mathematics-uniport-mat-005)
+- physics `uniport-physics-uniport-phy-006`: Speed of light in vacuum: (repeat of uniport-physics-uniport-phy-001)
+- physics `uniport-physics-uniport-phy-007`: SI unit of force: (repeat of uniport-physics-uniport-phy-002)
+- physics `uniport-physics-uniport-phy-008`: Newtons second law states: (repeat of uniport-physics-uniport-phy-003)
+- physics `uniport-physics-uniport-phy-009`: What is acceleration due to gravity? (repeat of uniport-physics-uniport-phy-004)
+- physics `uniport-physics-uniport-phy-010`: Which is a scalar quantity? (repeat of uniport-physics-uniport-phy-005)
+- biology `unn-biology-unn-bio-006`: What is the basic unit of life? (repeat of unn-biology-unn-bio-001)
+- biology `unn-biology-unn-bio-011`: What is the basic unit of life? (repeat of unn-biology-unn-bio-001)
+- biology `unn-biology-unn-bio-007`: Which organelle produces energy? (repeat of unn-biology-unn-bio-002)
+- biology `unn-biology-unn-bio-012`: Which organelle produces energy? (repeat of unn-biology-unn-bio-002)
+- biology `unn-biology-unn-bio-008`: Process of plant food production: (repeat of unn-biology-unn-bio-003)
+- biology `unn-biology-unn-bio-013`: Process of plant food production: (repeat of unn-biology-unn-bio-003)
+- biology `unn-biology-unn-bio-009`: How many chromosomes in humans? (repeat of unn-biology-unn-bio-004)
+- biology `unn-biology-unn-bio-014`: How many chromosomes in humans? (repeat of unn-biology-unn-bio-004)
+- biology `unn-biology-unn-bio-010`: Function of red blood cells: (repeat of unn-biology-unn-bio-005)
+- biology `unn-biology-unn-bio-015`: Function of red blood cells: (repeat of unn-biology-unn-bio-005)
+- chemistry `unn-chemistry-unn-che-006`: Atomic number of Carbon: (repeat of unn-chemistry-unn-che-001)
+- chemistry `unn-chemistry-unn-che-011`: Atomic number of Carbon: (repeat of unn-chemistry-unn-che-001)
+- chemistry `unn-chemistry-unn-che-007`: H₂O is which type compound? (repeat of unn-chemistry-unn-che-002)
+- chemistry `unn-chemistry-unn-che-012`: H₂O is which type compound? (repeat of unn-chemistry-unn-che-002)
+- chemistry `unn-chemistry-unn-che-008`: pH of neutral solution: (repeat of unn-chemistry-unn-che-003)
+- chemistry `unn-chemistry-unn-che-013`: pH of neutral solution: (repeat of unn-chemistry-unn-che-003)
+- chemistry `unn-chemistry-unn-che-009`: Zn + H₂SO₄ produces: (repeat of unn-chemistry-unn-che-004)
+- chemistry `unn-chemistry-unn-che-014`: Zn + H₂SO₄ produces: (repeat of unn-chemistry-unn-che-004)
+- chemistry `unn-chemistry-unn-che-010`: Formula for calcium carbonate: (repeat of unn-chemistry-unn-che-005)
+- chemistry `unn-chemistry-unn-che-015`: Formula for calcium carbonate: (repeat of unn-chemistry-unn-che-005)
+- english `unn-english-unn-eng-006`: The word <i>ephemeral</i> means ______ (repeat of unn-english-unn-eng-001)
+- english `unn-english-unn-eng-011`: The word <i>ephemeral</i> means ______ (repeat of unn-english-unn-eng-001)
+- english `unn-english-unn-eng-007`: Choose correct: "He dont go to school" (repeat of unn-english-unn-eng-002)
+- english `unn-english-unn-eng-012`: Choose correct: "He dont go to school" (repeat of unn-english-unn-eng-002)
+- english `unn-english-unn-eng-008`: "Break a leg" means ______ (repeat of unn-english-unn-eng-003)
+- english `unn-english-unn-eng-013`: "Break a leg" means ______ (repeat of unn-english-unn-eng-003)
+- english `unn-english-unn-eng-009`: Antonym of "benevolent": (repeat of unn-english-unn-eng-004)
+- english `unn-english-unn-eng-014`: Antonym of "benevolent": (repeat of unn-english-unn-eng-004)
+- english `unn-english-unn-eng-010`: What does "ubiquitous" mean? (repeat of unn-english-unn-eng-005)
+- english `unn-english-unn-eng-015`: What does "ubiquitous" mean? (repeat of unn-english-unn-eng-005)
+- mathematics `unn-mathematics-unn-mat-006`: Solve: 2x + 5 = 15 (repeat of unn-mathematics-unn-mat-001)
+- mathematics `unn-mathematics-unn-mat-011`: Solve: 2x + 5 = 15 (repeat of unn-mathematics-unn-mat-001)
+- mathematics `unn-mathematics-unn-mat-007`: What is 25% of 80? (repeat of unn-mathematics-unn-mat-002)
+- mathematics `unn-mathematics-unn-mat-012`: What is 25% of 80? (repeat of unn-mathematics-unn-mat-002)
+- mathematics `unn-mathematics-unn-mat-008`: If a=3 and b=4, find a²+b² (repeat of unn-mathematics-unn-mat-003)
+- mathematics `unn-mathematics-unn-mat-013`: If a=3 and b=4, find a²+b² (repeat of unn-mathematics-unn-mat-003)
+- mathematics `unn-mathematics-unn-mat-009`: Simplify: 3x + 2x - x (repeat of unn-mathematics-unn-mat-004)
+- mathematics `unn-mathematics-unn-mat-014`: Simplify: 3x + 2x - x (repeat of unn-mathematics-unn-mat-004)
+- mathematics `unn-mathematics-unn-mat-010`: What is the area of a circle with radius 5? (repeat of unn-mathematics-unn-mat-005)
+- mathematics `unn-mathematics-unn-mat-015`: What is the area of a circle with radius 5? (repeat of unn-mathematics-unn-mat-005)

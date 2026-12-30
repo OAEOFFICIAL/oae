@@ -184,7 +184,7 @@
     },
     {
       "source": "/Quizzes/Exam/waec/mock/:rest(.*)",
-      "destination": "/quizzes/waec/mock/",
+      "destination": "/quizzes/papers/?exam=waec",
       "permanent": false
     },
     {
@@ -209,7 +209,7 @@
     },
     {
       "source": "/exam/waec/mock/:rest(.*)",
-      "destination": "/quizzes/waec/mock/",
+      "destination": "/quizzes/papers/?exam=waec",
       "permanent": false
     },
     {
@@ -270,6 +270,16 @@
     {
       "source": "/Quizzes/:rest(.*)",
       "destination": "/quizzes/",
+      "permanent": false
+    },
+    {
+      "source": "/quizzes/waec/mock",
+      "destination": "/quizzes/papers/?exam=waec",
+      "permanent": false
+    },
+    {
+      "source": "/quizzes/waec/mock/",
+      "destination": "/quizzes/papers/?exam=waec",
       "permanent": false
     }
   ]
