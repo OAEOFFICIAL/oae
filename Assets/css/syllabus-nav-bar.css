@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
   /* ===== CSS RESET & BASE STYLES ===== */
         * {
             margin: 0;
@@ -7,8 +8,8 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f8f9fa;
-            color: #333;
+            background-color: var(--c-soft);
+            color: var(--c-ink);
             padding-top: 70px;
             min-height: 150vh;
             line-height: 1.6;
@@ -30,7 +31,7 @@
             left: 0;
             width: 100%;
             z-index: 1000;
-            border-bottom: 2px solid green;
+            border-bottom: 2px solid var(--c-green);
         }
 
         .navbar-container {
@@ -73,9 +74,9 @@
         .search-container {
             display: flex;
             align-items: center;
-            background-color: #f8f9fa;
+            background-color: var(--c-soft);
             border-radius: 30px;
-            border: 2px solid #e9ecef;
+            border: 2px solid var(--c-line);
             overflow: hidden;
             padding: 5px;
             transition: all 0.3s ease;
@@ -83,12 +84,12 @@
 
         .search-container:hover,
         .search-container:focus-within {
-            border-color: green;
-            box-shadow: 0 0 0 2px rgba(0, 128, 0, 0.1);
+            border-color: var(--c-green);
+            box-shadow: 0 0 0 2px rgba(0,132,72, 0.1);
         }
 
         .search-icon {
-            color: #6c757d;
+            color: var(--c-muted);
             font-size: 16px;
             padding: 0 12px;
         }
@@ -100,15 +101,15 @@
             outline: none;
             padding: 8px 5px;
             font-size: 15px;
-            color: #333;
+            color: var(--c-ink);
         }
 
         .search-input::placeholder {
-            color: #6c757d;
+            color: var(--c-muted);
         }
 
         .search-btn {
-            background: green;
+            background: var(--c-green);
             color: white;
             border: none;
             padding: 8px 20px;
@@ -121,7 +122,7 @@
         }
 
         .search-btn:hover {
-            background: #006400;
+            background: var(--c-deep);
         }
 
         /* ===== DESKTOP NAVIGATION ===== */
@@ -142,7 +143,7 @@
 
         .nav-link {
             text-decoration: none;
-            color: green;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 14px;
             padding: 10px 12px;
@@ -155,13 +156,13 @@
         }
 
         .nav-link:hover {
-            background-color: #f0f9f0;
-            color: #006400;
+            background-color: var(--c-soft);
+            color: var(--c-deep);
         }
 
         .nav-link.active {
             background-color: #e8f5e8;
-            color: #006400;
+            color: var(--c-deep);
             font-weight: 700;
         }
 
@@ -185,7 +186,7 @@
             transform: translateY(10px);
             transition: all 0.3s ease;
             z-index: 1001;
-            border: 1px solid #e9ecef;
+            border: 1px solid var(--c-line);
         }
 
         .nav-item:hover .dropdown {
@@ -200,12 +201,12 @@
 
         .dropdown-header {
             padding: 12px 20px;
-            background: #f8f9fa;
-            border-bottom: 1px solid #e9ecef;
+            background: var(--c-soft);
+            border-bottom: 1px solid var(--c-line);
         }
 
         .dropdown-header h3 {
-            color: #006400;
+            color: var(--c-deep);
             font-size: 14px;
             font-weight: 700;
             margin: 0;
@@ -221,7 +222,7 @@
         .dropdown-list li a {
             display: block;
             padding: 10px 20px;
-            color: #555;
+            color: var(--c-muted);
             text-decoration: none;
             font-weight: 500;
             font-size: 13px;
@@ -229,14 +230,14 @@
         }
 
         .dropdown-list li a:hover {
-            background-color: #f8f9fa;
-            color: green;
+            background-color: var(--c-soft);
+            color: var(--c-green);
             padding-left: 25px;
         }
 
         /* ===== LOGIN BUTTON ===== */
         .login-btn {
-            background: green;
+            background: var(--c-green);
             color: white;
             border: none;
             padding: 8px 20px;
@@ -254,9 +255,9 @@
         }
 
         .login-btn:hover {
-            background: #006400;
+            background: var(--c-deep);
             transform: translateY(-1px);
-            box-shadow: 0 4px 8px rgba(0, 128, 0, 0.2);
+            box-shadow: 0 4px 8px rgba(0,132,72, 0.2);
         }
 
         /* ===== MOBILE SEARCH (Visible in Navbar) ===== */
@@ -269,9 +270,9 @@
         .mobile-search-container {
             display: flex;
             align-items: center;
-            background-color: #f8f9fa;
+            background-color: var(--c-soft);
             border-radius: 30px;
-            border: 2px solid #e9ecef;
+            border: 2px solid var(--c-line);
             overflow: hidden;
             padding: 5px;
             width: 100%;
@@ -282,7 +283,7 @@
             display: none;
             background: none;
             border: none;
-            color: green;
+            color: var(--c-green);
             font-size: 20px;
             cursor: pointer;
             padding: 8px;
@@ -292,7 +293,7 @@
         }
 
         .hamburger-btn:hover {
-            background: #f0f9f0;
+            background: var(--c-soft);
         }
 
         /* ===== MOBILE MENU OVERLAY ===== */
@@ -334,7 +335,7 @@
 
         .mobile-header {
             padding: 20px;
-            border-bottom: 1px solid #e9ecef;
+            border-bottom: 1px solid var(--c-line);
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -343,7 +344,7 @@
         .close-btn {
             background: none;
             border: none;
-            color: green;
+            color: var(--c-green);
             font-size: 20px;
             cursor: pointer;
             padding: 5px;
@@ -352,7 +353,7 @@
         }
 
         .close-btn:hover {
-            background: #f0f9f0;
+            background: var(--c-soft);
         }
 
         /* ===== MOBILE NAVIGATION ===== */
@@ -371,7 +372,7 @@
         .mobile-link {
             display: block;
             padding: 12px 15px;
-            color: green;
+            color: var(--c-green);
             text-decoration: none;
             font-weight: 600;
             font-size: 15px;
@@ -380,7 +381,7 @@
         }
 
         .mobile-link:hover {
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         /* ===== MOBILE ACCORDION ===== */
@@ -390,7 +391,7 @@
             padding: 12px 15px;
             background: none;
             border: none;
-            color: green;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 15px;
             cursor: pointer;
@@ -402,7 +403,7 @@
         }
 
         .accordion-btn:hover {
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         .accordion-btn i {
@@ -417,7 +418,7 @@
             max-height: 0;
             overflow: hidden;
             transition: max-height 0.4s ease;
-            background: #f8f9fa;
+            background: var(--c-soft);
             border-radius: 4px;
             margin: 0 10px;
         }
@@ -434,15 +435,15 @@
         .accordion-list li a {
             display: block;
             padding: 10px 20px;
-            color: #555;
+            color: var(--c-muted);
             text-decoration: none;
             font-size: 14px;
             transition: all 0.3s ease;
         }
 
         .accordion-list li a:hover {
-            background: #e9ecef;
-            color: green;
+            background: var(--c-line);
+            color: var(--c-green);
         }
 
         .mobile-login-btn {
@@ -450,7 +451,7 @@
             width: 100%;
             margin-top: 20px;
             padding: 12px;
-            background: green;
+            background: var(--c-green);
             color: white;
             border: none;
             border-radius: 25px;
@@ -480,7 +481,7 @@
 
         .dropdown-list::-webkit-scrollbar-thumb:hover,
         .accordion-content::-webkit-scrollbar-thumb:hover {
-            background: green;
+            background: var(--c-green);
         }
         
 

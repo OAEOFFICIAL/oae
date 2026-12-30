@@ -110,7 +110,7 @@
                 if(resultsContainer) return resultsContainer;
                 resultsContainer = document.createElement('div');
                 resultsContainer.id = 'navbar-search-results';
-                resultsContainer.style.cssText = 'position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);width:100%;min-width:300px;max-width:calc(100vw - 20px);background:white;border:1px solid #e0e0e0;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.15);max-height:360px;overflow-y:auto;z-index:9999;display:none;text-align:left;';
+                resultsContainer.style.cssText = 'position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);width:100%;min-width:300px;max-width:calc(100vw - 20px);background:white;border:1px solid var(--c-line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.15);max-height:360px;overflow-y:auto;z-index:9999;display:none;text-align:left;';
                 
                 // Find parent container
                 let searchSection = document.querySelector('.search-section');
@@ -136,12 +136,12 @@
                 }).filter(r => r.score > 0).sort((a,b) => b.score - a.score).slice(0, 6);
 
                 if(results.length === 0){
-                    resultsContainer.innerHTML = '<div style="padding:12px;color:#999;font-size:0.9rem">No exact matches found.</div>';
+                    resultsContainer.innerHTML = '<div style="padding:12px;color:var(--c-muted);font-size:0.9rem">No exact matches found.</div>';
                 } else {
                     resultsContainer.innerHTML = results.map(r => `
-                        <a href="${r.url}" style="display:block;padding:14px 16px;border-bottom:1px solid #f5f5f5;text-decoration:none;color:#333;transition:background 0.2s">
+                        <a href="${r.url}" style="display:block;padding:14px 16px;border-bottom:1px solid var(--c-soft);text-decoration:none;color:var(--c-ink);transition:background 0.2s">
                             <div style="display:flex;justify-content:space-between;align-items:center;">
-                                <span style="font-weight:600;color:#0a8a2f;font-size:0.95rem">${r.title}</span>
+                                <span style="font-weight:600;color:var(--c-green);font-size:0.95rem">${r.title}</span>
                                 <span style="font-size:0.75rem;background:#e8f5e9;color:#2e7d32;padding:2px 8px;border-radius:12px;">${r.type}</span>
                             </div>
                         </a>

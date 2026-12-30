@@ -182,7 +182,7 @@ document.addEventListener('DOMContentLoaded', function() {
     function renderResults(results, container){
         container.innerHTML = '';
         if(!results || results.length === 0){
-            container.innerHTML = '<div style="padding:12px;color:#666">No results found. Try different keywords.</div>';
+            container.innerHTML = '<div style="padding:12px;color:var(--c-muted)">No results found. Try different keywords.</div>';
             return;
         }
         const ul = document.createElement('ul');
@@ -191,8 +191,8 @@ document.addEventListener('DOMContentLoaded', function() {
             const li = document.createElement('li');
             li.style.padding = '10px 8px'; li.style.borderBottom = '1px solid rgba(0,0,0,0.04)';
             const a = document.createElement('a');
-            a.href = r.url; a.textContent = r.title || r.url; a.style.color = '#008000'; a.style.fontWeight='600'; a.style.textDecoration='none';
-            const p = document.createElement('div'); p.textContent = (r.snippet|| r.content.slice(0,180) + '...'); p.style.color='#555'; p.style.fontSize='0.95rem'; p.style.marginTop='6px';
+            a.href = r.url; a.textContent = r.title || r.url; a.style.color = 'var(--c-green)'; a.style.fontWeight='600'; a.style.textDecoration='none';
+            const p = document.createElement('div'); p.textContent = (r.snippet|| r.content.slice(0,180) + '...'); p.style.color='var(--c-muted)'; p.style.fontSize='0.95rem'; p.style.marginTop='6px';
             li.appendChild(a); li.appendChild(p); ul.appendChild(li);
         });
         container.appendChild(ul);

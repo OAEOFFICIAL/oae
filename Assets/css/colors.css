@@ -1,0 +1,10 @@
+/* OAE colours. Change a colour here and every file that uses it changes too. */
+:root {
+  --c-deep: #0b4a2d;   /* Top sections, headings, hover */
+  --c-green: #008448;  /* Buttons, links, icons */
+  --c-gold: #f3b62f;   /* Only the most important button and small details */
+  --c-soft: #f1f4f1;   /* Light backgrounds */
+  --c-ink: #18211c;    /* Main text */
+  --c-muted: #55605a;  /* Smaller text */
+  --c-line: #d3dad5;   /* Borders */
+}

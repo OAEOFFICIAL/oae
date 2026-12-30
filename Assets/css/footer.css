@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 /* =========================================
    FOOTER STYLING - PRIMARY & OFFICIAL
    Purpose: 
@@ -12,30 +13,30 @@
 .oae-footer {
   width: 100%;
   font-family: 'Poppins', sans-serif;
-  background: #fcf6f6;
-  color: #222;
+  background: var(--c-soft);
+  color: var(--c-ink);
   padding: 0;
-  border-top: 3px solid #008000;
+  border-top: 3px solid var(--c-green);
 }
 
 /* CONNECT WITH US BAR */
 .footer-connect {
   width: 100%;
-  background: #f5f5f5;
+  background: var(--c-soft);
   text-align: center;
   padding: 20px 0;
 }
 
 .footer-connect h3 {
   font-size: 18px;
-  color: #008000;
+  color: var(--c-green);
   margin-bottom: 8px;
 }
 
 .footer-connect hr {
   width: 80px;
   height: 2px;
-  background: #008000;
+  background: var(--c-green);
   border: none;
   margin: 0 auto 15px auto;
 }
@@ -55,13 +56,13 @@
   height: 40px;
   font-size: 22px;
   color: #fff;
-  background: #008000;
+  background: var(--c-green);
   border-radius: 50%;
   transition: 0.3s;
 }
 
 .socials-bar a:hover {
-  background: #005500;
+  background: var(--c-deep);
   transform: scale(1.1);
 }
 
@@ -95,13 +96,13 @@
 .footer-mission-summary {
   font-size: 14px;
   line-height: 1.6;
-  color: #444;
+  color: var(--c-muted);
 }
 
 .short-about {
   margin-top: 20px;
   font-size: 14px;
-  color: #444;
+  color: var(--c-muted);
 }
 
 /* NEWSLETTER */
@@ -118,11 +119,11 @@
   width: 60%;
   max-width: 300px;
   border-radius: 6px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--c-line);
 }
 
 .newsletter button {
-  background: #008000;
+  background: var(--c-green);
   border: none;
   color: white;
   padding: 10px 18px;
@@ -144,14 +145,14 @@
 }
 
 .footer-col h3 {
-  color: #008000;
+  color: var(--c-green);
   font-size: 16px;
   margin-bottom: 12px;
 }
 
 .footer-col a {
   display: block;
-  color: #222;
+  color: var(--c-ink);
   font-size: 14px;
   margin-bottom: 8px;
   text-decoration: none;
@@ -159,7 +160,7 @@
 }
 
 .footer-col a:hover {
-  color: #008000;
+  color: var(--c-green);
 }
 
 /* CONTACT */
@@ -169,14 +170,14 @@
   gap: 8px;
   margin-bottom: 8px;
   font-size: 14px;
-  background: #f0f0f0;
+  background: #ffffff;
   padding: 6px 10px;
   border-radius: 6px;
   transition: 0.3s;
 }
 
 .contact-item:hover {
-  background: #e0f0e0;
+  background: var(--c-soft);
 }
 
 /* BOTTOM */
@@ -186,12 +187,12 @@
   font-size: 15px;
   line-height: 1.6;
   padding-bottom: 20px;
-  color: #008000;
+  color: var(--c-green);
 }
 
 .legal-links a {
   margin: 0 10px;
-  color: #008000;
+  color: var(--c-green);
   text-decoration: none;
   font-size: 13px;
 }

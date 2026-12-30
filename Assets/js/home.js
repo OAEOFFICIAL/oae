@@ -276,7 +276,7 @@
       }
       if (yearlyBtn) {
         yearlyBtn.style.background = 'transparent';
-        yearlyBtn.style.color = '#999';
+        yearlyBtn.style.color = 'var(--c-muted)';
         yearlyBtn.style.boxShadow = 'none';
       }
     } else if (period === 'yearly') {
@@ -294,7 +294,7 @@
       }
       if (monthlyBtn) {
         monthlyBtn.style.background = 'transparent';
-        monthlyBtn.style.color = '#999';
+        monthlyBtn.style.color = 'var(--c-muted)';
         monthlyBtn.style.boxShadow = 'none';
       }
     }
@@ -521,7 +521,7 @@
       if (questions.length === 0) {
         resultsContainer.innerHTML = `
           <div style="grid-column: 1 / -1; text-align: center; padding: 40px 20px;">
-            <i class="fas fa-search" style="font-size: 3rem; color: #ccc; margin-bottom: 16px; display: block;"></i>
+            <i class="fas fa-search" style="font-size: 3rem; color: var(--c-line); margin-bottom: 16px; display: block;"></i>
             <p style="color: var(--muted); font-size: 1.1rem; margin: 0;">No questions found. Try different filters or keywords.</p>
           </div>
         `;
@@ -530,14 +530,14 @@
 
       resultsContainer.innerHTML = questions.map(q => `
         <div class="pql-question-card" style="background:white;padding:20px;border-radius:12px;border-left:4px solid var(--oae-green);box-shadow:0 4px 12px rgba(0,0,0,0.08);cursor:pointer;transition:all 0.3s ease" 
-             onmouseover="this.style.boxShadow='0 8px 20px rgba(31,185,128,0.15)';this.style.transform='translateY(-2px)'" 
+             onmouseover="this.style.boxShadow='0 8px 20px rgba(0,132,72,0.15)';this.style.transform='translateY(-2px)'" 
              onmouseout="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.08)';this.style.transform='translateY(0)'">
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:12px">
-            <span style="background:#1fb98033;color:var(--oae-dark);padding:4px 12px;border-radius:6px;font-size:0.85rem;font-weight:600">${q.exam.toUpperCase()}</span>
-            <span style="background:#f0f0f0;color:#666;padding:4px 12px;border-radius:6px;font-size:0.85rem">${q.year}</span>
+            <span style="background:rgba(0,132,72,0.2);color:var(--oae-dark);padding:4px 12px;border-radius:6px;font-size:0.85rem;font-weight:600">${q.exam.toUpperCase()}</span>
+            <span style="background:var(--c-soft);color:var(--c-muted);padding:4px 12px;border-radius:6px;font-size:0.85rem">${q.year}</span>
           </div>
           <h4 style="margin:12px 0;color:var(--oae-dark);font-size:1.05rem">${q.title}</h4>
-          <p style="margin:0;color:#666;font-size:0.9rem">${formatSubjectName(q.category)} • ${q.type}</p>
+          <p style="margin:0;color:var(--c-muted);font-size:0.9rem">${formatSubjectName(q.category)} • ${q.type}</p>
           <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
             <i class="fas fa-arrow-right" style="color:var(--oae-green);font-size:0.9rem"></i>
             <span style="color:var(--oae-green);font-weight:600;font-size:0.9rem">View Solution</span>

@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 * {
             margin: 0;
             padding: 0;
@@ -6,8 +7,8 @@
         }
 
         body {
-            background-color: #f5f7fa;
-            color: #333;
+            background-color: var(--c-soft);
+            color: var(--c-ink);
             padding-top: 70px;
             min-height: 150vh;
         }
@@ -33,7 +34,7 @@
             align-items: center;
             justify-content: space-between;
             height: 70px;
-            border-bottom: 2px solid #28a745;
+            border-bottom: 2px solid var(--c-green);
         }
 
         /* Logo Section - Green Text */
@@ -73,9 +74,9 @@
         .quiz-search-container {
             display: flex;
             align-items: center;
-            background-color: #f8f9fa;
+            background-color: var(--c-soft);
             border-radius: 30px;
-            border: 2px solid #e0e0e0;
+            border: 2px solid var(--c-line);
             overflow: hidden;
             width: 100%;
             padding: 5px;
@@ -83,16 +84,16 @@
         }
 
         .quiz-search-container:hover {
-            border-color: #28a745;
+            border-color: var(--c-green);
         }
 
         .quiz-search-container:focus-within {
-            border-color: #28a745;
-            box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+            border-color: var(--c-green);
+            box-shadow: 0 0 0 2px rgba(0,132,72, 0.2);
         }
 
         .quiz-search-container i {
-            color: #666;
+            color: var(--c-muted);
             font-size: 16px;
             padding: 0 15px;
         }
@@ -103,16 +104,16 @@
             outline: none;
             width: 100%;
             font-size: 15px;
-            color: #333;
+            color: var(--c-ink);
             padding: 8px 0;
         }
 
         .quiz-search-container input::placeholder {
-            color: #999;
+            color: var(--c-muted);
         }
 
         .quiz-search-btn {
-            background: #28a745;
+            background: var(--c-green);
             color: white;
             border: none;
             padding: 10px 25px;
@@ -126,9 +127,9 @@
         }
 
         .quiz-search-btn:hover {
-            background: #218838;
+            background: var(--c-deep);
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+            box-shadow: 0 4px 12px rgba(0,132,72, 0.3);
         }
 
         /* Quiz Navigation Links - Green Text */
@@ -145,7 +146,7 @@
 
         .quiz-nav-links a {
             text-decoration: none;
-            color: #28a745;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 15px;
             transition: all 0.3s ease;
@@ -158,8 +159,8 @@
         }
 
         .quiz-nav-links a:hover {
-            background: #f0f9f0;
-            color: #218838;
+            background: var(--c-soft);
+            color: var(--c-deep);
             transform: translateY(-2px);
         }
 
@@ -184,7 +185,7 @@
             z-index: 1001;
             padding: 20px;
             min-width: 250px;
-            border: 1px solid #e0e0e0;
+            border: 1px solid var(--c-line);
         }
 
         .quiz-dropdown-section {
@@ -192,11 +193,11 @@
         }
 
         .quiz-dropdown h4 {
-            color: #28a745;
+            color: var(--c-green);
             font-size: 16px;
             margin-bottom: 15px;
             padding-bottom: 8px;
-            border-bottom: 2px solid #28a745;
+            border-bottom: 2px solid var(--c-green);
             font-weight: 700;
         }
 
@@ -215,7 +216,7 @@
         }
 
         .quiz-dropdown-links a {
-            color: #555 !important;
+            color: var(--c-muted) !important;
             font-weight: 500;
             font-size: 14px;
             padding: 10px 15px;
@@ -227,14 +228,14 @@
         }
 
         .quiz-dropdown-links a:hover {
-            color: #28a745 !important;
-            background: #f0f9f0;
+            color: var(--c-green) !important;
+            background: var(--c-soft);
             transform: translateX(5px);
         }
 
         .quiz-dropdown-links a i {
             font-size: 12px;
-            color: #999;
+            color: var(--c-muted);
         }
 
         .quiz-dropdown-links .popular {
@@ -242,7 +243,7 @@
         }
 
         .quiz-dropdown-links .popular a {
-            color: #28a745 !important;
+            color: var(--c-green) !important;
             font-weight: 600;
         }
 
@@ -257,7 +258,7 @@
 
         /* Join/Dashboard Button - Green */
         .quiz-join-btn {
-            background: #28a745;
+            background: var(--c-green);
             color: white;
             border: none;
             padding: 12px 25px;
@@ -269,9 +270,9 @@
         }
 
         .quiz-join-btn:hover {
-            background: #218838;
+            background: var(--c-deep);
             transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(40, 167, 69, 0.3);
+            box-shadow: 0 6px 20px rgba(0,132,72, 0.3);
         }
 
         /* Hamburger for Mobile - Green */
@@ -280,7 +281,7 @@
             background: none;
             border: none;
             font-size: 24px;
-            color: #28a745;
+            color: var(--c-green);
             cursor: pointer;
             padding: 8px;
             margin-left: 15px;
@@ -299,7 +300,7 @@
             overflow: hidden;
             max-height: 0;
             transition: max-height 0.5s ease;
-            border-top: 2px solid #28a745;
+            border-top: 2px solid var(--c-green);
         }
 
         .quiz-mobile-menu.active {
@@ -319,7 +320,7 @@
 
         .quiz-mobile-links a {
             text-decoration: none;
-            color: #28a745;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 18px;
             display: flex;
@@ -329,11 +330,11 @@
             padding: 15px;
             border-radius: 10px;
             transition: all 0.3s ease;
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         .quiz-mobile-links a:hover {
-            background: #f0f9f0;
+            background: var(--c-soft);
             transform: translateX(5px);
         }
 
@@ -361,16 +362,16 @@
         }
 
         .quiz-mobile-dropdown a {
-            color: #555 !important;
+            color: var(--c-muted) !important;
             font-weight: 500;
             font-size: 16px;
             padding: 12px 15px;
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         .quiz-mobile-dropdown a:hover {
-            color: #28a745 !important;
-            background: #f0f9f0;
+            color: var(--c-green) !important;
+            background: var(--c-soft);
         }
 
         /* Mobile menu icons */
@@ -379,13 +380,13 @@
         .quiz-mobile-links a i.fa-graduation-cap,
         .quiz-mobile-links a i.fa-user-plus,
         .quiz-mobile-links a i.fa-user-circle {
-            color: #28a745;
+            color: var(--c-green);
             margin-right: 10px;
         }
 
         /* Mobile join button */
         .quiz-join-mobile {
-            background: #28a745;
+            background: var(--c-green);
             color: white;
             text-align: center;
             font-weight: 700;
@@ -398,14 +399,14 @@
         }
 
         .quiz-join-mobile:hover {
-            background: #218838;
+            background: var(--c-deep);
             transform: translateY(-2px);
         }
 
         .quiz-demo {
-            background: #f8f9fa;
+            background: var(--c-soft);
             text-align: center;
-            color: #28a745;
+            color: var(--c-green);
             border: none;
             padding: 15px;
             border-radius: 10px;
@@ -415,7 +416,7 @@
         }
 
         .quiz-demo:hover {
-            background: #f0f9f0;
+            background: var(--c-soft);
             transform: translateY(-2px);
         }
 
@@ -442,13 +443,13 @@
         }
 
         .demo-content h1 {
-            color: #28a745;
+            color: var(--c-green);
             margin-bottom: 15px;
             font-size: 2.2em;
         }
 
         .demo-content h2 {
-            color: #333;
+            color: var(--c-ink);
             margin: 25px 0 15px;
             font-size: 1.5em;
         }
@@ -456,7 +457,7 @@
         .demo-content p {
             line-height: 1.7;
             margin-bottom: 20px;
-            color: #555;
+            color: var(--c-muted);
             font-size: 1.1em;
         }
 
@@ -468,14 +469,14 @@
         }
 
         .feature-card {
-            background: #f0f9f0;
+            background: var(--c-soft);
             padding: 20px;
             border-radius: 10px;
-            border-left: 5px solid #28a745;
+            border-left: 5px solid var(--c-green);
         }
 
         .feature-card h3 {
-            color: #28a745;
+            color: var(--c-green);
             margin-bottom: 10px;
         }
 

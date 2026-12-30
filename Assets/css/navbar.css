@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 * {
             margin: 0;
             padding: 0;
@@ -6,8 +7,8 @@
         }
 
         body {
-            background-color: #f8f9fa;
-            color: #333;
+            background-color: var(--c-soft);
+            color: var(--c-ink);
             padding-top: 70px;
             min-height: 200vh;
         }
@@ -66,9 +67,9 @@
         .search-section {
             display: flex;
             align-items: center;
-            background-color: #f8f9fa;
+            background-color: var(--c-soft);
             border-radius: 30px;
-            border: 2px solid #e0e0e0;
+            border: 2px solid var(--c-line);
             width: 100%;
             padding: 5px;
         }
@@ -77,7 +78,7 @@
          }
 
         .search-section i {
-            color: #777;
+            color: var(--c-muted);
             font-size: 16px;
             padding: 0 15px;
         }
@@ -88,16 +89,16 @@
             outline: none;
             width: 100%;
             font-size: 15px;
-            color: green;
+            color: var(--c-green);
             padding: 8px 0;
         }
 
         .search-section input::placeholder {
-            color: #999;
+            color: var(--c-muted);
         }
 
         .search-btn {
-            background-color: green;
+            background-color: var(--c-green);
             color: whitesmoke;
             border: none;
             padding: 10px 25px;
@@ -111,7 +112,7 @@
         }
 
         .search-btn:hover {
-            background-color: darkgreen;
+            background-color: var(--c-deep);
             color: lightgrey;
         }
 
@@ -138,7 +139,7 @@
         /* TEXT COMES BEFORE ICONS - Fixed */
         .nav-links a {
             text-decoration: none;
-            color: green;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 15px;
             transition: color 0.3s ease;
@@ -159,7 +160,7 @@
         }
 
         .nav-links a:hover {
-            color: darkgreen;
+            color: var(--c-deep);
             background-color: whitesmoke;
         }
 
@@ -171,7 +172,7 @@
 
         /* Join OAE Button */
         .join-btn {
-            background-color: green;
+            background-color: var(--c-green);
             color: white;
             border: none;
             padding: 10px 20px;
@@ -183,7 +184,7 @@
         }
 
         .join-btn:hover {
-            background-color: darkgreen;
+            background-color: var(--c-deep);
             color: lightgrey;
         }
 
@@ -213,11 +214,11 @@
             display: flex;
             align-items: center;
             justify-content: center; /* Left aligned */
-            color: green;
+            color: var(--c-green);
             font-size: 16px;
             margin-bottom: 15px;
             padding-bottom: 8px;
-            border-bottom: 2px solid green;
+            border-bottom: 2px solid var(--c-green);
             font-weight: 700;
         }
 
@@ -236,7 +237,7 @@
         .dropdown-section {
             margin-bottom: 0;
             text-align: left; /* Left aligned */
-            border: 1px solid rgb(224, 216, 216);
+            border: 1px solid var(--c-line);
             border-radius: 20px;
         }
 
@@ -244,11 +245,11 @@
             display: flex;
             align-items: center;
             justify-content: center; /* Left aligned */
-            color: green;
+            color: var(--c-green);
             font-size: 16px;
             margin-bottom: 15px;
             padding-bottom: 8px;
-            border-bottom: 2px solid green;
+            border-bottom: 2px solid var(--c-green);
             border-radius: 5px;
             font-weight: 700;
         }
@@ -274,7 +275,7 @@
             display: flex;
             align-items: center;
             justify-content: left;
-            color: darkgreen!important;
+            color: var(--c-deep)!important;
             font-weight: 500;
             font-size: 14px;
             padding: 8px 0;
@@ -286,14 +287,14 @@
         }
 
         .dropdown-links a:hover {
-            color: darkgreen !important;
+            color: var(--c-deep) !important;
             background-color: whitesmoke;
             padding-left: 5px;
         }
 
         .dropdown-links a i {
             font-size: 12px;
-            color: #999;
+            color: var(--c-muted);
         }
 
         /* Hamburger Menu - Positioned to the right edge */
@@ -302,7 +303,7 @@
             background: none;
             border: none;
             font-size: 24px;
-            color: #0a8a2f; /* green */
+            color: var(--c-green); /* green */
             cursor: pointer;
             padding: 8px;
             margin-left: 10px;
@@ -311,8 +312,8 @@
         }
 
         .hamburger:hover {
-            background-color: rgba(10, 138, 47, 0.1);
-            color: #066426; /* darkgreen */
+            background-color: rgba(0,132,72, 0.1);
+            color: var(--c-deep); /* darkgreen */
             transform: scale(1.1);
         }
 
@@ -335,14 +336,14 @@
             top: 70px;
             left: 0;
             width: 100%;
-            background: linear-gradient(135deg, #ffffff 0%, #f8fdf9 100%);
-            box-shadow: 0 8px 32px rgba(6, 100, 38, 0.15);
+            background: linear-gradient(135deg, #ffffff 0%, var(--c-soft) 100%);
+            box-shadow: 0 8px 32px rgba(11,74,45, 0.15);
             z-index: 1000;
             overflow: hidden;
             max-height: 0;
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
             border-radius: 0 0 12px 12px;
-            border: 1px solid rgba(10, 138, 47, 0.1);
+            border: 1px solid rgba(0,132,72, 0.1);
             border-top: none;
         }
 
@@ -376,7 +377,7 @@
 
         .mobile-links a {
             text-decoration: none;
-            color: #0a8a2f; /* green */
+            color: var(--c-green); /* green */
             font-weight: 600;
             font-size: 18px;
             display: flex;
@@ -390,10 +391,10 @@
         }
 
         .mobile-links a:hover {
-            background: linear-gradient(135deg, rgba(10, 138, 47, 0.1) 0%, rgba(6, 100, 38, 0.15) 100%);
-            color: #066426; /* darkgreen */
+            background: linear-gradient(135deg, rgba(0,132,72, 0.1) 0%, rgba(11,74,45, 0.15) 100%);
+            color: var(--c-deep); /* darkgreen */
             transform: translateX(5px);
-            box-shadow: 0 4px 12px rgba(6, 100, 38, 0.1);
+            box-shadow: 0 4px 12px rgba(11,74,45, 0.1);
         }
 
         .mobile-links a:hover i {
@@ -419,7 +420,7 @@
         }
 
         .mobile-dropdown a {
-            color: darkgreen !important;
+            color: var(--c-deep) !important;
             font-weight: 500;
             font-size: 16px;
             padding: 10px 12px;
@@ -429,7 +430,7 @@
         }
 
         .mobile-dropdown a:hover {
-            color: darkgreen !important;
+            color: var(--c-deep) !important;
             background-color: lightgrey;
             border-radius: 40px;
         }
@@ -453,7 +454,7 @@
         }
 
         .mobile-nested-dropdown a {
-            color: #777 !important;
+            color: var(--c-muted) !important;
             font-weight: 400;
             font-size: 15px;
             padding: 8px 12px;
@@ -608,13 +609,13 @@
 
         .join-btn-mobile:hover {
             justify-content: center;
-            color: green;
+            color: var(--c-green);
         }
 
         .quiz-btn-mobile{
             background: transparent; 
-            color: green; 
-            border: 2px solid green; 
+            color: var(--c-green); 
+            border: 2px solid var(--c-green); 
             padding: 12px; 
             border-radius: 25px; 
             display: block; 

@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 * {
             margin: 0;
             padding: 0;
@@ -26,7 +27,7 @@
             align-items: center;
             justify-content: space-between;
             height: 70px;
-            border-bottom: 2px solid #28a745;
+            border-bottom: 2px solid var(--c-green);
         }
 
         /* Logo Section - Image Logo */
@@ -58,25 +59,25 @@
         .oae-search-container {
             display: flex;
             align-items: center;
-            background-color: #f8f9fa;
+            background-color: var(--c-soft);
             border-radius: 30px;
-            border: 2px solid #e0e0e0;
+            border: 2px solid var(--c-line);
             width: 100%;
             padding: 5px;
             transition: all 0.3s ease;
         }
 
         .oae-search-container:hover {
-            border-color: #28a745;
+            border-color: var(--c-green);
         }
 
         .oae-search-container:focus-within {
-            border-color: #28a745;
-            box-shadow: 0 0 0 2px rgba(40, 167, 69, 0.2);
+            border-color: var(--c-green);
+            box-shadow: 0 0 0 2px rgba(0,132,72, 0.2);
         }
 
         .oae-search-container i {
-            color: #666;
+            color: var(--c-muted);
             font-size: 16px;
             padding: 0 15px;
         }
@@ -87,16 +88,16 @@
             outline: none;
             width: 100%;
             font-size: 15px;
-            color: #333;
+            color: var(--c-ink);
             padding: 8px 0;
         }
 
         .oae-search-container input::placeholder {
-            color: #999;
+            color: var(--c-muted);
         }
 
         .oae-search-btn {
-            background: #28a745;
+            background: var(--c-green);
             color: white;
             border: none;
             padding: 10px 25px;
@@ -110,9 +111,9 @@
         }
 
         .oae-search-btn:hover {
-            background: #218838;
+            background: var(--c-deep);
             transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+            box-shadow: 0 4px 12px rgba(0,132,72, 0.3);
         }
 
         /* OAE Navigation Links - Green Text */
@@ -129,7 +130,7 @@
 
         .oae-nav-links a {
             text-decoration: none;
-            color: #28a745;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 15px;
             transition: all 0.3s ease;
@@ -142,14 +143,14 @@
         }
 
         .oae-nav-links a:hover {
-            background: #f0f9f0;
-            color: #218838;
+            background: var(--c-soft);
+            color: var(--c-deep);
             transform: translateY(-2px);
         }
 
         /* Join/Dashboard Button - Green */
         .oae-join-btn {
-            background: #28a745;
+            background: var(--c-green);
             color: white;
             border: none;
             padding: 12px 25px;
@@ -161,9 +162,9 @@
         }
 
         .oae-join-btn:hover {
-            background: #218838;
+            background: var(--c-deep);
             transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(40, 167, 69, 0.3);
+            box-shadow: 0 6px 20px rgba(0,132,72, 0.3);
         }
 
         /* Hamburger for Mobile - Green */
@@ -172,7 +173,7 @@
             background: none;
             border: none;
             font-size: 24px;
-            color: #28a745;
+            color: var(--c-green);
             cursor: pointer;
             padding: 8px;
             margin-left: 15px;
@@ -191,7 +192,7 @@
             overflow: hidden;
             max-height: 0;
             transition: max-height 0.5s ease;
-            border-top: 2px solid #28a745;
+            border-top: 2px solid var(--c-green);
         }
 
         .oae-mobile-menu.active {
@@ -211,7 +212,7 @@
 
         .oae-mobile-links a {
             text-decoration: none;
-            color: #28a745;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 18px;
             display: flex;
@@ -220,17 +221,17 @@
             padding: 15px;
             border-radius: 10px;
             transition: all 0.3s ease;
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         .oae-mobile-links a:hover {
-            background: #f0f9f0;
+            background: var(--c-soft);
             transform: translateX(5px);
         }
 
         /* Mobile join button */
         .oae-join-mobile {
-            background: #28a745;
+            background: var(--c-green);
             color: white;
             text-align: center;
             font-weight: 700;
@@ -243,14 +244,14 @@
         }
 
         .oae-join-mobile:hover {
-            background: #218838;
+            background: var(--c-deep);
             transform: translateY(-2px);
         }
 
         .oae-demo {
-            background: #f8f9fa;
+            background: var(--c-soft);
             text-align: center;
-            color: #28a745;
+            color: var(--c-green);
             border: none;
             padding: 15px;
             border-radius: 10px;
@@ -260,7 +261,7 @@
         }
 
         .oae-demo:hover {
-            background: #f0f9f0;
+            background: var(--c-soft);
             transform: translateY(-2px);
         }
 
@@ -275,13 +276,13 @@
         }
 
         .demo-content h1 {
-            color: #28a745;
+            color: var(--c-green);
             margin-bottom: 15px;
             font-size: 2.2em;
         }
 
         .demo-content h2 {
-            color: #333;
+            color: var(--c-ink);
             margin: 25px 0 15px;
             font-size: 1.5em;
         }
@@ -289,7 +290,7 @@
         .demo-content p {
             line-height: 1.7;
             margin-bottom: 20px;
-            color: #555;
+            color: var(--c-muted);
             font-size: 1.1em;
         }
 
@@ -301,14 +302,14 @@
         }
 
         .feature-card {
-            background: #f0f9f0;
+            background: var(--c-soft);
             padding: 20px;
             border-radius: 10px;
-            border-left: 5px solid #28a745;
+            border-left: 5px solid var(--c-green);
         }
 
         .feature-card h3 {
-            color: #28a745;
+            color: var(--c-green);
             margin-bottom: 10px;
         }
 
