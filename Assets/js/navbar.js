@@ -231,7 +231,7 @@
         
         // Take Quiz button functionality
         const quizBtnMobile = document.querySelector('.quiz-btn-mobile');
-        if (quizBtnMobile) {
+        if (quizBtnMobile && quizBtnMobile.getAttribute('href') === '#') {
             quizBtnMobile.addEventListener('click', function() {
                 window.location.href = '/jamb/';
             });
