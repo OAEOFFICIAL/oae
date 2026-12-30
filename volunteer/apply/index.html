@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer with OAE | Oluwatosin Academy of Excellence</title>
+<meta name="description" content="Join the OAE volunteer team. No experience needed. Choose what you are good at, or what you want to learn.">
+<link rel="stylesheet" href="/Assets/css/volunteer.css">
+</head>
+<body>
+<header class="top"><a href="/"><img src="/Assets/img/oae-logo-small.webp" width="118" height="60" alt="OAE. Learn. Grow. Succeed."></a><a class="home" href="/volunteer/">Back</a></header>
+<section class="intro" id="intro"><div class="wrap">
+  <h1>Volunteer with OAE</h1>
+  <p class="lead">You don't need experience. Choose what you're good at, or what you want to learn. We'll train you.</p>
+  <ul class="gain">
+    <li>Free training in your team</li>
+    <li>Real work to show on your CV</li>
+    <li>A certificate after 3 months of active work</li>
+    <li>A recommendation letter for our best volunteers</li>
+  </ul>
+  <p class="small">This is an unpaid role. It is online, and the form takes about 2 minutes.</p>
+</div></section>
+<main>
+<form id="form" novalidate>
+  <div class="progress" id="progress"><span id="stepText">Step 1 of 4</span><div class="bar"><i id="bar"></i></div></div>
+  <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+  <section class="step" data-step="1">
+    <h2 tabindex="-1">About you</h2>
+    <label class="f">Full name<input name="name" autocomplete="name" maxlength="80"></label>
+    <label class="f">WhatsApp number<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="08012345678"></label>
+    <label class="f">Email<input name="email" type="email" inputmode="email" autocomplete="email" maxlength="120"></label>
+    <fieldset data-name="adult"><legend>Are you 18 or above?</legend><div class="pills">
+      <label><input type="radio" name="adult" value="yes"><span>Yes</span></label>
+      <label><input type="radio" name="adult" value="no"><span>No</span></label></div></fieldset>
+    <label class="tick" id="parentBox" hidden><input type="checkbox" name="parent"><span>My parent or guardian knows about this and agrees that I can volunteer.</span></label>
+  </section>
+
+  <section class="step" data-step="2" hidden>
+    <h2 tabindex="-1">Your education</h2>
+    <fieldset data-name="status"><legend>Where are you now?</legend><div class="pills col">
+      <label><input type="radio" name="status" value="olevel"><span>O'Level: I finished or I'm still in secondary school</span></label>
+      <label><input type="radio" name="status" value="undergraduate"><span>I'm in a higher institution</span></label>
+      <label><input type="radio" name="status" value="graduate"><span>I'm a graduate</span></label></div></fieldset>
+    <div id="schoolBox" hidden>
+      <div class="f combo"><label for="school">School</label><input id="school" name="school" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="schoolList" maxlength="120" placeholder="Type a name, like UNILAG" autocomplete="off" spellcheck="false"><ul id="schoolList" role="listbox" aria-label="School" hidden></ul><p class="note" id="schoolNote" hidden></p></div>
+      <div class="f combo"><label for="course">Course</label><input id="course" name="course" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="courseList" maxlength="120" placeholder="Type a course, like Statistics" autocomplete="off" spellcheck="false"><ul id="courseList" role="listbox" aria-label="Course" hidden></ul><p class="note" id="courseNote" hidden></p></div>
+      <label class="f" id="levelBox">Level<select name="level"><option value="">Choose</option><option>100</option><option>200</option><option>300</option><option>400</option><option>500</option><option>600</option><option>ND</option><option>HND</option><option>NCE</option></select></label>
+    </div>
+  </section>
+
+  <section class="step" data-step="3" hidden>
+    <h2 tabindex="-1">Choose your team</h2>
+    <p class="hint">You can choose a team because you want to learn.</p>
+    <fieldset data-name="first"><legend class="sr">First choice</legend><div class="teams" id="teams"></div></fieldset>
+    <label class="f">Second choice, in case your first team is full or not the best fit<select name="second"><option value="">Choose</option></select></label>
+    <fieldset data-name="hours"><legend>How many hours can you give each week?</legend><div class="pills">
+      <label><input type="radio" name="hours" value="2 to 3"><span>2 to 3</span></label>
+      <label><input type="radio" name="hours" value="4 to 5"><span>4 to 5</span></label>
+      <label><input type="radio" name="hours" value="6 or more"><span>6 or more</span></label></div></fieldset>
+  </section>
+
+  <section class="step" data-step="4" hidden>
+    <h2 tabindex="-1" id="teamTitle">Your team</h2>
+    <fieldset data-name="skill"><legend>What is your level in this?</legend><div class="pills col">
+      <label><input type="radio" name="skill" value="new"><span>I'm new and I want to learn</span></label>
+      <label><input type="radio" name="skill" value="some"><span>I know a little</span></label>
+      <label><input type="radio" name="skill" value="good"><span>I can do it well</span></label></div></fieldset>
+    <div id="teamQs"></div>
+    <label class="f">Why do you want to join the OAE team? (optional)<textarea name="reason" rows="4" maxlength="500"></textarea></label>
+    <div class="rules"><strong>Our rules</strong><ul>
+      <li>Never ask students for money, passwords, PINs or OTPs.</li>
+      <li>Reply to students in the group, not in private chats.</li>
+      <li>Check the official source before you share any news.</li></ul></div>
+    <label class="tick"><input type="checkbox" name="agree"><span>I understand this is an unpaid volunteer role, and I agree to OAE's rules and <a href="/legal/privacy-policy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+  </section>
+
+  <p class="error" id="error" role="alert" hidden></p>
+  <div class="nav"><button type="button" class="ghost" id="back" hidden>Back</button><button type="button" id="next">Continue</button></div>
+</form>
+<section id="done" class="done" hidden aria-live="polite"></section>
+</main>
+<footer>Oluwatosin Academy of Excellence. Questions? <a href="mailto:oaeofficial123@gmail.com">Email us</a></footer>
+<script src="/Assets/js/volunteer.js"></script>
+</body>
+</html>
