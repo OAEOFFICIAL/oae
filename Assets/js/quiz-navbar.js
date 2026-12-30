@@ -2,7 +2,7 @@
         const quizHamburger = document.getElementById('quizHamburger');
         const quizMobileMenu = document.getElementById('quizMobileMenu');
         
-        quizHamburger.addEventListener('click', function() {
+        if (quizHamburger) quizHamburger.addEventListener('click', function() {
             quizMobileMenu.classList.toggle('active');
             
             // Change hamburger icon
@@ -45,20 +45,28 @@
         const quizSearchBtn = document.querySelector('.quiz-search-btn');
         const quizSearchInput = document.querySelector('.quiz-search-container input');
         
-        quizSearchBtn.addEventListener('click', function() {
+        // Send a search to the right quiz, or to the quiz home page
+        function searchQuizzes(text) {
+            const words = text.trim().toLowerCase();
+            const exam = ['jamb', 'waec', 'post-utme'].find(name => words.includes(name));
+            const subject = Object.keys(navbarSubjectNameMap).find(name => words.includes(name));
+            if (subject) window.location.href = `/quizzes/practice/?subject=${navbarSubjectNameMap[subject]}`;
+            else if (exam) window.location.href = `/quizzes/${exam}/`;
+            else window.location.href = '/quizzes/';
+        }
+
+        if (quizSearchBtn) quizSearchBtn.addEventListener('click', function() {
             if (quizSearchInput.value.trim()) {
-                alert(`Searching quizzes for: "${quizSearchInput.value}"`);
-                quizSearchInput.value = '';
+                searchQuizzes(quizSearchInput.value);
             } else {
                 quizSearchInput.focus();
             }
         });
         
-        quizSearchInput.addEventListener('keypress', function(e) {
+        if (quizSearchInput) quizSearchInput.addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
                 if (this.value.trim()) {
-                    alert(`Searching quizzes for: "${this.value}"`);
-                    this.value = '';
+                    searchQuizzes(this.value);
                 }
             }
         });
@@ -103,14 +111,15 @@
         }
         
         // Demo dashboard link
-        document.getElementById('quizDemo').addEventListener('click', function(e) {
+        const quizDemo = document.getElementById('quizDemo');
+        if (quizDemo) quizDemo.addEventListener('click', function(e) {
             e.preventDefault();
-            alert('Dashboard would show:\n• My Progress (75% complete)\n• Attempt History (42 quizzes)\n• Score Analytics (Average: 82%)\n• Recent Activity\n• Logout option');
+            window.location.href = '/dashboard.html';
         });
         
         // Close mobile menu when clicking outside
         document.addEventListener('click', function(event) {
-            if (!event.target.closest('.quiz-navbar') && quizMobileMenu.classList.contains('active')) {
+            if (!event.target.closest('.quiz-navbar') && quizMobileMenu && quizMobileMenu.classList.contains('active')) {
                 quizMobileMenu.classList.remove('active');
                 quizHamburger.querySelector('i').classList.remove('fa-times');
                 quizHamburger.querySelector('i').classList.add('fa-bars');
@@ -170,7 +179,7 @@
         document.querySelectorAll('.quiz-navbar a, .quiz-mobile-menu a').forEach(link => {
             if (link.classList.contains('quiz-mobile-toggle')) return;
             const href = link.getAttribute('href');
-            const isPlaceholder = href === '#' || href === '' || !href || href.includes('Exam/') || href.includes('post-utme.html');
+            const isPlaceholder = href === '#' || href === '' || !href || href.includes('Exam/') || href.includes('/quizzes/post-utme/');
             if (isPlaceholder) {
                 const text = link.textContent.trim().toLowerCase();
                 
@@ -178,7 +187,7 @@
                 let matched = false;
                 for (const [key, value] of Object.entries(navbarExamNameMap)) {
                     if (text === key || text.includes(key)) {
-                        link.href = `/Quizzes/quiz.htm?exam=${value}`;
+                        link.href = `/quizzes/practice/?exam=${value}`;
                         matched = true;
                         break;
                     }
@@ -187,7 +196,7 @@
                 if (!matched) {
                     for (const [key, value] of Object.entries(navbarSubjectNameMap)) {
                         if (text === key || text.includes(key)) {
-                            link.href = `/Quizzes/quiz.htm?subject=${value}`;
+                            link.href = `/quizzes/practice/?subject=${value}`;
                             break;
                         }
                     }

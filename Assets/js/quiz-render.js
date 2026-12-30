@@ -590,7 +590,7 @@ const QuizRenderer = (function() {
         
         <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;">
           <button class="btn-primary" onclick="location.reload()"><i class="fas fa-redo-alt"></i> New Quiz</button>
-          <button class="btn-outline" onclick="window.location.href='../Index.htm'"><i class="fas fa-home"></i> Home</button>
+          <button class="btn-outline" onclick="window.location.href='/quizzes/'"><i class="fas fa-home"></i> Home</button>
           <button class="btn-primary" id="download-pdf-btn" style="background:#e67e22;"><i class="fas fa-download"></i> Download PDF</button>
         </div>
       </div>

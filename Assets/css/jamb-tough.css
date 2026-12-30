@@ -1,10 +1,11 @@
+@import url("/Assets/css/colors.css");
  /* Tough Questions Page Styles */
         :root {
-            --tough-primary: darkgreen;
-            --tough-secondary: green;
-            --tough-accent: #2e7d32;
-            --tough-light: #388e3c;
-            --tough-bg: #e8f5e8;
+            --tough-primary: var(--c-deep);
+            --tough-secondary: var(--c-green);
+            --tough-accent: var(--c-green);
+            --tough-light: var(--c-green);
+            --tough-bg: var(--c-soft);
             --tough-text: #0d4f2b;
             --tough-border: #c8e6c9;
             --tough-dark: #004d40;
@@ -15,7 +16,7 @@
             margin: 0;
             padding: 0;
             background: linear-gradient(135deg, var(--tough-bg) 0%, #e0f2f1 100%);
-            color: #333;
+            color: var(--c-ink);
             line-height: 1.6;
         }
 
@@ -85,7 +86,7 @@
             display: block;
             font-size: 2.5rem;
             font-weight: bold;
-            color: var(--tough-light);
+            color: #fff;
         }
 
         .stat-label {
@@ -133,7 +134,7 @@
 
         .challenge-text p {
             font-size: 1.2rem;
-            color: #555;
+            color: var(--c-muted);
             margin-bottom: 30px;
             line-height: 1.6;
         }
@@ -207,10 +208,10 @@
 
         .coverage-card li {
             padding: 8px 0;
-            color: #555;
+            color: var(--c-muted);
             position: relative;
             padding-left: 20px;
-            border-bottom: 1px solid #f0f0f0;
+            border-bottom: 1px solid var(--c-soft);
         }
 
         .coverage-card li:last-child {
@@ -273,7 +274,7 @@
         }
 
         .difficulty-card p {
-            color: #666;
+            color: var(--c-muted);
             margin-bottom: 20px;
             line-height: 1.5;
         }
@@ -286,7 +287,7 @@
 
         .difficulty-features li {
             padding: 5px 0;
-            color: #555;
+            color: var(--c-muted);
             position: relative;
             padding-left: 20px;
         }
@@ -353,7 +354,7 @@
         }
 
         .requirement-card p {
-            color: #666;
+            color: var(--c-muted);
             line-height: 1.5;
         }
 

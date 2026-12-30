@@ -6,7 +6,7 @@
 class QuizDataLoader {
   constructor() {
     // Base path for subject JSON files - adjust if needed
-    this.basePath = '/Quizzes/data/';  // Change this to your actual JSON folder path
+    this.basePath = '/quizzes/data/';  // Change this to your actual JSON folder path
     
     // Subject configuration
     this.subjects = [

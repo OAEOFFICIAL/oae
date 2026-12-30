@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', function() {
         '/neco/',
         '/gce/',
         '/exams/',
-        '/Quizzes/index.html',
+        '/quizzes/',
         '/Syllabus/JAMB/index.htm',
         '/notes/index.htm',
         '/admission/post-jamb/index.html',
@@ -247,7 +247,7 @@ document.addEventListener('DOMContentLoaded', function() {
     /* Inject navbar from Index.htm if the page lacks one */
     async function ensureNavbar(){
         try{
-            if (document.querySelector('.navbar')) return; // already present
+            if (document.querySelector('.navbar, .quiz-navbar')) return; // already present
             const res = await fetch('/Index.htm', {cache:'no-store'});
             if (!res.ok) return;
             const text = await res.text();

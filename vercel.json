@@ -106,6 +106,161 @@
       "source": "/About.htm",
       "destination": "/about/",
       "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/jamb/subject/english-language/:rest*",
+      "destination": "/quizzes/jamb/english/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/jamb/subject/:name/:rest*",
+      "destination": "/quizzes/jamb/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/jamb/combination/:name/:rest*",
+      "destination": "/quizzes/jamb/combination/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/jamb/mock/:rest*",
+      "destination": "/quizzes/jamb/mock/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/jamb/tough/:rest*",
+      "destination": "/quizzes/jamb/tough/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/jamb/:rest*",
+      "destination": "/quizzes/jamb/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/jamb/subject/english-language/:rest*",
+      "destination": "/quizzes/jamb/english/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/jamb/subject/:name/:rest*",
+      "destination": "/quizzes/jamb/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/jamb/combination/:name/:rest*",
+      "destination": "/quizzes/jamb/combination/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/jamb/mock/:rest*",
+      "destination": "/quizzes/jamb/mock/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/jamb/tough/:rest*",
+      "destination": "/quizzes/jamb/tough/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/jamb/:rest*",
+      "destination": "/quizzes/jamb/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/waec/subject/english-language/:rest*",
+      "destination": "/quizzes/waec/english/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/waec/subject/:name/:rest*",
+      "destination": "/quizzes/waec/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/waec/combination/:name/:rest*",
+      "destination": "/quizzes/waec/combination/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/waec/mock/:rest*",
+      "destination": "/quizzes/waec/mock/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/Exam/waec/:rest*",
+      "destination": "/quizzes/waec/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/waec/subject/english-language/:rest*",
+      "destination": "/quizzes/waec/english/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/waec/subject/:name/:rest*",
+      "destination": "/quizzes/waec/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/waec/combination/:name/:rest*",
+      "destination": "/quizzes/waec/combination/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/waec/mock/:rest*",
+      "destination": "/quizzes/waec/mock/",
+      "permanent": false
+    },
+    {
+      "source": "/exam/waec/:rest*",
+      "destination": "/quizzes/waec/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/quiz.htm",
+      "destination": "/quizzes/practice/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/post-utme.html",
+      "destination": "/quizzes/post-utme/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/post-utme",
+      "destination": "/quizzes/post-utme/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/post-utme-arena.htm",
+      "destination": "/quizzes/post-utme/arena/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/study-notes.html",
+      "destination": "/quizzes/study-notes/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/study-notes",
+      "destination": "/quizzes/study-notes/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/department/:name/:rest*",
+      "destination": "/quizzes/department/:name/",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/data/:rest*",
+      "destination": "/quizzes/data/:rest*",
+      "permanent": false
+    },
+    {
+      "source": "/Quizzes/:rest*",
+      "destination": "/quizzes/",
+      "permanent": false
     }
   ]
 }

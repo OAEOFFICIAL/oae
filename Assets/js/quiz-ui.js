@@ -295,7 +295,7 @@ function renderFinishScreen(scores) {
 
   const finalFooter = document.createElement('div'); finalFooter.className='footer-bar'; finalFooter.style.marginTop='16px'; finalFooter.innerHTML = `<button class="btn" id="restart-btn">Start New Quiz</button> <button class="btn secondary" id="back-btn">Back to Home</button>`; container.appendChild(finalFooter);
   document.getElementById('restart-btn').addEventListener('click', () => location.reload());
-  document.getElementById('back-btn').addEventListener('click', () => location.href = '../Index.htm');
+  document.getElementById('back-btn').addEventListener('click', () => location.href = '/quizzes/');
 }
 
 function toggleReview() {

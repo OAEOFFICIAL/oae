@@ -11,7 +11,7 @@
             const queryString = new URLSearchParams(quizParams).toString();
 
             // Redirect to quiz page
-            window.location.href = `/Quizzes/quiz.htm?${queryString}`;
+            window.location.href = `/quizzes/practice/?${queryString}`;
         }
 
         // Add click event listeners to difficulty cards

@@ -1,6 +1,6 @@
 // Department navigation (adjust routes as needed)
     function goDept(slug){
-      const route = '/quizzes/department/' + encodeURIComponent(slug);
+      const route = '/quizzes/department/' + encodeURIComponent(slug) + '/';
       window.location.href = route;
     }
 
@@ -14,7 +14,7 @@
       if(subject){
         e.preventDefault();
         const slug = subject.toString().trim().toLowerCase().replace(/\s+/g,'-');
-        window.location.href = '/quizzes/subject/' + encodeURIComponent(slug);
+        window.location.href = '/quizzes/practice/?subject=' + encodeURIComponent(slug);
         return;
       }
 

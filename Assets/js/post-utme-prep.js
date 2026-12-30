@@ -662,12 +662,12 @@ document.addEventListener('DOMContentLoaded', () => {
             startBtn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Loading Study Session...';
             const subjects = Array.from(selectedStudySubjects).join(',');
             setTimeout(() => {
-                window.location.href = `/Quizzes/post-utme-arena.htm?school=${schoolKey}&faculty=${faculty}&mode=study&subjects=${subjects}`;
+                window.location.href = `/quizzes/post-utme/arena/?school=${schoolKey}&faculty=${faculty}&mode=study&subjects=${subjects}`;
             }, 1200);
         } else {
             startBtn.innerHTML = '<i class="fas fa-circle-notch fa-spin"></i> Generating Mock...';
             setTimeout(() => {
-                window.location.href = `/Quizzes/post-utme-arena.htm?school=${schoolKey}&faculty=${faculty}&mode=exam`;
+                window.location.href = `/quizzes/post-utme/arena/?school=${schoolKey}&faculty=${faculty}&mode=exam`;
             }, 1500);
         }
     });

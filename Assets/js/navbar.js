@@ -99,7 +99,7 @@
                 { title: "Osun State University (UNIOSUN)", keywords: "uniosun osun state university osogbo", url: "/admission/schools/uniosun.html", type: "University" },
                 { title: "Lagos State University (LASU)", keywords: "lasu lagos state university ojo", url: "/admission/schools/lasu.html", type: "University" },
                 { title: "Ahmadu Bello University (ABU)", keywords: "abu ahmadu bello zaria", url: "/admission/schools/abu.html", type: "University" },
-                { title: "Smart Quiz Arena", keywords: "quiz test cbt exam practice", url: "/Quizzes/index.html", type: "Practice" },
+                { title: "Smart Quiz Arena", keywords: "quiz test cbt exam practice", url: "/quizzes/", type: "Practice" },
                 { title: "Coding Lessons & Tech", keywords: "tech coding programming html css javascript", url: "/Tech/index.html", type: "Tech" }
             ];
 

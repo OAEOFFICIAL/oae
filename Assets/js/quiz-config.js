@@ -302,7 +302,7 @@ const QuizConfig = (function() {
           card.addEventListener('click', () => {
             const examId = card.dataset.exam;
             if (examId === 'post-utme') {
-              window.location.href = 'post-utme.html';
+              window.location.href = '/quizzes/post-utme/';
               return;
             }
             applyExamSetup(examId);
@@ -1007,11 +1007,13 @@ const QuizConfig = (function() {
 
     // Parse URL parameters
     const urlParams = new URLSearchParams(window.location.search);
-    const subjectParam = urlParams.get('subject');
+    const subjectAliases = { 'english-language': 'english', 'agriculture': 'agricultural-science' };
+    const rawSubject = urlParams.get('subject');
+    const subjectParam = rawSubject ? (subjectAliases[rawSubject.toLowerCase()] || rawSubject) : null;
     const topicParam = urlParams.get('topic');
     const yearParam = urlParams.get('year');
     const modeParam = urlParams.get('mode');
-    const examParam = urlParams.get('exam');
+    const examParam = urlParams.get('exam') || (urlParams.get('mock') ? 'jamb' : null);
 
     let showWizard = true;
     if (subjectParam || topicParam || yearParam || modeParam || examParam) {
@@ -1033,7 +1035,20 @@ const QuizConfig = (function() {
       document.querySelector('.quiz-wrap').style.display = 'block';
 
       // Process parameter redirection
-      if (examParam) {
+      const subjectGroups = {
+        'science-combination': ['english', 'physics', 'chemistry', 'biology'],
+        'art-combination': ['english', 'literature', 'government', 'crs'],
+        'arts-combination': ['english', 'literature', 'government', 'crs'],
+        'commercial-combination': ['english', 'mathematics', 'economics', 'accounting'],
+        'tough-questions': ['english', 'mathematics', 'physics', 'chemistry']
+      };
+      const group = subjectParam && subjectGroups[subjectParam.toLowerCase()];
+
+      if (group) {
+        selectedSubjects.clear();
+        group.forEach(id => selectedSubjects.add(id));
+        currentMode = 'exam';
+      } else if (examParam && !subjectParam) {
         applyExamSetup(examParam);
       } else if (subjectParam) {
         const matchedSubject = subjects.find(s => s.id.toLowerCase() === subjectParam.toLowerCase() || s.name.toLowerCase() === subjectParam.toLowerCase());

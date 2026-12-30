@@ -72,7 +72,7 @@ class PostUTMEEngine {
     async init() {
         if (!this.schoolConfig) {
             alert('Invalid school selected. Redirecting back...');
-            window.location.href = 'post-utme.html';
+            window.location.href = '/quizzes/post-utme/';
             return;
         }
 
@@ -118,7 +118,7 @@ class PostUTMEEngine {
         if (btnNext) btnNext.addEventListener('click', () => this.navigate(1));
         if (btnSubmit) btnSubmit.addEventListener('click', () => {
             if (this.reviewMode || this.mode === 'study') {
-                window.location.href = 'post-utme.html'; // Exit review or study
+                window.location.href = '/quizzes/post-utme/'; // Exit review or study
             } else {
                 this.submitExam();
             }
@@ -143,14 +143,14 @@ class PostUTMEEngine {
             try {
                 let data = null;
                 // Try specific school folder first
-                const filePath = `data/post-utme/${this.schoolKey}/${sub.file}`;
+                const filePath = `/quizzes/data/post-utme/${this.schoolKey}/${sub.file}`;
                 const response = await fetch(filePath);
                 
                 if (response.ok) {
                     data = await response.json();
                 } else {
                     // Fallback to main JAMB database if school-specific file doesn't exist
-                    const fallbackPath = `data/${sub.file}`;
+                    const fallbackPath = `/quizzes/data/${sub.file}`;
                     const fallbackResp = await fetch(fallbackPath);
                     if (fallbackResp.ok) {
                         data = await fallbackResp.json();
@@ -626,7 +626,7 @@ class PostUTMEEngine {
                     <button onclick="window.postUTMEEngine.startReview()" style="background: white; border: 2px solid var(--green); color: var(--green); padding: 16px 35px; border-radius: 12px; font-weight: 800; font-size: 1.1rem; cursor: pointer; transition: 0.3s; display:flex; align-items:center; gap:10px;">
                         <i class="fas fa-search"></i> Review Corrections
                     </button>
-                    <button onclick="window.location.href='post-utme.html'" style="background: linear-gradient(135deg, var(--green), var(--darkgreen)); border: none; color: white; padding: 16px 35px; border-radius: 12px; font-weight: 800; font-size: 1.1rem; cursor: pointer; transition: 0.3s; box-shadow: 0 8px 24px rgba(10,138,47,0.3); display:flex; align-items:center; gap:10px;">
+                    <button onclick="window.location.href='/quizzes/post-utme/'" style="background: linear-gradient(135deg, var(--green), var(--darkgreen)); border: none; color: white; padding: 16px 35px; border-radius: 12px; font-weight: 800; font-size: 1.1rem; cursor: pointer; transition: 0.3s; box-shadow: 0 8px 24px rgba(10,138,47,0.3); display:flex; align-items:center; gap:10px;">
                         Exit to Dashboard <i class="fas fa-sign-out-alt"></i>
                     </button>
                 </div>
@@ -768,7 +768,7 @@ class PostUTMEEngine {
         document.getElementById('btn-prev').addEventListener('click', () => this.navigate(-1));
         document.getElementById('btn-next').addEventListener('click', () => this.navigate(1));
         document.getElementById('btn-submit-exam').addEventListener('click', () => {
-            window.location.href = 'post-utme.html';
+            window.location.href = '/quizzes/post-utme/';
         });
 
         this.renderSubjectTabs();

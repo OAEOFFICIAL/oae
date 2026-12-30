@@ -1,4 +1,4 @@
 {
     "chat.disableAIFeatures": false,
-    "livePreview.defaultPreviewPath": "/Quizzes/post-utme.html"
+    "livePreview.defaultPreviewPath": "/quizzes/post-utme/"
 }

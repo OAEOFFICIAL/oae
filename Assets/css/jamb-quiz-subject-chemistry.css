@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 /* Chemistry Page Styles - OAE Green Theme */
         .main.body {
             margin-top: 80px;
@@ -6,7 +7,7 @@
 
         /* Hero Section */
         .hero-section {
-            background: linear-gradient(135deg, Green 0%, darkolivegreen 100%);
+            background: linear-gradient(135deg, var(--c-green) 0%, darkolivegreen 100%);
             color: white;
             padding: 60px 20px;
             display: flex;
@@ -24,7 +25,7 @@
 
         .hero-content h1 i {
             margin-right: 15px;
-            color: #e8f5e8;
+            color: var(--c-soft);
         }
 
         .hero-content p {
@@ -48,7 +49,7 @@
             display: block;
             font-size: 2rem;
             font-weight: bold;
-            color: #e8f5e8;
+            color: var(--c-soft);
         }
 
         .stat-label {
@@ -64,7 +65,7 @@
         /* Topic Section */
         .topic-section {
             padding: 60px 20px;
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         .topic-section h2 {
@@ -93,7 +94,7 @@
             border-radius: 12px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.1);
             transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border-left: 4px solid green;
+            border-left: 4px solid var(--c-green);
         }
 
         .topic-card:hover {
@@ -103,12 +104,12 @@
 
         .topic-icon {
             font-size: 2.5rem;
-            color: green;
+            color: var(--c-green);
             margin-bottom: 15px;
         }
 
         .topic-card h3 {
-            color: darkgreen;
+            color: var(--c-deep);
             font-size: 1.3rem;
             margin-bottom: 10px;
             font-weight: 600;
@@ -121,7 +122,7 @@
         }
 
         .question-count {
-            color: green;
+            color: var(--c-green);
             font-weight: 600;
             font-size: 0.9rem;
         }
@@ -134,7 +135,7 @@
 
         .difficulty-section h2 {
             text-align: center;
-            color: darkgreen;
+            color: var(--c-deep);
             font-size: 2rem;
             margin-bottom: 40px;
             font-weight: 600;
@@ -175,7 +176,7 @@
         }
 
         .difficulty-card.easy .difficulty-header i {
-            color: green;
+            color: var(--c-green);
         }
 
         .difficulty-card.medium .difficulty-header i {
@@ -187,14 +188,14 @@
         }
 
         .difficulty-card h3 {
-            color: darkgreen;
+            color: var(--c-deep);
             font-size: 1.4rem;
             margin-bottom: 10px;
             font-weight: bolder;
         }
 
         .difficulty-card p {
-            color: green;
+            color: var(--c-green);
             margin-bottom: 20px;
             font-size: 1.1rem;
             font-weight: bold;
@@ -217,14 +218,14 @@
 
         .difficulty-features li:before {
             content: "✓";
-            color: green;
+            color: var(--c-green);
             font-weight: bolder;
             position: absolute;
             left: 110px;
         }
 
         .difficulty-btn {
-            background: linear-gradient(135deg, green 0%, darkolivegreen 100%);
+            background: linear-gradient(135deg, var(--c-green) 0%, darkolivegreen 100%);
             color: white;
             border: none;
             padding: 12px 25px;
@@ -242,12 +243,12 @@
         /* Instructions Section */
         .instructions-section {
             padding: 60px 20px;
-            background: #f8f9fa;
+            background: var(--c-soft);
         }
 
         .instructions-section h2 {
             text-align: center;
-            color: darkgreen;
+            color: var(--c-deep);
             font-size: 2rem;
             margin-bottom: 40px;
             font-weight: 600;
@@ -280,26 +281,26 @@
 
         .instruction-icon {
             font-size: 2.5rem;
-            color: green;
+            color: var(--c-green);
             margin-bottom: 15px;
         }
 
         .instruction-item h3 {
-            color: darkgreen;
+            color: var(--c-deep);
             font-size: 1.2rem;
             margin-bottom: 10px;
             font-weight: 600;
         }
 
         .instruction-item p {
-            color: #555;
+            color: var(--c-muted);
             line-height: 1.5;
         }
 
         /* Start Section */
         .start-section {
             padding: 60px 20px;
-            background: linear-gradient(135deg, green 0%, darkolivegreen 100%);
+            background: linear-gradient(135deg, var(--c-green) 0%, darkolivegreen 100%);
             color: white;
             text-align: center;
         }
@@ -347,7 +348,7 @@
 
         .start-btn.primary {
             background: white;
-            color: green;
+            color: var(--c-green);
         }
 
         .start-btn.secondary {
