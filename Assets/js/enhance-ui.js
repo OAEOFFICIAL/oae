@@ -57,22 +57,31 @@ document.addEventListener('DOMContentLoaded', function() {
 /* ===== Site Search (client-side index + UI) ===== */
 (function(){
     let PAGES = [
-        'Index.htm','jamb.htm','jambSyllabus.htm','exams.htm','learning-hub.htm','communities.htm',
-        'tech-careers.htm','media.htm','resources.htm','About.htm','contact.htm','signup.htm','login.htm',
-        'terms.htm','privacy.htm','waec.htm','neco.htm','gce.htm','JambQuiz/index.htm',
-        'Syllabus/JambMathematicsSyllabus.htm','Syllabus/JambPhysicsSyllabus.htm','Syllabus/JambChemistrySyllabus.htm',
-        'Syllabus/JambBiologySyllabus.htm','Syllabus/JambEnglishSyllabus.htm','Syllabus/JambLiteratureSyllabus.htm',
-        'Syllabus/JambEconomicsSyllabus.htm','Syllabus/JambGovernmentSyllabus.htm','Syllabus/JambHistorySyllabus.htm',
-        'Syllabus/JambAccountingSyllabus.htm','Syllabus/JambCommerceSyllabus.htm',
-        'admission/post-jamb/index.html', 'admission/aggregate-calculator/index.html', 'admission/subject-combinations/index.html',
-        'admission/cut-off-marks/index.html'
+        '/index.html',
+        '/jamb/',
+        '/jamb/registration/',
+        '/waec/',
+        '/neco/',
+        '/gce/',
+        '/exams/',
+        '/Quizzes/index.html',
+        '/Syllabus/JAMB/index.htm',
+        '/notes/index.htm',
+        '/admission/post-jamb/index.html',
+        '/admission/aggregate-calculator/index.html',
+        '/admission/subject-combinations/index.html',
+        '/admission/chance-predictor/index.html',
+        '/admission/cut-off-marks/index.html',
+        '/about/',
+        '/contact/',
+        '/volunteer/',
     ];
 
     // Attempt to load a fuller pages list from `Assets/data/site-pages.json` if present.
     // If that fails, fall back to crawling `Index.htm` for links to build the pages list dynamically.
     async function loadPagesList(){
         try{
-            const res = await fetch('Assets/data/site-pages.json', {cache:'no-store'});
+            const res = await fetch('/Assets/data/site-pages.json', {cache:'no-store'});
             if(res && res.ok){
                 const js = await res.json();
                 if(Array.isArray(js) && js.length) { PAGES = js; return; }

@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 /* ===========================
    OAE JAMB Page Styling
    Purpose: JAMB topic cards, syllabus grids, subject nav ONLY
@@ -12,10 +13,10 @@
 }
 
 :root {
-  --oae-green: green; /* OAE signature green */
+  --oae-green: var(--c-green); /* OAE signature green */
   --oae-light-green: lightgreen;
-  --oae-dark: darkgreen;
-  --oae-gray: #6c757d;
+  --oae-dark: var(--c-deep);
+  --oae-gray: var(--c-muted);
   --oae-bg: #f9fafb;
   --radius: 12px;
 }
@@ -108,7 +109,7 @@ li {
 /* Subject navigation (shared) */
 .subject-nav{
   display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-radius:10px;margin:16px 0;
-  background: linear-gradient(90deg, green), green;
+  background: linear-gradient(90deg, var(--c-green)), var(--c-green);
   box-shadow: 0 6px 18px rgba(0,0,0,0.08);
 }
 .subject-nav a{
@@ -120,7 +121,7 @@ li {
 /* Topic cards and layout for syllabus pages */
 .topic-list{margin-top:18px;display:block}
 .topic-card{background:white;border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(2,20,10,0.04);border:1px solid rgba(0,0,0,0.04);margin-bottom:14px}
-.topic-card h3{color:green;margin-bottom:8px}
+.topic-card h3{color:var(--c-green);margin-bottom:8px}
 .topic-card p{color:var(--oae-gray)}
 .topic-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .topic-columns ul{list-style:none;padding-left:0}
@@ -130,7 +131,7 @@ li {
 /* Search bar */
 #jamb-search {
   padding: 8px 12px;
-  border: 1.4px solid #ccc;
+  border: 1.4px solid var(--c-line);
   border-radius: var(--radius);
   outline: none;
   width: 220px;
@@ -138,13 +139,13 @@ li {
 }
 
 #jamb-search:focus {
-  border-color: green;
+  border-color: var(--c-green);
 }
 
 .btn-outline {
   background: none;
-  border: 1.6px solid green;
-  color: green;
+  border: 1.6px solid var(--c-green);
+  color: var(--c-green);
   border-radius: var(--radius);
   padding: 8px 14px;
   cursor: pointer;
@@ -152,7 +153,7 @@ li {
 }
 
 .btn-outline:hover {
-  background: green;
+  background: var(--c-green);
   color: white;
 }
 
@@ -165,11 +166,11 @@ li {
 .page-header,
 .main-title {
   text-align: center;
-  background: #f3fff3;
+  background: var(--c-soft);
   margin: 0 0 16px;
   padding: 16px 20px;
   border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0,128,0,0.1);
+  box-shadow: 0 2px 8px rgba(0,132,72,0.1);
 }
 
 .section-header h2,
@@ -177,7 +178,7 @@ li {
   font-size: clamp(1.8rem, 4vw, 2.4rem);
   line-height: 1.2;
   margin: 0;
-  color: green;
+  color: var(--c-green);
 }
 
 .page-header p,
@@ -187,7 +188,7 @@ li {
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
-  color: #666;
+  color: var(--c-muted);
 }
 
 #jamb-page {
@@ -244,7 +245,7 @@ li {
 }
 
 .menu-item:hover {
-  color: #008000;
+  color: var(--c-green);
 }
 
 .close-btn {
@@ -295,7 +296,7 @@ li {
 
 /* Footer */
 footer {
-  background: green;
+  background: var(--c-green);
   color: white;
   padding: 24px 6%;
   margin-top: 40px;

@@ -1,0 +1,40 @@
+/* Pages for WAEC, NECO, GCE and the exams list */
+@import url("/Assets/css/colors.css");
+.ex{max-width:1080px;margin:0 auto;padding:32px 20px 40px;color:var(--c-ink)}
+.ex h1,.ex h2,.ex h3{color:var(--c-deep);text-align:left;padding:0}
+.ex-top{background:var(--c-deep);color:#fff;border-radius:12px;padding:clamp(32px,6vw,60px) clamp(22px,5vw,52px)}
+.ex .ex-top h1{color:#fff;margin:0;font-size:clamp(1.9rem,5vw,3rem);line-height:1.15}
+.ex-top p{color:#dfe8e2;font-size:1.12rem;line-height:1.55;margin:14px 0 0;max-width:38em}
+.ex .ex-btn{display:inline-block;margin-top:24px;background:var(--c-gold);color:#1f1a08;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:6px}
+.ex .ex-btn:hover{background:#ffc94f}
+.ex-block{margin:44px 0;padding:0}.ex .ex-block h2{font-size:clamp(1.45rem,3.6vw,1.9rem);margin:0 0 18px}
+.ex ul{list-style:none;margin:0;padding:0}.ex ul li:before{content:none}
+.ex .ex-subs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ex .ex-subs li{margin:0;padding:0}
+.ex-subs a,.ex-subs span{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 16px;border-radius:8px;font-weight:600;border:1px solid var(--c-line)}
+.ex-subs a{background:var(--c-green);border-color:var(--c-green);color:#fff;text-decoration:none}.ex-subs a:hover{background:var(--c-deep)}
+.ex-subs span{background:var(--c-soft);color:var(--c-ink)}.ex-subs small{font-weight:400;color:var(--c-muted)}
+.ex .ex-rows li{display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:center;margin:0;padding:18px 0;border:0;border-top:1px solid var(--c-line);border-radius:0;background:none;box-shadow:none;transform:none}
+.ex .ex-rows li:last-child{border-bottom:1px solid var(--c-line)}
+.ex .ex-rows h3{margin:0;font-size:1.15rem}.ex-rows p{grid-column:1;margin:0;color:var(--c-muted)}
+.ex-rows a,.ex-rows .soon{grid-column:2;grid-row:1/span 2;white-space:nowrap}
+.ex-rows a{color:var(--c-green);font-weight:700;padding:12px 0;text-underline-offset:4px}
+.soon{display:inline-block;background:var(--c-soft);color:var(--c-muted);border:1px solid var(--c-line);border-radius:6px;padding:7px 12px;font-size:.92rem;font-weight:600}
+.ex .ex-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px 32px}.ex .ex-why li{margin:0;padding:0;line-height:1.5;background:none;box-shadow:none;border:0}
+.ex a:focus-visible{outline:3px solid var(--c-gold);outline-offset:3px}
+@media(max-width:560px){.ex .ex-rows li{grid-template-columns:1fr}.ex-rows a,.ex-rows .soon{grid-column:1;grid-row:auto;justify-self:start}.ex-rows .soon{margin-top:6px}}
+
+/* JAMB registration steps */
+.process-step{position:relative;max-width:820px;margin:0 auto 14px;padding:20px 22px 20px 74px;background:#fff;border:1px solid var(--c-line);border-radius:10px}
+.process-step .step-number{position:absolute;left:20px;top:20px;width:38px;height:38px;border-radius:50%;background:var(--c-green);color:#fff;font-weight:700;display:grid;place-items:center}
+.process-step h3{margin:0 0 6px;color:var(--c-deep)}.process-step p{margin:0;line-height:1.6}
+.tip-box{margin-top:12px;padding:12px 14px;background:var(--c-soft);border-left:3px solid var(--c-gold)}
+.tip-box ul{margin:8px 0 0;padding-left:20px;list-style:disc}.tip-box ul li{margin:0;padding:2px 0;background:none;box-shadow:none;border:0}.tip-box ul li:before{content:none}
+
+/* About page text */
+.main-section .about-content,.main-section>h2,.main-section>h3{max-width:820px;margin-left:auto;margin-right:auto}
+.main-section{padding:32px 20px}.main-section>h2,.main-section>h3{color:var(--c-deep);line-height:1.2;margin-bottom:16px}.main-section>h2{font-size:clamp(1.8rem,5vw,2.6rem)}
+.about-content p,.about-content .feature-highlight,.about-content .decorative-quote{margin:0 0 16px;line-height:1.7}
+.about-content .feature-highlight{display:flex;gap:14px}.about-content .feature-icon{color:var(--c-green);font-size:1.2rem}
+.about-content .decorative-quote{padding:14px 18px;background:var(--c-soft);border-left:3px solid var(--c-gold);font-weight:600}
+main:has(.feature-card),.main-section{overflow-x:clip}

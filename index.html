@@ -86,10 +86,10 @@
                             <div class="dropdown-section">
                                 <h4>Exams & Tutorials <i class="fas fa-graduation-cap"></i></h4>
                                 <ul class="dropdown-links">
-                                    <li><a href="#">JAMB <i class="fas fa-file-alt"></i></a></li>
-                                    <li><a href="#">WAEC <i class="fas fa-certificate"></i></a></li>
-                                    <li><a href="#">NECO <i class="fas fa-award"></i></a></li>
-                                    <li><a href="#">GCE <i class="fas fa-book-open"></i></a></li>
+                                    <li><a href="/jamb/">JAMB <i class="fas fa-file-alt"></i></a></li>
+                                    <li><a href="/waec/">WAEC <i class="fas fa-certificate"></i></a></li>
+                                    <li><a href="/neco/">NECO <i class="fas fa-award"></i></a></li>
+                                    <li><a href="/gce/">GCE <i class="fas fa-book-open"></i></a></li>
                                     <li><a href="/admission/post-jamb/index.html">POST UTME <i class="fas fa-university"></i></a></li>
                                 </ul>
                             </div>
@@ -149,14 +149,14 @@
         <!-- Mobile Menu -->
         <div class="mobile-menu" id="mobileMenu">
             <ul class="mobile-links">
-                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="/"><i class="fas fa-home"></i> Home</a></li>
                 <li>
                     <a href="#" class="mobile-dropdown-toggle">
                         <span><i class="fas fa-cogs"></i> Services</span>
                         <i class="fas fa-chevron-down"></i>
                     </a>
                     <ul class="mobile-dropdown">
-                        <li><a href="./Quizzes/index.html"><i class="fas fa-brain"></i> Smart Quiz Arena</a></li>
+                        <li><a href="/Quizzes/index.html"><i class="fas fa-brain"></i> Smart Quiz Arena</a></li>
                         <li><a href="/admission/subject-combinations/index.html"><i class="fas fa-graduation-cap"></i> JAMB Subject Combos</a></li>
                         <li><a href="/admission/post-jamb/index.html"><i class="fas fa-university"></i> Post-UTME & Screening</a></li>
                         <li><a href="/admission/aggregate-calculator/index.html"><i class="fas fa-calculator"></i> Aggregate Calculator</a></li>
@@ -195,10 +195,10 @@
                                 <i class="fas fa-chevron-down"></i>
                             </a>
                             <ul class="mobile-nested-dropdown">
-                                <li><a href="#"><i class="fas fa-file-alt"></i> JAMB</a></li>
-                                <li><a href="#"><i class="fas fa-certificate"></i> WAEC</a></li>
-                                <li><a href="#"><i class="fas fa-award"></i> NECO</a></li>
-                                <li><a href="#"><i class="fas fa-book-open"></i> GCE</a></li>
+                                <li><a href="/jamb/"><i class="fas fa-file-alt"></i> JAMB</a></li>
+                                <li><a href="/waec/"><i class="fas fa-certificate"></i> WAEC</a></li>
+                                <li><a href="/neco/"><i class="fas fa-award"></i> NECO</a></li>
+                                <li><a href="/gce/"><i class="fas fa-book-open"></i> GCE</a></li>
                                 <li><a href="/admission/post-jamb/index.html"><i class="fas fa-university"></i> POST UTME</a></li>
                             </ul>
                         </li>
@@ -251,7 +251,7 @@
         <div class="hero-card">
           <h3 style="margin:0 0 8px">Quick Explore</h3>
           <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <button class="explore" onclick="openPanel('learning')"><a href="learning-hub.htm">Learning Hub</a></button>
+            <button class="explore" onclick="openPanel('learning')"><a href="/notes/index.htm">Learning Hub</a></button>
             <button class="explore" onclick="openPanel('exams')">Exams & Tutorials</button>
             <button class="explore" onclick="openPanel('tech')">Tech Careers</button>
             <button class="explore" onclick="alertMaintenance('Media TV')">OAE Media TV</button>
@@ -870,7 +870,7 @@
       <div class="closing-statement" style="max-width:900px;margin:0 auto;background:linear-gradient(135deg,var(--oae-green),var(--c-green));color:white;padding:48px;border-radius:16px;text-align:center;box-shadow:0 12px 36px rgba(0,132,72,0.2)">
         <h2 style="margin:0 0 20px;font-size:1.8rem;color:white">Transforming Education for the Digital Age</h2>
         <p style="margin:0 0 24px;font-size:1.05rem;line-height:1.7;color:rgba(255,255,255,0.95)">OAE blends strong academic foundations with modern digital literacy to prepare students for success in an increasingly technology-driven world. Our approach ensures learners are not only exam-ready but also future-ready.</p>
-        <button class="btn-primary" onclick="location.href='signup.htm'" style="padding:14px 32px;font-size:1.05rem;background:white;color:var(--oae-green);border:none;cursor:pointer;font-weight:600">Start Your Learning Journey</button>
+        <button class="btn-primary" onclick="location.href='/signup/'" style="padding:14px 32px;font-size:1.05rem;background:white;color:var(--oae-green);border:none;cursor:pointer;font-weight:600">Start Your Learning Journey</button>
       </div>
     </section>
 
@@ -1149,7 +1149,7 @@
 
       <!-- Comparison Footer -->
       <div style="text-align:center;margin-top:40px;padding:20px;background:var(--c-soft);border-radius:12px">
-        <p style="margin:0;color:var(--c-muted);font-size:0.95rem">Need help choosing a plan? <a href="contact.htm" style="color:var(--oae-green);font-weight:600;text-decoration:none">Contact us</a></p>
+        <p style="margin:0;color:var(--c-muted);font-size:0.95rem">Need help choosing a plan? <a href="/contact/" style="color:var(--oae-green);font-weight:600;text-decoration:none">Contact us</a></p>
       </div>
     </section>
 
@@ -1176,7 +1176,7 @@
         <!-- CTA Buttons -->
         <div style="display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-top:48px;align-items:center">
           <!-- Primary CTA Button -->
-          <a href="signup.htm" style="display:inline-flex;align-items:center;justify-content:center;padding:18px 48px;background:#ffffff;color:var(--c-green);border:none;border-radius:12px;font-weight:800;font-size:1.1rem;cursor:pointer;text-decoration:none;transition:all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);box-shadow:0 12px 32px rgba(0,0,0,0.3);gap:10px" 
+          <a href="/signup/" style="display:inline-flex;align-items:center;justify-content:center;padding:18px 48px;background:#ffffff;color:var(--c-green);border:none;border-radius:12px;font-weight:800;font-size:1.1rem;cursor:pointer;text-decoration:none;transition:all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);box-shadow:0 12px 32px rgba(0,0,0,0.3);gap:10px" 
              onmouseover="this.style.transform='translateY(-5px)';this.style.boxShadow='0 16px 40px rgba(0,0,0,0.4)'" 
              onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 12px 32px rgba(0,0,0,0.3)'">
             <i class="fas fa-rocket" style="font-size:1.2rem"></i>
@@ -1279,10 +1279,10 @@
   <div class="footer-grid">
     <div class="footer-col">
       <h3>About OAE</h3>
-      <a href="#">Who We Are</a>
-      <a href="#">Our Mission</a>
-      <a href="#">Our Team</a>
-      <a href="#">Our Story</a>
+      <a href="/about/#who-we-are">Who We Are</a>
+      <a href="/about/#mission">Our Mission</a>
+      <a href="/about/#team">Our Team</a>
+      <a href="/about/#story">Our Story</a>
       <a href="/volunteer/">Volunteer</a>
     </div>
 
@@ -1297,11 +1297,11 @@
 
     <div class="footer-col">
       <h3>Exam Categories</h3>
-      <a href="#">JAMB Resources</a>
-      <a href="#">WAEC Materials</a>
-      <a href="#">NECO Guides</a>
+      <a href="/jamb/">JAMB Resources</a>
+      <a href="/waec/">WAEC Materials</a>
+      <a href="/neco/">NECO Guides</a>
       <a href="#">Post-UTME</a>
-      <a href="#">Mock Exams</a>
+      <a href="/Quizzes/Exam/jamb/mock/full/index.htm">Mock Exams</a>
     </div>
 
     <div class="footer-col">

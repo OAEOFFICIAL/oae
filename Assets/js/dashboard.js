@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const userDataStr = localStorage.getItem('oae_user');
     if (!userDataStr) {
         // Not logged in! Redirect instantly.
-        window.location.href = 'login.htm';
+        window.location.href = '/login/';
         return;
     }
 
@@ -268,7 +268,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 3. Logout Logic
     logoutBtn.addEventListener('click', () => {
         localStorage.removeItem('oae_user');
-        window.location.href = 'login.htm';
+        window.location.href = '/login/';
     });
 
     // 4. Target School Logic

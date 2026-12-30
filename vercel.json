@@ -1,4 +1,111 @@
 {
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/Exams/JAMB/Jamb-Process.htm",
+      "destination": "/jamb/registration/",
+      "permanent": false
+    },
+    {
+      "source": "/Exams/JAMB/jamb-process.htm",
+      "destination": "/jamb/registration/",
+      "permanent": false
+    },
+    {
+      "source": "/Exams/JAMB/:path*",
+      "destination": "/jamb/",
+      "permanent": false
+    },
+    {
+      "source": "/Exams/WAEC/:path*",
+      "destination": "/waec/",
+      "permanent": false
+    },
+    {
+      "source": "/Exams/NECO/:path*",
+      "destination": "/neco/",
+      "permanent": false
+    },
+    {
+      "source": "/Exams/GCE/:path*",
+      "destination": "/gce/",
+      "permanent": false
+    },
+    {
+      "source": "/Service/JAMB/:path*",
+      "destination": "/jamb/",
+      "permanent": false
+    },
+    {
+      "source": "/Service/WAEC/:path*",
+      "destination": "/waec/",
+      "permanent": false
+    },
+    {
+      "source": "/Service/NECO/:path*",
+      "destination": "/neco/",
+      "permanent": false
+    },
+    {
+      "source": "/Exams/:path*",
+      "destination": "/exams/",
+      "permanent": false
+    },
+    {
+      "source": "/signup.htm",
+      "destination": "/signup/",
+      "permanent": false
+    },
+    {
+      "source": "/login.htm",
+      "destination": "/login/",
+      "permanent": false
+    },
+    {
+      "source": "/about.htm",
+      "destination": "/about/",
+      "permanent": false
+    },
+    {
+      "source": "/contact.htm",
+      "destination": "/contact/",
+      "permanent": false
+    },
+    {
+      "source": "/jamb.htm",
+      "destination": "/jamb/",
+      "permanent": false
+    },
+    {
+      "source": "/waec.htm",
+      "destination": "/waec/",
+      "permanent": false
+    },
+    {
+      "source": "/neco.htm",
+      "destination": "/neco/",
+      "permanent": false
+    },
+    {
+      "source": "/gce.htm",
+      "destination": "/gce/",
+      "permanent": false
+    },
+    {
+      "source": "/exams.htm",
+      "destination": "/exams/",
+      "permanent": false
+    },
+    {
+      "source": "/jamb-process.htm",
+      "destination": "/jamb/registration/",
+      "permanent": false
+    },
+    {
+      "source": "/About.htm",
+      "destination": "/about/",
+      "permanent": false
+    }
+  ]
 }

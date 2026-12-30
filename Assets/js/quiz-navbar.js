@@ -85,7 +85,7 @@
         if (quizJoinBtn) {
             quizJoinBtn.addEventListener('click', function() {
                 if (!userDataStr) {
-                    window.location.href = '/signup.htm';
+                    window.location.href = '/signup/';
                 } else {
                     window.location.href = '/dashboard.html';
                 }
@@ -95,7 +95,7 @@
         if (quizJoinMobile) {
             quizJoinMobile.addEventListener('click', function() {
                 if (!userDataStr) {
-                    window.location.href = '/signup.htm';
+                    window.location.href = '/signup/';
                 } else {
                     window.location.href = '/dashboard.html';
                 }

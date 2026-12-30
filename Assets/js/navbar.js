@@ -85,9 +85,9 @@
 
             // Define our global searchable database
             const searchDatabase = [
-                { title: "JAMB Past Questions & Preparation", keywords: "jamb utme past questions cbt exam practice", url: "/Service/JAMB/Index.htm", type: "Exam Hub" },
-                { title: "WAEC Resources", keywords: "waec weac past questions theory objective", url: "/Service/WAEC/Index.htm", type: "Exam Hub" },
-                { title: "NECO Preparation", keywords: "neco exams past questions secondary", url: "/Service/NECO/Index.htm", type: "Exam Hub" },
+                { title: "JAMB Past Questions & Preparation", keywords: "jamb utme past questions cbt exam practice", url: "/jamb/", type: "Exam Hub" },
+                { title: "WAEC Resources", keywords: "waec weac past questions theory objective", url: "/waec/", type: "Exam Hub" },
+                { title: "NECO Preparation", keywords: "neco exams past questions secondary", url: "/neco/", type: "Exam Hub" },
                 { title: "Post-UTME Guide & Resources", keywords: "post utme post-jamb screening guide admission", url: "/admission/post-jamb/index.html", type: "Admission" },
                 { title: "Aggregate Score Calculator", keywords: "aggregate calculator calculate score chances ui unilag oau", url: "/admission/aggregate-calculator/index.html", type: "Tool" },
                 { title: "Subject Combination Verifier", keywords: "subject combination jamb subjects course requirements", url: "/admission/subject-combinations/index.html", type: "Tool" },
@@ -224,7 +224,7 @@
             // Unauthenticated
             joinBtns.forEach(btn => {
                 if (btn.tagName !== 'A') {
-                    btn.addEventListener('click', () => { window.location.href = '/login.htm'; });
+                    btn.addEventListener('click', () => { window.location.href = '/login/'; });
                 }
             });
         }
@@ -233,7 +233,7 @@
         const quizBtnMobile = document.querySelector('.quiz-btn-mobile');
         if (quizBtnMobile) {
             quizBtnMobile.addEventListener('click', function() {
-                window.location.href = '/jamb.htm';
+                window.location.href = '/jamb/';
             });
         }
         

@@ -1,11 +1,12 @@
-const CACHE_NAME = 'oae-cache-v2';
+const CACHE_NAME = 'oae-cache-v3';
 const urlsToCache = [
   '/',
   '/index.html',
+  '/Assets/css/colors.css',
   '/Assets/css/style.css',
   '/Assets/css/navbar.css',
   '/Assets/js/navbar.js',
-  '/OAE.png'
+  '/oae.png'
 ];
 
 // Install Event

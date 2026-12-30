@@ -1,34 +1,35 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Exams & Tutorials | OAE</title>
-  <link rel="stylesheet" href="../../Assets/css/style.css">
-  <link rel="stylesheet" href="../../Assets/css/navbar.css">
-  <link rel="stylesheet" href="../../Assets/css/animations.css">
-  <link rel="stylesheet" href="../../Assets/css/footer.css">
-  <link rel="stylesheet" href="../../Assets/css/layout.css">
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-  <script defer src="../../Assets/js/animations.js"></script>
-  <script defer src="../../Assets/js/enhance-ui.js"></script>
-<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NECO SSCE Preparation | OAE</title>
+  <meta name="description" content="Free NECO SSCE study materials and practice tests from Oluwatosin Academy of Excellence (OAE).">
+  <link rel="stylesheet" href="/Assets/css/animations.css">
+  <link rel="stylesheet" href="/Assets/css/style.css">
+  <link rel="stylesheet" href="/Assets/css/footer.css">
+  <link rel="stylesheet" href="/Assets/css/navbar.css">
+  <link rel="stylesheet" href="/Assets/css/layout.css">
+  <link rel="stylesheet" href="/Assets/css/exam-page.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css">
+  <script defer src="/Assets/js/animations.js"></script>
+  <script defer src="/Assets/js/enhance-ui.js"></script>
+  <script defer src="/Assets/js/navbar.js"></script>
 </head>
 <body>
-  
-    <!-- Fixed Sticky Navbar -->
-    <nav class="navbar">
+<nav class="navbar">
         <!-- Logo - Left side -->
         <div class="logo-section">
-                <img src="../../OAE.png" alt="OAE"class="logoimg">
+                <img src="/oae.png" alt="OAE"class="logoimg">
         </div>
 
         <!-- Search Section - Middle -->
         <div class="middle-section">
             <div class="search-section">
                 <i class="fas fa-search"></i>
-                <input type="text" placeholder="Search lessons, exams, careers...">
-                <button class="search-btn">Search</button>
+                <input type="search" id="site-search" placeholder="Search lessons, exams, careers...">
+                <button class="search-btn" id="search-btn">Search</button>
             </div>
         </div>
 
@@ -45,10 +46,10 @@
                         <div class="dropdown-section">
                             <h4> <i class="fas fa-cogs"></i> Services </h4>
                             <ul class="dropdown-links">
-                                <li><a href="#">Smart Quiz Arena <i class="fas fa-brain"></i></a></li>
-                                <li><a href="#">JAMB / WAEC / NECO Prep <i class="fas fa-graduation-cap"></i></a></li>
-                                <li><a href="#">Post-UTME & School Screening <i class="fas fa-university"></i></a></li>
-                                <li><a href="#">Admissions Support <i class="fas fa-hands-helping"></i></a></li>
+                                <li><a href="/Quizzes/index.html">Smart Quiz Arena <i class="fas fa-brain"></i></a></li>
+                                <li><a href="/admission/subject-combinations/index.html">JAMB Subject Combos <i class="fas fa-graduation-cap"></i></a></li>
+                                <li><a href="/admission/post-jamb/index.html">Post-UTME & School Screening <i class="fas fa-university"></i></a></li>
+                                <li><a href="/admission/aggregate-calculator/index.html">Aggregate Calculator <i class="fas fa-calculator"></i></a></li>
                                 <li><a href="#">Scholarships & Opportunities <i class="fas fa-award"></i></a></li>
                                 <li><a href="#">Learning Hub <i class="fas fa-book"></i></a></li>
                                 <li><a href="#">Past Questions & Solutions <i class="fas fa-file-alt"></i></a></li>
@@ -81,11 +82,11 @@
                             <div class="dropdown-section">
                                 <h4>Exams & Tutorials <i class="fas fa-graduation-cap"></i></h4>
                                 <ul class="dropdown-links">
-                                    <li><a href="#">JAMB <i class="fas fa-file-alt"></i></a></li>
-                                    <li><a href="#">WAEC <i class="fas fa-certificate"></i></a></li>
-                                    <li><a href="#">NECO <i class="fas fa-award"></i></a></li>
-                                    <li><a href="#">GCE <i class="fas fa-book-open"></i></a></li>
-                                    <li><a href="#">POST UTME <i class="fas fa-university"></i></a></li>
+                                    <li><a href="/jamb/">JAMB <i class="fas fa-file-alt"></i></a></li>
+                                    <li><a href="/waec/">WAEC <i class="fas fa-certificate"></i></a></li>
+                                    <li><a href="/neco/">NECO <i class="fas fa-award"></i></a></li>
+                                    <li><a href="/gce/">GCE <i class="fas fa-book-open"></i></a></li>
+                                    <li><a href="/admission/post-jamb/index.html">POST UTME <i class="fas fa-university"></i></a></li>
                                 </ul>
                             </div>
                             
@@ -129,6 +130,7 @@
     </div>
 
 </li>
+                <li class="nav-volunteer"><a href="/volunteer/">Volunteer</a></li>
             </ul>
 
             <!-- Join OAE Button -->
@@ -143,17 +145,17 @@
         <!-- Mobile Menu -->
         <div class="mobile-menu" id="mobileMenu">
             <ul class="mobile-links">
-                <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="/"><i class="fas fa-home"></i> Home</a></li>
                 <li>
                     <a href="#" class="mobile-dropdown-toggle">
                         <span><i class="fas fa-cogs"></i> Services</span>
                         <i class="fas fa-chevron-down"></i>
                     </a>
                     <ul class="mobile-dropdown">
-                        <li><a href="#"><i class="fas fa-brain"></i> Smart Quiz Arena</a></li>
-                        <li><a href="#"><i class="fas fa-graduation-cap"></i> JAMB / WAEC / NECO Prep</a></li>
-                        <li><a href="#"><i class="fas fa-university"></i> Post-UTME & School Screening</a></li>
-                        <li><a href="#"><i class="fas fa-hands-helping"></i> Admissions Support</a></li>
+                        <li><a href="/Quizzes/index.html"><i class="fas fa-brain"></i> Smart Quiz Arena</a></li>
+                        <li><a href="/admission/subject-combinations/index.html"><i class="fas fa-graduation-cap"></i> JAMB Subject Combos</a></li>
+                        <li><a href="/admission/post-jamb/index.html"><i class="fas fa-university"></i> Post-UTME & Screening</a></li>
+                        <li><a href="/admission/aggregate-calculator/index.html"><i class="fas fa-calculator"></i> Aggregate Calculator</a></li>
                         <li><a href="#"><i class="fas fa-award"></i> Scholarships & Opportunities</a></li>
                         <li><a href="#"><i class="fas fa-book"></i> Learning Hub</a></li>
                         <li><a href="#"><i class="fas fa-file-alt"></i> Past Questions & Solutions</a></li>
@@ -189,11 +191,11 @@
                                 <i class="fas fa-chevron-down"></i>
                             </a>
                             <ul class="mobile-nested-dropdown">
-                                <li><a href="#"><i class="fas fa-file-alt"></i> JAMB</a></li>
-                                <li><a href="#"><i class="fas fa-certificate"></i> WAEC</a></li>
-                                <li><a href="#"><i class="fas fa-award"></i> NECO</a></li>
-                                <li><a href="#"><i class="fas fa-book-open"></i> GCE</a></li>
-                                <li><a href="#"><i class="fas fa-university"></i> POST UTME</a></li>
+                                <li><a href="/jamb/"><i class="fas fa-file-alt"></i> JAMB</a></li>
+                                <li><a href="/waec/"><i class="fas fa-certificate"></i> WAEC</a></li>
+                                <li><a href="/neco/"><i class="fas fa-award"></i> NECO</a></li>
+                                <li><a href="/gce/"><i class="fas fa-book-open"></i> GCE</a></li>
+                                <li><a href="/admission/post-jamb/index.html"><i class="fas fa-university"></i> POST UTME</a></li>
                             </ul>
                         </li>
                         
@@ -220,31 +222,47 @@
                 <li><a href="#"><i class="fas fa-tv"></i> Media TV</a></li>
                 <li><a href="#"><i class="fas fa-users"></i> Community</a></li>
                 <li><a href="#"><i class="fas fa-book-open"></i> Resources</a></li>
+                <li><a href="/volunteer/"><i class="fas fa-hands-helping"></i> Volunteer</a></li>
                 <li><a href="#" class="join-btn-mobile" >Join OAE</a></li>
                 <li><a href="#" class="quiz-btn-mobile">Take Quiz</a></li>
             </ul>
         </div>
     </nav>
 
-
-  <main class="section">
-    <h2>Exams & Tutorials</h2>
-    <p class="muted">Exam-focused resources. Choose an exam below.</p>
-    <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
-      <a class="menu-item" href="../../jamb.htm">JAMB</a>
-      <button class="menu-item" onclick="alert('WAEC content coming soon')">WAEC</button>
-      <button class="menu-item" onclick="alert('NECO content coming soon')">NECO</button>
-      <button class="menu-item" onclick="alert('GCE content coming soon')">GCE</button>
-    </div>
+  <main class="ex">
+    <header class="ex-top"><h1>NECO SSCE Preparation</h1><p>Comprehensive study materials and practice tests for NECO Senior School Certificate Examinations.</p><a class="ex-btn" href="/Quizzes/quiz.htm?exam=neco">Start Quizzing</a></header>
+    <section class="ex-block"><h2>Available Subjects</h2>
+      <ul class="ex-subs">
+        <li><span>Mathematics<small>Coming soon</small></span></li>
+        <li><span>English<small>Coming soon</small></span></li>
+        <li><span>Physics<small>Coming soon</small></span></li>
+        <li><span>Chemistry<small>Coming soon</small></span></li>
+        <li><span>Biology<small>Coming soon</small></span></li>
+        <li><span>Economics<small>Coming soon</small></span></li>
+        <li><span>Government<small>Coming soon</small></span></li>
+        <li><span>History<small>Coming soon</small></span></li>
+      </ul>
+    </section>
+    <section class="ex-block"><h2>What you can do here</h2>
+      <ul class="ex-rows">
+      <li><h3>Smart Quiz Arena</h3><p>Practice with curated NECO past questions organized by subject and topic.</p><a href="/Quizzes/quiz.htm?exam=neco">Start Quizzing</a></li>
+      <li><h3>Tutorials &amp; Resources</h3><p>Video tutorials, downloadable notes, and study materials for all NECO subjects.</p><a href="/notes/index.htm">View Notes</a></li>
+      <li><h3>Exam Schedule &amp; Info</h3><p>Latest NECO exam dates, registration guidelines, and important announcements.</p><span class="soon">Coming soon</span></li>
+      <li><h3>Admission Guidance</h3><p>Guide to tertiary education admission after NECO results and university selection.</p><a href="/admission/post-jamb/index.html">Learn More</a></li>
+      <li><h3>Community &amp; Support</h3><p>Join our NECO community for peer support, tips, and shared learning resources.</p><a href="https://t.me/OAECONNECT">Join on Telegram</a></li>
+      </ul>
+    </section>
+    <section class="ex-block"><h2>Why choose OAE for NECO?</h2>
+      <ul class="ex-why">
+        <li><strong>Subject Expertise:</strong> Comprehensive coverage of all NECO subjects</li>
+        <li><strong>Practice Materials:</strong> Real past questions and model answers</li>
+        <li><strong>Flexible Learning:</strong> Learn at your own pace with video tutorials</li>
+        <li><strong>Peer Learning:</strong> Connect with other NECO students in our community</li>
+        <li><strong>Free Resources:</strong> Access most materials without cost</li>
+        <li><strong>Updated Info:</strong> Latest NECO news and exam updates</li>
+      </ul>
+    </section>
   </main>
-
-  
-
-  <script src="../../Assets/js/home.js" defer></script>
-  <script src="../../Assets/js/navbar.js" defer></script>
-
-
-
 
 <footer class="oae-footer">
 
@@ -267,7 +285,7 @@
   <!-- TOP SECTION: Mission, Vision, Ambition (Summarized) -->
   <div class="footer-top">
     <div class="mission-container">
-      <img src="../../oaepic2.png" alt="OAE Mission" class="mission-img">
+      <img src="/oaepic2.png" alt="OAE Mission" class="mission-img">
       <div class="mission-text">
         <p class="footer-mission-summary">
           OAE is committed to delivering high-quality digital education from Nigeria to learners across Africa and the world. We provide verified exam preparation resources, tech tutorials, AI-enabled learning tools, and Web3-ready career pathways, helping students succeed academically and develop practical skills for the future.
@@ -290,11 +308,11 @@
   <div class="footer-grid">
     <div class="footer-col">
       <h3>About OAE</h3>
-      <a href="#">Who We Are</a>
-      <a href="#">Our Mission</a>
-      <a href="#">Our Team</a>
-      <a href="#">Our Story</a>
-      <a href="#">Careers</a>
+      <a href="/about/#who-we-are">Who We Are</a>
+      <a href="/about/#mission">Our Mission</a>
+      <a href="/about/#team">Our Team</a>
+      <a href="/about/#story">Our Story</a>
+      <a href="/volunteer/">Volunteer</a>
     </div>
 
     <div class="footer-col">
@@ -308,11 +326,11 @@
 
     <div class="footer-col">
       <h3>Exam Categories</h3>
-      <a href="#">JAMB Resources</a>
-      <a href="#">WAEC Materials</a>
-      <a href="#">NECO Guides</a>
+      <a href="/jamb/">JAMB Resources</a>
+      <a href="/waec/">WAEC Materials</a>
+      <a href="/neco/">NECO Guides</a>
       <a href="#">Post-UTME</a>
-      <a href="#">Mock Exams</a>
+      <a href="/Quizzes/Exam/jamb/mock/full/index.htm">Mock Exams</a>
     </div>
 
     <div class="footer-col">
@@ -340,6 +358,5 @@
     </div>
   </div>
 </footer>
-
 </body>
 </html>

@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', function(){
     if (password === 'demo' && !users.find(u => u.email === email)) {
         setMsg('Demo Login successful. Redirecting...', true); 
         localStorage.setItem('oae_user', JSON.stringify({ name: "Demo User", email: email }));
-        setTimeout(()=> window.location='dashboard.html', 800);
+        setTimeout(()=> window.location='/dashboard.html', 800);
         return;
     }
     
@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function(){
         if (!validUser.termsAccepted) {
             setMsg('Please sign up again and accept the Terms and Conditions to continue.', false);
             setTimeout(() => {
-                window.location.href = 'signup.htm';
+                window.location.href = '/signup/';
             }, 2000);
             return;
         }
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function(){
         }
         
         localStorage.setItem('oae_user', JSON.stringify(sessionData));
-        setTimeout(()=> window.location='dashboard.html', 800); 
+        setTimeout(()=> window.location='/dashboard.html', 800); 
     } else { 
         setMsg('<i class="fas fa-exclamation-triangle"></i> Invalid email or password. Please try again.', false); 
     }

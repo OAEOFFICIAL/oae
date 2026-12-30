@@ -1,3 +1,4 @@
+@import url("/Assets/css/colors.css");
 /* =========================================
    JAMB HUB SPECIFIC STYLES
    Purpose: Quote boxes, info cards, extras
@@ -6,19 +7,19 @@
 
 /* JAMB Hub Specific Styles */
 .quote-box {
-    background: linear-gradient(135deg, #f3fff3 0%, #ffffff 100%);
-    border: 2px solid green;
+    background: linear-gradient(135deg, var(--c-soft) 0%, #ffffff 100%);
+    border: 2px solid var(--c-green);
     border-radius: 12px;
     padding: 24px;
     margin: 24px auto;
     max-width: 800px;
     text-align: center;
-    box-shadow: 0 2px 12px rgba(31,185,128,0.08);
+    box-shadow: 0 2px 12px rgba(0,132,72,0.08);
 }
 
 .quote-text {
     font-size: clamp(1.1rem, 2.5vw, 1.3rem);
-    color: green;
+    color: var(--c-green);
     font-style: italic;
     line-height: 1.6;
 }
@@ -34,11 +35,11 @@
 
 .info-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 16px rgba(31,185,128,0.12);
+    box-shadow: 0 4px 16px rgba(0,132,72,0.12);
 }
 
 .info-card h3 {
-    color: green;
+    color: var(--c-green);
     font-size: clamp(1.2rem, 3vw, 1.4rem);
     margin: 0 0 16px 0;
     display: flex;
@@ -47,14 +48,14 @@
 }
 
 .info-card p {
-    color: #444;
+    color: var(--c-muted);
     line-height: 1.6;
     margin: 0;
 }
 
 .highlight-box {
-    background: #f3fff3;
-    border-left: 4px solid green;
+    background: var(--c-soft);
+    border-left: 4px solid var(--c-green);
     padding: 20px;
     margin: 20px 0;
     border-radius: 0 8px 8px 0;
@@ -64,7 +65,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: green;
+    background: var(--c-green);
     color: #fff;
     padding: 10px 20px;
     border-radius: 6px;
@@ -75,7 +76,7 @@
 }
 
 .cta-button:hover {
-    background: green;
+    background: var(--c-green);
 }
 
 .extras-section {
@@ -100,12 +101,12 @@
 
 .extra-card i {
     font-size: 2rem;
-    color: green;
+    color: var(--c-green);
     margin-bottom: 12px;
 }
 
 .welcome-note {
-    background: #f8f9fa;
+    background: var(--c-soft);
     border-radius: 12px;
     padding: 24px;
     margin: 32px 0;

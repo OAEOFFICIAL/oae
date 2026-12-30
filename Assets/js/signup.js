@@ -169,7 +169,7 @@ document.addEventListener("DOMContentLoaded", () => {
     localStorage.setItem('oae_user', JSON.stringify(sessionData));
 
     setTimeout(() => {
-      window.location.href = "dashboard.html";
+      window.location.href = "/dashboard.html";
     }, 1500);
   });
 });

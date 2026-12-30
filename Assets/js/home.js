@@ -180,19 +180,11 @@
     }
   }
 
-  // search button (simple demo)
+  // Search itself lives in navbar.js. This only puts the cursor in the box when it is empty.
   function setupSearch() {
-    const btn = document.getElementById('search-btn');
-    if (!btn) return;
-    btn.addEventListener('click', function(){
-      const q = (document.getElementById('site-search') || {}).value || '';
-      const t = q.trim();
-      if (!t) {
-        alert('Type something to search (demo).');
-        return;
-      }
-      alert(`Searching for "${t}"... (Search results will be added soon)`);
-    });
+    const btn = document.getElementById('search-btn'), input = document.getElementById('site-search');
+    if (!btn || !input) return;
+    btn.addEventListener('click', function(){ if (!input.value.trim()) input.focus(); });
   }
 
   // prevent dropdown close when interacting inside
