@@ -85,13 +85,30 @@ function buildTab(book, name) {
   sheet.getRange(1, 1, size + 1, heads.length).createFilter();
   SpreadsheetApp.flush(); return rows.length;
 }
+// Puts back the first ' or + that Sheets removed when the questions came in. It touches no other cell.
+function repair() {
+  const began = Date.now(), book = SpreadsheetApp.getActiveSpreadsheet(), done = PropertiesService.getDocumentProperties(), order = SUBJECTS.concat(['Theory', 'Passages']); let left = 0;
+  for (let i = 0; i < order.length; i++) {
+    const name = order[i], heads = TABS[name], sheet = book.getSheetByName(name); if (done.getProperty('repaired ' + name)) continue;
+    if (Date.now() - began > 240000) return say(book, 'NOT FINISHED YET: ' + i + ' of ' + order.length + ' tabs are checked. Press Run again.');
+    const come = JSON.parse(UrlFetchApp.fetch(SITE + '/quizzes/data/move/' + name.toLowerCase().replace(/[^a-z]+/g, '-') + '.json').getContentText('UTF-8')), key = heads.indexOf(name === 'Passages' ? 'Code' : 'ID'), want = {};
+    come.rows.forEach(v => { const x = {}; come.columns.forEach((c, n) => { x[c] = v[n]; }); want[x.ID || x.Code] = x; });
+    const now = () => sheet.getRange(2, 1, sheet.getLastRow() - 1, heads.length).getDisplayValues();
+    const wrong = () => { const out = []; now().forEach((v, n) => { const x = want[v[key].trim()]; if (x) heads.forEach((h, c) => { const good = plainRow({ [h]: x[h] })[h]; if (/^['+]/.test(good) && v[c].trim() === good.slice(1).trim()) out.push([n + 2, c + 1, x[h], STYLED.indexOf(h) >= 0]); }); }); return out; };
+    const cells = wrong(); cells.forEach(c => sheet.getRange(c[0], c[1]).setRichTextValue(rich(c[2], c[3]))); SpreadsheetApp.flush();
+    const still = cells.length ? wrong().length : 0; if (cells.length && name !== 'Passages') read(name, false);
+    console.log(name + ': ' + cells.length + ' cells corrected' + (still ? ', ' + still + ' STILL WRONG' : '')); if (still) left += still; else done.setProperty('repaired ' + name, '1');
+  }
+  say(book, left ? 'REPAIR STOPPED: ' + left + ' cells are still wrong. Send Claude a picture of this.' : 'REPAIR FINISHED. All tabs are correct.');
+}
 function typed(book, name) {
   const sheet = book.getSheetByName(name); if (!sheet || sheet.getLastRow() < 2) return [];
   const all = sheet.getRange(1, 1, sheet.getLastRow(), sheet.getLastColumn()).getDisplayValues(), heads = all.shift(); return all.map(v => toRow(heads, v)).filter(r => !isEmpty(r));
 }
 // <u>, <b> and <i> become real underline, bold and italic in the cell
 function rich(value, styledCell) {
-  const make = SpreadsheetApp.newRichTextValue(), s = String(value == null ? '' : value); if (!styledCell || !/<\/?[ubi]>/.test(s)) return make.setText(s).build();
+  // Sheets removes a ' or + at the start of a cell, unless one more ' stands before it
+  const make = SpreadsheetApp.newRichTextValue(), s = String(value == null ? '' : value).replace(/^((?:<[ubi]>)*)(['+])/, "$1'$2"); if (!styledCell || !/<\/?[ubi]>/.test(s)) return make.setText(s).build();
   const on = { u: 0, b: 0, i: 0 }, runs = []; let plain = '';
   s.split(/(<\/?[ubi]>)/).forEach(t => { const m = t.match(/^<(\/?)([ubi])>$/); if (m) { on[m[2]] = m[1] ? 0 : 1; return; } if (t && (on.u || on.b || on.i)) runs.push([plain.length, plain.length + t.length, on.u, on.b, on.i]); plain += t; });
   make.setText(plain); runs.forEach(r => { const st = SpreadsheetApp.newTextStyle(); if (r[2]) st.setUnderline(true); if (r[3]) st.setBold(true); if (r[4]) st.setItalic(true); make.setTextStyle(r[0], r[1], st.build()); }); return make.build();
