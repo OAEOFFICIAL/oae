@@ -7,7 +7,7 @@
     academic: ['Academic Team', 'For you if you enjoy teaching or solving questions, or you want to learn how to teach and explain things with confidence.', [
       { n: 'subjects', q: 'Which subjects can you help with?', many: true, o: ['English', 'Mathematics', 'Biology', 'Chemistry', 'Physics', 'Economics', 'Government', 'Literature', 'CRS', 'IRS', 'Commerce', 'Accounting', 'Geography'] },
       { n: 'focus', q: 'What would you like to do most?', o: ['Teach', 'Set questions', 'Check answers'] }]],
-    community: ['Community and Engagement Team', 'For you if you like talking to people and sharing opportunities, or you want to learn how to manage and grow an online community.', [
+    community: ['Community and Engagement Team', 'For you if you like talking to people, sharing opportunities, or reaching out to schools, tutorial centres and sponsors, or you want to learn how to manage and grow a community.', [
       { n: 'focus', q: 'Who would you like to work with?', o: ['Students in my school', 'JAMB students', 'Freshers'] }]],
     press: ['Press Team', 'For you if you follow school, JAMB, WAEC and NECO news, or you want to learn how to find, check and write news.', [
       { n: 'subjects', q: 'Which news can you cover?', many: true, o: ['My school', 'JAMB', 'WAEC', 'NECO'] }]],

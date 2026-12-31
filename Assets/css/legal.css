@@ -161,6 +161,11 @@ body.legal-page {
   font-weight: 800;
 }
 
+/* Keeps a linked heading clear of the fixed navbar */
+.legal-content h2[id] {
+  scroll-margin-top: 90px;
+}
+
 .legal-content h2:first-of-type {
   margin-top: 0;
 }

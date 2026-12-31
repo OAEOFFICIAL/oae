@@ -48,7 +48,7 @@
   /* Teams. In each drawing, the paths after the bar are drawn in gold. */
   var T = [
     ['academic', 'Academic', 'Teach, set questions, or learn how to explain things with confidence.', 'M75 32C60 22 38 20 18 24V92C38 88 60 90 75 100M75 32C90 22 112 20 132 24V92C112 88 90 90 75 100M75 32V100M32 42C42 41 52 43 61 47M32 58C42 57 52 59 61 63|M90 62L98 71L117 46'],
-    ['community', 'Community and Engagement', 'Talk to students and share opportunities, or learn how to grow an online community.', 'M22 22H92Q100 22 100 30V62Q100 70 92 70H50L32 86V70H22Q14 70 14 62V30Q14 22 22 22ZM112 46H128Q136 46 136 54V84Q136 92 128 92H120V106L104 92H74Q66 92 66 84|M32 40H82M32 54H64'],
+    ['community', 'Community and Engagement', 'Talk to students, share opportunities and reach out to schools, tutorial centres and sponsors, or learn how to do it.', 'M22 22H92Q100 22 100 30V62Q100 70 92 70H50L32 86V70H22Q14 70 14 62V30Q14 22 22 22ZM112 46H128Q136 46 136 54V84Q136 92 128 92H120V106L104 92H74Q66 92 66 84|M32 40H82M32 54H64'],
     ['press', 'Press', 'Share school, JAMB, WAEC and NECO news, or learn how to find, check and write it.', 'M18 20H112V100H28Q18 100 18 90ZM112 42H132V90Q132 100 122 100Q112 100 112 90M32 62H60V86H32ZM72 62H98M72 74H98M72 86H90|M32 36H98M32 48H76'],
     ['media', 'Digital Media', 'Run our social media pages, or learn how to create content people enjoy.', 'M50 10H100Q108 10 108 18V102Q108 110 100 110H50Q42 110 42 102V18Q42 10 50 10ZM68 20H82M54 84H84M54 94H72|M66 40L90 54L66 68Z'],
     ['creative', 'Creative', 'Design flyers and edit videos, or learn from the beginning.', 'M16 26H98V98H16ZM16 84L42 58L62 78L74 68L98 90M74 46A7 7 0 1 1 73.9 46|M134 16L108 64L104 80L116 69L142 21Z'],
