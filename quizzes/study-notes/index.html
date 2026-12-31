@@ -117,6 +117,15 @@
             box-shadow: 0 15px 35px rgba(0,132,72, 0.1);
         }
 
+        a.subject-card { text-decoration: none; }
+
+        .subject-card.coming-soon { cursor: default; opacity: 0.7; }
+        .subject-card.coming-soon:hover {
+            transform: none;
+            border-color: var(--card-border, #e2e8f0);
+            box-shadow: 0 10px 25px rgba(0,132,72, 0.05);
+        }
+
         .subj-icon {
             width: 50px;
             height: 50px;
@@ -413,6 +422,20 @@
         </div>
 
         <div class="library-container">
+            <h2 class="category-title"><i class="fas fa-language"></i> Languages</h2>
+            <div class="subjects-grid">
+                <!-- English Card -->
+                <a class="subject-card" href="/quizzes/study-notes/english/">
+                    <div class="subj-icon"><i class="fas fa-book"></i></div>
+                    <h3>English</h3>
+                    <p>From the alphabet to PhD level: grammar, vocabulary, oral English, essays and linguistics, with examples and quick checks.</p>
+                    <div class="subj-meta">
+                        <span><i class="fas fa-book-open"></i> 92 Topics</span>
+                        <span>View Notes <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+
             <h2 class="category-title"><i class="fas fa-flask"></i> Science & Technology</h2>
             <div class="subjects-grid">
                 <!-- Physics Card -->
@@ -421,30 +444,28 @@
                     <h3>Physics</h3>
                     <p>Master motion, electricity, and thermodynamics through intuitive analogies and formula breakdowns.</p>
                     <div class="subj-meta">
-                        <span><i class="fas fa-book-open"></i> 45 Topics</span>
+                        <span><i class="fas fa-book-open"></i> 1 Topic</span>
                         <span>View Notes <i class="fas fa-arrow-right"></i></span>
                     </div>
                 </div>
 
                 <!-- Biology Card -->
-                <div class="subject-card" onclick="openReader()">
+                <div class="subject-card coming-soon">
                     <div class="subj-icon" style="color:#3b82f6; background:rgba(59,130,246,0.1);"><i class="fas fa-dna"></i></div>
                     <h3 style="color:#1e3a8a;">Biology</h3>
                     <p>Understand the science of life. From cytology to genetics, detailed with clear illustrations.</p>
                     <div class="subj-meta" style="color:#3b82f6;">
-                        <span><i class="fas fa-book-open"></i> 62 Topics</span>
-                        <span>View Notes <i class="fas fa-arrow-right"></i></span>
+                        <span><i class="fas fa-clock"></i> Coming soon</span>
                     </div>
                 </div>
 
                 <!-- Chemistry Card -->
-                <div class="subject-card" onclick="openReader()">
+                <div class="subject-card coming-soon">
                     <div class="subj-icon" style="color:#8b5cf6; background:rgba(139,92,246,0.1);"><i class="fas fa-vial"></i></div>
                     <h3 style="color:#4c1d95;">Chemistry</h3>
                     <p>Demystify organic and inorganic chemistry with step-by-step reaction breakdowns.</p>
                     <div class="subj-meta" style="color:#8b5cf6;">
-                        <span><i class="fas fa-book-open"></i> 50 Topics</span>
-                        <span>View Notes <i class="fas fa-arrow-right"></i></span>
+                        <span><i class="fas fa-clock"></i> Coming soon</span>
                     </div>
                 </div>
             </div>
@@ -452,13 +473,12 @@
             <h2 class="category-title"><i class="fas fa-calculator"></i> Mathematics & Logic</h2>
             <div class="subjects-grid">
                 <!-- Mathematics Card -->
-                <div class="subject-card" onclick="openReader()">
+                <div class="subject-card coming-soon">
                     <div class="subj-icon" style="color:#ef4444; background:rgba(239,68,68,0.1);"><i class="fas fa-square-root-alt"></i></div>
                     <h3 style="color:#991b1b;">Mathematics</h3>
                     <p>Clear, step-by-step solutions to calculus, algebra, and geometry problems.</p>
                     <div class="subj-meta" style="color:#ef4444;">
-                        <span><i class="fas fa-book-open"></i> 80 Topics</span>
-                        <span>View Notes <i class="fas fa-arrow-right"></i></span>
+                        <span><i class="fas fa-clock"></i> Coming soon</span>
                     </div>
                 </div>
             </div>
