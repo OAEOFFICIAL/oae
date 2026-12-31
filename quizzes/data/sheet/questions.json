@@ -668,6 +668,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-003",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "easy",
+"passage": "P001",
+"instruction": "",
+"question": "'Humane', as used in the passage means",
+"options": [
+"sensible",
+"wise",
+"human",
+"benevolent"
+],
+"answer": 3,
+"explanation": "'Humane' in this context means compassionate, kind, and benevolent - showing sympathy and care for others.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-004",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "easy",
+"passage": "P001",
+"instruction": "",
+"question": "'We must consciously try to establish an equilibrium' implies that mankind must",
+"options": [
+"realistically find an equation",
+"strive not to be wasteful",
+"deliberately try to fight nature",
+"purposely find a balance"
+],
+"answer": 3,
+"explanation": "An 'equilibrium' means a state of balance. The author says mankind must consciously establish a balance between birth rate and death rate.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-005",
 "exam": "JAMB",
 "year": "1978",
@@ -773,6 +815,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-011",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P003",
+"instruction": "",
+"question": "'Frame of reference' in this passage means",
+"options": [
+"point of information",
+"range of authority",
+"economic pattern",
+"context of situation"
+],
+"answer": 3,
+"explanation": "'Frame of reference' means the context or set of criteria within which solutions must be sought, including available resources, expertise, social values, etc.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-012",
 "exam": "JAMB",
 "year": "1978",
@@ -833,6 +896,69 @@
 ],
 "answer": 2,
 "explanation": "The passage states that 'Either or both could be achieved only by the administration of oxygen in sufficient quantities.'",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-016",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P004",
+"instruction": "",
+"question": "'Conspires' (line 3) means",
+"options": [
+"ruins",
+"makes secret plans",
+"takes a wicked action",
+"combines"
+],
+"answer": 3,
+"explanation": "'Conspires' here means 'combines' or 'works together' - the weather combines with other factors to deny the climber time.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-017",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "easy",
+"passage": "P004",
+"instruction": "",
+"question": "'Regardless of terrain' (line 5) means",
+"options": [
+"even on easy ground",
+"despite the nature of the ground",
+"because of steeper gradients",
+"without considering the type of land"
+],
+"answer": 1,
+"explanation": "'Regardless of terrain' means 'despite the nature of the ground' - the weather is decisive no matter what the ground is like.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-018",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "hard",
+"passage": "P004",
+"instruction": "",
+"question": "'To live and have our being above the limit of natural acclimatization' (line 7) means",
+"options": [
+"to be protected from the effects of the weather",
+"to expect no protection from the bad weather",
+"to survive under unnatural weather conditions",
+"limit our natural desires to get acclimatized to the weather"
+],
+"answer": 0,
+"explanation": "The phrase means to be able to survive and function above the altitude where natural acclimatization is possible, i.e., protected by artificial means (oxygen).",
 "picture": ""
 },
 {
@@ -920,6 +1046,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-026",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "Only the <u>small fry</u> get punished for such social misdemeanors",
+"options": [
+"small boys",
+"unimportant people",
+"frightened people",
+"frivolous people"
+],
+"answer": 1,
+"explanation": "'Small fry' refers to unimportant or insignificant people, as opposed to the 'big fish' who escape punishment.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-027",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "He spoke <u>with his heart in his mouth</u>",
+"options": [
+"courageously",
+"with such unusual cowardice",
+"with a lot of confusion in his speech",
+"with fright and agitation"
+],
+"answer": 3,
+"explanation": "'With one's heart in one's mouth' means feeling very nervous, frightened, or anxious.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-028",
 "exam": "JAMB",
 "year": "1978",
@@ -959,6 +1127,132 @@
 ],
 "answer": 2,
 "explanation": "A 'bore' is a person who is dull, uninteresting, and tedious to be around.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-030",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "His jail terms were to run <u>concurrently</u>",
+"options": [
+"simultaneously",
+"uniformly",
+"laboriously",
+"consecutively"
+],
+"answer": 0,
+"explanation": "'Concurrently' means at the same time. When jail terms run concurrently, the prisoner serves them at the same time rather than one after another.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-031",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "There is some obvious <u>symmetry</u> in the whole presentation",
+"options": [
+"confusion",
+"hesitation",
+"excitement",
+"orderliness"
+],
+"answer": 3,
+"explanation": "'Symmetry' means balanced proportions, harmony, and orderliness in arrangement.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-032",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "The bill has to wait as we are now <u>insolvent</u>",
+"options": [
+"overworked",
+"bankrupt",
+"unsettled",
+"insoluble"
+],
+"answer": 1,
+"explanation": "'Insolvent' means unable to pay debts owed, i.e., bankrupt.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-033",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "All his plans <u>fell through</u>",
+"options": [
+"failed",
+"were accomplished",
+"had to be reviewed",
+"were rejected"
+],
+"answer": 0,
+"explanation": "'Fell through' means failed to happen or be completed; came to nothing.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-034",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "The balance sheet at the end of the business year shows that we <u>broke even</u>",
+"options": [
+"lost heavily",
+"made profit",
+"neither lost nor gained",
+"had no money to continue business"
+],
+"answer": 2,
+"explanation": "'Broke even' means that income equals expenditure; no profit and no loss.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-035",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "He was appointed specifically to <u>put the recruits through</u>",
+"options": [
+"assign them to work",
+"train them",
+"discipline them",
+"assist them at work"
+],
+"answer": 1,
+"explanation": "'Put through' in this context means to train or instruct someone thoroughly.",
 "picture": ""
 },
 {
@@ -1004,6 +1298,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-038",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "The state government appointed a commission of inquiry to <u>go into</u> the community's complaints carefully and without prejudice",
+"options": [
+"investigate",
+"search",
+"look for",
+"account for"
+],
+"answer": 0,
+"explanation": "'Go into' in this context means to investigate or examine thoroughly.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-039",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "The traffic situation in Lagos can lead to disastrous consequences; a man lost a very lucrative job because he was <u>held up</u> by it",
+"options": [
+"confused",
+"delayed",
+"annoyed",
+"intrigued"
+],
+"answer": 1,
+"explanation": "'Held up' means delayed or obstructed.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-040",
 "exam": "JAMB",
 "year": "1978",
@@ -1046,6 +1382,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-043",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "The two sprinters were running <u>neck and neck</u>",
+"options": [
+"exact level",
+"very slowly",
+"very fast",
+"with their necks together"
+],
+"answer": 0,
+"explanation": "'Neck and neck' means exactly level or tied in a race or competition.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-044",
 "exam": "JAMB",
 "year": "1978",
@@ -1085,6 +1442,69 @@
 ],
 "answer": 2,
 "explanation": "To 'present a bold front' means to appear brave and confident even if one is not feeling that way inside.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-046",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "I have been able to observe him <u>at close quarters</u>",
+"options": [
+"in government house nearby",
+"within a short space of time",
+"in a small family house",
+"at close range"
+],
+"answer": 3,
+"explanation": "'At close quarters' means from a close distance or in close proximity.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-047",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "At the site of the ghastly accident <u>the poor woman's hair stood on end</u>",
+"options": [
+"the woman's hair became straight",
+"the wind blew her hair upwards",
+"the woman was unmoved",
+"the woman was frightened"
+],
+"answer": 3,
+"explanation": "'Hair stood on end' is an expression meaning to be extremely frightened or horrified.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-048",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "When the beggar was tired, he ______ down by the roadside",
+"options": [
+"lied",
+"laid",
+"layed",
+"lay"
+],
+"answer": 3,
+"explanation": "'Lay' is the past tense of 'lie' (to recline). 'Lied' is past tense of 'lie' (to tell untruth). 'Laid' is past tense of 'lay' (to put down).",
 "picture": ""
 },
 {
@@ -1151,6 +1571,153 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-052",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The boy was born before his parents actually got married and so the court has declared him ______",
+"options": [
+"illegal",
+"illegitimate",
+"illicit",
+"unlawful"
+],
+"answer": 1,
+"explanation": "'Illegitimate' is the correct term for a child born to parents who are not legally married to each other.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-053",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "As he was still owing me two naira, I was careful not to ______ him any more money",
+"options": [
+"lend",
+"loan",
+"borrow",
+"extend"
+],
+"answer": 0,
+"explanation": "'Lend' means to give something temporarily. 'Borrow' means to receive something temporarily. The subject is giving money, so 'lend' is correct.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-054",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Last week the ______ at the theater was the longest I had ever seen",
+"options": [
+"assembly",
+"congregation",
+"convention",
+"audience"
+],
+"answer": 3,
+"explanation": "'Audience' is the correct collective noun for people gathered to watch a performance at a theater.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-055",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "If you travel by air you will be given an allowance to cover ______",
+"options": [
+"a luggage",
+"luggage",
+"luggages",
+"a baggage"
+],
+"answer": 1,
+"explanation": "'Luggage' is an uncountable noun and does not take an article 'a' or a plural form.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-056",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Tennyson and Browning lived about the same time and therefore ______ poets",
+"options": [
+"contrary",
+"contractual",
+"contemporaneous",
+"contemporary"
+],
+"answer": 3,
+"explanation": "'Contemporary' means living or occurring at the same time. 'Contemporaneous' is also correct but less common; the answer key shows D (contemporary).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-057",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The green snake which lives in the green grass is using a perfect ______",
+"options": [
+"ambush",
+"under cover",
+"camouflage",
+"shelter"
+],
+"answer": 2,
+"explanation": "'Camouflage' is the use of coloring or patterns to blend in with the environment for concealment.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-058",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "In order to carry out necessary examination the dead body was ______",
+"options": [
+"extracted",
+"extradited",
+"exiled",
+"exhumed"
+],
+"answer": 3,
+"explanation": "'Exhumed' means to dig up a dead body from the ground for examination.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-059",
 "exam": "JAMB",
 "year": "1978",
@@ -1193,6 +1760,90 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-061",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He had just entered the office ______ the telephone rang",
+"options": [
+"as",
+"before",
+"since",
+"when"
+],
+"answer": 3,
+"explanation": "'When' is used to indicate that one action happened immediately after another, often with 'had just' in the first clause.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-062",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "They ______ receive visitors on short notice",
+"options": [
+"use to",
+"are used to",
+"used to",
+"are always"
+],
+"answer": 2,
+"explanation": "'Used to' (without 'be') indicates a past habit or state that is no longer true. The answer key shows C (used to).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-063",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "His suggestions are completely ______ the point and cannot be accepted",
+"options": [
+"to",
+"about",
+"beside",
+"on"
+],
+"answer": 2,
+"explanation": "'Beside the point' is an idiom meaning irrelevant or not related to the matter being discussed.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-064",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "For ______ he is a secretary we shall not have correct minutes",
+"options": [
+"because",
+"as long as",
+"so long",
+"in as much"
+],
+"answer": 1,
+"explanation": "'As long as' means 'since' or 'because' in this context, indicating a condition or reason.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-065",
 "exam": "JAMB",
 "year": "1978",
@@ -1211,6 +1862,27 @@
 ],
 "answer": 3,
 "explanation": "The correct comparative structure is 'as fast as' or simply 'as fast' in this elliptical construction.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-066",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Invariably, he ends his letters ______ amicably",
+"options": [
+"you",
+"your's",
+"yours'",
+"yours"
+],
+"answer": 3,
+"explanation": "'Yours' is the correct possessive pronoun (no apostrophe needed). It means 'your letter'.",
 "picture": ""
 },
 {
@@ -1256,6 +1928,132 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-069",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The frightening explosion in the factory ______ the whole wing",
+"options": [
+"washed out",
+"wiped out",
+"rooted out",
+"flushed out"
+],
+"answer": 1,
+"explanation": "'Wiped out' means completely destroyed or eliminated.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-070",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Our plane was scheduled to ______ at 10.00 hrs. but it was delayed because of the bad weather",
+"options": [
+"fly out",
+"take off",
+"start out",
+"shoot off"
+],
+"answer": 1,
+"explanation": "'Take off' is the specific phrasal verb used for an airplane leaving the ground.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-071",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "As luck would have it, the weather brightened almost immediately and after six hours flight we ______ at Heathrow Airport",
+"options": [
+"touched down",
+"dropped",
+"came down",
+"flew down"
+],
+"answer": 0,
+"explanation": "'Touched down' is the phrasal verb meaning to land (of an aircraft).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-072",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Before we left the airport, each passenger was made to ______ certain forms",
+"options": [
+"fill in",
+"write in",
+"enter in",
+"go through"
+],
+"answer": 0,
+"explanation": "'Fill in' means to complete a form by writing in the required information.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-073",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "My father cannot bear the ______ of the concoction that emanates from my mother's soup pot",
+"options": [
+"sweet",
+"savoring",
+"aroma",
+"smell"
+],
+"answer": 3,
+"explanation": "'Smell' is the most appropriate word here, as it refers to an unpleasant odor detected through the nose.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-074",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I would not have condescended to appease the traffic policeman but I happened ______ traffic regulation",
+"options": [
+"to have broken",
+"to be breaking",
+"to break",
+"to break in"
+],
+"answer": 0,
+"explanation": "'Happened to have broken' uses the perfect infinitive to indicate that the breaking occurred before the appeasing.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-075",
 "exam": "JAMB",
 "year": "1978",
@@ -1274,6 +2072,48 @@
 ],
 "answer": 3,
 "explanation": "For a negative statement, the tag is positive. 'Did not pay' is negative, so the tag is 'did he'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-076",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Although he is in all respects a poor student, he has managed to buy a tape recorder to improve his ______ of French",
+"options": [
+"mastery",
+"mastering",
+"speaking",
+"ideas"
+],
+"answer": 0,
+"explanation": "'Mastery' means comprehensive knowledge or skill in a subject.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-077",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Granted you are my senior by one year, you cannot ______ me around as if I were your servant",
+"options": [
+"control",
+"dribble",
+"order",
+"compel"
+],
+"answer": 2,
+"explanation": "'Order' means to command or tell someone what to do in a domineering way.",
 "picture": ""
 },
 {
@@ -1298,6 +2138,69 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-079",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Because the referee was partial and his opponent rough, the loser of the wrestling match received ______ cheers than the winner",
+"options": [
+"thunderous",
+"many more",
+"overwhelming",
+"a little more"
+],
+"answer": 1,
+"explanation": "'Many more' is the correct comparative phrase for countable nouns like 'cheers'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-080",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The boxer was highly rated ______ his doggedness and ability to absorb heavy punches",
+"options": [
+"by",
+"through",
+"for",
+"about"
+],
+"answer": 2,
+"explanation": "'For' is used to indicate the reason or basis for the rating.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-081",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Many lives are lost on Nigerian roads ______ lack of consideration for other road users by many crazy drivers",
+"options": [
+"in view of",
+"resulting in",
+"owing totally to",
+"through"
+],
+"answer": 3,
+"explanation": "'Through' can mean 'because of' or 'as a result of' and fits naturally in this context.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-082",
 "exam": "JAMB",
 "year": "1978",
@@ -1316,6 +2219,69 @@
 ],
 "answer": 1,
 "explanation": "The correct phrase is 'well disposed toward' meaning having a favorable attitude.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-083",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "My little boy is hyper-active and he is therefore prone ______ accidents",
+"options": [
+"with respect to",
+"for",
+"to",
+"about"
+],
+"answer": 2,
+"explanation": "'Prone to' is the correct collocation meaning likely to suffer from or be affected by.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-084",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "His horrible high-pitched laugh ______ on my nerves",
+"options": [
+"jags",
+"jabs",
+"jams",
+"jars"
+],
+"answer": 3,
+"explanation": "'Jars on my nerves' is an idiom meaning irritates or annoys me greatly.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-085",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The train rattled along ______ full speed",
+"options": [
+"in",
+"at",
+"with",
+"by"
+],
+"answer": 1,
+"explanation": "'At full speed' is the correct prepositional phrase meaning traveling as fast as possible.",
 "picture": ""
 },
 {
@@ -1382,6 +2348,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-089",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "We should take care ______ the robbers come back",
+"options": [
+"may be",
+"should in case",
+"perhaps",
+"in case"
+],
+"answer": 3,
+"explanation": "'In case' is used to express precaution against a possible future event.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-090",
 "exam": "JAMB",
 "year": "1978",
@@ -1442,6 +2429,27 @@
 ],
 "answer": 3,
 "explanation": "After 'it's high time', we use the past subjunctive (past tense) to express that something should be done now.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-093",
+"exam": "JAMB",
+"year": "1978",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "In West Africa the ______ of sickle cell is about 25 percent",
+"options": [
+"incident",
+"incidence",
+"accident",
+"accidence"
+],
+"answer": 1,
+"explanation": "'Incidence' means the rate or frequency of occurrence of a disease. 'Incident' means an event.",
 "picture": ""
 },
 {
@@ -1526,6 +2534,27 @@
 ],
 "answer": 3,
 "explanation": "The passage does not claim that foreign language learners are better students than others; it only discusses the benefits of language learning.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-103",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "easy",
+"passage": "P006",
+"instruction": "",
+"question": "'Discipline' as used in the above passage means",
+"options": [
+"punishment",
+"lecture",
+"skill",
+"subject"
+],
+"answer": 3,
+"explanation": "In this context, 'discipline' refers to a field of study or academic subject, not punishment.",
 "picture": ""
 },
 {
@@ -1676,6 +2705,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-113",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "easy",
+"passage": "P008",
+"instruction": "",
+"question": "To say that the Hunza people have serenity means they are",
+"options": [
+"Cultured",
+"Contented",
+"artistic",
+"friendly"
+],
+"answer": 1,
+"explanation": "'Serenity' means a state of being calm, peaceful, and untroubled - which implies being contented.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-114",
 "exam": "JAMB",
 "year": "1979",
@@ -1715,6 +2765,27 @@
 ],
 "answer": 3,
 "explanation": "The passage explains that different materials (brass, ivory, copper, iron) are associated with different deities (Oshun, Obatala, Sonponna, Ogun).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-116",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P009",
+"instruction": "",
+"question": "'Basically' as used in the above passage means",
+"options": [
+"entirely",
+"completely",
+"necessarily",
+"essentially"
+],
+"answer": 3,
+"explanation": "'Basically' here means 'essentially' or 'fundamentally' - referring to the core or primary reason.",
 "picture": ""
 },
 {
@@ -1820,6 +2891,48 @@
 ],
 "answer": 3,
 "explanation": "The 'brown pillars of a ruined temple that has been standing alone on the edge of the desert for the last two thousand years' directly suggests ancient civilization.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-124",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "______ for the team for six years, he decided to join another",
+"options": [
+"When he played",
+"Playing",
+"He had played",
+"Having played"
+],
+"answer": 3,
+"explanation": "'Having played' is a perfect participle indicating that the action of playing happened before his decision to join another.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-125",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The bridge connecting the two cities was ______ by the enemy",
+"options": [
+"blown up",
+"blown down",
+"blown off",
+"blown over"
+],
+"answer": 0,
+"explanation": "'Blown up' means destroyed by an explosion, which is what enemies do to bridges.",
 "picture": ""
 },
 {
@@ -1970,6 +3083,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-133",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The project which seemed very near realization ______ because of lack of funds",
+"options": [
+"fell over",
+"fell through",
+"fell off",
+"fell in"
+],
+"answer": 1,
+"explanation": "'Fell through' means failed to happen or be completed, often due to lack of funds.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-134",
 "exam": "JAMB",
 "year": "1979",
@@ -2033,6 +3167,195 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-137",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "After our series of quarrels, it would be ______ to pretend that I have any more regard for him",
+"options": [
+"hypothetical",
+"essential",
+"hypocritical",
+"necessary"
+],
+"answer": 2,
+"explanation": "'Hypocritical' means pretending to have feelings or beliefs that one does not actually have.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-138",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "If the company had any delay at the customs office, it was ______ their own making",
+"options": [
+"at",
+"of",
+"from",
+"through"
+],
+"answer": 1,
+"explanation": "'Of their own making' is an idiom meaning caused by themselves.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-139",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "There is an obvious need to ward ______ enemy attacks",
+"options": [
+"away",
+"against",
+"out",
+"off"
+],
+"answer": 3,
+"explanation": "'Ward off' means to prevent or defend against something harmful.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-140",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "David can only become more mature through ______ to life outside his home",
+"options": [
+"posting",
+"exposure",
+"exposition",
+"exposing"
+],
+"answer": 1,
+"explanation": "'Exposure' means being introduced to or experiencing new situations or environments.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-141",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Many of those who ______ the country's educational policy have taught for many years",
+"options": [
+"developed",
+"fabricate",
+"organize",
+"formulate"
+],
+"answer": 3,
+"explanation": "'Formulate' means to create or prepare something carefully, giving it a particular form. It is the most appropriate for policy-making.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-142",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Mr. Thomas talked ______ about the successes of his institute in the past year",
+"options": [
+"at a great length",
+"for great length",
+"at great length",
+"for a great length"
+],
+"answer": 2,
+"explanation": "'At great length' is an idiom meaning for a long time or in great detail.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-143",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The governor commended the society's ______ services to the nation",
+"options": [
+"humanitarian",
+"humane",
+"human",
+"mankind"
+],
+"answer": 0,
+"explanation": "'Humanitarian' refers to actions that promote human welfare and reduce suffering.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-144",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The members of the panel were ______",
+"options": [
+"discussing about it",
+"discussing on it",
+"discussing upon it",
+"discussing it"
+],
+"answer": 3,
+"explanation": "'Discuss' is a transitive verb and does not require a preposition. It is directly followed by the object.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-145",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "This writer analyses the evil society ______",
+"options": [
+"so masterly",
+"very masterly",
+"in such a masterly way",
+"in a masterly way"
+],
+"answer": 3,
+"explanation": "'In a masterly way' is the correct adverbial phrase. 'Masterly' is an adjective, not an adverb.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-146",
 "exam": "JAMB",
 "year": "1979",
@@ -2051,6 +3374,27 @@
 ],
 "answer": 3,
 "explanation": "A 'task force' is a group formed to work on a specific problem or project.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-147",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "It was a long poem but he learnt it ______",
+"options": [
+"off head",
+"in memory",
+"by heart",
+"at heart"
+],
+"answer": 2,
+"explanation": "'Learn by heart' means to memorize something completely.",
 "picture": ""
 },
 {
@@ -2138,6 +3482,90 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-152",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the information in the sentence.",
+"question": "As he was a gullible leader his followers took advantage of him",
+"options": [
+"He was weak and unable to enforce his authority",
+"He was partial and unfair in dispensing justice",
+"He was simple minded to a fault",
+"He was slow to act"
+],
+"answer": 2,
+"explanation": "'Gullible' means easily deceived or tricked because one is too trusting and simple-minded.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-153",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "His summary of the meeting was <u>brief and to the point</u>",
+"options": [
+"careful",
+"precise",
+"accurate",
+"exact"
+],
+"answer": 1,
+"explanation": "'To the point' means relevant and precise; 'precise' is the closest synonym.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-154",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Do you have the same <u>aversion</u> as I do for war films?",
+"options": [
+"bitterness",
+"dislike",
+"criticism",
+"indignation"
+],
+"answer": 1,
+"explanation": "'Aversion' means a strong dislike or disinclination.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-155",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "I didn't think she could be so easily <u>taken in</u> by his pretenses",
+"options": [
+"flattered",
+"deceived",
+"enamored",
+"overcome"
+],
+"answer": 1,
+"explanation": "'Taken in' means deceived or tricked.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-156",
 "exam": "JAMB",
 "year": "1979",
@@ -2156,6 +3584,90 @@
 ],
 "answer": 2,
 "explanation": "The 'crux of the matter' refers to the central or most important point of an issue.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-157",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the word that names the offence or idea described.",
+"question": "The witness was guilty of swearing to a statement he knew to be false",
+"options": [
+"forgery",
+"perjury",
+"libel",
+"slander"
+],
+"answer": 1,
+"explanation": "'Perjury' is the legal term for lying under oath or swearing to a false statement.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-158",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "The story told by the suspect was <u>difficult to believe</u>",
+"options": [
+"incredulous",
+"credible",
+"incredible",
+"credulous"
+],
+"answer": 2,
+"explanation": "'Incredible' means difficult or impossible to believe. 'Incredulous' means skeptical (for a person).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-159",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "Publishers say that newsprint has become more expensive",
+"options": [
+"newspaper",
+"paper for printing",
+"printers' salaries and wages",
+"fines for publishing libels"
+],
+"answer": 1,
+"explanation": "'Newsprint' is the inexpensive paper used for printing newspapers.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-160",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "After completing half of the journey, all the travelers could do was <u>trudge along</u>",
+"options": [
+"walk lazily",
+"run briskly",
+"walk and stop intermittently",
+"walk wearily"
+],
+"answer": 3,
+"explanation": "'Trudge' means to walk slowly and with heavy steps, typically because of exhaustion or difficult conditions.",
 "picture": ""
 },
 {
@@ -2180,6 +3692,111 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-162",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "Most of his observations were <u>wide of the mark</u>",
+"options": [
+"comprehensive",
+"irrelevant",
+"pertinent",
+"unacceptable"
+],
+"answer": 1,
+"explanation": "'Wide of the mark' means inaccurate or irrelevant to the subject.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-163",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "The clerk refused to <u>answer for</u> the mistake made by the manager and his assistants",
+"options": [
+"to reply to",
+"to give an answer",
+"to explain",
+"to accept responsibility"
+],
+"answer": 3,
+"explanation": "'Answer for' means to accept responsibility or be held accountable for something.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-164",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "Good citizens should <u>take the part of</u> a good government when it is being attacked by the foreign press",
+"options": [
+"speak in support",
+"explain the part played",
+"act like a representative of",
+"emphasize the progress made by"
+],
+"answer": 0,
+"explanation": "'Take the part of' means to support or defend someone.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-165",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "The politicians have a number of peculiarities. The most conspicuous is the way he <u>gesticulates</u> when making a serious point",
+"options": [
+"shows anxiety when making a serious point",
+"breaks down when talking seriously",
+"uses his hands and arms as a sign",
+"bows his head in humility to the crowd"
+],
+"answer": 2,
+"explanation": "'Gesticulates' means uses gestures, especially dramatic ones, while speaking.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-167",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the information in the sentence.",
+"question": "My headmaster is getting old. His mates have been retired. But because of his zeal for work, he has been retained",
+"options": [
+"He will retire soon",
+"His mates have been retired",
+"He has been kept in service",
+"He has a strong desire for his job"
+],
+"answer": 2,
+"explanation": "'Retained' means kept or continued in service, despite others retiring.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-168",
 "exam": "JAMB",
 "year": "1979",
@@ -2198,6 +3815,27 @@
 ],
 "answer": 3,
 "explanation": "An air-raid siren produces a loud, piercing wailing sound, best described as a 'whistle' or 'wail'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-169",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "He has a <u>big</u> heart but he is inept at following a witty conversation",
+"options": [
+"Large",
+"huge",
+"warm",
+"fragile"
+],
+"answer": 2,
+"explanation": "'Big heart' in this context means kind, generous, and compassionate - i.e., 'warm'.",
 "picture": ""
 },
 {
@@ -2243,6 +3881,69 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-172",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The giant hydro-electric project is among the ______ colonial rule in Southern Africa",
+"options": [
+"inheritance",
+"remnants",
+"legacies",
+"evidence"
+],
+"answer": 2,
+"explanation": "'Legacies' means things handed down from the past, often referring to lasting impacts of colonialism.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-173",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "During the inaugural address, the president ______ the activities of his government for the past four years",
+"options": [
+"reviewed",
+"criticized",
+"recounted",
+"deleted"
+],
+"answer": 0,
+"explanation": "'Reviewed' means to examine or assess past activities, appropriate for an inaugural address.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-174",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The world bank team which visited the land-lock country ______ a bleak economic future for it",
+"options": [
+"forecast",
+"thought of",
+"discovered",
+"prophesied"
+],
+"answer": 0,
+"explanation": "'Forecast' means to predict or estimate a future event, especially in economics.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-175",
 "exam": "JAMB",
 "year": "1979",
@@ -2261,6 +3962,111 @@
 ],
 "answer": 3,
 "explanation": "The correct preposition for arriving at a specific place (like a park) is 'at'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-176",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "We ought to stay away ______ the robbers come back",
+"options": [
+"provided",
+"should in case",
+"although",
+"in case"
+],
+"answer": 3,
+"explanation": "'In case' is used to express precaution against a possible future event.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-177",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The principal will be going away on leave. In his absence, the Vice-Principal will ______ the school",
+"options": [
+"take over",
+"carry on",
+"look after",
+"overlook"
+],
+"answer": 0,
+"explanation": "'Take over' means to assume control or responsibility.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-178",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The new leader has a good intention, but he is unable to ______",
+"options": [
+"carry them with him",
+"carry them out",
+"carry them on",
+"carry them all"
+],
+"answer": 1,
+"explanation": "'Carry out' means to execute or put into effect.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-179",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Ikorodu is not far from here, it is only an ______",
+"options": [
+"hour of driving",
+"hour's drive",
+"hour by driving",
+"hour's driving"
+],
+"answer": 1,
+"explanation": "'Hour's drive' uses the possessive apostrophe-s to indicate duration.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-180",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Do you know if the new teacher ______ yet?",
+"options": [
+"is arrived",
+"will be arriving",
+"has arrived",
+"had arrived"
+],
+"answer": 2,
+"explanation": "'Has arrived' (present perfect) is used for a past action with present relevance - asking if the teacher is now here.",
 "picture": ""
 },
 {
@@ -2306,6 +4112,69 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-183",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He sent the children out to play ______ he might be alone",
+"options": [
+"because",
+"so that",
+"yet",
+"since"
+],
+"answer": 1,
+"explanation": "'So that' expresses purpose - he sent them out in order to be alone.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-184",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He played the piano ______ an hour or two",
+"options": [
+"around",
+"in about",
+"during",
+"for"
+],
+"answer": 3,
+"explanation": "'For' is used to indicate duration of time.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-185",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The solution to the problem has so far ______ the scientist",
+"options": [
+"defied",
+"allured",
+"eluded",
+"denied"
+],
+"answer": 2,
+"explanation": "'Eluded' means escaped or avoided, often used when a solution cannot be found.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-186",
 "exam": "JAMB",
 "year": "1979",
@@ -2324,6 +4193,48 @@
 ],
 "answer": 3,
 "explanation": "In indirect speech, when the main verb is past ('asked'), the tense shifts: 'has seen' becomes 'had seen'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-187",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "You ______ to know better than an illiterate farmer",
+"options": [
+"are suppose",
+"are supposed",
+"suppose",
+"have supposed"
+],
+"answer": 1,
+"explanation": "'Are supposed to' is the correct passive construction meaning 'should' or 'ought to'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-188",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "How will the committee's decision ______ you?",
+"options": [
+"influence",
+"treat",
+"bore",
+"harass"
+],
+"answer": 0,
+"explanation": "'Influence' means to have an effect on someone or something.",
 "picture": ""
 },
 {
@@ -2348,6 +4259,153 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-190",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The candidate looked ______ after finishing the examination",
+"options": [
+"unhappily",
+"lazily",
+"wonderfully",
+"unhappy"
+],
+"answer": 3,
+"explanation": "'Looked' is a linking verb and should be followed by an adjective, not an adverb. 'Unhappy' is correct.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-191",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The boycott of classes last year by undergraduates resulted ______ the temporary closure of Nigerian Universities",
+"options": [
+"to",
+"in",
+"from",
+"into"
+],
+"answer": 1,
+"explanation": "'Result in' means to cause or lead to a particular outcome.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-192",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The head of state in his new year broadcast to the nation emphasized the need for Nigerians to regard ______ as members of the same family",
+"options": [
+"themselves",
+"one another",
+"each other",
+"yourselves"
+],
+"answer": 1,
+"explanation": "'One another' is used for reciprocal actions among more than two people.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-193",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The executive President honored the messenger with the Grand Commander of the Niger award ______ his industrious and meritorious services to the nation",
+"options": [
+"on recognition of",
+"in gratitude for",
+"in recognition to",
+"in recognition of"
+],
+"answer": 3,
+"explanation": "'In recognition of' is the correct phrase meaning as an acknowledgment of.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-194",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The neighbor's children always make ______ when she is not at home",
+"options": [
+"noises",
+"lots of noise",
+"plenty of noise",
+"a lot of noise"
+],
+"answer": 3,
+"explanation": "'Noise' is uncountable, so 'a lot of noise' is correct. 'Lots of noise' is also acceptable but 'a lot of' is the best answer.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-195",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "In 1966, the Military ______ because of the tragic failure of the civilian politicians",
+"options": [
+"took to power",
+"undertook power",
+"marched into power",
+"came to power"
+],
+"answer": 3,
+"explanation": "'Came to power' is the standard idiom meaning assumed political control.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-196",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "A society ______ individuals each of whom has his attributes and distinct characteristics",
+"options": [
+"is constituted of",
+"comprises of",
+"consists of",
+"contains of"
+],
+"answer": 2,
+"explanation": "'Consists of' is the correct phrasal verb meaning 'is made up of'. 'Comprises' does not take 'of'.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-197",
 "exam": "JAMB",
 "year": "1979",
@@ -2366,6 +4424,27 @@
 ],
 "answer": 1,
 "explanation": "When referring to a specific person by name, no article is used. 'Miss Sanda' is correct.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-198",
+"exam": "JAMB",
+"year": "1979",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The Land Decree does not concern itself with achieving ______ in landed property ownership, since those who already own large estates can keep them for good",
+"options": [
+"equality",
+"balance",
+"fifty-fifty",
+"sanity"
+],
+"answer": 0,
+"explanation": "'Equality' means equal distribution or equal rights, which the decree does not aim to achieve.",
 "picture": ""
 },
 {
@@ -2726,6 +4805,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-219",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "By the end of the next semester he ______ his university education",
+"options": [
+"would have completed",
+"will be completing",
+"shall have completed",
+"was completing"
+],
+"answer": 2,
+"explanation": "'Shall have completed' (future perfect) is used for an action that will be completed by a specific future time.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-220",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "In the past his father used to walk but nowadays he ______ to work by bicycle",
+"options": [
+"was going",
+"is going",
+"seldomly goes",
+"goes"
+],
+"answer": 3,
+"explanation": "'Nowadays' indicates a present habit, so present simple 'goes' is correct.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-221",
 "exam": "JAMB",
 "year": "1980",
@@ -2744,6 +4865,90 @@
 ],
 "answer": 2,
 "explanation": "The past continuous 'were making' describes an ongoing action in the past that caused another action (the lecturer walking out).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-222",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Olukayode ______ as a mechanic when he was young, but now he is a driver",
+"options": [
+"had been working",
+"used to work",
+"would work",
+"had worked"
+],
+"answer": 1,
+"explanation": "'Used to work' describes a past habit or state that is no longer true.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-223",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "______ , it might not look such a rosy proposition",
+"options": [
+"From his viewing proposal",
+"when he views the proposal",
+"Having viewed the proposal",
+"From his point of view"
+],
+"answer": 3,
+"explanation": "'From his point of view' is the correct idiomatic expression meaning according to his perspective.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-224",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "If we went to any European country ______ Britain, we should need a substantial amount of money to pay our way",
+"options": [
+"like",
+"let us say",
+"as an example",
+"like say"
+],
+"answer": 0,
+"explanation": "'Like' is used to give an example. 'Such as' would also work, but 'like' is the best among these options.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-225",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The horse is a winner, ______",
+"options": [
+"you can take that from me",
+"you can say I say so",
+"you can take my word for it",
+"it is my word against theirs"
+],
+"answer": 2,
+"explanation": "'Take my word for it' means believe me because I am telling the truth.",
 "picture": ""
 },
 {
@@ -2786,6 +4991,111 @@
 ],
 "answer": 3,
 "explanation": "The correct preposition is 'consideration for' meaning regard or respect for.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-228",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The old car ______ several times this year",
+"options": [
+"was repaired",
+"has been repaired",
+"had been repaired",
+"was being repaired"
+],
+"answer": 1,
+"explanation": "'Has been repaired' (present perfect passive) is used for past actions with present relevance, especially with 'several times this year'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-229",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "His <u>penury</u> gave him a lifetime of hunger",
+"options": [
+"avariciousness",
+"affluence",
+"poverty",
+"penny pinching"
+],
+"answer": 2,
+"explanation": "'Penury' means extreme poverty or destitution.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-230",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "The bible's <u>prodigal</u> son became quite wealthy eventually",
+"options": [
+"prestigious",
+"phlegmatic",
+"errant",
+"extravagant"
+],
+"answer": 3,
+"explanation": "'Prodigal' means recklessly wasteful or extravagant.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-231",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Antonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option opposite in meaning to the underlined word.",
+"question": "Don't eat just any <u>innocuous</u> looking mushroom you see around",
+"options": [
+"harmful",
+"harmless",
+"innocent",
+"immunized"
+],
+"answer": 0,
+"explanation": "'Innocuous' means harmless or not harmful. The opposite is 'harmful'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-232",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "<u>Colossal</u> means",
+"options": [
+"a Greek column",
+"gigantic",
+"something which has lost too much fluid",
+"a calamity"
+],
+"answer": 1,
+"explanation": "'Colossal' means extremely large or gigantic.",
 "picture": ""
 },
 {
@@ -2852,6 +5162,279 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-236",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Why does a flamingo stand on one leg? Because if it lifted the other one, it would ______",
+"options": [
+"go down",
+"let down",
+"fall down",
+"come down"
+],
+"answer": 2,
+"explanation": "'Fall down' means to drop to the ground, which would happen if the flamingo lifted its other leg.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-237",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I am travelling by the 6:30 train tomorrow morning. Will you ______ me ______ ?",
+"options": [
+"see/off",
+"look/up",
+"take/down",
+"see/to"
+],
+"answer": 0,
+"explanation": "'See off' means to accompany someone to their departure point (station, airport) and say goodbye.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-238",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I am a student and ______ Musa. I left for the university, and ______ Musa",
+"options": [
+"was, does",
+"so is, so did",
+"so was, so does",
+"he is, he did"
+],
+"answer": 1,
+"explanation": "'So is' (present) and 'so did' (past) are used to indicate that Musa is/was also a student/also left.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-239",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "You have been absent from classes for four months. How can you ______ for the lost time",
+"options": [
+"make in",
+"make up",
+"make off",
+"make out"
+],
+"answer": 1,
+"explanation": "'Make up for' means to compensate for something lost or missed.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-240",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I am afraid you cannot use this telephone; it is ______",
+"options": [
+"out of order",
+"in order",
+"for order",
+"at order"
+],
+"answer": 0,
+"explanation": "'Out of order' means not working or broken.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-241",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "You should make an ______ to improve the situation",
+"options": [
+"effect",
+"efficiency",
+"effectiveness",
+"effort"
+],
+"answer": 3,
+"explanation": "'Make an effort' is the correct collocation meaning to try hard.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-242",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Must you always ______ lies? Why don't you ______ the truth for once",
+"options": [
+"speak",
+"say",
+"talk",
+"tell"
+],
+"answer": 3,
+"explanation": "'Tell lies' and 'tell the truth' are correct collocations. 'Tell' is used with the truth/lies.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-243",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "______ listening to the news when I came in",
+"options": [
+"There were",
+"There was",
+"It was",
+"They were"
+],
+"answer": 1,
+"explanation": "'There was' is used to indicate the existence of something (listening) in the past.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-244",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "They said that ______ about 20 candidates for the job of a shorthand typist",
+"options": [
+"they were",
+"it will be",
+"there were",
+"it was"
+],
+"answer": 2,
+"explanation": "'There were' is used to indicate the existence of multiple candidates.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-245",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He told me to go on ______ till seven",
+"options": [
+"to work",
+"worked",
+"works",
+"working"
+],
+"answer": 3,
+"explanation": "'Go on' + gerund means to continue doing something. 'Go on working' means continue to work.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-246",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Many goods ______ tape recorders and cameras find a ready market in every country",
+"options": [
+"like",
+"such a",
+"such as",
+"such"
+],
+"answer": 2,
+"explanation": "'Such as' is used to introduce examples of the goods mentioned.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-247",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He acts ______ he were a general manager",
+"options": [
+"as",
+"if",
+"as if",
+"so as"
+],
+"answer": 2,
+"explanation": "'As if' is used to describe a way of behaving that suggests something that is not true, followed by the subjunctive 'were'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-248",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Must you say 'Good morning' to everybody in the street? No, ______",
+"options": [
+"I mustn't",
+"I needn't",
+"I may not",
+"I cannot"
+],
+"answer": 1,
+"explanation": "'Needn't' means it is not necessary. The question asks about obligation, not ability.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-249",
 "exam": "JAMB",
 "year": "1980",
@@ -2894,6 +5477,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-251",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I ______ to gain admission to the college for the past three years",
+"options": [
+"have been trying",
+"tried",
+"am trying",
+"was trying"
+],
+"answer": 0,
+"explanation": "'Have been trying' (present perfect continuous) is used for an action that started in the past and continues to the present.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-252",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "______ a lot of arguments for and against car loans in the press recently",
+"options": [
+"There are",
+"There has been",
+"There have been",
+"There is"
+],
+"answer": 2,
+"explanation": "'There have been' is used with plural subject 'arguments' and 'recently' indicates present perfect.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-253",
 "exam": "JAMB",
 "year": "1980",
@@ -2912,6 +5537,27 @@
 ],
 "answer": 0,
 "explanation": "In reported speech, past tense becomes past perfect: 'has never been' becomes 'had never been'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-254",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Shall we go to the union meeting? No thank you, I do not feel like ______ anywhere",
+"options": [
+"go",
+"going",
+"to go",
+"for going"
+],
+"answer": 1,
+"explanation": "'Feel like' is followed by a gerund (-ing form).",
 "picture": ""
 },
 {
@@ -2957,6 +5603,90 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-257",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Writing for newspaper is exciting and lucrative especially when one is a <u>freelance</u> journalist",
+"options": [
+"forthright",
+"eloquent",
+"unattached",
+"political"
+],
+"answer": 2,
+"explanation": "'Freelance' means self-employed and not committed to a single employer - i.e., unattached.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-258",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "He has never been a good mediator, even in minor family disputes, because in most cases his views are always <u>jaundiced</u>",
+"options": [
+"colored",
+"sick",
+"suspicious",
+"prejudiced"
+],
+"answer": 3,
+"explanation": "'Jaundiced' means affected by bitterness, resentment, or prejudice.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-259",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "After the wife had covered her misdeeds by prevaricating on several occasions, the poor husband accused her <u>point blank</u> of adultery",
+"options": [
+"bluntly",
+"pointedly",
+"emphatically",
+"unreservedly"
+],
+"answer": 0,
+"explanation": "'Point blank' means directly and bluntly, without hesitation.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-260",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "The vote of thanks which was elaborately moved by the social secretary <u>did not ring true</u> particularly as the fund raising had been a big failure",
+"options": [
+"was all lies",
+"was not honest",
+"was inaudible",
+"was not genuine"
+],
+"answer": 3,
+"explanation": "'Did not ring true' means seemed false or insincere, not genuine.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-261",
 "exam": "JAMB",
 "year": "1980",
@@ -2975,6 +5705,195 @@
 ],
 "answer": 2,
 "explanation": "A 'cock and bull story' is an incredible, exaggerated, or unbelievable tale.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-262",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "When a man is <u>immune to</u> an illness, he is",
+"options": [
+"opposed to it",
+"attached to it",
+"hated by it",
+"protected against it"
+],
+"answer": 3,
+"explanation": "'Immune' means resistant or protected against a disease.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-263",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "The two boxers were neck and neck up till the sixth round but in the seventh and final round, the bigger one <u>lost ground</u>",
+"options": [
+"could no longer stand on his feet",
+"failed to maintain his position",
+"was beaten",
+"became dizzy"
+],
+"answer": 1,
+"explanation": "'Lost ground' means failed to maintain one's position or advantage.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-264",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "While the mother and father were arguing furiously their small boy sat patiently taking in everything they said",
+"options": [
+"absorbing",
+"accommodating",
+"embracing",
+"accepting"
+],
+"answer": 0,
+"explanation": "'Taking in' in this context means absorbing or understanding information.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-265",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "For a priest to be successful, he should, from time to time <u>review</u> his actions",
+"options": [
+"inspect",
+"examine",
+"stare at",
+"visualize"
+],
+"answer": 1,
+"explanation": "'Review' in this context means to examine or assess critically.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-266",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "In some parts of our society, people are <u>ostracized</u> purely on the basis of their parentage",
+"options": [
+"hated",
+"disrespected",
+"shut off from others",
+"locked up"
+],
+"answer": 2,
+"explanation": "'Ostracized' means excluded or shut off from society or a group.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-267",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Sitting majestically on his throne is the Oba of Benin <u>flanked</u> by some of his wives",
+"options": [
+"surrounded",
+"supported",
+"guarded",
+"protected"
+],
+"answer": 0,
+"explanation": "'Flanked by' means having someone on either side, i.e., surrounded.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-268",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "In civilized society, it is <u>unseemly</u> to emit a loud belch at the end of a meal",
+"options": [
+"noisy",
+"annoying",
+"stupid",
+"impolite"
+],
+"answer": 3,
+"explanation": "'Unseemly' means not proper or appropriate, i.e., impolite.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-269",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "As a result of the injury sustained on the football field, Segun was ______ with a broken leg for months",
+"options": [
+"laid down",
+"laid out",
+"laid on",
+"laid up"
+],
+"answer": 3,
+"explanation": "'Laid up' means confined to bed or unable to move due to illness or injury.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-270",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The principal was able to establish a functional language laboratory for the school because he acted ______ the advice of experts on the subject",
+"options": [
+"through",
+"at",
+"from",
+"on"
+],
+"answer": 3,
+"explanation": "'Act on' means to take action based on advice or information.",
 "picture": ""
 },
 {
@@ -3041,6 +5960,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-274",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I was able to ______ Olu my book because he promised to return it the following day",
+"options": [
+"borrow",
+"give",
+"lend",
+"lease"
+],
+"answer": 2,
+"explanation": "'Lend' means to give something temporarily. The subject is giving the book, so 'lend' is correct.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-275",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "You cannot have a vague idea of the content of this comprehension text unless you first ______ the whole passage for few minutes, said the teacher to his pupils",
+"options": [
+"digest",
+"decipher",
+"skim through",
+"master"
+],
+"answer": 2,
+"explanation": "'Skim through' means to read quickly and superficially to get a general idea.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-276",
 "exam": "JAMB",
 "year": "1980",
@@ -3080,6 +6041,27 @@
 ],
 "answer": 1,
 "explanation": "The statement is positive, so the tag is negative: 'doesn't she'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-278",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "We couldn't find the official who was to act as our guide ______ , he had left before we arrived",
+"options": [
+"Moreover",
+"Actually",
+"Nevertheless",
+"However"
+],
+"answer": 1,
+"explanation": "'Actually' is used to state a fact that explains the situation.",
 "picture": ""
 },
 {
@@ -3125,6 +6107,90 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-282",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Now that I realize the full extent of your ______ I am afraid it will be impossible for me to ever trust you again",
+"options": [
+"dubiousness",
+"corruption",
+"deceptiveness",
+"duplicity"
+],
+"answer": 3,
+"explanation": "'Duplicity' means deceitfulness or double-dealing.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-283",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Legislators must be trained to ______ the truth",
+"options": [
+"disguise",
+"discern",
+"digest",
+"disturb"
+],
+"answer": 1,
+"explanation": "'Discern' means to recognize or perceive clearly.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-284",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He must be a good student because he is a ______ reader",
+"options": [
+"voracious",
+"vociferous",
+"verdant",
+"verbose"
+],
+"answer": 0,
+"explanation": "'Voracious' means having a very eager approach to an activity, especially reading.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-285",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "It is very difficult to capture the subtle ______ of words when translated from one language to another",
+"options": [
+"essence",
+"denotations",
+"connotations",
+"inflexions"
+],
+"answer": 2,
+"explanation": "'Connotations' are the implied or associated meanings of words beyond their literal definition.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-286",
 "exam": "JAMB",
 "year": "1980",
@@ -3143,6 +6209,27 @@
 ],
 "answer": 2,
 "explanation": "The analogy compares physical training for an athlete to mental training for a scholar.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-287",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The meeting starts ______ two o'clock. Please be punctual",
+"options": [
+"about",
+"in",
+"on",
+"at"
+],
+"answer": 3,
+"explanation": "'At' is used for specific times (at two o'clock).",
 "picture": ""
 },
 {
@@ -3167,6 +6254,48 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-289",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The elections ______ the Senate were held in July",
+"options": [
+"into",
+"of",
+"from",
+"on"
+],
+"answer": 1,
+"explanation": "'Elections of the Senate' means elections to choose the Senate.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-290",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "There is a filling station ______ the corner, to your right",
+"options": [
+"about",
+"in",
+"at",
+"on"
+],
+"answer": 3,
+"explanation": "'On the corner' is the correct prepositional phrase for a location at a street corner.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-291",
 "exam": "JAMB",
 "year": "1980",
@@ -3185,6 +6314,27 @@
 ],
 "answer": 2,
 "explanation": "We say 'on a plane' (or 'on an airplane') for seating.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-292",
+"exam": "JAMB",
+"year": "1980",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He travelled to Jos ______ train when he came last",
+"options": [
+"by",
+"in",
+"on",
+"inside"
+],
+"answer": 0,
+"explanation": "'By train' is the correct preposition for mode of transportation.",
 "picture": ""
 },
 {
@@ -3734,6 +6884,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-320",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The way to stop some frivolous publications is to ______ the press",
+"options": [
+"gag",
+"shackle",
+"fetter",
+"handcuff"
+],
+"answer": 0,
+"explanation": "'Gag' means to prevent someone from speaking freely, especially in the context of censorship.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-321",
 "exam": "JAMB",
 "year": "1981",
@@ -3752,6 +6923,27 @@
 ],
 "answer": 2,
 "explanation": "The correct spelling is 'received' (i before e except after c).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-322",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "You surely want ______ in your tea, don't you?",
+"options": [
+"all milk",
+"a milk",
+"some milk",
+"every milk"
+],
+"answer": 2,
+"explanation": "'Some milk' is the correct quantifier for an uncountable noun in affirmative statements.",
 "picture": ""
 },
 {
@@ -3881,6 +7073,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-329",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Although he was invited ______ he was not welcome",
+"options": [
+"but",
+"yet",
+"so",
+"since"
+],
+"answer": 1,
+"explanation": "'Yet' is used to contrast the two clauses, similar to 'but' but can follow 'although'.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-330",
 "exam": "JAMB",
 "year": "1981",
@@ -3899,6 +7112,48 @@
 ],
 "answer": 0,
 "explanation": "In reported speech, present tense becomes past tense: 'is' becomes 'was'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-331",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "They tried to cash in ______ the people's ignorance",
+"options": [
+"under",
+"against",
+"about",
+"on"
+],
+"answer": 3,
+"explanation": "'Cash in on' means to take advantage of something, often for profit.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-332",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "A pioneer, he ______ the institution from his own resources",
+"options": [
+"found and funded",
+"founded and funded",
+"was finding and funding",
+"had found and funded"
+],
+"answer": 1,
+"explanation": "'Founded' means established. 'Funded' means provided money. Both are past tense.",
 "picture": ""
 },
 {
@@ -3944,6 +7199,69 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-335",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I told him ______ he had no chance",
+"options": [
+"quite by frankness",
+"with frankness",
+"in all frankness",
+"by frankness"
+],
+"answer": 2,
+"explanation": "'In all frankness' is an idiomatic expression meaning speaking honestly.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-336",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "He looked ______ everyone in authority as an enemy",
+"options": [
+"on",
+"at",
+"in",
+"about"
+],
+"answer": 0,
+"explanation": "'Look on someone as' means to regard or consider someone in a particular way.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-337",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Fill in the blank spaces in the following sentences making use of the best of the five options: As ______ of you as can come are welcome",
+"options": [
+"each",
+"any",
+"many",
+"more"
+],
+"answer": 2,
+"explanation": "'As many as' is used with countable nouns to indicate the maximum number.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-338",
 "exam": "JAMB",
 "year": "1981",
@@ -3986,6 +7304,69 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-340",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Excuse me, do you mind ______ I smoke?",
+"options": [
+"because",
+"if",
+"since",
+"while"
+],
+"answer": 1,
+"explanation": "'Do you mind if' is a polite way to ask permission.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-341",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The house will look all the better ______ this new coat of paint",
+"options": [
+"for",
+"under",
+"by",
+"without"
+],
+"answer": 0,
+"explanation": "'All the better for' means improved as a result of something.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-342",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "hard",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Without ______ words he accused him directly of treachery",
+"options": [
+"amending",
+"modifying",
+"mixing",
+"mincing"
+],
+"answer": 3,
+"explanation": "'Without mincing words' means speaking directly and bluntly, without softening the language.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-343",
 "exam": "JAMB",
 "year": "1981",
@@ -4004,6 +7385,27 @@
 ],
 "answer": 0,
 "explanation": "The superlative 'brightest' is used when comparing more than two ('of the lot').",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-344",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I am not attending ______ is my wife",
+"options": [
+"whereas",
+"neither",
+"either",
+"but"
+],
+"answer": 1,
+"explanation": "'Neither is my wife' means my wife is also not attending (negative agreement).",
 "picture": ""
 },
 {
@@ -4112,6 +7514,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-350",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "______ several bad air-crashes recently",
+"options": [
+"There is",
+"They are",
+"There were",
+"There have been"
+],
+"answer": 3,
+"explanation": "'Recently' indicates present perfect tense. 'There have been' is correct for plural 'crashes'.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-351",
 "exam": "JAMB",
 "year": "1981",
@@ -4151,6 +7574,27 @@
 ],
 "answer": 3,
 "explanation": "The structure 'so much noise that' expresses result (so + adjective + that).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-353",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Visitors ______ pass beyond this point. It is forbidden",
+"options": [
+"needn't",
+"don't have to",
+"could not",
+"must not"
+],
+"answer": 3,
+"explanation": "'Must not' expresses strong prohibition. 'It is forbidden' indicates prohibition.",
 "picture": ""
 },
 {
@@ -4238,6 +7682,27 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-358",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Although the problem was simple ______ students were able to solve it",
+"options": [
+"Little",
+"Small",
+"Few",
+"A few"
+],
+"answer": 3,
+"explanation": "'A few' means some (positive). 'Few' means almost none (negative). The sentence is positive.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-359",
 "exam": "JAMB",
 "year": "1981",
@@ -4256,6 +7721,27 @@
 ],
 "answer": 3,
 "explanation": "To express negative purpose, use 'so as not to' or 'in order not to'.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-360",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "These six employees ______ absent from work since New Year's Day",
+"options": [
+"are",
+"have been",
+"had been",
+"were"
+],
+"answer": 1,
+"explanation": "'Since New Year's Day' indicates a time period from past to present, requiring present perfect 'have been'.",
 "picture": ""
 },
 {
@@ -4322,6 +7808,69 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-364",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "It was a blind alley. I could not walk any ______",
+"options": [
+"far",
+"farthest",
+"furthest",
+"farther"
+],
+"answer": 3,
+"explanation": "'Farther' is used for physical distance. The sentence means I could not walk any more distance.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-365",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Maimuna wrote to ask if I could put her ______ for the night",
+"options": [
+"up",
+"in",
+"out",
+"off"
+],
+"answer": 0,
+"explanation": "'Put up' means to provide someone with accommodation for a night.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-366",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "After weeks of bargaining they ______ a deal worth millions",
+"options": [
+"made up",
+"turned about",
+"brought off",
+"carried through"
+],
+"answer": 0,
+"explanation": "'Made up' can mean to arrange or conclude (a deal or agreement).",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-367",
 "exam": "JAMB",
 "year": "1981",
@@ -4361,6 +7910,90 @@
 ],
 "answer": 1,
 "explanation": "Unemployment is the percentage of people without jobs.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-369",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Joe had found a flat, so ______ he will not be sleeping here, even if he still comes for meals",
+"options": [
+"Lastly",
+"Least",
+"Last",
+"At least"
+],
+"answer": 3,
+"explanation": "'At least' means anyway or in any case.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-370",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "I was in such a hurry; I didn't have time to ______ hello",
+"options": [
+"tell",
+"speak",
+"talk",
+"say"
+],
+"answer": 3,
+"explanation": "'Say' is used with specific words like 'hello'. 'Tell' requires an indirect object.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-371",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "My younger brother looked ill last night, and was evidently ______ this morning",
+"options": [
+"worse",
+"worst",
+"more ill",
+"learner"
+],
+"answer": 0,
+"explanation": "'Worse' is the comparative form of 'ill/bad', showing deterioration.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-372",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The schoolboy screamed loudly when he saw a snake ______ looked terrifying",
+"options": [
+"It",
+"Who",
+"And",
+"Which"
+],
+"answer": 3,
+"explanation": "'Which' is the relative pronoun for animals and things.",
 "picture": ""
 },
 {
@@ -4448,6 +8081,258 @@
 "picture": ""
 },
 {
+"id": "ENG-JAMB-377",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "Eko bridge, linking Lagos Island to Surulere, has ______",
+"options": [
+"many traffic",
+"numerous vehicles",
+"uncontrollable traffic",
+"a lot of traffic"
+],
+"answer": 3,
+"explanation": "'Traffic' is uncountable, so 'a lot of traffic' is correct.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-378",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Basic grammar",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best completes the gap.",
+"question": "The passenger waited patiently whilst they transferred his ______ from the taxi to the bus",
+"options": [
+"properties",
+"baggages",
+"luggage",
+"luggages"
+],
+"answer": 2,
+"explanation": "'Luggage' is uncountable and does not take a plural form.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-379",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "He used his savings to <u>bring up</u> his nephew",
+"options": [
+"lead",
+"accompany",
+"feed",
+"support"
+],
+"answer": 3,
+"explanation": "'Bring up' in this context means to raise or support (financially and emotionally).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-380",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Mary is <u>jealous</u> of her sister's success",
+"options": [
+"suspicious",
+"bitter",
+"careful",
+"envious"
+],
+"answer": 3,
+"explanation": "'Jealous' means envious of someone else's achievements or advantages.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-381",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Our school prefect is too <u>officious</u> and we all hate him because of his behavior",
+"options": [
+"efficient",
+"efficacious",
+"over-zealous",
+"active"
+],
+"answer": 2,
+"explanation": "'Officious' means offering unwanted advice or services, being overly assertive in giving orders - over-zealous.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-382",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "The president of our club has sent his <u>regrets</u>. He may be unable to attend the next meeting",
+"options": [
+"confusion",
+"explanations",
+"anxieties",
+"apologies"
+],
+"answer": 3,
+"explanation": "'Regrets' in this context means apologies for being unable to attend.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-383",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Whenever I travel abroad, I always bring, on my return, photographs, postcards, and other small items as <u>souvenirs</u>",
+"options": [
+"mementoes",
+"remembrance",
+"memorials",
+"memorable"
+],
+"answer": 0,
+"explanation": "'Souvenirs' are objects kept as reminders of a place or event - mementoes.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-384",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "Because our representative in the house of assembly is an immature and biased politician, he takes a <u>jaundiced</u> view of our social and economic problems",
+"options": [
+"hazy",
+"unclear",
+"prejudiced",
+"bleak"
+],
+"answer": 2,
+"explanation": "'Jaundiced view' means a prejudiced or biased perspective.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-385",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Sentence interpretation",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option that best explains the underlined expression.",
+"question": "His wife for ten years refused <u>point-blank</u> to leave her matrimonial home even when he brought another woman into the house",
+"options": [
+"directly",
+"boldly",
+"pointedly",
+"bluntly"
+],
+"answer": 3,
+"explanation": "'Point-blank' means directly and bluntly, without hesitation.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-386",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "In some parts of India, people are <u>ostracized</u> simply because of their ancestry",
+"options": [
+"abandoned",
+"shut off from society",
+"refused education",
+"rendered unhappy"
+],
+"answer": 1,
+"explanation": "'Ostracized' means excluded or shut off from society.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-387",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "We all have both good and bad characteristics. Either is, however, easily <u>manifested</u> in times of crisis",
+"options": [
+"demanded",
+"highlighted",
+"submerged",
+"demonstrated"
+],
+"answer": 3,
+"explanation": "'Manifested' means shown, displayed, or demonstrated.",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-388",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Synonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option nearest in meaning to the underlined word or phrase.",
+"question": "One of the surest ways to ensure good health is to have a <u>wholesome</u> and adequate diet",
+"options": [
+"palatable",
+"mixed",
+"hygienic",
+"health-giving"
+],
+"answer": 3,
+"explanation": "'Wholesome' means conducive to health or well-being - health-giving.",
+"picture": ""
+},
+{
 "id": "ENG-JAMB-389",
 "exam": "JAMB",
 "year": "1981",
@@ -4487,6 +8372,27 @@
 ],
 "answer": 3,
 "explanation": "The opposite of 'lightly' (without seriousness) is 'carefully' (with attention).",
+"picture": ""
+},
+{
+"id": "ENG-JAMB-391",
+"exam": "JAMB",
+"year": "1981",
+"school": "",
+"department": "",
+"topic": "Antonyms",
+"level": "easy",
+"passage": "",
+"instruction": "Choose the option opposite in meaning to the underlined word.",
+"question": "My cousin is very lazy. He will not take his studies seriously. His future looks quite <u>bleak</u>",
+"options": [
+"cloudy",
+"cheerless",
+"bright",
+"huge"
+],
+"answer": 2,
+"explanation": "'Bleak' means hopeless or unpromising; the opposite is 'bright' (promising).",
 "picture": ""
 },
 {
@@ -5040,6 +8946,28 @@
 "picture": ""
 },
 {
+"id": "ENG-COMP-1982-A-03",
+"exam": "JAMB",
+"year": "1982",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P021",
+"instruction": "",
+"question": "'Poaching 'means",
+"options": [
+"stealing",
+"cracking eggs",
+"fishing",
+"demanding ransom from Aliakoro",
+"deterring thieves"
+],
+"answer": 0,
+"explanation": "",
+"picture": ""
+},
+{
 "id": "ENG-COMP-1982-A-04",
 "exam": "JAMB",
 "year": "1982",
@@ -5168,6 +9096,28 @@
 "concrete floors"
 ],
 "answer": 1,
+"explanation": "",
+"picture": ""
+},
+{
+"id": "ENG-COMP-1982-B-10",
+"exam": "JAMB",
+"year": "1982",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P022",
+"instruction": "",
+"question": "The last sentence implies that",
+"options": [
+"there are several types of leather, one of which is Moroccan leather",
+"'Moroccan leather' is insufficiently named",
+"a new type of skin",
+"the type of skin known a 'Moroccan leather' comes from Nigeria",
+"the type of skin called 'Moroccan leather' is incorrectly named"
+],
+"answer": 4,
 "explanation": "",
 "picture": ""
 },
@@ -6250,6 +10200,28 @@
 "picture": ""
 },
 {
+"id": "ENG-COMP-1984-D-20",
+"exam": "JAMB",
+"year": "1984",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P032",
+"instruction": "",
+"question": "'He laughs best who laughs last'(proverb). It is true for this story because",
+"options": [
+"the picnickers were enjoying themselves",
+"finally he found his fish",
+"Alan played a good trick on the picnickers",
+"fishing is a pastime",
+"Alan likes country life"
+],
+"answer": 2,
+"explanation": "",
+"picture": ""
+},
+{
 "id": "ENG-COMP-1984-E-21",
 "exam": "JAMB",
 "year": "1984",
@@ -6448,6 +10420,28 @@
 "picture": ""
 },
 {
+"id": "ENG-COMP-1985-A-05",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P034",
+"instruction": "",
+"question": "From the whole conversation, it is clear that Obi and Olu are",
+"options": [
+"irresponsible",
+"selfish",
+"privileged",
+"'go-getters'",
+"epitomes of the Nigerian society"
+],
+"answer": 3,
+"explanation": "",
+"picture": ""
+},
+{
 "id": "ENG-COMP-1985-B-06",
 "exam": "JAMB",
 "year": "1985",
@@ -6532,6 +10526,28 @@
 "his grand-mother"
 ],
 "answer": 1,
+"explanation": "",
+"picture": ""
+},
+{
+"id": "ENG-COMP-1985-B-10",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P035",
+"instruction": "",
+"question": "Teresa would say she had eaten already no matter how hungry she might be so that",
+"options": [
+"Ntanya would eat to his satisfaction",
+"Ntanya would say 'Thank you mother",
+"'she could cook again",
+"she could watch him eat",
+"every _bolus_ would go down her own throat"
+],
+"answer": 0,
 "explanation": "",
 "picture": ""
 },
@@ -6668,6 +10684,28 @@
 "picture": ""
 },
 {
+"id": "ENG-COMP-1985-E-22",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P037",
+"instruction": "",
+"question": "'The adults paid no attention to this' refers to",
+"options": [
+"the children scolding the reg-dolls",
+"the plain porridge",
+"the burnt porridge",
+"their breaking nerves",
+"the land"
+],
+"answer": 0,
+"explanation": "",
+"picture": ""
+},
+{
 "id": "ENG-COMP-1985-E-23",
 "exam": "JAMB",
 "year": "1985",
@@ -6686,6 +10724,28 @@
 "it was impossible to plants seeds"
 ],
 "answer": 4,
+"explanation": "",
+"picture": ""
+},
+{
+"id": "ENG-COMP-1985-E-24",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "Comprehension",
+"level": "medium",
+"passage": "P037",
+"instruction": "",
+"question": "'Game of making house' means",
+"options": [
+"building a house with sand",
+"being happy in the house",
+"playing in the house",
+"imitating running a home like adults",
+"playing hide-and-seek in the house"
+],
+"answer": 3,
 "explanation": "",
 "picture": ""
 },
@@ -12439,6 +16499,27 @@
 "picture": ""
 },
 {
+"id": "CLZ-2-1",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P042",
+"instruction": "",
+"question": "Gap 1",
+"options": [
+"rushed",
+"chased",
+"dismissed",
+"invited"
+],
+"answer": 0,
+"explanation": "'Rushed her to the clinic' means took her there quickly.",
+"picture": ""
+},
+{
 "id": "CLZ-2-2",
 "exam": "JAMB",
 "year": "",
@@ -12565,6 +16646,27 @@
 "picture": ""
 },
 {
+"id": "CLZ-2-8",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P042",
+"instruction": "",
+"question": "Gap 8",
+"options": [
+"advised",
+"suggested",
+"said",
+"explained"
+],
+"answer": 0,
+"explanation": "'Advise' takes an object plus 'to': advised the family to sleep.",
+"picture": ""
+},
+{
 "id": "CLZ-2-9",
 "exam": "JAMB",
 "year": "",
@@ -12667,6 +16769,27 @@
 ],
 "answer": 0,
 "explanation": "To campaign is to try to win votes.",
+"picture": ""
+},
+{
+"id": "CLZ-3-4",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P043",
+"instruction": "",
+"question": "Gap 4",
+"options": [
+"appear",
+"disappears",
+"appears",
+"disappear"
+],
+"answer": 0,
+"explanation": "'Posters' is plural, so the verb is 'appear'.",
 "picture": ""
 },
 {
@@ -12859,6 +16982,48 @@
 "picture": ""
 },
 {
+"id": "CLZ-4-4",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P044",
+"instruction": "",
+"question": "Gap 4",
+"options": [
+"responsible",
+"response",
+"responsive",
+"responsibly"
+],
+"answer": 0,
+"explanation": "'Responsible for' means the cause of.",
+"picture": ""
+},
+{
+"id": "CLZ-4-5",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P044",
+"instruction": "",
+"question": "Gap 5",
+"options": [
+"reason",
+"result",
+"purpose",
+"season"
+],
+"answer": 0,
+"explanation": "'For this reason' introduces a consequence.",
+"picture": ""
+},
+{
 "id": "CLZ-4-6",
 "exam": "JAMB",
 "year": "",
@@ -12919,6 +17084,90 @@
 ],
 "answer": 0,
 "explanation": "The expression is 'have a part to play'.",
+"picture": ""
+},
+{
+"id": "CLZ-4-9",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P044",
+"instruction": "",
+"question": "Gap 9",
+"options": [
+"just",
+"hardly",
+"never",
+"rather"
+],
+"answer": 0,
+"explanation": "'Just one bucket' means only one bucket.",
+"picture": ""
+},
+{
+"id": "CLZ-4-10",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P044",
+"instruction": "",
+"question": "Gap 10",
+"options": [
+"up",
+"off",
+"down",
+"over"
+],
+"answer": 0,
+"explanation": "'Dry up' means to have no water left.",
+"picture": ""
+},
+{
+"id": "CLZ-5-1",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P045",
+"instruction": "",
+"question": "Gap 1",
+"options": [
+"dreamt",
+"slept",
+"forgotten",
+"refused"
+],
+"answer": 0,
+"explanation": "'Dreamt of' means strongly hoped for.",
+"picture": ""
+},
+{
+"id": "CLZ-5-2",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P045",
+"instruction": "",
+"question": "Gap 2",
+"options": [
+"while",
+"unless",
+"although",
+"because"
+],
+"answer": 0,
+"explanation": "'While' shows two things happening at the same time.",
 "picture": ""
 },
 {
@@ -13048,6 +17297,27 @@
 "picture": ""
 },
 {
+"id": "CLZ-5-9",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P045",
+"instruction": "",
+"question": "Gap 9",
+"options": [
+"secret",
+"price",
+"mistake",
+"cost"
+],
+"answer": 0,
+"explanation": "'The secret of his success' is the fixed expression.",
+"picture": ""
+},
+{
 "id": "CLZ-5-10",
 "exam": "JAMB",
 "year": "",
@@ -13150,6 +17420,48 @@
 ],
 "answer": 0,
 "explanation": "Teachers keep records of students' work.",
+"picture": ""
+},
+{
+"id": "CLZ-6-5",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P046",
+"instruction": "",
+"question": "Gap 5",
+"options": [
+"advantages",
+"adventures",
+"advances",
+"adverts"
+],
+"answer": 0,
+"explanation": "'In spite of' contrasts the good points with the problems.",
+"picture": ""
+},
+{
+"id": "CLZ-6-6",
+"exam": "JAMB",
+"year": "",
+"school": "",
+"department": "",
+"topic": "Cloze passage",
+"level": "medium",
+"passage": "P046",
+"instruction": "",
+"question": "Gap 6",
+"options": [
+"instead",
+"because",
+"spite",
+"front"
+],
+"answer": 0,
+"explanation": "'Instead of reading' means rather than reading.",
 "picture": ""
 },
 {
@@ -15022,6 +19334,69 @@
 "picture": ""
 },
 {
+"id": "oau-english-oau-eng-001",
+"exam": "Post-UTME",
+"year": "2023",
+"school": "OAU",
+"department": "",
+"topic": "",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the word nearest in meaning to the underlined word.",
+"question": "The board of directors were <i>appalled</i> by the sudden drop in revenue.",
+"options": [
+"delighted",
+"shocked",
+"confused",
+"impressed"
+],
+"answer": 1,
+"explanation": "'Appalled' means greatly dismayed or horrified, which is closest in meaning to shocked.",
+"picture": ""
+},
+{
+"id": "oau-english-oau-eng-002",
+"exam": "Post-UTME",
+"year": "2023",
+"school": "OAU",
+"department": "",
+"topic": "",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the word nearest in meaning to the underlined word.",
+"question": "Despite his <i>prodigious</i> talent, he remained humble and grounded.",
+"options": [
+"limited",
+"mediocre",
+"remarkable",
+"ordinary"
+],
+"answer": 2,
+"explanation": "'Prodigious' means extraordinarily great in extent or degree, similar to remarkable.",
+"picture": ""
+},
+{
+"id": "oau-english-oau-eng-003",
+"exam": "Post-UTME",
+"year": "2022",
+"school": "OAU",
+"department": "",
+"topic": "",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the word nearest in meaning to the underlined word.",
+"question": "The CEO's <i>inexorable</i> rise to success was attributed to his persistence and vision.",
+"options": [
+"rapid",
+"unstoppable",
+"gradual",
+"questionable"
+],
+"answer": 1,
+"explanation": "'Inexorable' means unstoppable; unable to be prevented or reversed.",
+"picture": ""
+},
+{
 "id": "oau-english-oau-eng-004",
 "exam": "Post-UTME",
 "year": "2023",
@@ -15124,6 +19499,48 @@
 ],
 "answer": 0,
 "explanation": "In third conditional sentences, 'had' is used in the if-clause (If I had known...) followed by would have in the main clause.",
+"picture": ""
+},
+{
+"id": "oau-english-oau-eng-009",
+"exam": "Post-UTME",
+"year": "2022",
+"school": "OAU",
+"department": "",
+"topic": "",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the word opposite in meaning.",
+"question": "What is the antonym of 'benevolent'?",
+"options": [
+"generous",
+"kind",
+"malevolent",
+"helpful"
+],
+"answer": 2,
+"explanation": "'Benevolent' means kind and generous; the antonym is 'malevolent' which means evil or harmful.",
+"picture": ""
+},
+{
+"id": "oau-english-oau-eng-010",
+"exam": "Post-UTME",
+"year": "2023",
+"school": "OAU",
+"department": "",
+"topic": "",
+"level": "medium",
+"passage": "",
+"instruction": "Choose the correct part of speech.",
+"question": "Identify the part of speech of the underlined word in: 'He spoke in an <i>undertone</i>.'",
+"options": [
+"verb",
+"adjective",
+"noun",
+"adverb"
+],
+"answer": 2,
+"explanation": "'Undertone' is a noun referring to a low or subdued sound or tone.",
 "picture": ""
 },
 {
@@ -55732,6 +60149,27 @@
 "picture": ""
 },
 {
+"id": "GOV-JAMB-173",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "Political Systems",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "A system of voting in which the voters are asked a 'yes' or 'no' question on a major issue is called",
+"options": [
+"'first past the post'",
+"a referendum",
+"an absolute majority",
+"an indirect election"
+],
+"answer": 1,
+"explanation": "A referendum is a direct vote in which citizens are asked to approve or reject a specific proposal, policy, or constitutional amendment with a 'yes' or 'no' vote.",
+"picture": ""
+},
+{
 "id": "GOV-JAMB-174",
 "exam": "JAMB",
 "year": "1986",
@@ -72786,6 +77224,27 @@
 "picture": ""
 },
 {
+"id": "LIT-JAMB-0044",
+"exam": "JAMB",
+"year": "2010",
+"school": "",
+"department": "",
+"topic": "Prose",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'But the towering earth was tired sitting in one position. She moved, suddenly, and the houses crumbled, the mountains heaved horribly, and the work of a million years was lost.' What is the subject matter of this extract?",
+"options": [
+"Storm",
+"Sea waves",
+"House movement",
+"Earthquake"
+],
+"answer": 3,
+"explanation": "The description matches an earthquake: the personified earth 'moved, suddenly,' causing houses to crumble and mountains to heave. The scale of destruction ('the work of a million years was lost') is characteristic of a massive seismic event, not a storm or typical erosion.",
+"picture": ""
+},
+{
 "id": "LIT-JAMB-0045",
 "exam": "JAMB",
 "year": "2010",
@@ -72804,6 +77263,27 @@
 ],
 "answer": 2,
 "explanation": "In this metaphorical context, 'shadows' symbolizes a dark, difficult period in the past—a time of suffering, ignorance, or oppression ('yesterday'). The laughter, like a flame, pierces through this darkness, revealing a truer, more vibrant Africa that was previously obscured by hardship.",
+"picture": ""
+},
+{
+"id": "LIT-JAMB-0046",
+"exam": "JAMB",
+"year": "2010",
+"school": "",
+"department": "",
+"topic": "Prose",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Don't panic. Be calm. If you are somehow upset ______ try to regain your exposure.' What is the attitude of the speaker in this excerpt?",
+"options": [
+"Hopeless",
+"Uncertain",
+"Afraid",
+"Confident"
+],
+"answer": 3,
+"explanation": "The speaker is giving instructions to soothe and steady someone else ('Don't panic. Be calm'). The use of imperative verbs and the act of offering guidance in a stressful situation indicate a composed and confident demeanor. The speaker is attempting to project control and assurance.",
 "picture": ""
 },
 {
@@ -73815,6 +78295,27 @@
 "picture": ""
 },
 {
+"id": "LIT-JAMB-0095",
+"exam": "JAMB",
+"year": "2011",
+"school": "",
+"department": "",
+"topic": "Drama",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "In William Shakespeare's 'Twelfth Night', the line 'I have said too much unto a heart of stone' contains which literary device?",
+"options": [
+"Metonymy",
+"Litotes",
+"Assonance",
+"Metaphor"
+],
+"answer": 3,
+"explanation": "'A heart of stone' is a metaphor. It directly equates the person's unfeeling, unyielding nature to the hardness and coldness of stone, suggesting they are incapable of love, pity, or compassion. It is a direct comparison, not a substitution (metonymy).",
+"picture": ""
+},
+{
 "id": "LIT-JAMB-0096",
 "exam": "JAMB",
 "year": "2011",
@@ -74468,6 +78969,48 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-029",
+"exam": "JAMB",
+"year": "1983",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'These men who have turned the world upside down have come here also, and Jason has received them.' Which town is referred to?",
+"options": [
+"Tarsus",
+"Ephesus",
+"Corinth",
+"Thessalonica"
+],
+"answer": 3,
+"explanation": "This accusation was made against Paul and Silas in Thessalonica, where Jason hosted them and was brought before the city authorities.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-030",
+"exam": "JAMB",
+"year": "1983",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'And you, child, will be called the prophet of the Most High' refers to whom?",
+"options": [
+"Samuel",
+"Jesus",
+"Jeremiah",
+"John the Baptist"
+],
+"answer": 3,
+"explanation": "Zechariah, filled with the Holy Spirit, prophesied that his son John would be called the prophet of the Most High, preparing the way for the Lord.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-031",
 "exam": "JAMB",
 "year": "1983",
@@ -74657,6 +79200,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-040",
+"exam": "JAMB",
+"year": "1983",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'The Holy Spirit will come upon you and the power of the Most High will overshadow you; therefore the child to be born will be called holy, the Son of God.' To whom was this said?",
+"options": [
+"Elizabeth",
+"Zechariah",
+"Mary",
+"Joseph"
+],
+"answer": 2,
+"explanation": "The angel Gabriel spoke these words to Mary, announcing that she would conceive Jesus by the Holy Spirit, even though she was a virgin.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-041",
 "exam": "JAMB",
 "year": "1983",
@@ -74720,6 +79284,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-044",
+"exam": "JAMB",
+"year": "1983",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Blessed are you among women and blessed is the fruit of your womb.' Who said this?",
+"options": [
+"The angel Gabriel",
+"Simeon",
+"Anna",
+"Elizabeth"
+],
+"answer": 3,
+"explanation": "Elizabeth, filled with the Holy Spirit, spoke these words to Mary when Mary came to visit her, recognizing her as the mother of the Lord.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-045",
 "exam": "JAMB",
 "year": "1983",
@@ -74759,6 +79344,27 @@
 ],
 "answer": 2,
 "explanation": "Jesus returned to Nazareth, where He was raised, and read from Isaiah in the synagogue, declaring the prophecy fulfilled in their hearing.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-047",
+"exam": "JAMB",
+"year": "1983",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Therefore in the resurrection whose wife shall she be of the seven for they all had her?' Who put this question to Jesus?",
+"options": [
+"Pharisees",
+"Scribes",
+"Chief Priests",
+"Sadducees"
+],
+"answer": 3,
+"explanation": "The Sadducees, who did not believe in the resurrection, asked Jesus this question to mock the concept of resurrection, but Jesus corrected their misunderstanding.",
 "picture": ""
 },
 {
@@ -74846,6 +79452,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-052",
+"exam": "JAMB",
+"year": "1984",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Two nations are in your womb, and two peoples born of you shall be divided ______ ' To whom was this addressed by God?",
+"options": [
+"Deborah",
+"Miriam",
+"Rebekah",
+"Sarah"
+],
+"answer": 2,
+"explanation": "God revealed to Rebekah that she would have twins who would become two nations: the older (Esau/Edom) would serve the younger (Jacob/Israel).",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-053",
 "exam": "JAMB",
 "year": "1984",
@@ -74864,6 +79491,27 @@
 ],
 "answer": 1,
 "explanation": "Moses married Zipporah, the daughter of Jethro (also called Reuel), the priest of Midian, while he was in exile from Egypt.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-054",
+"exam": "JAMB",
+"year": "1984",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "' ______ I the Lord your God am a jealous God, visiting the iniquity of the fathers upon the children to the third and fourth generation ______ ' When was this statement made?",
+"options": [
+"When God gave the Ten Commandments to Moses",
+"When the Israelites disobeyed God",
+"When Aaron's family was elected to priesthood",
+"When God commanded Moses to go to Pharaoh"
+],
+"answer": 0,
+"explanation": "This statement is part of the Second Commandment (or first, depending on numbering) delivered to Moses on Mount Sinai, emphasizing God's jealousy against idolatry.",
 "picture": ""
 },
 {
@@ -75035,6 +79683,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-063",
+"exam": "JAMB",
+"year": "1984",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'I repent that I made Saul king.' What incident does this refer to?",
+"options": [
+"The anointing of Saul",
+"When Saul failed to pray",
+"During Saul's encounter with the Ammonites",
+"When Saul disobeyed God over Amalek"
+],
+"answer": 3,
+"explanation": "God rejected Saul as king because he disobeyed the command to utterly destroy the Amalekites and their livestock, sparing King Agag and the best animals.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-064",
 "exam": "JAMB",
 "year": "1984",
@@ -75053,6 +79722,27 @@
 ],
 "answer": 1,
 "explanation": "After Nathan confronted David, David immediately confessed his sin (Psalm 51). When the child became ill, David fasted and pleaded with God for the child's life, showing his repentance.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-065",
+"exam": "JAMB",
+"year": "1984",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'If he (Baal) is a god, let him contend for himself because his altar has been pulled down.' Who pulled down the altar of Baal?",
+"options": [
+"Moses",
+"Joshua",
+"Gideon",
+"Samson"
+],
+"answer": 2,
+"explanation": "Gideon, at God's command, tore down his father's altar of Baal and cut down the Asherah pole, then built an altar to the Lord and sacrificed on it.",
 "picture": ""
 },
 {
@@ -75200,6 +79890,27 @@
 ],
 "answer": 3,
 "explanation": "The floodwaters prevailed upon the earth for 150 days (five months) before the ark came to rest on the mountains of Ararat.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-073",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Walk before me, and be blameless.' How old was the addressee when this voice came?",
+"options": [
+"75 years",
+"91 years",
+"99 years",
+"105 years"
+],
+"answer": 2,
+"explanation": "God appeared to Abram (later Abraham) when he was 99 years old, reaffirming the covenant and changing his name from Abram to Abraham.",
 "picture": ""
 },
 {
@@ -75410,6 +80121,27 @@
 ],
 "answer": 3,
 "explanation": "After Sisera fled from battle, Jael, wife of Heber the Kenite, drove a tent peg through his temple while he slept, fulfilling Deborah's prophecy that a woman would kill him.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-084",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'But I will be with you and you will smite the Midianites as one man.' To whom was this said by God?",
+"options": [
+"Moses",
+"Joshua",
+"Deborah",
+"Gideon"
+],
+"answer": 3,
+"explanation": "The angel of the Lord appeared to Gideon and assured him of victory over the Midianites, despite Gideon feeling unworthy and weak.",
 "picture": ""
 },
 {
@@ -75686,6 +80418,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-098",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'You brood of vipers! Who warned you to flee from the wrath to come?' was part of the preaching of whom?",
+"options": [
+"Jesus Christ",
+"Zechariah",
+"Paul",
+"John the Baptist"
+],
+"answer": 3,
+"explanation": "John the Baptist addressed these harsh words to the Pharisees and Sadducees coming to his baptism, calling them to genuine repentance, not mere ritual.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-099",
 "exam": "JAMB",
 "year": "1985",
@@ -75791,6 +80544,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-104",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'This is my beloved Son: listen to him' was said on what occasion?",
+"options": [
+"In Gethsemane",
+"At the Transfiguration",
+"At Jesus' Baptism",
+"At the Crucifixion"
+],
+"answer": 1,
+"explanation": "At the Transfiguration, a voice from the cloud declared, 'This is my beloved Son; listen to him,' affirming Jesus' divine sonship and authority.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-105",
 "exam": "JAMB",
 "year": "1985",
@@ -75854,6 +80628,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-108",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Today salvation has come to this house, for this is also a son of Abraham.' This was said of whom?",
+"options": [
+"Levi",
+"Stephen",
+"Zacchaeus",
+"Lazarus"
+],
+"answer": 2,
+"explanation": "Jesus said this about Zacchaeus, the chief tax collector of Jericho, after he repented and promised to give half his goods to the poor and repay those he cheated fourfold.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-109",
 "exam": "JAMB",
 "year": "1985",
@@ -75872,6 +80667,27 @@
 ],
 "answer": 3,
 "explanation": "The foolish maidens took their lamps but no extra oil, while the wise took flasks of oil. When the bridegroom was delayed, their lamps went out and they were unprepared.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-110",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'I find no crime in this man.' Who made this statement about Jesus?",
+"options": [
+"Caiaphas",
+"Annas",
+"Herod",
+"Pilate"
+],
+"answer": 3,
+"explanation": "Pontius Pilate, after examining Jesus, declared three times that he found no fault or crime in Him, yet he still handed Him over to be crucified.",
 "picture": ""
 },
 {
@@ -76043,6 +80859,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-119",
+"exam": "JAMB",
+"year": "1985",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'You have appealed to Caesar: To Caesar then you shall go.' Who made this statement to Paul?",
+"options": [
+"Agrippa",
+"Festus",
+"Claudius Lysias",
+"Felix"
+],
+"answer": 1,
+"explanation": "When Paul appealed to Caesar (a right of Roman citizens), Festus, the governor, declared that to Caesar he would go, thus sending Paul to Rome for trial.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-120",
 "exam": "JAMB",
 "year": "1985",
@@ -76064,6 +80901,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-121",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'This at last is bone of my bones and flesh of my flesh; she shall be called Woman because she was ______ ' What completes this statement?",
+"options": [
+"The first woman",
+"The mother of all living",
+"The man's partner",
+"Taken out of man"
+],
+"answer": 3,
+"explanation": "Adam said this when God presented Eve to him, recognizing that she was taken from his side and therefore is bone of his bones and flesh of his flesh.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-122",
 "exam": "JAMB",
 "year": "1986",
@@ -76082,6 +80940,27 @@
 ],
 "answer": 2,
 "explanation": "Abram first came to the site of Shechem, to the oak of Moreh, where the Lord appeared to him and promised to give the land to his descendants.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-123",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'This is none other than the house of God, and this is the gate of heaven.' Who said this and where?",
+"options": [
+"Abraham at Shechem",
+"Jacob at Bethel",
+"Moses at the burning bush",
+"Moses at Sinai"
+],
+"answer": 1,
+"explanation": "Jacob said this after dreaming of a ladder reaching to heaven with angels ascending and descending, realizing that God was in that place, which he named Bethel.",
 "picture": ""
 },
 {
@@ -76148,6 +81027,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-127",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "hard",
+"passage": "",
+"instruction": "",
+"question": "'It is not the sound of shouting for victory, or the sound of the cry of defeat, but the sound of singing that I hear.' What occasion is reflected in this statement?",
+"options": [
+"Celebrating the Exodus",
+"Rejoicing for water from the rock",
+"Praising God after receiving the Ten Commandments",
+"The apostasy of Aaron and the people"
+],
+"answer": 3,
+"explanation": "Joshua heard the sound of the people singing and shouting as they worshiped the golden calf that Aaron had made, while Moses was descending Mount Sinai with the tablets.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-128",
 "exam": "JAMB",
 "year": "1986",
@@ -76187,6 +81087,27 @@
 ],
 "answer": 1,
 "explanation": "Joshua gave this farewell address to all Israel at Shechem, challenging them to choose whom they would serve, while declaring, 'As for me and my house, we will serve the Lord.'",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-130",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Rule over us you and your son and your grandson also, for you have delivered us out of the hand of Midian.' To whom was this addressed?",
+"options": [
+"Deborah",
+"Samson",
+"Gideon",
+"Jephthah"
+],
+"answer": 2,
+"explanation": "After Gideon delivered Israel from the Midianites, the people asked him to rule over them and establish a dynasty, but Gideon refused, saying the Lord would rule over them.",
 "picture": ""
 },
 {
@@ -76631,6 +81552,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-152",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'But if it is by the Spirit of God that I cast out demons, then what?'",
+"options": [
+"God has defeated Satan",
+"The kingdom of Satan cannot stand",
+"The kingdom of God has come upon you",
+"The kingdom of Satan is already divided"
+],
+"answer": 2,
+"explanation": "Jesus argued that if He casts out demons by the Spirit of God, then the kingdom of God has come upon His hearers, demonstrating God's present reign.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-153",
 "exam": "JAMB",
 "year": "1986",
@@ -76775,6 +81717,90 @@
 ],
 "answer": 1,
 "explanation": "Peter spoke these words to Ananias, who had lied about the proceeds from the sale of his property, pretending to give all while keeping back part for himself.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-160",
+"exam": "JAMB",
+"year": "1986",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Truly I perceive that God shows no partiality.' Who said this?",
+"options": [
+"Cornelius",
+"Peter",
+"Paul",
+"Philip"
+],
+"answer": 1,
+"explanation": "Peter said this after seeing the Holy Spirit poured out on Gentiles (Cornelius and his household), realizing that God accepts people from every nation who fear Him and do right.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-161",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Our sister, be the mother of thousands and ten thousands; and may your descendants possess the gate of those who hate them.' Who was the sister referred to?",
+"options": [
+"Rachel",
+"Rebekah",
+"Hannah",
+"Peninnah"
+],
+"answer": 1,
+"explanation": "Rebekah's family blessed her with these words as she left to marry Isaac, expressing their hope that she would become the mother of countless descendants.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-162",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Cast out this slave woman with her son; for the son of this slave woman shall not be heir with my son Isaac.' Who was the slave woman?",
+"options": [
+"Michal",
+"Sarah",
+"Hagar",
+"Puah"
+],
+"answer": 2,
+"explanation": "Sarah demanded that Abraham cast out Hagar the Egyptian slave woman and her son Ishmael, as Ishmael was mocking Isaac on the day of his weaning.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-163",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Thorns and thistles it shall bring forth to you and you shall eat the plants of the field. In the sweat of your face you shall eat bread.' To whom were these words spoken?",
+"options": [
+"Cain",
+"Esau",
+"Adam",
+"Abel"
+],
+"answer": 2,
+"explanation": "God pronounced this curse on Adam after he ate the forbidden fruit, declaring that the ground would be cursed and that man would now labor painfully for food.",
 "picture": ""
 },
 {
@@ -76967,6 +81993,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-173",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Whoever rebels against your commandment and disobeys your words, whatever you command him, shall be put to death: only be strong and of good courage.' To whom was this addressed?",
+"options": [
+"Moses",
+"Joshua",
+"Deborah",
+"Aaron"
+],
+"answer": 1,
+"explanation": "The people of Israel spoke these words to Joshua after Moses' death, affirming his leadership and pledging obedience, just as they had obeyed Moses.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-174",
 "exam": "JAMB",
 "year": "1987",
@@ -77027,6 +82074,27 @@
 ],
 "answer": 1,
 "explanation": "Jael, the wife of Heber the Kenite, killed Sisera, the commander of King Jabin's army, by driving a tent peg through his temple while he slept.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-177",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Alas, my daughter: you have brought me very low and you have become the cause of great trouble to me for I have opened my mouth to the Lord, and I cannot take back my vow.' Who said this?",
+"options": [
+"Hannah",
+"Peninnah",
+"Samson",
+"Jephthah"
+],
+"answer": 3,
+"explanation": "Jephthah made a foolish vow to sacrifice whatever came out of his house to meet him if God gave him victory over the Ammonites. His only daughter came out, and he mourned his vow.",
 "picture": ""
 },
 {
@@ -77408,6 +82476,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-196",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Why this waste? For this ointment might have been sold for a large sum and given to the poor.' In which town did this event take place?",
+"options": [
+"Capernaum",
+"Jerusalem",
+"Jericho",
+"Bethany"
+],
+"answer": 3,
+"explanation": "This event took place in Bethany, at the house of Simon the leper, where Mary anointed Jesus' feet with expensive ointment, and Judas Iscariot objected.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-197",
 "exam": "JAMB",
 "year": "1987",
@@ -77426,6 +82515,48 @@
 ],
 "answer": 2,
 "explanation": "Jesus rode on a donkey to fulfill the prophecy of Zechariah 9:9: 'Behold, your king is coming to you, humble, and mounted on a donkey, on a colt, the foal of a donkey.'",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-198",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'You are wrong, because you know neither the scriptures nor the power of God. For in the resurrection they neither marry nor are given in marriage.' To whom did Jesus say this?",
+"options": [
+"Sadducees",
+"Pharisees",
+"Gentiles",
+"Samaritans"
+],
+"answer": 0,
+"explanation": "Jesus said this to the Sadducees, who denied the resurrection and tried to trap Him with a question about a woman who married seven brothers.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-199",
+"exam": "JAMB",
+"year": "1987",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Let both grow together until the harvest; and at harvest time I will tell the reapers, Gather the weeds first and bind them in bundles to be burned, but gather the wheat into my barn.' This passage is from the parable of the?",
+"options": [
+"Mustard seed",
+"Sower",
+"Tares (Wheat and Weeds)",
+"Hidden treasure"
+],
+"answer": 2,
+"explanation": "This is from the parable of the wheat and tares (weeds), where Jesus explains that the harvest represents the end of the age when angels will separate the righteous from the wicked.",
 "picture": ""
 },
 {
@@ -77471,6 +82602,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-202",
+"exam": "JAMB",
+"year": "1988",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Two nations in Rebekah's womb' refers to which two nations?",
+"options": [
+"Ammonites and Moabites",
+"Moabites and Edomites",
+"Edomites and Israelites",
+"Israelites and Ishmaelites"
+],
+"answer": 2,
+"explanation": "The two nations in Rebekah's womb were Esau (Edom) and Jacob (Israel). They struggled together before birth, foreshadowing the future conflict between their descendants.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-203",
 "exam": "JAMB",
 "year": "1988",
@@ -77510,6 +82662,27 @@
 ],
 "answer": 3,
 "explanation": "Abraham initially laughed and doubted when God promised that Sarah would bear a son, showing a moment of faithlessness, though he later believed and was credited with righteousness.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-205",
+"exam": "JAMB",
+"year": "1988",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Mahanaim' is so called because Jacob saw the angels of God as God's what?",
+"options": [
+"Priests",
+"Servants",
+"Messengers",
+"Army"
+],
+"answer": 3,
+"explanation": "Jacob named the place Mahanaim (meaning 'two camps') because he saw the angels of God as God's army encamped to protect him as he prepared to meet Esau.",
 "picture": ""
 },
 {
@@ -77951,6 +83124,27 @@
 ],
 "answer": 1,
 "explanation": "Herod ordered the killing of all male children in Bethlehem two years old and under because the wise men had not returned to tell him where the newborn king was, having been warned in a dream.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-228",
+"exam": "JAMB",
+"year": "1988",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'And you, O Bethlehem, in the land of Judah, are by no means least among the rulers of Judah; for from you shall come a ruler who will govern my people Israel.' This statement fulfills the prophecy of whom?",
+"options": [
+"Joel",
+"Micah",
+"Amos",
+"Nahum"
+],
+"answer": 1,
+"explanation": "This quotation is from the prophet Micah (Micah 5:2), who prophesied that the Messiah would be born in Bethlehem Ephrathah.",
 "picture": ""
 },
 {
@@ -78752,6 +83946,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-267",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'What portion have we in David? We have no inheritance in the son of Jesse. To your tents, O Israel!' What did this declaration mark the end of?",
+"options": [
+"Monarchy in Israel",
+"United kingdom in Israel",
+"Confederacy in Israel",
+"Divided kingdom in Israel"
+],
+"answer": 1,
+"explanation": "This declaration marked the end of the united kingdom of Israel under David's dynasty, as the ten northern tribes rejected Rehoboam and made Jeroboam king.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-268",
 "exam": "JAMB",
 "year": "1989",
@@ -78770,6 +83985,27 @@
 ],
 "answer": 2,
 "explanation": "While repairing the temple, Hilkiah the high priest found the Book of the Law. When it was read to Josiah, he tore his clothes and initiated a nationwide religious reform.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-269",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Seek good, and not evil, that you may live; and so the Lord, the God of hosts, will be with you.' Which prophet gave this advice?",
+"options": [
+"Hosea",
+"Amos",
+"Isaiah",
+"Jeremiah"
+],
+"answer": 1,
+"explanation": "Amos gave this message to the people of Israel, calling them to seek good and establish justice, not evil, so that the Lord might be with them.",
 "picture": ""
 },
 {
@@ -78833,6 +84069,27 @@
 ],
 "answer": 1,
 "explanation": "The Chaldeans captured Zedekiah, killed his sons before his eyes, then put out his eyes so that the last thing he saw was the death of his sons, and bound him in chains to Babylon.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-273",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "Old Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'All we like sheep have gone astray; we have turned every one to his own way; and the Lord has laid on him the iniquity of us all.' Who made this messianic prophecy?",
+"options": [
+"Jeremiah",
+"Amos",
+"Ezekiel",
+"Isaiah"
+],
+"answer": 3,
+"explanation": "This prophecy is from Isaiah 53, which describes the suffering servant (the Messiah) who would bear the sins of the people and be wounded for their transgressions.",
 "picture": ""
 },
 {
@@ -78980,6 +84237,27 @@
 ],
 "answer": 0,
 "explanation": "Jesus immediately cured many of diseases, plagues, and evil spirits, and gave sight to many blind people, then told John's disciples to report what they had seen and heard.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-281",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "easy",
+"passage": "",
+"instruction": "",
+"question": "'Glory to God in the highest, and on earth peace among men with whom he is pleased!' is usually referred to as what?",
+"options": [
+"The angels' song",
+"David's song",
+"The shepherds' song",
+"Luke's song"
+],
+"answer": 0,
+"explanation": "This is the song of the angels who appeared to the shepherds to announce the birth of Jesus, often called the Gloria in Excelsis Deo.",
 "picture": ""
 },
 {
@@ -79193,6 +84471,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-292",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Did not our hearts burn within us while he talked to us on the road?' This expresses the regret of whom?",
+"options": [
+"Peter's audience at Pentecost",
+"The twelve after His arrest",
+"Cleopas and one other disciple",
+"Cornelius and his friends"
+],
+"answer": 2,
+"explanation": "Cleopas and another disciple said this to each other after recognizing the risen Jesus in the breaking of bread, regretting that they did not recognize Him sooner.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-293",
 "exam": "JAMB",
 "year": "1989",
@@ -79277,6 +84576,27 @@
 "picture": ""
 },
 {
+"id": "CRS-JAMB-297",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Do not be afraid, but speak and do not be silent; for I am with you, and no man shall attack you to harm you; for I have many people in this city.' Which city was referred to?",
+"options": [
+"Corinth",
+"Ephesus",
+"Athens",
+"Troas"
+],
+"answer": 0,
+"explanation": "The Lord spoke these words to Paul in a vision at Corinth, encouraging him to continue preaching despite opposition, because God had many people in that city.",
+"picture": ""
+},
+{
 "id": "CRS-JAMB-298",
 "exam": "JAMB",
 "year": "1989",
@@ -79295,6 +84615,27 @@
 ],
 "answer": 1,
 "explanation": "Paul and Silas replied, 'Believe in the Lord Jesus, and you will be saved, you and your household.' The jailer and his family were baptized that night.",
+"picture": ""
+},
+{
+"id": "CRS-JAMB-299",
+"exam": "JAMB",
+"year": "1989",
+"school": "",
+"department": "",
+"topic": "New Testament",
+"level": "hard",
+"passage": "",
+"instruction": "",
+"question": "'Let it be known to you then that this salvation of God has been sent to the Gentiles; they will listen.' What does this imply?",
+"options": [
+"Gentiles will be more receptive than Jews",
+"Jews have lost salvation forever",
+"Gentiles are very understanding",
+"Paul has completely lost hope in the Jews"
+],
+"answer": 0,
+"explanation": "Paul declared that since the Jews rejected the gospel, he would turn to the Gentiles, who would be more receptive. This does not mean Jews are permanently rejected (Romans 11).",
 "picture": ""
 },
 {
@@ -80593,6 +85934,27 @@
 ],
 "French": [
 {
+"id": "french-001",
+"exam": "JAMB",
+"year": "2019",
+"school": "",
+"department": "",
+"topic": "Greetings",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Bonjour' in French means",
+"options": [
+"Good evening",
+"Good morning/Hello",
+"Good night",
+"Welcome"
+],
+"answer": 1,
+"explanation": "Bonjour means hello or good day in French.",
+"picture": ""
+},
+{
 "id": "french-002",
 "exam": "JAMB",
 "year": "2018",
@@ -80656,6 +86018,27 @@
 "picture": ""
 },
 {
+"id": "french-005",
+"exam": "JAMB",
+"year": "2015",
+"school": "",
+"department": "",
+"topic": "Grammar",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Je suis' translates to",
+"options": [
+"You are",
+"They are",
+"I am",
+"He is"
+],
+"answer": 2,
+"explanation": "Je suis means 'I am' in French.",
+"picture": ""
+},
+{
 "id": "french-006",
 "exam": "JAMB",
 "year": "2014",
@@ -80677,6 +86060,27 @@
 "picture": ""
 },
 {
+"id": "french-007",
+"exam": "JAMB",
+"year": "2013",
+"school": "",
+"department": "",
+"topic": "Questions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Quel âge avez-vous?' means",
+"options": [
+"Where are you?",
+"How are you?",
+"What is your age?",
+"What time is it?"
+],
+"answer": 2,
+"explanation": "Quel âge avez-vous means 'How old are you?' or 'What is your age?'",
+"picture": ""
+},
+{
 "id": "french-008",
 "exam": "JAMB",
 "year": "2012",
@@ -80695,6 +86099,27 @@
 ],
 "answer": 2,
 "explanation": "Dix is the French word for ten.",
+"picture": ""
+},
+{
+"id": "french-009",
+"exam": "JAMB",
+"year": "2011",
+"school": "",
+"department": "",
+"topic": "Verbs",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Faire' means",
+"options": [
+"to go",
+"to do/make",
+"to see",
+"to know"
+],
+"answer": 1,
+"explanation": "Faire means 'to do' or 'to make' in French.",
 "picture": ""
 },
 {
@@ -80721,6 +86146,27 @@
 ],
 "Yoruba": [
 {
+"id": "yoruba-001",
+"exam": "JAMB",
+"year": "2019",
+"school": "",
+"department": "",
+"topic": "Greetings",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Bawo' in Yoruba means",
+"options": [
+"Hello",
+"How are you?",
+"Goodbye",
+"Welcome"
+],
+"answer": 1,
+"explanation": "Bawo is a Yoruba greeting meaning 'How are you?'",
+"picture": ""
+},
+{
 "id": "yoruba-002",
 "exam": "JAMB",
 "year": "2018",
@@ -80739,6 +86185,27 @@
 ],
 "answer": 0,
 "explanation": "Omi is the Yoruba word for water.",
+"picture": ""
+},
+{
+"id": "yoruba-003",
+"exam": "JAMB",
+"year": "2017",
+"school": "",
+"department": "",
+"topic": "Polite Expressions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'O ṣeun' means",
+"options": [
+"Thank you",
+"Good morning",
+"How are you?",
+"Goodbye"
+],
+"answer": 0,
+"explanation": "O ṣeun means thank you in Yoruba.",
 "picture": ""
 },
 {
@@ -80763,6 +86230,27 @@
 "picture": ""
 },
 {
+"id": "yoruba-005",
+"exam": "JAMB",
+"year": "2015",
+"school": "",
+"department": "",
+"topic": "Vocabulary",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Ilé' in Yoruba means",
+"options": [
+"Land",
+"House/Home",
+"Town",
+"City"
+],
+"answer": 1,
+"explanation": "Ilé means house or home in Yoruba.",
+"picture": ""
+},
+{
 "id": "yoruba-006",
 "exam": "JAMB",
 "year": "2014",
@@ -80782,9 +86270,114 @@
 "answer": 0,
 "explanation": "The suffix -re often marks plurals in Yoruba.",
 "picture": ""
+},
+{
+"id": "yoruba-007",
+"exam": "JAMB",
+"year": "2013",
+"school": "",
+"department": "",
+"topic": "Questions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Kini orúkọ rẹ?' means",
+"options": [
+"Where are you?",
+"What is your name?",
+"How are you?",
+"What are you doing?"
+],
+"answer": 1,
+"explanation": "Kini orúkọ rẹ means 'What is your name?' in Yoruba.",
+"picture": ""
+},
+{
+"id": "yoruba-008",
+"exam": "JAMB",
+"year": "2012",
+"school": "",
+"department": "",
+"topic": "Vocabulary",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Oníṣogun' means",
+"options": [
+"Teacher",
+"Chief",
+"Doctor/Healer",
+"Friend"
+],
+"answer": 2,
+"explanation": "Oníṣogun refers to a healer or doctor in Yoruba.",
+"picture": ""
+},
+{
+"id": "yoruba-009",
+"exam": "JAMB",
+"year": "2011",
+"school": "",
+"department": "",
+"topic": "Grammar",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Tí mo' means",
+"options": [
+"I know",
+"I see",
+"I am",
+"I go"
+],
+"answer": 0,
+"explanation": "Tí mo means 'that I know' in Yoruba.",
+"picture": ""
+},
+{
+"id": "yoruba-010",
+"exam": "JAMB",
+"year": "2010",
+"school": "",
+"department": "",
+"topic": "Verbs",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Jẹ́' in Yoruba means",
+"options": [
+"to sit",
+"to eat/accept",
+"to go",
+"to come"
+],
+"answer": 1,
+"explanation": "Jẹ́ means 'to eat' or 'to accept' in Yoruba.",
+"picture": ""
 }
 ],
 "Igbo": [
+{
+"id": "igbo-001",
+"exam": "JAMB",
+"year": "2019",
+"school": "",
+"department": "",
+"topic": "Greetings",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Kedu?' in Igbo means",
+"options": [
+"Goodbye",
+"How are you?",
+"Welcome",
+"Good morning"
+],
+"answer": 1,
+"explanation": "Kedu is the Igbo greeting meaning 'How are you?'",
+"picture": ""
+},
 {
 "id": "igbo-002",
 "exam": "JAMB",
@@ -80804,6 +86397,27 @@
 ],
 "answer": 0,
 "explanation": "Ulo is the Igbo word for house.",
+"picture": ""
+},
+{
+"id": "igbo-003",
+"exam": "JAMB",
+"year": "2017",
+"school": "",
+"department": "",
+"topic": "Polite Expressions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Daalụ' means",
+"options": [
+"Hello",
+"Thank you",
+"Good night",
+"Goodbye"
+],
+"answer": 1,
+"explanation": "Daalụ means thank you in Igbo.",
 "picture": ""
 },
 {
@@ -80828,6 +86442,27 @@
 "picture": ""
 },
 {
+"id": "igbo-005",
+"exam": "JAMB",
+"year": "2015",
+"school": "",
+"department": "",
+"topic": "Vocabulary",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Nri' in Igbo means",
+"options": [
+"Water",
+"Food",
+"Tree",
+"Person"
+],
+"answer": 1,
+"explanation": "Nri means food in Igbo.",
+"picture": ""
+},
+{
 "id": "igbo-006",
 "exam": "JAMB",
 "year": "2014",
@@ -80846,6 +86481,48 @@
 ],
 "answer": 2,
 "explanation": "Ụmụ nwa or ụmụ is used for children (plural) in Igbo.",
+"picture": ""
+},
+{
+"id": "igbo-007",
+"exam": "JAMB",
+"year": "2013",
+"school": "",
+"department": "",
+"topic": "Questions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Olee emé?' means",
+"options": [
+"What is your name?",
+"What is it?",
+"How are you?",
+"Where are you?"
+],
+"answer": 1,
+"explanation": "Olee emé means 'What is it?' in Igbo.",
+"picture": ""
+},
+{
+"id": "igbo-008",
+"exam": "JAMB",
+"year": "2012",
+"school": "",
+"department": "",
+"topic": "Vocabulary",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Mmadụ' means",
+"options": [
+"Chief",
+"Woman",
+"Person",
+"Man"
+],
+"answer": 2,
+"explanation": "Mmadụ means person in Igbo.",
 "picture": ""
 },
 {
@@ -80868,9 +86545,51 @@
 "answer": 1,
 "explanation": "Ga means 'to go' in Igbo.",
 "picture": ""
+},
+{
+"id": "igbo-010",
+"exam": "JAMB",
+"year": "2010",
+"school": "",
+"department": "",
+"topic": "Verbs",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Ama m' means",
+"options": [
+"I know",
+"I see",
+"I hear",
+"I feel"
+],
+"answer": 0,
+"explanation": "Ama m means 'I know' in Igbo.",
+"picture": ""
 }
 ],
 "Hausa": [
+{
+"id": "hausa-001",
+"exam": "JAMB",
+"year": "2019",
+"school": "",
+"department": "",
+"topic": "Greetings",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Sannu' in Hausa means",
+"options": [
+"Goodbye",
+"Hello/Greetings",
+"Thank you",
+"How are you?"
+],
+"answer": 1,
+"explanation": "Sannu is a greeting meaning hello in Hausa.",
+"picture": ""
+},
 {
 "id": "hausa-002",
 "exam": "JAMB",
@@ -80890,6 +86609,27 @@
 ],
 "answer": 0,
 "explanation": "Ruwa is the Hausa word for water.",
+"picture": ""
+},
+{
+"id": "hausa-003",
+"exam": "JAMB",
+"year": "2017",
+"school": "",
+"department": "",
+"topic": "Polite Expressions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Nagode' means",
+"options": [
+"Sorry",
+"Thank you",
+"Yes",
+"No"
+],
+"answer": 1,
+"explanation": "Nagode means thank you in Hausa.",
 "picture": ""
 },
 {
@@ -80914,6 +86654,27 @@
 "picture": ""
 },
 {
+"id": "hausa-005",
+"exam": "JAMB",
+"year": "2015",
+"school": "",
+"department": "",
+"topic": "Vocabulary",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Gida' means",
+"options": [
+"School",
+"House/Home",
+"Market",
+"Farm"
+],
+"answer": 1,
+"explanation": "Gida means house or home in Hausa.",
+"picture": ""
+},
+{
 "id": "hausa-006",
 "exam": "JAMB",
 "year": "2014",
@@ -80935,6 +86696,27 @@
 "picture": ""
 },
 {
+"id": "hausa-007",
+"exam": "JAMB",
+"year": "2013",
+"school": "",
+"department": "",
+"topic": "Conversations",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Inā kake?' means",
+"options": [
+"What is your name?",
+"How are you?",
+"Where are you?",
+"What are you doing?"
+],
+"answer": 2,
+"explanation": "Inā kake means 'Where are you?' in Hausa.",
+"picture": ""
+},
+{
 "id": "hausa-008",
 "exam": "JAMB",
 "year": "2012",
@@ -80953,6 +86735,27 @@
 ],
 "answer": 2,
 "explanation": "Gida can mean 'to come' in certain contexts of Hausa verbs.",
+"picture": ""
+},
+{
+"id": "hausa-009",
+"exam": "JAMB",
+"year": "2011",
+"school": "",
+"department": "",
+"topic": "Grammar",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Ashe' means",
+"options": [
+"I am",
+"You are",
+"He is",
+"She is"
+],
+"answer": 0,
+"explanation": "Ashe means 'I am' in Hausa.",
 "picture": ""
 },
 {
@@ -81466,6 +87269,27 @@
 "picture": ""
 },
 {
+"id": "arab-004",
+"exam": "JAMB",
+"year": "2016",
+"school": "",
+"department": "",
+"topic": "Basic Conversations",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Ma ismuka?' in Arabic means",
+"options": [
+"Where are you?",
+"What is your name?",
+"How are you?",
+"Do you speak Arabic?"
+],
+"answer": 1,
+"explanation": "Ma ismuka means 'What is your name?' in Arabic.",
+"picture": ""
+},
+{
 "id": "arab-005",
 "exam": "JAMB",
 "year": "2015",
@@ -81526,6 +87350,27 @@
 ],
 "answer": 1,
 "explanation": "Alif is the first letter of the Arabic alphabet.",
+"picture": ""
+},
+{
+"id": "arab-008",
+"exam": "JAMB",
+"year": "2012",
+"school": "",
+"department": "",
+"topic": "Polite Expressions",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Shukran' means",
+"options": [
+"Please",
+"Sorry",
+"Thank you",
+"Welcome"
+],
+"answer": 2,
+"explanation": "Shukran means 'Thank you' in Arabic.",
 "picture": ""
 },
 {
@@ -83464,6 +89309,27 @@
 ],
 "answer": 2,
 "explanation": "A public corporation is created by a specific Act of Parliament or state law (statute) to provide essential services (e.g., electricity, water) on a commercial or semi‑commercial basis. (a) describes the civil service or ministries. (b) describes local government. (d) describes a public limited company owned by shareholders. So (c) is correct.",
+"picture": ""
+},
+{
+"id": "unilag-general-paper-unilag-gen-046",
+"exam": "Post-UTME",
+"year": "",
+"school": "UNILAG",
+"department": "General",
+"topic": "",
+"level": "medium",
+"passage": "",
+"instruction": "",
+"question": "'Red tapism' can be explained as:",
+"options": [
+"The decentralized way of taking decision",
+"A flexible way by which government decisions are taken",
+"The rigid adherence to routines by civil servants",
+"Management by objectives"
+],
+"answer": 2,
+"explanation": "\"Red tapism\" (or red tape) refers to excessive bureaucracy, strict adherence to rules and procedures, which makes processes slow and inefficient. It is not decentralized (a) nor flexible (b), and it is the opposite of management by objectives (d). So (c) is correct.",
 "picture": ""
 },
 {
