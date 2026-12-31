@@ -11,8 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with: { node-version: 22 }
       - run: pip install --quiet pillow
       - run: python3 tools/sync_sheet.py
@@ -20,10 +20,12 @@ jobs:
       - run: node tools/test_exam.mjs
       - name: Publish only when something changed
         run: |
-          git add quizzes/data/sheet quizzes/bank tools/question-report.md
+          git add quizzes/bank tools/question-report.md
+          if [ -d quizzes/data/sheet ]; then git add quizzes/data/sheet; fi
           if [ -d Assets/img/questions ]; then git add Assets/img/questions; fi
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git config user.name "OAE question sheet"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Add approved questions from the Google Sheet"
-          git push
+          # Someone may have published at the same moment, so join their change and try again
+          for n in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done; exit 1
