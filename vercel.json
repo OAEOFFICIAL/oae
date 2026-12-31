@@ -281,6 +281,441 @@
       "source": "/quizzes/waec/mock/",
       "destination": "/quizzes/papers/?exam=waec",
       "permanent": false
+    },
+    {
+      "source": "/notes/english/concord.htm",
+      "destination": "/quizzes/study-notes/english/#concord-subject-verb-agreement",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/concord",
+      "destination": "/quizzes/study-notes/english/#concord-subject-verb-agreement",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/concord/",
+      "destination": "/quizzes/study-notes/english/#concord-subject-verb-agreement",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/antonyms.htm",
+      "destination": "/quizzes/study-notes/english/#synonyms-and-antonyms",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/antonyms",
+      "destination": "/quizzes/study-notes/english/#synonyms-and-antonyms",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/antonyms/",
+      "destination": "/quizzes/study-notes/english/#synonyms-and-antonyms",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/synonyms.htm",
+      "destination": "/quizzes/study-notes/english/#synonyms-and-antonyms",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/synonyms",
+      "destination": "/quizzes/study-notes/english/#synonyms-and-antonyms",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/synonyms/",
+      "destination": "/quizzes/study-notes/english/#synonyms-and-antonyms",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/cloze.htm",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/cloze",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/cloze/",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/cloze-2.htm",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/cloze-2",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/cloze-2/",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-completion.htm",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-completion",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-completion/",
+      "destination": "/quizzes/study-notes/english/#cloze-and-gap-filling",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/comprehension-summary.htm",
+      "destination": "/quizzes/study-notes/english/#reading-comprehension",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/comprehension-summary",
+      "destination": "/quizzes/study-notes/english/#reading-comprehension",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/comprehension-summary/",
+      "destination": "/quizzes/study-notes/english/#reading-comprehension",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/comprehension.htm",
+      "destination": "/quizzes/study-notes/english/#reading-comprehension",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/comprehension",
+      "destination": "/quizzes/study-notes/english/#reading-comprehension",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/comprehension/",
+      "destination": "/quizzes/study-notes/english/#reading-comprehension",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/summary-writing.htm",
+      "destination": "/quizzes/study-notes/english/#summary-writing",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/summary-writing",
+      "destination": "/quizzes/study-notes/english/#summary-writing",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/summary-writing/",
+      "destination": "/quizzes/study-notes/english/#summary-writing",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/exam-structure.htm",
+      "destination": "/quizzes/study-notes/english/#jamb-use-of-english-the-exam-at-a-glance",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/exam-structure",
+      "destination": "/quizzes/study-notes/english/#jamb-use-of-english-the-exam-at-a-glance",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/exam-structure/",
+      "destination": "/quizzes/study-notes/english/#jamb-use-of-english-the-exam-at-a-glance",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/tenses.htm",
+      "destination": "/quizzes/study-notes/english/#verbs-and-tenses",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/tenses",
+      "destination": "/quizzes/study-notes/english/#verbs-and-tenses",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/tenses/",
+      "destination": "/quizzes/study-notes/english/#verbs-and-tenses",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/punctuation.htm",
+      "destination": "/quizzes/study-notes/english/#punctuation-marks",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/punctuation",
+      "destination": "/quizzes/study-notes/english/#punctuation-marks",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/punctuation/",
+      "destination": "/quizzes/study-notes/english/#punctuation-marks",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/spelling.htm",
+      "destination": "/quizzes/study-notes/english/#spelling-rules",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/spelling",
+      "destination": "/quizzes/study-notes/english/#spelling-rules",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/spelling/",
+      "destination": "/quizzes/study-notes/english/#spelling-rules",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/word-formation.htm",
+      "destination": "/quizzes/study-notes/english/#word-formation-roots-prefixes-and-suffixes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/word-formation",
+      "destination": "/quizzes/study-notes/english/#word-formation-roots-prefixes-and-suffixes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/word-formation/",
+      "destination": "/quizzes/study-notes/english/#word-formation-roots-prefixes-and-suffixes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/word-formation-2.htm",
+      "destination": "/quizzes/study-notes/english/#word-formation-roots-prefixes-and-suffixes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/word-formation-2",
+      "destination": "/quizzes/study-notes/english/#word-formation-roots-prefixes-and-suffixes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/word-formation-2/",
+      "destination": "/quizzes/study-notes/english/#word-formation-roots-prefixes-and-suffixes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-transformation.htm",
+      "destination": "/quizzes/study-notes/english/#active-and-passive-voice",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-transformation",
+      "destination": "/quizzes/study-notes/english/#active-and-passive-voice",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-transformation/",
+      "destination": "/quizzes/study-notes/english/#active-and-passive-voice",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/lexis-structure.htm",
+      "destination": "/quizzes/study-notes/english/#sentence-grammar",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/lexis-structure",
+      "destination": "/quizzes/study-notes/english/#sentence-grammar",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/lexis-structure/",
+      "destination": "/quizzes/study-notes/english/#sentence-grammar",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-structure.htm",
+      "destination": "/quizzes/study-notes/english/#sentence-grammar",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-structure",
+      "destination": "/quizzes/study-notes/english/#sentence-grammar",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/sentence-structure/",
+      "destination": "/quizzes/study-notes/english/#sentence-grammar",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/grammar.htm",
+      "destination": "/quizzes/study-notes/english/#word-classes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/grammar",
+      "destination": "/quizzes/study-notes/english/#word-classes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/grammar/",
+      "destination": "/quizzes/study-notes/english/#word-classes",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/essay-writing.htm",
+      "destination": "/quizzes/study-notes/english/#how-to-write-any-essay",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/essay-writing",
+      "destination": "/quizzes/study-notes/english/#how-to-write-any-essay",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/essay-writing/",
+      "destination": "/quizzes/study-notes/english/#how-to-write-any-essay",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/vocabulary.htm",
+      "destination": "/quizzes/study-notes/english/#vocabulary",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/vocabulary",
+      "destination": "/quizzes/study-notes/english/#vocabulary",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/vocabulary/",
+      "destination": "/quizzes/study-notes/english/#vocabulary",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/vocabulary-building.htm",
+      "destination": "/quizzes/study-notes/english/#vocabulary",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/vocabulary-building",
+      "destination": "/quizzes/study-notes/english/#vocabulary",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/vocabulary-building/",
+      "destination": "/quizzes/study-notes/english/#vocabulary",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/phonetics.htm",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/phonetics",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/phonetics/",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/pronunciation.htm",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/pronunciation",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/pronunciation/",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/oral-forms.htm",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/oral-forms",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/oral-forms/",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/oral-communication.htm",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/oral-communication",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/oral-communication/",
+      "destination": "/quizzes/study-notes/english/#oral-english",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/discourse-analysis.htm",
+      "destination": "/quizzes/study-notes/english/#discourse-analysis",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/discourse-analysis",
+      "destination": "/quizzes/study-notes/english/#discourse-analysis",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/discourse-analysis/",
+      "destination": "/quizzes/study-notes/english/#discourse-analysis",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/english/:rest(.*)",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/general-studies/english-language",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/general-studies/english-language/",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/art-and-humanities/english-language",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
+    },
+    {
+      "source": "/notes/art-and-humanities/english-language/",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
     }
   ]
 }
