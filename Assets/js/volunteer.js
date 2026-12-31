@@ -167,17 +167,27 @@
   }
   $('back').onclick = function () { show(step - 1); };
 
+  // Shown after applying, because many people tick the box without reading the terms.
+  function termsNote() {
+    var b = el('div', { 'class': 'rules' });
+    b.appendChild(el('strong', {}, 'Please read our volunteer terms'));
+    b.appendChild(el('p', {}, 'You agreed to them when you applied. If you have not read them yet, please read them now so you know what we expect from you.'));
+    b.appendChild(el('a', { 'class': 'btn', href: '/legal/terms-and-conditions/#volunteer', target: '_blank', rel: 'noopener' }, 'Read the volunteer terms'));
+    return b;
+  }
   function finish(r) {
     form.hidden = true; $('intro').hidden = true; var d = $('done'); d.textContent = ''; d.hidden = false;
     if (r.status === 'duplicate') {
       d.appendChild(el('h1', {}, 'You have already applied'));
       d.appendChild(el('p', {}, 'We already have an application with this email or WhatsApp number. We will contact you if you are selected.'));
+      d.appendChild(termsNote());
     } else {
       d.appendChild(el('h1', {}, 'Thank you, ' + val('name').split(/\s+/)[0] + '!'));
       d.appendChild(el('p', { 'class': 'big' }, 'We have received your application to volunteer with OAE.'));
       d.appendChild(el('p', {}, 'We will read it carefully. If you are selected, we will send you a WhatsApp message or an email with your team and what to do next.'));
       d.appendChild(el('p', {}, 'Thank you for wanting to help other students.'));
-      d.appendChild(el('a', { 'class': 'btn', href: '/' }, 'Back to website'));
+      d.appendChild(termsNote());
+      d.appendChild(el('a', { 'class': 'btn ghost', href: '/' }, 'Back to website'));
     }
     window.scrollTo(0, 0);
   }
