@@ -157,7 +157,7 @@
     }
     const passages = {};
     items.forEach(q => { if (q.passage) passages[q.passage] = bank.passages[q.passage]; });
-    return { id: bank.subject, name: bank.name, items: items.map(q => shuffleOptions(q, rng)), passages, note };
+    return { id: bank.subject, name: bank.name, items: items.map(q => shuffleOptions(q, rng)), passages, notes: bank.notes || {}, note };
   }
 
   /* ---------- marking ---------- */
@@ -167,9 +167,9 @@
       const topics = {}; let correct = 0, answered = 0;
       s.items.forEach(q => {
         const t = q.section || q.topic || 'General', a = answers[key(s, q)];
-        topics[t] = topics[t] || { correct: 0, total: 0 }; topics[t].total++;
+        topics[t] = topics[t] || { correct: 0, total: 0, notes: {} }; topics[t].total++;
         if (a !== undefined && a !== null) answered++;
-        if (a === q.a) { correct++; topics[t].correct++; }
+        if (a === q.a) { correct++; topics[t].correct++; } else if (q.n) topics[t].notes[q.n] = (topics[t].notes[q.n] || 0) + 1;
       });
       const total = s.items.length;
       return { id: s.id, name: s.name, correct, answered, total, marks: total ? Math.round(correct / total * JAMB.marks) : 0, totalMarks: JAMB.marks, topics };
@@ -177,6 +177,8 @@
     const sum = k => out.reduce((n, s) => n + s[k], 0), total = sum('total');
     return { subjects: out, totalCorrect: sum('correct'), answered: sum('answered'), totalQuestions: total, totalMarks: sum('marks'), maxMarks: sum('totalMarks'), percentage: total ? Math.round(sum('correct') / total * 1000) / 10 : 0 };
   }
+  // The notes that teach the questions a student missed in one topic, the most missed first
+  const notesFor = (subject, topic) => Object.entries(topic.notes || {}).filter(([n]) => (subject.notes || {})[n]).sort((x, y) => y[1] - x[1]).slice(0, 4).map(([n, missed]) => ({ ...subject.notes[n], missed }));
   // The subject is part of the key, so two subjects can never share an answer
   const key = (s, q) => `${s.id}|${q.id}`;
 
@@ -217,7 +219,7 @@
     return h ? `${h}:${two(m)}:${two(s % 60)}` : `${two(m)}:${two(s % 60)}`;
   };
 
-  const api = { JAMB, JAMB_ENGLISH, GROUPS, LEXIS, subjectId, load, seen, remember, shuffle, setSubject, mark, key, saveHistory, schoolPlan, clock };
+  const api = { JAMB, JAMB_ENGLISH, GROUPS, LEXIS, subjectId, load, seen, remember, shuffle, setSubject, mark, notesFor, key, saveHistory, schoolPlan, clock };
   root.OAEExam = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

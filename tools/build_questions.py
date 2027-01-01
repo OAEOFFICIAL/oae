@@ -10,7 +10,7 @@ When quizzes/data/sheet/MAIN exists, every question comes from the OAE Questions
 (tools/sync_sheet.py copies it to quizzes/data/sheet/questions.json).
 Stops with an error if any question in the finished bank is broken.
 """
-import hashlib, collections, difflib, glob, json, os, re, shutil, sys
+import fractions as drawn, question_notes, hashlib, collections, difflib, glob, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, OUT = os.path.join(ROOT, 'quizzes/data'), os.path.join(ROOT, 'quizzes/bank')
@@ -269,13 +269,13 @@ def from_sheet(tabs):
                 schools.setdefault(sch, {}).setdefault(sid, []).append({k: v for k, v in c.items() if k not in ('part', 'note', 'passage')} if sid == 'english' else dict(c))
                 if sid == 'general-paper' and sch == 'unilag' and not re.search(r'unilag|university of lagos|akoka', c['q'] + str(c['o']), re.I): bank.append({**c, 'tag': c.get('tag', 'general')})
             if exam in PAPER_EXAMS and c.get('year'): papers.setdefault((exam.lower(), sid, c['year']), []).append(c)
-        bank = unique(bank, sid); used = {c['passage'] for c in bank if c.get('passage')}; ps = {k: v for k, v in passages.items() if k in used}
+        bank = unique(bank, sid); notes = question_notes.match(sid, bank); drawn.draw_all(sid, bank); used = {c['passage'] for c in bank if c.get('passage')}; ps = {k: v for k, v in passages.items() if k in used}
         check(sid, bank, ps); th = [{k: v for k, v in t.items() if k not in ('subject', 'exam', 'year')} for t in theory if t['subject'] == sid and not t['year']]
-        write(f'{OUT}/{sid}.json', {'subject': sid, 'name': name, 'passages': ps, 'questions': bank, 'theory': th})
+        write(f'{OUT}/{sid}.json', {'subject': sid, 'name': name, 'passages': ps, **({'notes': notes} if notes else {}), 'questions': bank, 'theory': th})
         index['subjects'][sid] = subject_index(name, bank, th)
     for sch, subs in sorted(schools.items()):
         subs = {sid: unique(qs, sid) for sid, qs in subs.items()}
-        for sid, qs in subs.items(): check(f'{sch} {sid}', qs, {})
+        for sid, qs in subs.items(): drawn.draw_all(sid, qs); check(f'{sch} {sid}', qs, {})
         write(f'{OUT}/post-utme/{sch}.json', {'school': sch, 'subjects': subs}); index['schools'][sch] = {k: len(v) for k, v in subs.items()}
     for t in theory:
         if t['year'] and t['exam'] in PAPER_EXAMS: papers.setdefault((t['exam'].lower(), t['subject'], int(t['year'])), [])

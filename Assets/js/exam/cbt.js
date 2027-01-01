@@ -165,14 +165,14 @@
 
   function results(root, exam, answers, r, how) {
     document.body.classList.remove('xm-open'); document.querySelectorAll('.quiz-navbar').forEach(n => { n.hidden = false; });
-    const weak = r.subjects.flatMap(s => Object.entries(s.topics).map(([t, v]) => ({ t, s: s.name, ...v }))).filter(x => x.total >= 2 && x.correct / x.total < .6).sort((a, b) => a.correct / a.total - b.correct / b.total || b.total - a.total).slice(0, 6);
+    const weak = r.subjects.flatMap((s, i) => Object.entries(s.topics).map(([t, v]) => ({ t, s: s.name, ...v, read: X.notesFor(exam.subjects[i], v) }))).filter(x => x.total >= 2 && x.correct / x.total < .6).sort((a, b) => a.correct / a.total - b.correct / b.total || b.total - a.total).slice(0, 6);
     root.className = 'xm xm-page';
     const mins = Math.round(how.used / 60);
     root.innerHTML = `<h1 tabindex="-1">${how.timeUp ? 'Time is up. Here is your result.' : 'Your result'}</h1><p class="xm-lead">${esc(exam.title)}${how.used ? `. You used ${mins < 1 ? 'less than a minute' : mins + (mins === 1 ? ' minute' : ' minutes')} of ${exam.minutes}.` : ''}</p>
       <div class="xm-score"><strong>${r.totalMarks}<small> / ${r.maxMarks}</small></strong><span>${r.totalCorrect} correct out of ${r.totalQuestions}. ${r.answered < r.totalQuestions ? `${r.totalQuestions - r.answered} not answered.` : 'You answered every question.'}</span></div>
       <p class="xm-lead">Each subject is marked over 100. This is a practice score, so your real exam score may differ.</p>
       <h2>Your subjects</h2><div class="xm-subs">${r.subjects.map(s => `<div><span>${esc(s.name)}</span><b>${s.marks}/100</b><div class="bar"><i style="width:${s.marks}%"></i></div><small>${s.correct} correct, ${s.answered - s.correct} wrong, ${s.total - s.answered} not answered</small></div>`).join('')}</div>
-      ${weak.length ? `<h2>Read these topics again</h2><ul class="xm-weak">${weak.map(x => `<li><span>${esc(x.t)}${r.subjects.length > 1 ? `, ${esc(x.s)}` : ''}</span><b>${x.correct} of ${x.total}</b></li>`).join('')}</ul>` : ''}
+      ${weak.length ? `<h2>Read these topics again</h2>${weak.some(x => x.read.length) ? '<p class="xm-lead">These notes teach the questions you missed.</p>' : ''}<ul class="xm-weak">${weak.map(x => `<li><span>${esc(x.t)}${r.subjects.length > 1 ? `, ${esc(x.s)}` : ''}</span><b>${x.correct} of ${x.total}</b>${x.read.length ? `<span class="xm-read">${x.read.map(n => `<a href="${esc(n.u)}">${esc(n.t)}<small>${n.missed} missed</small></a>`).join('')}</span>` : ''}</li>`).join('')}</ul>` : ''}
       <div class="after"></div>
       <div class="xm-acts"><a class="xm-btn main" href="${esc(exam.again || '/quizzes/practice/')}">Try another</a><button type="button" class="xm-btn print">Print or save as PDF</button><a class="xm-btn" href="/quizzes/">All quizzes</a></div>
       <h2>Check your answers</h2><div class="xm-seg pick"></div><div class="list"></div>`;
