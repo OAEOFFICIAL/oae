@@ -8,6 +8,15 @@
  */
 const oaeNewsDatabase = [
     {
+        id: 10,
+        title: "Wounds to Wings: free notes on all 11 chapters",
+        date: "2027-01-02",
+        category: "JAMB",
+        content: "Our guide to the 2027 JAMB novel is ready. Each chapter has a summary, the characters, exact details to remember and 30 questions with explanations.",
+        link: "/quizzes/study-notes/english/wounds-to-wings/",
+        linkText: "Open the novel guide"
+    },
+    {
         id: 9,
         title: "JAMB 2027 registration closes on 17 January",
         date: "2027-01-01",

@@ -24,7 +24,7 @@ IDEAS = [('How to prepare', [
   'Our oral notes have words that speak. Tap and repeat for ten minutes a day.',
   'How many questions come from Oral English?', '{10}: two each from vowels, consonants, rhymes, word stress and emphatic stress.'),
  ('Read the novel, not only a summary', 'The novel for the 2027 UTME is <b>Wounds to Wings</b> by Samuel Adekoya. It carries 10 questions. Questions can ask about a small thing that a summary has left out, like a name or a place.',
-  'Read it once like a story, and enjoy it. Then read it again with a pen. For each chapter, write who was there, where they were, what happened and why.',
+  'Read it once like a story, and enjoy it. Then read it again with a pen. For each chapter, write who was there, where they were, what happened and why. Then check yourself with <a href="/quizzes/study-notes/english/wounds-to-wings/">our chapter guide</a>.',
   'Why is a summary not enough?', 'It {leaves out small details} that can become questions.')]),
 ('In the exam hall', [
  ('Share your time well', 'You don\'t get a separate time for English. You share one period with your three other subjects. So don\'t spend five minutes on one question.',
@@ -37,7 +37,7 @@ IDEAS = [('How to prepare', [
 BODY = (
  sec('The 60 questions', 'This is the structure for the 2027 UTME. JAMB can change it from year to year, so check the syllabus for your own year.',
   table(['Part', 'Questions', 'Read this'], [
-   ('<b>Comprehension passage</b>', '5', L(('Comprehension', 'comprehension'))), ('<b>Cloze passage</b>', '10', L(('Cloze passages', 'cloze'), ('Prepositions', 'prepositions'))), ('<b>The novel</b>', '10', 'Wounds to Wings'),
+   ('<b>Comprehension passage</b>', '5', L(('Comprehension', 'comprehension'))), ('<b>Cloze passage</b>', '10', L(('Cloze passages', 'cloze'), ('Prepositions', 'prepositions'))), ('<b>The novel</b>', '10', L(('Wounds to Wings', 'wounds-to-wings'))),
    ('<b>Sentence interpretation</b>', '5', L(('Sentence interpretation', 'sentence-interpretation'), ('Figures of speech', 'figures-of-speech'))), ('<b>Antonyms</b>', '5', L(('Synonyms and antonyms', 'synonyms-and-antonyms'))), ('<b>Synonyms</b>', '5', L(('Synonyms and antonyms', 'synonyms-and-antonyms'), ('Word building', 'word-building'))),
    ('<b>Basic grammar</b>', '10', L(('Concord', 'concord'), ('Tenses', 'tenses'), ('If sentences', 'conditionals'), ('Question tags', 'question-tags-and-reported-speech'), ('Comparison', 'comparison'), ('Nouns and pronouns', 'nouns-pronouns-and-articles'), ('Verbs', 'verbs-and-voice'), ('Clauses', 'clauses-and-sentences'), ('Spelling', 'spelling-and-punctuation'))),
    ('<b>Oral English</b>', '10', L(('Vowels', 'vowels'), ('Consonants', 'consonants'), ('Word stress', 'word-stress'), ('Rhymes and emphatic stress', 'rhymes-and-emphatic-stress')))]),
