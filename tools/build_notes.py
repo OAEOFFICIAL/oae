@@ -146,7 +146,9 @@ SUBJECTS = {'english': ('english', 'English', 'oaeEnglishRead', 'Use of English'
 SUB = SUBJECTS['english']
 def build(name, subject='english'):
     global SUB, MATH; SUB = SUBJECTS[subject]; MATH = subject == 'mathematics'
-    N = importlib.import_module(name); r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', body(N), ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
+    N = importlib.import_module(name)
+    if subject == 'english': import hard; hard.add(name, N)
+    r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', body(N), ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
 if __name__ == '__main__':
     if len(sys.argv) > 2:
         N, h = build(sys.argv[1], 'mathematics' if sys.argv[1] in LIVE_MATHS else 'english'); rd = lambda f: open(f, encoding='utf-8').read()
