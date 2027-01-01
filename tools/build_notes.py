@@ -4,14 +4,72 @@ Run: python3 tools/build_notes.py            (live pages)
 In the text, {words} are the subject (green), [words] are the verb (yellow) and ~words~ are red."""
 import base64, importlib, json, re, sys
 from shell import page, write, e
-sys.path.insert(0, 'tools/notes')
+sys.path[:0] = ['tools/notes', 'tools/notes/maths']
+LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets']
 LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation', 'nouns-pronouns-and-articles', 'adjectives-adverbs-and-conjunctions', 'verbs-and-voice', 'clauses-and-sentences', 'figures-of-speech', 'essay-writing', 'letters-and-speeches', 'summary-writing', 'word-building', 'common-mistakes', 'intonation', 'reading-from-zero', 'first-sentences', 'jamb-english-guide']
-def ip(t): return re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
+MATH = False  # True while a mathematics page is being built
+SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞'}
+def tex(s):
+    """A small maths writer: \\frac{a}{b}, \\sqrt{x}, \\sqrt[3]{x}, x^2, x^{-1}, a_2, \\times and so on."""
+    out, i = '', 0
+    def group(i):
+        if s[i] != '{':
+            if s[i] == '\\': k = re.match(r'\\([a-zA-Z]+|.)', s[i:])[0]; return tex(k), i + len(k)
+            return tex(s[i]), i + 1
+        d, j = 0, i
+        while True:
+            d += (s[j] == '{') - (s[j] == '}'); j += 1
+            if not d: return tex(s[i + 1:j - 1]), j
+    while i < len(s):
+        c = s[i]
+        if c == '\\':
+            k = re.match(r'\\([a-zA-Z]+|.)', s[i:])[1]; i += len(k) + 1
+            if k == 'frac': a, i = group(i); b, i = group(i); out += f'<span class="fr"><span>{a}</span><span>{b}</span></span>'
+            elif k == 'sqrt':
+                n = ''
+                if s[i] == '[': j = s.index(']', i); n = f'<sup class="rn">{s[i + 1:j]}</sup>'; i = j + 1
+                a, i = group(i); out += f'<span class="rt">{n}<svg class="rs" viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12.5l2-1.2L5.5 19.5 10 0"/></svg><span class="ro">{a}</span></span>'
+            elif k == 'text': j = s.index('}', i); out += s[i + 1:j]; i = j + 1
+            else: out += SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k]
+        elif c == '(' and '\\frac' in s[i:close(s, i)]:
+            j = close(s, i); out += f'<span class="pb">(</span>{tex(s[i + 1:j - 1])}<span class="pb">)</span>'; i = j
+        elif c in '^_': a, i = group(i + 1); out += f'<{"sup" if c == "^" else "sub"}>{a}</{"sup" if c == "^" else "sub"}>'
+        elif c == '-': out += '−'; i += 1
+        elif c == '*': out += '×'; i += 1
+        elif c == '<': out += '&lt;'; i += 1
+        elif c == '>': out += '&gt;'; i += 1
+        elif c.isalpha():
+            w = re.match(r'[a-zA-Z]+', s[i:])[0]; i += len(w); out += f'<i>{w}</i>' if len(w) == 1 or (len(w) == 2 and w.islower() and w not in ('in', 'of', 'or', 'is', 'to')) or w in ('MN', 'AB', 'BC', 'PQ') else w
+        elif c in '{}': i += 1
+        else: out += c; i += 1
+    return out
+def close(s, i):
+    """The place just after the bracket that closes the one at i."""
+    d, j = 1, i + 1
+    while d and j < len(s): d += (s[j] == '(') - (s[j] == ')'); j += 1
+    return j
+def plain(s): return re.sub('<[^>]+>', '', s)
+def mathed(fn):
+    """Keeps $...$ away from the other marks, then puts the finished maths back."""
+    def g(t):
+        t = t.replace("\\'", "'"); box = []
+        if MATH: t = re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t)
+        def take(k): h = tex(k[1]); box.append(f'<span class="mx{" nw" if len(plain(h)) < 20 else ""}">{h}</span>'); return f'\x00{len(box) - 1}\x01'
+        r = fn(re.sub(r'\$([^$]+)\$', take, t)); return re.sub('\x00(\\d+)\x01', lambda k: box[int(k[1])], r)
+    return g
+def quads(s):
+    o = [tex(x) for x in s.split(r'\quad')]; return '&emsp; '.join(f'<span class="qn">{x}</span>' if len(plain(x)) < 26 and len(o) > 1 else x for x in o)
+def eq(*lines):
+    """Lines of working. Each line is maths, or (maths, a short reason)."""
+    return '<div class="eq">' + ''.join(f'<p><span class="mx">{quads(l if isinstance(l, str) else l[0])}</span>{"" if isinstance(l, str) else "<small>" + m(l[1]) + "</small>"}</p>' for l in lines) + '</div>'
+@mathed
+def ip(t): return t if MATH else re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
 def hear(k):
     a = k[1].split('|'); w = re.sub('<.*?>', '', a[-1]); return f'<button type="button" class="hear" data-t="{w}" aria-label="Hear {w}">{a[0]}</button>'
 def W(t): return ' '.join(f'%{x}%' for x in t.split())
-def m(t): return re.sub(r'(?<=[\s>(])-(\w+)', r'<span class="nb">-\1</span>', ip(re.sub(r'%([^%\s][^%]*)%', hear, mark(t))))
-def mark(t): return re.sub(r'~(.+?)~', r'<b class="op">\1</b>', re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t)))
+@mathed
+def m(t): return mark(t) if MATH else re.sub(r'(?<=[\s>(])-(\w+)', r'<span class="nb">-\1</span>', ip(re.sub(r'%([^%\s][^%]*)%', hear, mark(t))))
+def mark(t): return re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t) if MATH else re.sub(r'~(.+?)~', r'<b class="op">\1</b>', re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t)))
 def ex(l):
     w = {'r': 'Right', 'w': 'Wrong'}
     return '<ul class="ex">' + ''.join(f'<li class="{k}"><i>{w[k]}</i><span>{m(t)}</span></li>' if k in w else f'<li><span>{m(t)}</span></li>' for k, t in l) + '</ul>' if l else ''
@@ -24,13 +82,19 @@ def rules(groups, n=0):
         for t, *parts, q, a in l:
             n += 1; h += f'<article class="rule" id="r{n}"><h4><span>{n}</span><div>{ip(t)}</div></h4>' + ''.join(ex(x) if isinstance(x, list) else x if x.startswith(("<table", "<ol", "<div")) else p(x) for x in parts) + turn(q, a) + '</article>'
     return h
-def table(head, rows, cls=''): return f'<table class="{cls}"><tr>' + ''.join(f'<th>{x}</th>' for x in head) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{m(x)}</td>' for x in r) + '</tr>' for r in rows) + '</table>'
+def table(head, rows, cls=''): return f'<table class="{cls}"><tr>' + ''.join(f'<th>{ip(x)}</th>' for x in head) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{m(x)}</td>' for x in r) + '</tr>' for r in rows) + '</table>'
 def solve(l): return ''.join(f'<article class="solve"><h3>{ip(q)}</h3><ol>{"".join(f"<li>{m(x)}</li>" for x in s)}</ol></article>' for q, s in l)
 def story(t):
     n = iter([0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0])
     def pair(k): o = (k[1], k[2]) if next(n) else (k[2], k[1]); return f'<span class="ch" data-a="{e(k[1])}">' + ''.join(f'<button type="button">{x}</button>' for x in o) + '</span>'
     return '<div class="story">' + re.sub(r'\(([^()/]+)\*/([^()]+)\)', pair, t) + '</div><p class="tell" aria-live="polite"></p>'
 def sec(title, *parts, id=''): return f'<section{f" id={id}" if id else ""}><h2>{title}</h2>' + ''.join(x if x.startswith('<') else p(x) for x in parts) + '</section>'
+def work(l, n=0):
+    """Worked examples: (question, [steps], answer). The reader opens the steps one at a time."""
+    h = ''
+    for x in l:
+        n += 1; q, s, a = x; h += f'<article class="wk"><h4><span class="no">Example {n}</span>{ip(q)}</h4><ol>' + ''.join(f'<li>{y if y.startswith("<div") else m(y)}</li>' for y in s) + f'</ol><p class="an"><b>Answer</b> {m(a)}</p></article>'
+    return h
 def steps(l): return '<ol class="steps">' + ''.join(f'<li><div><b class="q">{a}</b>{b}</div></li>' for a, b in l) + '</ol>'
 def bank(l):
     """(word, sentence, meaning) cards with a button that covers the meanings."""
@@ -38,7 +102,9 @@ def bank(l):
 def asker(seed):
     """Makes questions. The right answer goes to A, B, C and D equally often."""
     import random; r, pos = random.Random(seed), []
-    def q(s, right, others, why):
+    def q(s, right, others, why, ok=True):
+        assert ok, ('WRONG ANSWER', s, right)
+        if isinstance(why, (list, tuple)): why = ''.join(f'<span class="st">{x}</span>' for x in why)
         if not pos: pos.extend(r.sample(range(4), 4))
         i = pos.pop(); o = r.sample(others, 3); o.insert(i, right); assert len(set(o)) == 4, s; return (s, o, i, why)
     return q
@@ -64,25 +130,33 @@ def contents(h):
         i = x[1] or f'sec{next(n)}'; l.append((i, x[2])); return f'<section id="{i}"><h2>{x[2]}</h2>'
     h = re.sub(r'<section(?: id="?([^">]+)"?)?><h2>(.*?)</h2>', f, h)
     return '<details class="toc"><summary>What is on this page</summary><ol>' + ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in l + [('test', 'Now test yourself')]) + '</ol></details>' + h
+LEVELS = {'Easy': 'Start here. These check that you understood the note.', 'Medium': 'These are like most exam questions.', 'Hard': 'These are difficult and tricky. Take a pen and a paper, and do not rush.'}
 def body(N):
+    if hasattr(N, 'LEVELS'): N.QUIZ = [q for k in LEVELS for q in N.LEVELS[k]]
     PS = getattr(N, 'PASS', []); js = lambda x: json.dumps(x, ensure_ascii=False).replace('<', chr(92) + 'u003c')
     for q in N.QUIZ:
         if PS and isinstance(q[5], list): assert q[5] and all(any(x in t for t in PS[q[4]][1]) for x in q[5]), q
-    return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/english/">English notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
+    S = SUB; lv = '' if not hasattr(N, 'LEVELS') else '<div class="lv" id="lv" role="group" aria-label="Level">' + ''.join(f'<button type="button" data-n="{len(N.LEVELS[k])}" data-t="{v}"><b>{k}</b><small>{len(N.LEVELS[k])} questions</small></button>' for k, v in LEVELS.items()) + '</div><p class="lt" id="lt"></p>'
+    return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/{S[0]}/">{S[1]} notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
 <div class="w">{contents(N.BODY)}</div>
-<div class="quiz" id="test"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions{getattr(N, 'STYLE', ' in the JAMB style')}. They are not past {'passages' if PS else 'questions'}.</p>{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
-<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/english/">All English topics</a><a href="/quizzes/practice/?subject=english">Practise Use of English</a></div></main>
+<div class="quiz" id="test"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions{getattr(N, 'STYLE', ' in the JAMB style')}. They are not past {'passages' if PS else 'questions'}.</p>{lv}{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
+<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}" data-k="{S[2]}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/{S[0]}/">All {S[1]} topics</a><a href="/quizzes/practice/?subject={S[0]}">Practise {S[3]}</a></div></main>
 <script type="application/json" id="qdata">{js([(ip(a), [ip(x) for x in b], c, m(d), *r) for a, b, c, d, *r in N.QUIZ])}</script>{f'<script type="application/json" id="pdata">{js([(t, [gaps(x) for x in l]) for t, l in PS])}</script>' if PS else ''}{N.SCRIPT}'''
-def build(name): N = importlib.import_module(name); return N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/english/{name}/', body(N), ['note'], ['note'])
+SUBJECTS = {'english': ('english', 'English', 'oaeEnglishRead', 'Use of English'), 'mathematics': ('mathematics', 'Mathematics', 'oaeMathsRead', 'Mathematics')}
+SUB = SUBJECTS['english']
+def build(name, subject='english'):
+    global SUB, MATH; SUB = SUBJECTS[subject]; MATH = subject == 'mathematics'
+    N = importlib.import_module(name); r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', body(N), ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
 if __name__ == '__main__':
     if len(sys.argv) > 2:
-        N, h = build(sys.argv[1]); rd = lambda f: open(f, encoding='utf-8').read()
+        N, h = build(sys.argv[1], 'mathematics' if sys.argv[1] in LIVE_MATHS else 'english'); rd = lambda f: open(f, encoding='utf-8').read()
         font = 'data:font/woff2;base64,' + base64.b64encode(open('Assets/fonts/archivo-latin.woff2', 'rb').read()).decode()
         h = re.sub(r'<header class="bar">.*?</header>|<footer.*?</footer>|<link [^>]*>|<a class="skip".*?</a>|<p class="from">.*?</p>', '', h, flags=re.S)
         h = re.sub(r'<a href="/quizzes[^>]*>.*?</a>', '', h)
         h = h.replace('</title>', f'</title>\n<meta name="claude:search" content="{e(N.DESC)} A full study note with examples, short exercises and a quiz, in green and gold on white.">\n<style>{rd("Assets/css/note.css").replace("/Assets/fonts/archivo-latin.woff2", font)}</style>', 1).replace('<script src="/Assets/js/note.js"></script>', f'<script>{rd("Assets/js/note.js")}</script>')
         write(sys.argv[2], h)
     else:
+        import maths_index; maths_index.make(build, LIVE_MATHS, write)
         F = 'quizzes/study-notes/english/index.html'; h = open(F, encoding='utf-8').read()
         for n in LIVE:
             N, out = build(n); u = f'/quizzes/study-notes/english/{n}/'; write(u[1:] + 'index.html', out); print(n)

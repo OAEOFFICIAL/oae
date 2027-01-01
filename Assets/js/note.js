@@ -1,6 +1,7 @@
 /* Full-length notes: the quiz, the story and the "Mark as read" button. */
 {
-const $ = i => document.getElementById(i), Q = JSON.parse($('qdata').textContent);
+const $ = i => document.getElementById(i), ALL = JSON.parse($('qdata').textContent);
+let Q = ALL;
 let at = 0, got = 0, on = -1;
 /* Some quizzes have passages. q[4] is the passage, and q[5] is the proof in it, or the number of a gap. */
 const PS = $('pdata') ? JSON.parse($('pdata').textContent) : null;
@@ -27,8 +28,15 @@ $('next').onclick = () => {
   if (++at < Q.length) { const fresh = show(); (fresh ? $('ps') : $('qt')).focus({ preventScroll: true }); if (fresh) $('ps').scrollIntoView(); return; }
   if (PS) $('ps').hidden = true; const r = got / Q.length; $('qn').textContent = 'Your score'; $('qt').textContent = `${got} out of ${Q.length}. ` + (r >= .9 ? 'You understand this topic very well.' : r >= .6 ? 'Good work. Read the parts you missed, then try again.' : 'Read the note again slowly, then try again. It gets easier.');
   $('qo').textContent = $('qy').textContent = ''; $('next').textContent = 'Start again';
+  if (lv) { const b = lv.children[level], k = `${location.pathname}|${level}`; best[k] = Math.max(best[k] || 0, got); save(); paintBest(); if (level < 2 && r >= .6) { $('qy').textContent = `Good. You are ready for ${lv.children[level + 1].firstChild.textContent}. Tap it above.`; } }
 };
-show();
+/* Easy, Medium and Hard. Each level has its own questions, and the best score stays on this phone. */
+const lv = $('lv'); let level = 0, best = {};
+try { best = JSON.parse(localStorage.oaeBest || '{}'); } catch {}
+const save = () => { try { localStorage.oaeBest = JSON.stringify(best); } catch {} };
+const paintBest = () => [...lv.children].forEach((b, i) => { const v = best[`${location.pathname}|${i}`]; b.lastChild.textContent = v === undefined ? `${b.dataset.n} questions` : `Best: ${v} of ${b.dataset.n}`; });
+const setLevel = i => { level = i; const n = [...lv.children].map(b => +b.dataset.n), from = n.slice(0, i).reduce((a, b) => a + b, 0); Q = ALL.slice(from, from + n[i]); at = got = 0; [...lv.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('lt').textContent = lv.children[i].dataset.t; show(); };
+if (lv) { [...lv.children].forEach((b, i) => { b.onclick = () => setLevel(i); }); paintBest(); setLevel(0); } else show();
 
 document.querySelectorAll('.story').forEach(box => {
   const all = [...box.querySelectorAll('.ch')], tell = box.nextElementSibling; let n = 0, right = 0;
@@ -38,9 +46,9 @@ document.querySelectorAll('.story').forEach(box => {
   }; }));
 });
 
-const d = $('done'), ids = d.dataset.s.split(' '), list = () => { try { return JSON.parse(localStorage.oaeEnglishRead || '[]'); } catch { return []; } };
+const d = $('done'), ids = d.dataset.s.split(' '), list = () => { try { return JSON.parse(localStorage[d.dataset.k] || '[]'); } catch { return []; } };
 const mark = () => { const l = list(), r = ids.every(x => l.includes(x)); d.setAttribute('aria-pressed', r); d.textContent = r ? 'Read. Tap to undo' : 'Mark as read'; };
-d.onclick = () => { const l = list(), r = ids.every(x => l.includes(x)), rest = l.filter(x => !ids.includes(x)); try { localStorage.oaeEnglishRead = JSON.stringify(r ? rest : [...rest, ...ids]); } catch {} mark(); };
+d.onclick = () => { const l = list(), r = ids.every(x => l.includes(x)), rest = l.filter(x => !ids.includes(x)); try { localStorage[d.dataset.k] = JSON.stringify(r ? rest : [...rest, ...ids]); } catch {} mark(); };
 mark();
 
 /* Word banks: hide the meanings, then tap one to see it. */
