@@ -133,6 +133,11 @@
       "permanent": true
     },
     {
+      "source": "/Syllabus/",
+      "destination": "/jamb/syllabus/",
+      "permanent": true
+    },
+    {
       "source": "/Syllabus/:rest(.*)",
       "destination": "/jamb/syllabus/",
       "permanent": true
@@ -828,6 +833,11 @@
       "permanent": false
     },
     {
+      "source": "/notes/english/",
+      "destination": "/quizzes/study-notes/english/",
+      "permanent": false
+    },
+    {
       "source": "/notes/english/:rest(.*)",
       "destination": "/quizzes/study-notes/english/",
       "permanent": false
@@ -868,7 +878,17 @@
       "permanent": true
     },
     {
+      "source": "/admission/olevel-requirements/",
+      "destination": "/admission/subject-combinations/",
+      "permanent": true
+    },
+    {
       "source": "/admission/unilag-cutoffs",
+      "destination": "/admission/cut-off-marks/?school=unilag",
+      "permanent": true
+    },
+    {
+      "source": "/admission/unilag-cutoffs/",
       "destination": "/admission/cut-off-marks/?school=unilag",
       "permanent": true
     },
@@ -878,12 +898,27 @@
       "permanent": true
     },
     {
+      "source": "/admission/ui-cutoffs/",
+      "destination": "/admission/cut-off-marks/?school=ui",
+      "permanent": true
+    },
+    {
       "source": "/admission/abu-cutoffs",
       "destination": "/admission/cut-off-marks/?school=abu",
       "permanent": true
     },
     {
+      "source": "/admission/abu-cutoffs/",
+      "destination": "/admission/cut-off-marks/?school=abu",
+      "permanent": true
+    },
+    {
       "source": "/admission/cutoffs",
+      "destination": "/admission/cut-off-marks/",
+      "permanent": true
+    },
+    {
+      "source": "/admission/cutoffs/",
       "destination": "/admission/cut-off-marks/",
       "permanent": true
     },
