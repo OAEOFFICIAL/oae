@@ -1,36 +1,8 @@
 """Builds the JAMB syllabus pages. Edit tools/syllabus/jamb.json, then run: python3 tools/build_syllabus.py"""
-import html, json, os, re
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT)
-D = json.load(open('tools/syllabus/jamb.json', encoding='utf-8')); YEAR = 2027; e = html.escape
+import json, re
+from shell import LENS, e, icon, page, write
+D = json.load(open('tools/syllabus/jamb.json', encoding='utf-8')); YEAR = 2027
 GROUPS = [('core', 'For everyone'), ('sci', 'Sciences'), ('soc', 'Business and social sciences'), ('art', 'Arts'), ('lan', 'Languages')]
-def icon(name, cls='ic'):
-    s = open(f'tools/syllabus/icons/{name}.svg', encoding='utf-8').read()
-    return f'<svg class="{cls}" viewBox="{re.search("viewBox=.(.*?)\"", s)[1]}" aria-hidden="true">{re.search("<path.*?/>", s)[0]}</svg>'
-LENS = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5.5 5.5"/></svg>'
-def page(title, desc, url, body):
-    return f'''<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} | OAE</title>
-<meta name="description" content="{e(desc)}">
-<meta name="theme-color" content="#0b4a2d">
-<link rel="icon" href="/oae.png">
-<link rel="stylesheet" href="/Assets/css/syllabus.css">
-<script>document.documentElement.className='js'</script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="bar"><div class="wide"><a href="/" aria-label="OAE home"><img src="/Assets/img/oae-logo-small.webp" width="99" height="50" alt="OAE home"></a><nav aria-label="Main"><a href="/jamb/">JAMB</a><a href="/quizzes/study-notes/">Notes</a><a href="/quizzes/">Practice</a></nav></div></header>
-{body}
-<footer><div class="wide"><a href="/jamb/syllabus/">JAMB syllabus</a><a href="/jamb/registration/">Registration</a><a href="/quizzes/">Practice</a><a href="/volunteer/">Volunteer</a><a href="/contact/">Contact</a><a href="/legal/privacy-policy.html">Privacy</a><p>OAE, Oluwatosin Academy of Excellence. Learn. Grow. Succeed.</p></div></footer>
-<script src="/Assets/js/syllabus.js"></script>
-</body>
-</html>
-'''
-def write(path, text):
-    os.makedirs(os.path.dirname(path), exist_ok=True); open(path, 'w', encoding='utf-8').write(text)
 def ul(xs): return '<ul>' + ''.join(f'<li>{e(x)}</li>' for x in xs) + '</ul>'
 def sid(t): return re.sub(r'[^a-z0-9]+', '-', re.sub(r'^(Part|Section) \w+: ', '', t).lower()).strip('-')
 def topics(d): return [t for s in d['sections'] for t in s['topics']]
