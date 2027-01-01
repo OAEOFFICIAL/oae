@@ -94,14 +94,14 @@
 }
 
 .footer-mission-summary {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
   color: var(--c-muted);
 }
 
 .short-about {
   margin-top: 20px;
-  font-size: 14px;
+  font-size: 16px;
   color: var(--c-muted);
 }
 
@@ -153,7 +153,7 @@
 .footer-col a {
   display: block;
   color: var(--c-ink);
-  font-size: 14px;
+  font-size: 16px;
   margin-bottom: 8px;
   text-decoration: none;
   transition: 0.3s;
@@ -169,7 +169,7 @@
   align-items: center;
   gap: 8px;
   margin-bottom: 8px;
-  font-size: 14px;
+  font-size: 16px;
   background: #ffffff;
   padding: 6px 10px;
   border-radius: 6px;
@@ -194,7 +194,7 @@
   margin: 0 10px;
   color: var(--c-green);
   text-decoration: none;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .legal-links a:hover {
@@ -229,3 +229,18 @@
     width: 100%;
   }
 }
+/* Inline icons, and the small changes of January 2027 */
+.oae-footer { font-family: Archivo, 'Poppins', system-ui, sans-serif; }
+.oae-footer svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.oae-footer h3 { font-weight: 700; }
+.footer-grid { max-width: 1120px; margin: 20px auto; padding: 0 20px; }
+.footer-col a, .footer-col .soon { display: block; padding: 5px 0; margin-bottom: 2px; font-size: 16px; color: var(--c-ink); text-decoration: none; }
+.footer-col .soon i { font-style: normal; font-size: 14px; color: var(--c-muted); }
+.footer-col .contact-item { display: flex; padding: 9px 12px; margin-bottom: 8px; }
+.footer-col .contact-item svg { color: var(--c-green); width: 17px; }
+.footer-updates { margin-top: 14px; }
+.footer-updates a { display: inline-block; background: var(--c-green); color: #fff; font-weight: 700; text-decoration: none; padding: 11px 18px; border-radius: 6px; }
+.footer-updates a:hover { background: var(--c-deep); }
+.legal-links a { display: inline-block; padding: 7px 0; }
+@media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid .footer-col:last-child { grid-column: 1 / -1; } .footer-bottom { padding-left: 16px; padding-right: 16px; } }
+@media (max-width: 420px) { .socials-bar { gap: 6px; padding: 0 12px; } }

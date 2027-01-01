@@ -1,50 +1,75 @@
-/* Homepage and JAMB page */
 (function () {
   'use strict';
-  var $ = function (i) { return document.getElementById(i); };
+  var $ = function (i) { return document.getElementById(i); }, all = function (s) { return [].slice.call(document.querySelectorAll(s)); }, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* The question in the hero */
-  var data = $('qdata');
-  if (data) {
-    var Q = JSON.parse(data.textContent), at = 0, right = 0, box = document.querySelector('.try'), list = $('qo'), btns = [].slice.call(list.querySelectorAll('button'));
-    var show = function () {
-      var q = Q[at];
-      $('qs').textContent = q[0]; $('qn').textContent = 'Question ' + (at + 1) + ' of ' + Q.length; $('qt').textContent = q[2]; $('qe').textContent = 'Pick an answer.';
-      btns.forEach(function (b, i) { b.className = ''; b.disabled = false; b.querySelector('span').textContent = q[3][i]; });
-      $('qnext').hidden = $('qmore').hidden = true;
-      box.classList.remove('swap'); void box.offsetWidth; box.classList.add('swap');
-    };
-    btns.forEach(function (b, i) {
-      b.addEventListener('click', function () {
-        var q = Q[at], ok = i === q[4], last = at === Q.length - 1;
-        btns.forEach(function (x) { x.disabled = true; }); btns[q[4]].className = 'ok'; if (ok) right++; else b.className = 'no';
-        $('qe').textContent = (ok ? 'Correct. ' : 'Not this one. The answer is ' + 'ABCD'[q[4]] + '. ') + q[5] + (last ? ' You got ' + right + ' out of ' + Q.length + '.' : '');
-        $('qnext').hidden = last; $('qmore').hidden = !last;
-      });
-    });
-    $('qnext').addEventListener('click', function () { at++; show(); btns[0].focus({ preventScroll: true }); });
+  if ($('lines')) {
+  /* The three headline lines change what is beside them. They stop moving when someone touches them. */
+  var tabs = all('#lines button'), panes = all('.pane'), now = 0, timer;
+  var CODE = 'names = ["Ada", "Bola", "Musa"]\nfor name in names:\n    print("Welcome,", name)', typing;
+  function type() {
+    clearInterval(typing); var n = still ? CODE.length : 0; $('res').textContent = '';
+    var step = function () { n = Math.min(CODE.length, n + 2); $('src').textContent = CODE.slice(0, n); if (n >= CODE.length) { clearInterval(typing); ['Ada', 'Bola', 'Musa'].forEach(function (x, i) { setTimeout(function () { if (now === 2) $('res').textContent += 'Welcome, ' + x + '\n'; }, still ? 0 : 350 + i * 260); }); } };
+    if (still) step(); else typing = setInterval(step, 45);
   }
+  function go(i) { if (i === now) return; now = i; tabs.forEach(function (t, k) { t.classList.toggle('on', k === i); t.setAttribute('aria-pressed', k === i); }); panes.forEach(function (p, k) { p.classList.toggle('on', k === i); }); if (i === 2) type(); }
+  function stop() { clearInterval(timer); timer = 0; }
+  tabs.forEach(function (t, i) { t.setAttribute('aria-pressed', i === 0); t.addEventListener('click', function () { stop(); go(i); }); });
+  ['pointerdown', 'focusin', 'pointerenter'].forEach(function (n) { $('stage').addEventListener(n, stop); });
+  if (!still) timer = setInterval(function () { go((now + 1) % 3); }, 5000);
+
+  /* Questions */
+  var Q = JSON.parse($('qdata').textContent), at = 0, right = 0, btns = all('#qo button');
+  btns.forEach(function (b, i) { b.addEventListener('click', function () {
+    var q = Q[at], ok = i === q[4], last = at === Q.length - 1;
+    btns.forEach(function (x) { x.disabled = true; }); btns[q[4]].className = 'ok'; if (ok) right++; else b.className = 'no';
+    $('qe').textContent = (ok ? 'Correct. ' : 'Not this one. The answer is ' + 'ABCD'[q[4]] + '. ') + q[5] + (last ? ' You got ' + right + ' out of ' + Q.length + '.' : '');
+    $('qnext').hidden = last; $('qmore').hidden = !last;
+  }); });
+  $('qnext').addEventListener('click', function () {
+    var q = Q[++at]; $('qs').textContent = q[0]; $('qn').textContent = 'Question ' + (at + 1) + ' of ' + Q.length; $('qt').textContent = q[2]; $('qe').textContent = 'Pick an answer.';
+    btns.forEach(function (b, i) { b.className = ''; b.disabled = false; b.querySelector('span').textContent = q[3][i]; }); $('qnext').hidden = true; btns[0].focus({ preventScroll: true });
+  });
+
+  /* Aggregate */
+  var r = all('.agg input'); r.forEach(function (x) { x.addEventListener('input', function () { r.forEach(function (y, i) { $('v' + i).textContent = y.value; }); $('ag').textContent = (r[0].value / 8 + +r[1].value + +r[2].value).toFixed(2); }); });
 
   /* School search */
-  var sq = $('sq');
-  if (sq) {
-    var schools, asked, plain = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
-    var load = function () { return asked || (asked = fetch('/Assets/data/school-list.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { schools = d; }).catch(function () { asked = null; $('sr').textContent = 'The school list could not load. Check your internet and try again.'; })); };
-    var find = function () {
-      var v = plain(sq.value.trim()), sl = $('sl'); sl.textContent = '';
-      if (v.length < 2) { $('sr').textContent = ''; return; }
-      if (!schools) return;
-      var words = v.split(/\s+/), hits = schools.filter(function (s) { var t = plain(s[1] + ' ' + s[2] + ' ' + s[0]); return words.every(function (w) { return t.indexOf(w) > -1; }); });
-      hits.sort(function (a, b) { var k = function (s) { return plain(s[2]) === v || s[0] === v ? 0 : plain(s[2]).indexOf(v) === 0 ? 1 : 2; }; return k(a) - k(b); });
-      $('sr').textContent = hits.length ? hits.length > 6 ? 'Showing 6 of ' + hits.length + '. Keep typing to narrow it down.' : '' : 'No school by that name. Try another word or its short name.';
-      hits.slice(0, 6).forEach(function (s) { var li = document.createElement('li'), a = document.createElement('a'); a.href = '/admission/schools/' + s[0] + '.html'; a.textContent = s[1]; li.appendChild(a); sl.appendChild(li); });
-    };
-    sq.addEventListener('focus', load); sq.addEventListener('input', function () { load().then(find); });
+  var S = null, plain = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+  var load = function () { return S ? Promise.resolve() : fetch('/Assets/data/school-list.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { S = d; }); };
+  $('sq').addEventListener('focus', function () { load().catch(function () {}); });
+  $('sq').addEventListener('input', function () { load().then(find, function () { $('sr').textContent = 'The school list could not load. Check your internet and try again.'; }); });
+  function find() {
+    var v = plain($('sq').value.trim()), sl = $('sl'); sl.textContent = ''; if (v.length < 2) { $('sr').textContent = ''; return; }
+    var w = v.split(/\s+/), hits = S.filter(function (s) { var t = plain(s[1] + ' ' + s[2] + ' ' + s[0]); return w.every(function (x) { return t.indexOf(x) > -1; }); }), k = function (s) { return plain(s[2]) === v || s[0] === v ? 0 : plain(s[2]).indexOf(v) === 0 ? 1 : 2; };
+    hits.sort(function (a, b) { return k(a) - k(b); });
+    $('sr').textContent = hits.length > 5 ? 'Showing 5 of ' + hits.length + '. Keep typing to narrow it down.' : hits.length ? '' : 'No school by that name. Try another word or its short name.';
+    hits.slice(0, 5).forEach(function (s) { var li = document.createElement('li'), a = document.createElement('a'); a.href = '/admission/schools/' + s[0] + '.html'; a.textContent = s[1]; li.appendChild(a); sl.appendChild(li); });
   }
 
-  /* The steps draw themselves when they come into view */
-  var c = $('climb');
-  if (c) { if ('IntersectionObserver' in window) { var o = new IntersectionObserver(function (x) { if (x[0].isIntersecting) { c.classList.add('in'); o.disconnect(); } }, { threshold: .35 }); o.observe(c); } else c.classList.add('in'); }
+  /* Things that play when they come into view */
+  [].slice.call(document.querySelectorAll('.sec h2,.about h2,.turn h2')).forEach(function (x) { var s = document.createElement('span'); while (x.firstChild) s.appendChild(x.firstChild); x.appendChild(s); x.classList.add('wipe'); });
+  all('.exams,.tech,.why,.rows,#plans tbody').forEach(function (g) { [].forEach.call(g.children, function (x, i) { x.classList.add('rise'); x.style.setProperty('--d', i); }); });
+  all('.big,.about .say,.links').forEach(function (x) { x.classList.add('rise'); });
+  all('.wall li').forEach(function (x, i) { if (x.parentNode.className !== 'wall') return; x.classList.add('wait'); x.style.setProperty('--d', i % 4); });
+  var watch = all('.wipe,.rise,.wall>li,[data-n]');
+  function count(x) {
+    var end = +x.dataset.n, tail = 'plain' in x.dataset ? '' : '+', t0;
+    if (still) return;
+    x.style.minWidth = x.offsetWidth + 'px'; x.style.display = 'inline-block';
+    (function f(t) { t0 = t0 || t; var p = Math.min(1, (t - t0) / 1900), v = Math.round(end * (1 - Math.pow(1 - p, 4))); x.textContent = v.toLocaleString('en') + tail; if (p < 1) requestAnimationFrame(f); })(performance.now());
+  }
+  if ('IntersectionObserver' in window) {
+    var o = new IntersectionObserver(function (l) { l.forEach(function (x) { if (!x.isIntersecting) return; o.unobserve(x.target); x.target.classList.add('in'); if (x.target.dataset.n) count(x.target); }); }, { threshold: .15 });
+    watch.forEach(function (x) { o.observe(x); });
+  } else watch.forEach(function (x) { x.classList.add('in'); });
+
+  /* The mock clock ticks and the school box types, only while they can be seen */
+  if (!still) {
+    var left = 7200, names = ['UNILAG', 'UI', 'OAU', 'LASU', 'UNIBEN', 'ABU'], ni = 0, ch = 6, back = false, rest = 12, seen = function (x) { var b = x.getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight && !document.hidden; };
+    setInterval(function () { if (!seen($('clock'))) return; left = left > 1 ? left - 1 : 7200; var two = function (n) { return (n < 10 ? '0' : '') + n; }; $('clock').textContent = Math.floor(left / 3600) + ':' + two(Math.floor(left % 3600 / 60)) + ':' + two(left % 60); }, 1000);
+    setInterval(function () { if (!seen($('typed'))) return; if (rest) { rest--; return; } if (back) { if (--ch <= 0) { ch = 0; back = false; ni = (ni + 1) % names.length; } } else if (++ch >= names[ni].length) { ch = names[ni].length; back = true; rest = 12; } $('typed').textContent = names[ni].slice(0, ch); }, 130);
+  }
+  }
 
   /* How many questions each subject has today */
   var banks = [].slice.call(document.querySelectorAll('[data-bank]'));

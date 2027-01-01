@@ -5,7 +5,7 @@
   "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#0a8a2f",
+  "theme_color": "#008000",
   "icons": [
     {
       "src": "/OAE.png",
