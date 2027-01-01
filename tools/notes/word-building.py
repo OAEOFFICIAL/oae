@@ -1,0 +1,126 @@
+"""Word building, collocation and one-word substitution. Edit the words here, then run: python3 tools/build_notes.py"""
+from __main__ import asker, bank, count, ex, game, rules, sec, solve, steps, story, table, turn
+NAME, OLD = 'Word building', 'word-formation-roots-prefixes-and-suffixes collocation one-word-substitution'
+TITLE = 'Word building, collocation and one-word substitution: notes and 40 questions'
+DESC = 'Roots, prefixes, suffixes, collocations and one-word substitution explained in very simple English for JAMB and WAEC students, with word banks you can hide, and 40 questions.'
+LEAD = 'Long words are made of small parts, like a wall made of blocks. If you know the blocks, you can understand <b>thousands of words</b> that nobody has taught you.'
+NEXT = '<a href="/quizzes/study-notes/english/synonyms-and-antonyms/">Next: Synonyms and antonyms</a>'
+HERO = '''<div class="play bl"><p>Tap the blocks and build the word.</p><div class="wall" id="bw" aria-live="polite"></div><div class="opts" id="bo"></div><p class="say" id="bs"></p></div>
+<style>.top h1{font-size:clamp(2.8rem,14vw,5.6rem)}.wall{min-height:104px;background:var(--soft);border-radius:10px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:center;margin:14px 0;padding:14px;font:800 clamp(1.5rem,7vw,2.5rem)/1 Archivo,sans-serif;letter-spacing:-.02em}.wall span{background:var(--gold);padding:12px 12px;border-radius:5px;box-shadow:0 4px 0 #d79f0c;animation:bd .45s cubic-bezier(.3,1.5,.5,1)}.wall span:nth-child(2){background:#9bd49b;box-shadow:0 4px 0 #5aa35a}.wall span:nth-child(3){background:#ffd98a}@keyframes bd{from{transform:translateY(-70px) rotate(-8deg);opacity:0}}.bl .opts{display:flex;flex-wrap:wrap;gap:10px;min-height:50px}.bl .opts button{min-height:50px;padding:0 18px;border:2px solid var(--g);border-radius:8px;background:#fff;font-weight:700}.bl .opts button:disabled{opacity:.25}.bl .say{min-height:5em;margin-top:14px}</style>'''
+SCRIPT = '''<script>{
+const $=i=>document.getElementById(i);
+const G=[[['un','break','able'],['able','un','break'],['First, the part that means "not".','Now the main word.','Now the part that means "can be".'],'Unbreakable: it cannot be broken.'],[['re','write','ing'],['write','ing','re'],['First, the part that means "again".','Now the main word.','Now the ending.'],'Rewriting becomes one word when we drop the E: writing again.'],[['dis','honest','ly'],['honest','ly','dis'],['First, the part that means "not".','Now the main word.','Now the part that tells us how.'],'Dishonestly: in a way that is not honest.'],[['mis','under','stand'],['stand','mis','under'],['First, the part that means "wrongly".','Now the next block.','And the last one.'],'Misunderstand: to understand wrongly.']];
+let i=0,n=0;
+const show=()=>{n=0;$('bw').textContent='';$('bo').textContent='';$('bs').textContent=G[i][2][0];G[i][1].forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{if(t!==G[i][0][n]){$('bs').textContent='Not yet. '+G[i][2][n];return}
+b.disabled=true;const s=document.createElement('span');s.textContent=t;$('bw').append(s);n++;if(n<3)$('bs').textContent=G[i][2][n];else{$('bs').textContent=G[i][3];setTimeout(()=>{i=(i+1)%G.length;show()},3800)}};$('bo').append(b)})};show();
+}</script>'''
+IDEAS = [('How words are built', [
+ ('Root, prefix and suffix', 'The <b>root</b> is the main block. It carries the meaning. A <b>prefix</b> goes before it. A <b>suffix</b> goes after it.',
+  table(['Prefix', 'Root', 'Suffix', 'The word'], [('un', 'kind', 'ness', '{unkindness}'), ('dis', 'agree', 'ment', '{disagreement}'), ('re', 'place', 'able', '{replaceable}')]),
+  'To remember: <b>pre</b> means "before", so a <b>pre</b>fix comes before the root.',
+  'Break this word into three blocks: unhelpful', '{un + help + ful}.'),
+ ('Prefixes that mean "not"', 'There are many ways to say "not". You can\'t choose the one you like. Each word has its own.',
+  table(['Prefix', 'Examples'], [('un-', 'unfair, untidy, unable'), ('in-', 'incomplete, invisible'), ('im-', 'impossible, impolite (before M and P)'), ('il-', 'illegal, illiterate (before L)'), ('ir-', 'irregular, irresponsible (before R)'), ('dis-', 'dishonest, disobey'), ('non-', 'non-violent, non-stop')]),
+  'Watch out for "<b>inflammable</b>". Here, "in-" does not mean "not". It means "easy to burn", the same as "flammable".',
+  'What is the opposite of "mature"? And "legible"?', '{Immature} and {illegible}.'),
+ ('Prefixes with other meanings', 'Learn the meaning of each one. Then a new word will not frighten you.',
+  table(['Prefix', 'Meaning', 'Example'], [('re-', 'again', 'rewrite'), ('mis-', 'wrongly', 'misspell'), ('pre-, ante-', 'before', 'preview, antenatal'), ('post-', 'after', 'postgraduate'), ('over-', 'too much', 'overeat'), ('under-', 'too little, or below', 'underpaid'), ('anti-', 'against', 'anti-corruption'), ('inter-', 'between', 'international'), ('sub-', 'under', 'submarine'), ('super-', 'above', 'supernatural'), ('ex-', 'former', 'ex-president'), ('co-', 'together', 'co-operate'), ('auto-', 'self', 'autobiography'), ('semi-', 'half', 'semi-final')]),
+  '', 'What does "prepaid" mean?', 'You {pay before} you use it, like a prepaid meter.'),
+ ('Prefixes that count', 'These small parts are numbers. They come from Latin and Greek.',
+  table(['Prefix', 'Number', 'Example'], [('mono-, uni-', '1', 'monologue, uniform'), ('bi-', '2', 'bicycle, bilingual'), ('tri-', '3', 'triangle, tricycle'), ('quad-', '4', 'quadrilateral'), ('penta-', '5', 'pentagon'), ('deca-', '10', 'decade (ten years)'), ('cent-', '100', 'century'), ('poly-, multi-', 'many', 'polygon, multimedia')]),
+  '', 'How many wheels does a tricycle have?', '{Three}.'),
+ ('Suffixes change the job of a word', 'A suffix can turn a verb into a noun, or a noun into an adjective. If the gap needs a noun, look for a noun ending.',
+  table(['It makes a', 'Suffixes', 'Examples'], [('<b>noun</b>', '-ness, -tion, -ment, -ity, -ship, -ance, -er', 'kindness, action, payment, ability, friendship, teacher'), ('<b>verb</b>', '-ise, -ify, -en', 'modernise, beautify, widen'), ('<b>adjective</b>', '-ful, -less, -ous, -able, -al, -ive', 'useful, careless, famous, washable'), ('<b>adverb</b>', '-ly', 'quickly, happily')]),
+  'Look at one family: <b>create</b> (verb), <b>creation</b> (noun), <b>creator</b> (a person), <b>creative</b> (adjective), <b>creatively</b> (adverb).',
+  'His ___ surprised everybody. (honest/honesty/honestly)', 'His {honesty}. After "his", we need a noun.'),
+ ('Roots that open many doors', 'One root can help you to understand ten words.',
+  table(['Root', 'Meaning', 'Words'], [('bio', 'life', 'biology, biography'), ('graph', 'write', 'autograph, paragraph'), ('tele', 'far', 'telephone, television'), ('phon', 'sound', 'phonetics, microphone'), ('port', 'carry', 'transport, export'), ('spect', 'look', 'inspect, spectator'), ('dict', 'say', 'predict, dictate'), ('scrib, script', 'write', 'describe, manuscript'), ('aud', 'hear', 'audience, audible'), ('vis, vid', 'see', 'visible, video'), ('chron', 'time', 'chronology, synchronise'), ('logy', 'the study of', 'geology, theology')]),
+  'Now test the power: auto (self) + bio (life) + graph (write) = <b>autobiography</b>, the story of your life, written by yourself.',
+  '"Tele" means far, and "scope" means look at. What is a telescope?', 'A tool for {looking at things that are far away}.'),
+ ('Other ways to make words', 'English also makes words in these ways:',
+  table(['Name', 'What happens', 'Examples'], [('<b>compounding</b>', 'two words join', 'blackboard, classroom'), ('<b>blending</b>', 'parts of two words join', 'breakfast + lunch = brunch'), ('<b>clipping</b>', 'a long word is cut', 'laboratory: lab; examination: exam'), ('<b>acronym</b>', 'first letters, said as a word', 'JAMB, NATO'), ('<b>initialism</b>', 'first letters, said one by one', 'ATM, BBC'), ('<b>borrowing</b>', 'a word comes from another language', 'safari (Swahili), café (French)'), ('<b>conversion</b>', 'the job changes, but the word doesn\'t', 'a text, to text')]),
+  '', '"Fridge" comes from "refrigerator". Which way is this?', '{Clipping}. The long word was cut.')]),
+('Words that go together', [
+ ('What is collocation?', 'Some words are friends. They like to stay together. We say "<b>heavy</b> rain", not "strong rain". We say "<b>strong</b> tea", not "heavy tea". There is no big reason. People just say it that way.',
+  table(['Describing word', 'Its friends'], [('heavy', 'rain, traffic, smoker, sleeper'), ('strong', 'tea, wind, smell, accent'), ('bitter', 'enemy, experience, argument'), ('golden', 'opportunity, rule'), ('deep', 'sleep, breath, trouble'), ('high', 'temperature, price, speed'), ('broad', 'daylight, smile, shoulders')]),
+  '', 'We had a ___ chance to win. Which word is the friend of "opportunity": golden or silver?', '{Golden} opportunity.'),
+ ('Make, do, have and take', 'These four give the most trouble. Learn each one with its friends.',
+  table(['Verb', 'Its friends'], [('<b>make</b>', 'a mistake, a decision, a noise, a promise, an effort, progress, money'), ('<b>do</b>', 'homework, business, research, your best, damage, a favour'), ('<b>have</b>', 'breakfast, a bath, a dream, a conversation, fun'), ('<b>take</b>', 'a photo, a break, a risk, an exam, notes, part')]),
+  [('w', 'I did a mistake.'), ('r', 'I {made} a mistake.'), ('w', 'She made her homework.'), ('r', 'She {did} her homework.')],
+  'Please ___ me a favour. (make/do)', 'Please {do} me a favour.'),
+ ('Strong pairs with -ly', 'Some -ly words also have friends. They make your writing sound natural.',
+  [('e', '{bitterly} disappointed'), ('e', '{highly} recommended, {highly} respected'), ('e', '{seriously} ill, {seriously} injured'), ('e', '{fully} aware, {fully} booked'), ('e', '{deeply} sorry, {deeply} hurt'), ('e', '{badly} damaged, {badly} needed'), ('e', '{fast} asleep, {wide} awake')],
+  '', 'The baby is ___ asleep. (fast/quick)', 'The baby is {fast} asleep. Here "fast" means deeply.')]),
+('One word for many', [
+ ('Why one word is better', 'Instead of "a person who cannot read or write", you can say "<b>an illiterate</b>". It is shorter and stronger. This is called <b>one-word substitution</b>. It helps you in summary writing, and examiners ask for it directly.',
+  [('e', '<b>Long:</b> His handwriting cannot be read.'), ('e', '<b>Short:</b> His handwriting is {illegible}.')],
+  'Use your blocks to remember them. il (not) + leg (read) + ible (can be) = it can\'t be read.',
+  'One word for "a speech that was not prepared before"?', '{Impromptu}.')])]
+ONE = [
+('People', [('atheist', 'a person who believes that there is no God', 'He is an atheist.'), ('agnostic', 'a person who says we cannot know if God exists', 'She calls herself an agnostic.'), ('vegetarian', 'a person who doesn\'t eat meat or fish', 'Don\'t add meat. She is a vegetarian.'), ('bilingual', 'able to speak two languages', 'He is bilingual in Hausa and English.'), ('polyglot', 'a person who speaks many languages', 'The polyglot speaks seven languages.'), ('optimist', 'a person who expects good things', 'An optimist sees hope everywhere.'), ('pessimist', 'a person who expects bad things', 'The pessimist says we will lose.'), ('philanthropist', 'a rich person who gives money to help others', 'A philanthropist built the clinic.'), ('misanthrope', 'a person who hates people', 'The misanthrope lives alone.'), ('novice', 'a person who is new to something', 'He is a novice at driving.'), ('orphan', 'a child whose parents have died', 'The orphan lives with her aunt.'), ('widow', 'a woman whose husband has died', 'The widow has three children.'), ('widower', 'a man whose wife has died', 'The widower married again.'), ('bachelor', 'a man who has not married', 'My uncle is still a bachelor.'), ('spinster', 'a woman who has not married (an old word, and not very polite)', 'Old books use the word "spinster".'), ('hypocrite', 'a person who pretends to be good', 'The hypocrite steals and preaches honesty.'), ('teetotaller', 'a person who never drinks alcohol', 'Give him water. He is a teetotaller.')]),
+('Jobs', [('surgeon', 'a doctor who performs operations', 'The surgeon washed his hands.'), ('dermatologist', 'a skin doctor', 'See a dermatologist about that rash.'), ('ophthalmologist', 'an eye doctor', 'The ophthalmologist tested my eyes.'), ('veterinarian', 'a doctor for animals', 'Take the dog to a veterinarian.'), ('cobbler', 'a person who repairs shoes', 'The cobbler mended my sandals.'), ('carpenter', 'a person who makes things with wood', 'The carpenter made a bed.'), ('plumber', 'a person who repairs water pipes', 'Call a plumber. The pipe is leaking.'), ('florist', 'a person who sells flowers', 'The florist sold me roses.'), ('sculptor', 'a person who carves statues', 'The sculptor made a stone lion.')]),
+('Government and marriage', [('democracy', 'government by the people', 'In a democracy, people vote.'), ('autocracy', 'government by one person with full power', 'In an autocracy, one man decides everything.'), ('oligarchy', 'government by a few people', 'A few rich families formed an oligarchy.'), ('monarchy', 'government with a king or queen', 'Britain is a monarchy.'), ('monogamy', 'marriage to one person at a time', 'Their church teaches monogamy.'), ('polygamy', 'marriage to more than one person at a time', 'Polygamy is common in some places.'), ('genocide', 'the killing of a whole people or race', 'The world must prevent genocide.'), ('ally', 'a country or person who supports you', 'Ghana was our ally.')]),
+('Writing and speaking', [('autobiography', 'the story of a life, written by the person', 'He wrote his autobiography.'), ('biography', 'the story of a life, written by another person', 'I read a biography of Mandela.'), ('anonymous', 'with no name given', 'The letter was anonymous.'), ('illegible', 'impossible to read', 'The doctor\'s writing is illegible.'), ('inaudible', 'impossible to hear', 'Her voice was inaudible.'), ('verbatim', 'word for word', 'He repeated the speech verbatim.'), ('impromptu', 'done without preparation', 'She gave an impromptu speech.'), ('synopsis', 'a short outline of a story', 'Read the synopsis of the film.'), ('obituary', 'a notice of somebody\'s death', 'His obituary was in the newspaper.')]),
+('Things and qualities', [('inevitable', 'impossible to avoid', 'Change is inevitable.'), ('invincible', 'impossible to defeat', 'The team looked invincible.'), ('indelible', 'impossible to remove', 'He signed with indelible ink.'), ('irreparable', 'impossible to repair', 'The damage is irreparable.'), ('edible', 'safe to eat', 'Is that mushroom edible?'), ('portable', 'easy to carry', 'I bought a portable fan.'), ('contagious', 'passing easily from person to person', 'The disease is contagious.'), ('panacea', 'a cure for everything', 'Money is not a panacea.'), ('ephemeral', 'lasting for a very short time', 'Fame is ephemeral.'), ('annual', 'happening once a year', 'It is an annual festival.'), ('fortnight', 'two weeks', 'I will return in a fortnight.'), ('unanimous', 'with everybody agreeing', 'The decision was unanimous.'), ('claustrophobia', 'the fear of small, closed places', 'He avoids lifts because of claustrophobia.')])]
+ONE = [(g, [(w, s, m) for w, m, s in l]) for g, l in ONE]
+COUNT = sum(len(l) for _, l in ONE)
+BODY = (
+ sec('Why should you learn this?', 'Look at this word: <b>antidisestablishmentarianism</b>. It is one of the longest words in English. Are you afraid? Don\'t be. Look for the blocks: anti + dis + establish + ment + ... You already know "establish", and you can see "anti", which means against.',
+  'That is the secret. You don\'t need to learn every word in the dictionary. Learn about 40 blocks, and you can open thousands of words.', turn('"Mis" means wrongly. What does "misjudge" mean?', 'To {judge wrongly}.'))
+ + sec('Four steps when you meet a new word', steps([('Look for the root.', 'Is there a small word inside that you know?'), ('Look at the front.', 'Is there un-, mis-, re- or pre-?'), ('Look at the end.', 'The ending tells you if it is a noun, a verb or an adjective.'), ('Put it back in the sentence.', 'Does your meaning make sense there?')]))
+ + sec(f'{count(IDEAS)} ideas that will help you', "Don't rush. Read one idea, answer the question under it, then go to the next.", rules(IDEAS), id='ideas')
+ + sec('Word families', 'Cover three columns and try to fill them. Exams love this.', table(['Verb', 'Noun', 'Adjective', 'Adverb'], [('succeed', 'success', 'successful', 'successfully'), ('beautify', 'beauty', 'beautiful', 'beautifully'), ('decide', 'decision', 'decisive', 'decisively'), ('strengthen', 'strength', 'strong', 'strongly'), ('please', 'pleasure', 'pleasant', 'pleasantly'), ('differ', 'difference', 'different', 'differently'), ('obey', 'obedience', 'obedient', 'obediently'), ('deceive', 'deception, deceit', 'deceptive, deceitful', 'deceptively'), ('widen', 'width', 'wide', 'widely'), ('economise', 'economy', 'economic, economical', 'economically')]))
+ + sec(f'One-word bank: {COUNT} words', 'Take five a day. When you are ready, tap <b>Hide the answers and test me</b>. Tap a covered meaning to see it.', ''.join(f'<h3 class="grp">{t}</h3>{bank(l)}' for t, l in ONE), id='bank')
+ + sec('Let us solve six together', 'Cover the steps with your hand first, and try each one yourself.', solve([
+  ('The ___ of the bridge took two years.<br>A.&nbsp;construct &nbsp; B.&nbsp;constructive<br>C.&nbsp;construction &nbsp; D.&nbsp;constructed', ['After "the" and before "of", I need a noun.', 'I look at the endings. -tion makes a noun.', 'The answer is C, {construction}.']),
+  ('"Post-war" means<br>A.&nbsp;before the war &nbsp; B.&nbsp;after the war<br>C.&nbsp;against the war &nbsp; D.&nbsp;during the war', ['"Post-" means after, as in "postgraduate".', 'The answer is B, {after the war}.']),
+  ('The ink cannot be removed. It is<br>A.&nbsp;invisible &nbsp; B.&nbsp;inedible<br>C.&nbsp;indelible &nbsp; D.&nbsp;inaudible', ['"Invisible" can\'t be seen. "Inedible" can\'t be eaten. "Inaudible" can\'t be heard.', 'The answer is C, {indelible}.']),
+  ('We had to ___ a difficult decision.<br>A.&nbsp;do &nbsp; B.&nbsp;make &nbsp; C.&nbsp;have &nbsp; D.&nbsp;put', ['Which verb is the friend of "decision"?', 'We "make" a decision.', 'The answer is B, {make}.']),
+  ('All the members agreed. The decision was<br>A.&nbsp;anonymous &nbsp; B.&nbsp;unanimous<br>C.&nbsp;monotonous &nbsp; D.&nbsp;autonomous', ['These words sound alike, so I go slowly.', '"Anonymous" means with no name. "Unanimous" means that everybody agrees.', 'The answer is B, {unanimous}.']),
+  ('Which word is formed by blending?<br>A.&nbsp;smog &nbsp; B.&nbsp;lab &nbsp; C.&nbsp;classroom &nbsp; D.&nbsp;ATM', ['Smoke + fog = smog. Parts of two words have joined.', '"Lab" is clipping, "classroom" is compounding, and "ATM" is an initialism.', 'The answer is A, {smog}.'])]))
+ + sec('Choose the right words in this story', 'Tap the words that fit.', story('My grandfather never went to school, so he was (illiterate*/illegible). But he was (bilingual*/biography). He spoke Yoruba and Hausa. He worked as a (cobbler*/florist), and he repaired shoes for forty years. He never (made*/did) a promise that he could not keep. When my grandmother died, he became a (widower*/widow). Last year, a (golden*/silver) opportunity came. A writer wrote his (biography*/autobiography). The book was a great (success*/succeed), and he was (highly*/high) respected until the end.'))
+ + sec('The whole note in one table', 'Take a screenshot and read it again before your exam.', table(['Block', 'Meaning'], [('un-, in-, im-, il-, ir-, dis-', 'not'), ('mis-', 'wrongly'), ('re-', 'again'), ('pre-, post-', 'before, after'), ('anti-', 'against'), ('mono-, bi-, tri-', 'one, two, three'), ('-ness, -tion, -ment', 'noun'), ('-ful, -less, -able', 'adjective'), ('-ise, -ify, -en', 'verb'), ('make', 'a mistake, a decision'), ('do', 'homework, a favour'), ('illegible, inaudible', 'can\'t be read, can\'t be heard')], 'sum')))
+_q = asker(166)
+def q(s, right, others, why): return _q(s, right, others.split('/'), why)
+QUIZ = [
+ q('The prefix in "disagreement" is', 'dis-', '-ment/agree/-ree', 'A prefix stands at the front.'),
+ q('The suffix in "carelessness" that makes it a noun is', '-ness', 'care-/-less/-re', '"Careless" is an adjective. "-ness" turns it into a noun.'),
+ q('The root of "unhappily" is', 'happy', 'un-/-ly/hap', 'Remove un- and -ly. The Y had changed to I.'),
+ q('The opposite of "responsible" is', 'irresponsible', 'unresponsible/disresponsible/inresponsible', 'Before R, we often use ir-.'),
+ q('The opposite of "patient" is', 'impatient', 'inpatient/unpatient/dispatient', 'Before P, we often use im-. An "inpatient" is a sick person who sleeps in the hospital.'),
+ q('The opposite of "literate" is', 'illiterate', 'unliterate/inliterate/disliterate', 'Before L, we often use il-.'),
+ q('"Mispronounce" means to pronounce', 'wrongly', 'again/before/loudly', '"Mis-" means wrongly.'),
+ q('"Antenatal" care is given', 'before birth', 'after birth/during sleep/against birth', '"Ante-" means before. Don\'t mix it up with "anti-", which means against.'),
+ q('A "biannual" event happens', 'twice a year', 'once a month/every ten years/three times a year', '"Bi-" means two, and "annual" is about a year.'),
+ q('A century is', '100 years', '10 years/50 years/1,000 years', '"Cent" means 100.'),
+ q('Something that is "inflammable" is', 'easy to burn', 'impossible to burn/easy to break/impossible to see', 'Here "in-" does not mean "not".'),
+ q('His ___ to the school was praised by all.', 'contribution', 'contribute/contributive/contributed', 'After "his", use a noun. "-tion" makes a noun.'),
+ q('The new machine will ___ our work.', 'simplify', 'simple/simply/simplicity', 'After "will", use a verb. "-ify" makes a verb.'),
+ q('She spoke with great ___.', 'confidence', 'confident/confidently/confide', 'After the adjective "great", use a noun.'),
+ q('The doctor gave him a very ___ drug.', 'effective', 'effect/effectively/effectiveness', 'After "very" and before a noun, use an adjective.'),
+ q('The noun from "obey" is', 'obedience', 'obedient/obeyment/obediently', 'Obey (verb), obedience (noun), obedient (adjective).'),
+ q('The verb from "strong" is', 'strengthen', 'strength/strongly/strongen', 'Strong, strength, strengthen.'),
+ q('The root "spect" in "spectator" and "inspect" means', 'look', 'hear/carry/write', 'A spectator looks at a match. An inspector looks carefully.'),
+ q('The root "port" in "transport" and "export" means', 'carry', 'look/say/write', 'Transport carries people and goods.'),
+ q('Geology is the study of', 'the earth', 'animals/stars/music', '"Geo" means earth, and "-logy" means the study of.'),
+ q('"Brunch" is formed by', 'blending', 'clipping/borrowing/compounding', 'Breakfast + lunch. Parts of both words have joined.'),
+ q('Which one is an acronym, said as a word?', 'JAMB', 'ATM/BBC/SMS', 'We say "jamb", not "J-A-M-B".'),
+ q('There was ___ traffic on the bridge.', 'heavy', 'strong/big/fat', '"Heavy" is the friend of "traffic".'),
+ q('I like ___ tea without milk.', 'strong', 'heavy/powerful/hard', 'We say "strong tea".'),
+ q('He has ___ great progress in Mathematics.', 'made', 'done/taken/put', 'We "make" progress.'),
+ q('The scientist is ___ research on malaria.', 'doing', 'making/taking/having', 'We "do" research.'),
+ q('Everyone should ___ part in the cleaning.', 'take', 'make/do/have', 'We "take" part.'),
+ q('She was ___ disappointed by the result.', 'bitterly', 'sweetly/heavily/widely', '"Bitterly disappointed" is a strong pair.'),
+ q('One word for a person who loves to help others with money is', 'philanthropist', 'misanthrope/pessimist/atheist', 'A misanthrope is the opposite. He hates people.'),
+ q('One word for "impossible to hear" is', 'inaudible', 'illegible/invisible/inedible', '"Aud" means hear.'),
+ q('One word for "a doctor for animals" is', 'veterinarian', 'dermatologist/surgeon/sculptor', 'A dermatologist treats the skin.'),
+ q('One word for "a letter without the writer\'s name" is', 'anonymous', 'unanimous/autonomous/synonymous', '"An-" means without, and "onym" means name.'),
+ q('A person who speaks many languages is a', 'polyglot', 'bilingual/novice/hypocrite', '"Poly-" means many.'),
+ q('Government by a small group of people is', 'an oligarchy', 'a democracy/a monarchy/an autocracy', '"Olig-" means few.'),
+ q('A cure for every problem is a', 'panacea', 'synopsis/obituary/fortnight', 'A panacea cures all.'),
+ q('He repeated my words ___. He did not change even one.', 'verbatim', 'impromptu/anonymous/annually', '"Verbatim" means word for word.'),
+ q('I will see you in a fortnight. That is in', 'two weeks', 'four days/one month/forty days', 'It comes from "fourteen nights".'),
+ q('A person who expects only bad things is', 'a pessimist', 'an optimist/a novice/a bachelor', 'The optimist expects good things.'),
+ q('The story of a person\'s life, written by that same person, is', 'an autobiography', 'a biography/a synopsis/an obituary', '"Auto-" means self.'),
+ q('Which food is safe to eat?', 'edible food', 'audible food/legible food/portable food only', '"Edible" means safe to eat.'),
+]
