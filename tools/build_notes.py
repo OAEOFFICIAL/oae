@@ -5,12 +5,12 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path.insert(0, 'tools/notes')
-LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech']
+LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation']
 def ip(t): return re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
 def hear(k):
     a = k[1].split('|'); w = re.sub('<.*?>', '', a[-1]); return f'<button type="button" class="hear" data-t="{w}" aria-label="Hear {w}">{a[0]}</button>'
 def W(t): return ' '.join(f'%{x}%' for x in t.split())
-def m(t): return ip(re.sub(r'%([^%\s][^%]*)%', hear, mark(t)))
+def m(t): return re.sub(r'(?<=[\s>(])-(\w+)', r'<span class="nb">-\1</span>', ip(re.sub(r'%([^%\s][^%]*)%', hear, mark(t))))
 def mark(t): return re.sub(r'~(.+?)~', r'<b class="op">\1</b>', re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t)))
 def ex(l):
     w = {'r': 'Right', 'w': 'Wrong'}
