@@ -1,6 +1,9 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
+  "headers": [
+    { "source": "/quizzes/bank/(.*)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] }
+  ],
   "redirects": [
     {
       "source": "/Syllabus/JAMB/JambEnglishSyllabus.htm",

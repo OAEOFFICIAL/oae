@@ -10,7 +10,7 @@ When quizzes/data/sheet/MAIN exists, every question comes from the OAE Questions
 (tools/sync_sheet.py copies it to quizzes/data/sheet/questions.json).
 Stops with an error if any question in the finished bank is broken.
 """
-import collections, difflib, glob, json, os, re, shutil, sys
+import hashlib, collections, difflib, glob, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, OUT = os.path.join(ROOT, 'quizzes/data'), os.path.join(ROOT, 'quizzes/bank')
@@ -342,6 +342,8 @@ def from_files():
     return index
 
 def finish(index):
+    # The ScoreForge app uses 'v' to know which subjects changed
+    for sid, s in index['subjects'].items(): s['v'] = hashlib.md5(open(f'{OUT}/{sid}.json', 'rb').read()).hexdigest()[:10]
     write(f'{OUT}/index.json', index)
     by = collections.defaultdict(list)
     for r in report: by['Repeats' if r[2].startswith('repeat') else r[2][0].upper() + r[2][1:]].append(r)
