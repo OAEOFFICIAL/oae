@@ -1,5 +1,6 @@
 """The top bar, footer and icons shared by the homepage, the JAMB page and the syllabus pages."""
 import html, os, re
+SITE = 'https://official-oae.vercel.app'  # change this one line when the new domain is ready, then rebuild
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); e = html.escape
 def icon(name, cls='ic'):
     s = open(f'tools/syllabus/icons/{name}.svg', encoding='utf-8').read()
@@ -30,6 +31,7 @@ def page(title, desc, url, body, css=('syllabus',), js=('syllabus',), head='', b
 <title>{e(title)} | OAE</title>
 <meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#008000">
+<link rel="canonical" href="{SITE}{re.sub(r"index[.]html$", "", url)}">
 <link rel="icon" href="/oae.png">{head}
 <link rel="preload" href="/Assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>{links}
 <script>document.documentElement.className='js'</script>

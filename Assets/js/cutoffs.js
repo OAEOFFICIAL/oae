@@ -38,6 +38,10 @@ document.addEventListener('DOMContentLoaded', () => {
         renderData();
     });
 
+    // A link like ?school=unilag opens that school straight away
+    const wanted = new URLSearchParams(location.search).get('school');
+    if (wanted && db[wanted]) { schoolSelect.value = wanted; schoolSelect.dispatchEvent(new Event('change')); }
+
     yearSelect.addEventListener('change', renderData);
     searchInput.addEventListener('input', renderData);
 

@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', function() {
         '/exams/',
         '/quizzes/',
         '/jamb/syllabus/',
-        '/notes/index.htm',
+        '/notes/',
         '/admission/post-jamb/index.html',
         '/admission/aggregate-calculator/index.html',
         '/admission/subject-combinations/index.html',

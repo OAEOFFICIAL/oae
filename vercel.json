@@ -851,6 +851,41 @@
       "source": "/notes/art-and-humanities/english-language/",
       "destination": "/quizzes/study-notes/english/",
       "permanent": false
+    },
+    {
+      "source": "/Index.htm",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index.htm",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/admission/olevel-requirements",
+      "destination": "/admission/subject-combinations/",
+      "permanent": true
+    },
+    {
+      "source": "/admission/cutoffs",
+      "destination": "/admission/cut-off-marks/",
+      "permanent": true
+    },
+    {
+      "source": "/admission/:name-cutoffs",
+      "destination": "/admission/cut-off-marks/",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)/index.htm",
+      "destination": "/:path/",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*).htm",
+      "destination": "/:path/",
+      "permanent": true
     }
   ]
 }

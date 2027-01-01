@@ -141,6 +141,17 @@
     return;
   }
 
+  /* School search on the Admission page and the error page */
+  if ($('hq')) {
+    var HS, hload = function () { return HS ? Promise.resolve() : fetch('/Assets/data/school-list.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { HS = d; }); };
+    $('hq').addEventListener('input', function () { hload().then(function () {
+      var q = plain($('hq').value), ul = $('hl'); ul.textContent = ''; $('hs').textContent = ''; if (q.length < 2) return;
+      var w = q.split(' '), hit = HS.filter(function (s) { var t = plain(s[1] + ' ' + s[2] + ' ' + s[0]); return w.every(function (x) { return t.indexOf(x) > -1; }); }), k = function (s) { return plain(s[2]) === q || s[0] === q ? 0 : plain(s[2]).indexOf(q) === 0 ? 1 : 2; };
+      hit.sort(function (a, b) { return k(a) - k(b); }).slice(0, 6).forEach(function (s) { var li = el('li'), a = el('a', s[1]); a.href = '/admission/schools/' + s[0] + '.html'; li.appendChild(a); ul.appendChild(li); });
+      $('hs').textContent = hit.length ? hit.length > 6 ? 'Showing 6 of ' + hit.length + '. Keep typing to narrow it down.' : '' : 'No school by that name. Try another word or its short name.';
+    }, function () { $('hs').textContent = 'The school list could not load. Check your internet and try again.'; }); });
+  }
+
   /* Subject checker */
   if (!$('subj')) return;
   var L = [], picks = [], tabs = [$('t1'), $('t2')];

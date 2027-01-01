@@ -4,7 +4,8 @@ from shell import LENS, e, icon, page, write
 
 # The school list for the search box comes from the schools page
 S = {}
-for f, n in re.findall(r'href="/admission/schools/([\w-]+)\.html"[^>]*>\s*<span class="school-abbr">.*?</span>\s*<span class="school-name">(.*?)</span>', open('admission/schools/index.html', encoding='utf-8').read(), re.S): S.setdefault(f, html.unescape(re.sub(r'\s+', ' ', n).strip()))
+for f, n in re.findall(r'href="/admission/schools/([\w-]+)\.html"[^>]*>\s*<span class="school-abbr">.*?</span>\s*<span class="school-name">(.*?)</span>', open('admission/schools/index.html', encoding='utf-8').read(), re.S):
+    if 'name="oae" content="soon"' not in open(f'admission/schools/{f}.html', encoding='utf-8').read(): S.setdefault(f, html.unescape(re.sub(r'\s+', ' ', n).strip()))
 ABBR = dict(re.findall(r'href="/admission/schools/([\w-]+)\.html"[^>]*>\s*<span class="school-abbr">(.*?)</span>', open('admission/schools/index.html', encoding='utf-8').read(), re.S))
 write('Assets/data/school-list.json', json.dumps([[f, n, html.unescape(ABBR[f]).strip()] for f, n in S.items()], ensure_ascii=False, separators=(',', ':')))
 Q = [('Biology', 'biology', 'The vector of the malaria parasite is the', ['Female Aedes mosquito', 'Female Anopheles mosquito', 'Male Culex mosquito', 'Female Culex mosquito'], 1, 'Only the female Anopheles mosquito carries malaria. She bites because she needs blood for her eggs.'),
@@ -59,7 +60,7 @@ home = f'''<main id="main">
 <section class="sec" id="exams"><div class="w"><h2>Pass your exams</h2><p class="lead">Choose your exam, practise with past questions, and read notes when you get stuck.</p>
 <ul class="exams">{li(f'<li><a href="{u}"><b>{n}</b><span>{t}</span>{f"<i>{s}</i>" if s else ""}</a></li>' for n, u, t, s in EX)}</ul>
 <div class="two"><div><h3>Practise one subject</h3><p class="links">{li(f'<a href="/quizzes/practice/?subject={i}">{n}</a>' for n, i in SUB)}</p></div>
-<div><h3>Study</h3><ul class="rows"><li><a href="/quizzes/study-notes/english/">{icon('pen-nib')}<span><b>English notes</b>93 topics, from the alphabet to PhD level</span></a></li><li><a href="/jamb/syllabus/">{icon('list-check')}<span><b>JAMB syllabus 2027</b>All 25 subjects. Tick off what you've covered</span></a></li><li><a href="/notes/index.htm">{icon('book-open')}<span><b>Notes for other subjects</b>Science, arts, commercial and social sciences</span></a></li></ul></div></div></div></section>
+<div><h3>Study</h3><ul class="rows"><li><a href="/quizzes/study-notes/english/">{icon('pen-nib')}<span><b>English notes</b>93 topics, from the alphabet to PhD level</span></a></li><li><a href="/jamb/syllabus/">{icon('list-check')}<span><b>JAMB syllabus 2027</b>All 25 subjects. Tick off what you've covered</span></a></li><li><a href="/notes/">{icon('book-open')}<span><b>Notes for other subjects</b>We're writing more subjects now</span></a></li></ul></div></div></div></section>
 
 <section class="sec tint" id="admission"><div class="w"><h2>Gain admission</h2><p class="lead">Find out what your school wants before you apply.</p>
 <div class="two"><div><h3>Find your school</h3><p>Admission guides for {GUIDES}+ universities, polytechnics and colleges.</p><div class="find">{LENS}<input id="sq" type="search" placeholder="Type a name, like UNILAG" aria-label="Find a school" autocomplete="off"></div><p id="sr" role="status"></p><ul id="sl"></ul></div>
