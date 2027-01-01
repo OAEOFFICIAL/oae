@@ -1,0 +1,52 @@
+"""Full-length notes, one page per topic. The words are in tools/notes/<topic>.py.
+Run: python3 tools/build_notes.py            (live pages)
+     python3 tools/build_notes.py tenses out.html   (one file to check before it goes live)
+In the text, {words} are the subject (green) and [words] are the verb (yellow)."""
+import base64, importlib, json, re, sys
+from shell import page, write, e
+sys.path.insert(0, 'tools/notes')
+LIVE = ['concord']
+def m(t): return re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t))
+def ex(l):
+    w = {'r': 'Right', 'w': 'Wrong'}
+    return '<ul class="ex">' + ''.join(f'<li class="{k}"><i>{w[k]}</i><span>{m(t)}</span></li>' if k in w else f'<li><span>{m(t)}</span></li>' for k, t in l) + '</ul>' if l else ''
+def p(t): return f'<p>{m(t)}</p>' if t else ''
+def turn(q, a, label='Your turn'): return f'<details class="try"><summary><small>{label}</small>{q}</summary><p>{m(a)}</p></details>'
+def rules(groups, n=0):
+    h = ''
+    for g, l in groups:
+        h += f'<h3 class="grp">{g}</h3>' if g else ''
+        for t, *parts, q, a in l:
+            n += 1; h += f'<article class="rule" id="r{n}"><h4><span>{n}</span>{t}</h4>' + ''.join(ex(x) if isinstance(x, list) else x if x.startswith("<table") else p(x) for x in parts) + turn(q, a) + '</article>'
+    return h
+def table(head, rows, cls=''): return f'<table class="{cls}"><tr>' + ''.join(f'<th>{x}</th>' for x in head) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{m(x)}</td>' for x in r) + '</tr>' for r in rows) + '</table>'
+def solve(l): return ''.join(f'<article class="solve"><h3>{q}</h3><ol>{"".join(f"<li>{m(x)}</li>" for x in s)}</ol></article>' for q, s in l)
+def story(t):
+    n = iter([0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0])
+    def pair(k): o = (k[1], k[2]) if next(n) else (k[2], k[1]); return f'<span class="ch" data-a="{e(k[1])}">' + ''.join(f'<button type="button">{x}</button>' for x in o) + '</span>'
+    return '<div class="story">' + re.sub(r'\(([^()/]+)\*/([^()]+)\)', pair, t) + '</div><p class="tell" aria-live="polite"></p>'
+def sec(title, *parts, id=''): return f'<section{f" id={id}" if id else ""}><h2>{title}</h2>' + ''.join(x if x.startswith('<') else p(x) for x in parts) + '</section>'
+def body(N):
+    return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/english/">English notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
+<div class="w">{N.BODY}</div>
+<div class="quiz"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {len(N.QUIZ)} questions in the JAMB style. They are not past questions.</p><div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div></div></div>
+<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}">Mark as read</button><a href="/quizzes/study-notes/english/">All English topics</a><a href="/quizzes/practice/?subject=english">Practise Use of English</a></div></main>
+<script type="application/json" id="qdata">{json.dumps([(a, b, c, m(d)) for a, b, c, d in N.QUIZ], ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>{N.SCRIPT}'''
+def build(name): N = importlib.import_module(name); return N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/english/{name}/', body(N), ['note'], ['note'])
+if __name__ == '__main__':
+    if len(sys.argv) > 2:
+        N, h = build(sys.argv[1]); rd = lambda f: open(f, encoding='utf-8').read()
+        font = 'data:font/woff2;base64,' + base64.b64encode(open('Assets/fonts/archivo-latin.woff2', 'rb').read()).decode()
+        h = re.sub(r'<header class="bar">.*?</header>|<footer.*?</footer>|<link [^>]*>|<a class="skip".*?</a>|<p class="from">.*?</p>', '', h, flags=re.S)
+        h = re.sub(r'<a href="/quizzes[^>]*>.*?</a>', '', h)
+        h = h.replace('</title>', f'</title>\n<meta name="claude:search" content="{e(N.DESC)} A full study note with examples, short exercises and a quiz, in green and gold on white.">\n<style>{rd("Assets/css/note.css").replace("/Assets/fonts/archivo-latin.woff2", font)}</style>', 1).replace('<script src="/Assets/js/note.js"></script>', f'<script>{rd("Assets/js/note.js")}</script>')
+        write(sys.argv[2], h)
+    else:
+        F = 'quizzes/study-notes/english/index.html'; h = open(F, encoding='utf-8').read()
+        for n in LIVE:
+            N, out = build(n); u = f'/quizzes/study-notes/english/{n}/'; write(u[1:] + 'index.html', out); print(n)
+            # the short note on the big page becomes a link to the full one
+            a = h.index(f'<article id="{N.OLD}"'); b = h.index('</article>', a); old = h[a:b]; nav = re.search(r'<nav class="pn".*?</nav>', old, re.S)[0]; h1 = re.search(r'<h1.*?</h1>', old)[0]; where = re.search(r'<p class="where">.*?</p>', old)[0]
+            h = h[:a] + f'<article id="{N.OLD}" data-full="{u}" hidden>{where}{h1}\n<p>{N.DESC}</p><p><a href="{u}"><b>Open the full note</b></a></p>\n{nav}' + h[b:]
+        h = h.replace("const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\n", "const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\nif(a&&a.dataset.full){location.replace(a.dataset.full);return}\n")
+        write(F, h)
