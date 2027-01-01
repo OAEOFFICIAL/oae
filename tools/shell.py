@@ -9,7 +9,7 @@ LENS = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;
 SOCIAL = [('linkedin-in', 'LinkedIn', 'https://linkedin.com/in/oaeofficial123'), ('x-twitter', 'X', 'https://x.com/oaeofficial123'), ('youtube', 'YouTube', 'https://youtube.com/@oaeofficial123'), ('facebook-f', 'Facebook', 'https://facebook.com/oaeofficial123'), ('instagram', 'Instagram', 'https://instagram.com/oaeofficial123'), ('tiktok', 'TikTok', 'https://tiktok.com/@oaeofficial123'), ('telegram', 'Telegram', 'https://t.me/OAECONNECT')]
 LEGAL = [('Terms & Conditions', 'terms-and-conditions'), ('Privacy Policy', 'privacy-policy'), ('Community', 'community-guidelines'), ('Disclaimer', 'disclaimer'), ('Copyright', 'copyright-policy'), ('Advertising', 'advertising-policy'), ('Cookie Policy', 'cookie-policy')]
 COLS = [('About OAE', [('Who We Are', '/about/#who-we-are'), ('Our Mission', '/about/#mission'), ('Our Team', '/about/#team'), ('Our Story', '/about/#story'), ('Volunteer', '/volunteer/')]),
-        ('Navigation', [('News & Updates', '/admission/updates/index.html'), ('Past Questions', '/quizzes/practice/'), ('Study Notes', '/quizzes/study-notes/'), ('Tutorials', ''), ('Coding Lessons', '')]),
+        ('Navigation', [('News & Updates', '/admission/updates/'), ('Past Questions', '/quizzes/practice/'), ('Study Notes', '/quizzes/study-notes/'), ('Tutorials', ''), ('Coding Lessons', '')]),
         ('Exam Categories', [('JAMB Resources', '/jamb/'), ('WAEC Materials', '/waec/'), ('NECO Guides', '/neco/'), ('Post-UTME', '/quizzes/post-utme/'), ('Mock Exams', '/quizzes/practice/?exam=jamb')])]
 def footer():
     link = lambda n, u: f'<a href="{u}">{e(n)}</a>' if u else f'<span class="soon">{e(n)} <i>Coming soon</i></span>'

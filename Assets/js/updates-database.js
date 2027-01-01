@@ -1,60 +1,89 @@
 /**
- * OAE Admission Updates Database
- * 
- * Instructions for Admins:
- * To add a new update, simply copy one of the {} blocks below, paste it at the TOP of the list, 
- * and change the details. The website will automatically update!
- * 
- * Properties:
- * - id: unique number
- * - title: Headline of the news
- * - date: YYYY-MM-DD
- * - category: "Post-UTME", "JAMB", "Cut-Off", "General"
- * - excerpt: Short summary
- * - content: Full details (you can use basic HTML tags like <br> or <strong>)
- * - school: Tag the school (e.g. "UNILAG", "General")
- * - link: External link to apply (optional, leave empty "" if none)
+ * OAE news posts. To add one, copy a { } block, paste it at the top and change the words.
+ * - id: a new number        - date: YYYY-MM-DD
+ * - category: "JAMB", "Post-UTME", "Cut-Off" or "General"
+ * - content: the post (you can use <br> or <strong>)
+ * - link: a page on our site, or "" if none     - linkText: the words on the link
+ * The newest date shows first. Posts older than 8 months go to "Older news" by themselves.
  */
-
 const oaeNewsDatabase = [
     {
-        id: 4,
-        title: "UNILAG 2025/2026 Post-UTME Form Officially Out",
-        date: "2025-07-15",
-        category: "Post-UTME",
-        school: "UNILAG",
-        excerpt: "The University of Lagos (UNILAG) has commenced the sale of its Post-UTME screening forms for the 2025/2026 academic session.",
-        content: "Management of the University of Lagos (UNILAG) has announced that the online registration for the 2025/2026 Post-UTME screening exercise will commence on Monday, August 4th, and close on Friday, August 29th, 2025.<br><br>Candidates who made UNILAG their first choice and scored 200 and above are eligible. The screening fee is N2,000.",
-        link: "/admission/schools/unilag.html"
+        id: 9,
+        title: "JAMB 2027 registration closes on 17 January",
+        date: "2027-01-01",
+        category: "JAMB",
+        content: "Get your e-PIN by 15 January, then finish at an approved CBT centre by 17 January. The centres get crowded in the last days, so go early.",
+        link: "/jamb/registration/",
+        linkText: "See how to register"
     },
     {
-        id: 3,
-        title: "JAMB Releases 2025 Institutional Cut-Off Marks",
-        date: "2025-06-20",
-        category: "Cut-Off",
-        school: "General",
-        excerpt: "JAMB has officially announced the minimum cut-off marks for Universities, Polytechnics, and Colleges of Education.",
-        content: "Following the policy meeting held in Abuja, JAMB has pegged the minimum admission cut-off mark for Universities at 140, Polytechnics at 100, and Colleges of Education at 100.<br><br><strong>Note:</strong> Premium institutions like UNILAG, OAU, and UI strictly maintain a 200 cut-off.",
+        id: 8,
+        title: "The JAMB novel for 2027 is Wounds to Wings",
+        date: "2026-12-07",
+        category: "JAMB",
+        content: "It is by Samuel Adekoya, and it replaces The Lekki Headmaster. Every candidate will get questions on it in Use of English.",
+        link: "/jamb/syllabus/english/",
+        linkText: "Open the Use of English syllabus"
+    },
+    {
+        id: 7,
+        title: "The 2027 UTME is from 15 to 25 March",
+        date: "2026-11-30",
+        category: "JAMB",
+        content: "This is about a month earlier than last year, so start your practice now. The mock is on 20 February, for those who chose it when they registered.",
+        link: "/quizzes/practice/?exam=jamb",
+        linkText: "Take a full mock"
+    },
+    {
+        id: 6,
+        title: "Direct Entry forms are out from 18 January to 10 March 2027",
+        date: "2026-11-30",
+        category: "JAMB",
+        content: "Direct Entry is for students who already have A-Level, IJMB, JUPEB, NCE, OND or a similar result. It is not the same form as the UTME.",
         link: ""
     },
     {
+        id: 5,
+        title: "The lowest JAMB score for university in 2026/2027 is 150",
+        date: "2026-05-11",
+        category: "Cut-Off",
+        content: "JAMB and the schools agreed on 150 for universities and colleges of nursing, and 100 for polytechnics. A school can ask for more than this, but not less.",
+        link: "/admission/cut-off-marks/",
+        linkText: "See cut-off marks by school"
+    },
+    {
         id: 2,
-        title: "Federal Polytechnic Nekede Announces ND Screening",
+        title: "Federal Polytechnic Nekede ND screening, 2025/2026",
         date: "2025-08-01",
         category: "Post-UTME",
-        school: "NEKEDEPOLY",
-        excerpt: "Eligible candidates are invited for the 2025/2026 National Diploma (ND) screening exercise.",
-        content: "Federal Polytechnic, Nekede has opened its portal for the 2025/2026 ND full-time admission screening. Candidates who scored 120 and above in JAMB and chose the polytechnic as their first choice are required to apply.",
-        link: "/admission/schools/nekedepoly.html"
+        content: "The school opened its 2025/2026 ND full-time screening for candidates who scored 120 and above and made it their first choice.",
+        link: "/admission/schools/nekedepoly.html",
+        linkText: "Read the school guide"
+    },
+    {
+        id: 4,
+        title: "UNILAG Post-UTME form, 2025/2026",
+        date: "2025-07-15",
+        category: "Post-UTME",
+        content: "Registration was from 4 to 29 August 2025, for candidates who chose UNILAG first and scored 200 and above.",
+        link: "/admission/schools/unilag.html",
+        linkText: "Read the UNILAG guide"
+    },
+    {
+        id: 3,
+        title: "The lowest JAMB scores for 2025/2026",
+        date: "2025-07-08",
+        category: "Cut-Off",
+        content: "JAMB and the schools agreed on 150 for universities, 140 for colleges of nursing, and 100 for polytechnics and colleges of education.",
+        link: ""
     },
     {
         id: 1,
-        title: "How to Calculate Your Admission Aggregate Score",
+        title: "How to work out your aggregate",
         date: "2025-05-10",
         category: "General",
-        school: "General",
-        excerpt: "Stop guessing your chances. Learn exactly how schools calculate your O'Level and JAMB scores to form your final aggregate.",
-        content: "Many students miss out on admission because they target highly competitive courses without understanding the aggregate system. Most universities use a 50:30:20 ratio (JAMB:Post-UTME:O'Level).<br><br>Use our official tool to calculate your exact aggregate score instantly.",
-        link: "/admission/aggregate-calculator/index.html"
+        content: "Your aggregate joins your JAMB score with your Post-UTME, your O'Level grades, or both. Each school does it in its own way, so choose your school first.",
+        link: "/admission/aggregate-calculator/",
+        linkText: "Work out my aggregate"
     }
 ];
