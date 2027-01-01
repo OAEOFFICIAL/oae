@@ -868,12 +868,22 @@
       "permanent": true
     },
     {
-      "source": "/admission/cutoffs",
-      "destination": "/admission/cut-off-marks/",
+      "source": "/admission/unilag-cutoffs",
+      "destination": "/admission/cut-off-marks/?school=unilag",
       "permanent": true
     },
     {
-      "source": "/admission/:name([a-z]+)-cutoffs",
+      "source": "/admission/ui-cutoffs",
+      "destination": "/admission/cut-off-marks/?school=ui",
+      "permanent": true
+    },
+    {
+      "source": "/admission/abu-cutoffs",
+      "destination": "/admission/cut-off-marks/?school=abu",
+      "permanent": true
+    },
+    {
+      "source": "/admission/cutoffs",
       "destination": "/admission/cut-off-marks/",
       "permanent": true
     },
