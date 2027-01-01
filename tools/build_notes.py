@@ -5,7 +5,7 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path[:0] = ['tools/notes', 'tools/notes/maths']
-LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants']
+LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants', 'angles-polygons-and-circles', 'mensuration', 'loci', 'coordinate-geometry', 'trigonometry', 'counting-and-place-value', 'the-four-operations', 'factors-multiples-and-primes']
 LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation', 'nouns-pronouns-and-articles', 'adjectives-adverbs-and-conjunctions', 'verbs-and-voice', 'clauses-and-sentences', 'figures-of-speech', 'essay-writing', 'letters-and-speeches', 'summary-writing', 'word-building', 'common-mistakes', 'intonation', 'reading-from-zero', 'first-sentences', 'jamb-english-guide']
 MATH = False  # True while a mathematics page is being built
 SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞'}
@@ -24,6 +24,7 @@ def tex(s):
         c = s[i]
         if c == '\\':
             k = re.match(r'\\([a-zA-Z]+|.)', s[i:])[1]; i += len(k) + 1
+            if k in ('pi', 'theta', 'alpha', 'beta') and re.match(r' [a-zA-Z]', s[i:]): i += 1
             if k == 'frac': a, i = group(i); b, i = group(i); out += f'<span class="fr"><span>{a}</span><span>{b}</span></span>'
             elif k == 'sqrt':
                 n = ''
@@ -35,7 +36,7 @@ def tex(s):
                 rows = [r.split(',') for r in s[i + 1:j - 1].split(';')]; i = j
                 out += f'<span class="mt {k}" style="grid-template-columns:repeat({len(rows[0])},auto)">' + ''.join(f'<span>{tex(c.strip())}</span>' for r in rows for c in r) + '</span>'
             elif k == 'text': j = s.index('}', i); out += s[i + 1:j]; i = j + 1
-            else: out += SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k]
+            else: out += SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k]
         elif c == '(' and '\\frac' in s[i:close(s, i)]:
             j = close(s, i); out += f'<span class="pb">(</span>{tex(s[i + 1:j - 1])}<span class="pb">)</span>'; i = j
         elif c in '^_': a, i = group(i + 1); out += f'<{"sup" if c == "^" else "sub"}>{a}</{"sup" if c == "^" else "sub"}>'
@@ -58,7 +59,7 @@ def mathed(fn):
     """Keeps $...$ away from the other marks, then puts the finished maths back."""
     def g(t):
         t = t.replace("\\'", "'"); box = []
-        if MATH: t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
+        if MATH: t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
         def take(k): h = tex(k[1]); box.append(f'<span class="mx{" nw" if len(plain(h)) < 20 else ""}">{h}</span>'); return f'\x00{len(box) - 1}\x01'
         r = fn(re.sub(r'\$([^$]+)\$', take, t)); return re.sub('\x00(\\d+)\x01', lambda k: box[int(k[1])], r)
     return g
@@ -153,7 +154,8 @@ def build(name, subject='english'):
     global SUB, MATH; SUB = SUBJECTS[subject]; MATH = subject == 'mathematics'
     N = importlib.import_module(name)
     if subject == 'english': import hard; hard.add(name, N)
-    r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', body(N), ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
+    ids = re.findall(r'\bid="?([\w-]+)', re.sub(r'<script.*?</script>', '', (b := body(N)), flags=re.S)); assert len(ids) == len(set(ids)), ('the same id twice', [x for x in ids if ids.count(x) > 1])
+    r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', b, ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
 if __name__ == '__main__':
     if len(sys.argv) > 2:
         N, h = build(sys.argv[1], 'mathematics' if sys.argv[1] in LIVE_MATHS else 'english'); rd = lambda f: open(f, encoding='utf-8').read()

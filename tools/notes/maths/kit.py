@@ -36,3 +36,30 @@ def graph(x0, x1, y0, y1, curves, pts=(), shade=(), label='', sx=1, sy=1):
     for a, b, t in pts: h += f'<circle class="pt" cx="{X(a):.1f}" cy="{Y(b):.1f}" r="6"/>' + (f'<text x="{X(a):.1f}" y="{Y(b) - 13:.1f}">{t}</text>' if t else '')
     return f'<div class="gf"><svg viewBox="0 0 400 320" role="img" aria-label="{label}">{h}</svg></div>'
 SL = '<style>.sl{display:block;font-weight:700;font-size:15px;margin-top:10px}.play input[type=range]{width:100%;height:44px;accent-color:var(--g)}.big2{font:800 clamp(1.4rem,6.6vw,2.2rem)/1.3 Archivo,sans-serif;letter-spacing:-.02em;margin-top:10px}.play .say{min-height:3.4em}.sw{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.sw button{min-height:50px;padding:0 18px;border:2px solid var(--g);border-radius:8px;background:#fff;color:var(--deep);font-weight:700}.sw [aria-pressed=true],.sw .go1{background:var(--g);color:#fff}'
+
+import math
+def at(c, r, d): return (c[0] + r * math.cos(math.radians(d)), c[1] - r * math.sin(math.radians(d)))
+def mid(p, q, k=.5): return (p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k)
+def fig(label, *parts, w=340, h=220):
+    """A drawing. Every part is a tuple:
+    L = line through points, P = closed shape, D = dashed line, C = circle, T = text, A = angle with a label, R = right angle, O = dot with a name."""
+    o = ''; n = lambda v: f'{v:.1f}'; s = lambda l: ' '.join(f'{n(x)},{n(y)}' for x, y in l); top = ''
+    for k, *a in parts:
+        if k == 'L': o += f'<polyline class="fl" points="{s(a)}"/>'
+        elif k == 'P': o += f'<polygon class="fp" points="{s(a)}"/>'
+        elif k == 'D': o += f'<polyline class="fd" points="{s(a)}"/>'
+        elif k == 'C': o += f'<circle class="fc" cx="{n(a[0][0])}" cy="{n(a[0][1])}" r="{a[1]}"/>'
+        elif k == 'S':
+            (c, r, d1, d2) = a; p, q = at(c, r, d1), at(c, r, d2); o += f'<path class="fs" d="M{n(c[0])} {n(c[1])}L{n(p[0])} {n(p[1])}A{r} {r} 0 {int(d2 - d1 > 180)} 0 {n(q[0])} {n(q[1])}z"/>'
+        elif k == 'E': (c, rx, ry, c2) = a; o += f'<ellipse class="{c2 or "fp"}" cx="{n(c[0])}" cy="{n(c[1])}" rx="{rx}" ry="{ry}"/>'
+        elif k == 'T': top += f'<text x="{n(a[0][0])}" y="{n(a[0][1] + 5)}">{a[1]}</text>'
+        elif k == 'O': top += f'<circle class="fo" cx="{n(a[0][0])}" cy="{n(a[0][1])}" r="4"/>' + (f'<text class="nm" x="{n(a[2][0] if len(a) > 2 else a[0][0])}" y="{n((a[2][1] if len(a) > 2 else a[0][1] - 12) + 5)}">{a[1]}</text>' if a[1] else '')
+        elif k == 'N': top += f'<text class="nm" x="{n(a[0][0])}" y="{n(a[0][1] + 5)}">{a[1]}</text>'
+        elif k in 'AR':
+            v, p, q = a[:3]; d = [math.degrees(math.atan2(v[1] - z[1], z[0] - v[0])) % 360 for z in (p, q)]
+            if (d[1] - d[0]) % 360 > 180 and not (len(a) > 5): d = d[::-1]
+            g = (d[1] - d[0]) % 360
+            if k == 'R': e1, e2 = at(v, 13, d[0]), at(v, 13, d[1]); o += f'<polyline class="fa" points="{s([e1, (e1[0] + e2[0] - v[0], e1[1] + e2[1] - v[1]), e2])}"/>'
+            else:
+                r = a[4] if len(a) > 4 else 24; b, c = at(v, r, d[0]), at(v, r, d[1]); o += f'<path class="fa" d="M{n(b[0])} {n(b[1])}A{r} {r} 0 {int(g > 180)} 0 {n(c[0])} {n(c[1])}"/>'; z = at(v, r + (19 if g > 28 else 30), d[0] + g / 2); top += f'<text x="{n(z[0])}" y="{n(z[1] + 5)}">{a[3]}</text>'
+    return f'<div class="fg"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{label}">{o}{top}</svg></div>'
