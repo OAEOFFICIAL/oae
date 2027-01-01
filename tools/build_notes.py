@@ -5,7 +5,7 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path.insert(0, 'tools/notes')
-LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress']
+LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze']
 def ip(t): return re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
 def hear(k):
     a = k[1].split('|'); w = re.sub('<.*?>', '', a[-1]); return f'<button type="button" class="hear" data-t="{w}" aria-label="Hear {w}">{a[0]}</button>'
@@ -31,12 +31,23 @@ def story(t):
     def pair(k): o = (k[1], k[2]) if next(n) else (k[2], k[1]); return f'<span class="ch" data-a="{e(k[1])}">' + ''.join(f'<button type="button">{x}</button>' for x in o) + '</span>'
     return '<div class="story">' + re.sub(r'\(([^()/]+)\*/([^()]+)\)', pair, t) + '</div><p class="tell" aria-live="polite"></p>'
 def sec(title, *parts, id=''): return f'<section{f" id={id}" if id else ""}><h2>{title}</h2>' + ''.join(x if x.startswith('<') else p(x) for x in parts) + '</section>'
+# a passage is (title, [paragraphs]); in a cloze passage __3__ is gap number 3
+def gaps(t): return re.sub(r'__(\d+)__', r'<b class="gp" data-g="\1">\1</b>', t)
+def passage(title, paras): return f'<div class="pass"><h3>{title}</h3>' + ''.join(f'<p>{gaps(x)}</p>' for x in paras) + '</div>'
+def gapq(P, k, n, right, others, why, rnd):
+    """A cloze question: shows the sentence around gap n. right = {gap: answer} for this passage."""
+    s = next(x for t in P[k][1] for x in re.split(r'(?<=[.!?])\s+', t) if f'__{n}__' in x)
+    s = re.sub(r'__(\d+)__', lambda g: '<b class="blank">?</b>' if int(g[1]) == n else f'<u>{right[int(g[1])]}</u>' if int(g[1]) < n else f'({g[1]})', s)
+    o = [right[n], *others]; rnd.shuffle(o); return (f'Gap {n}. {s}', o, o.index(right[n]), why, k, n)
 def body(N):
+    PS = getattr(N, 'PASS', []); js = lambda x: json.dumps(x, ensure_ascii=False).replace('<', chr(92) + 'u003c')
+    for q in N.QUIZ:
+        if PS and isinstance(q[5], list): assert q[5] and all(any(x in t for t in PS[q[4]][1]) for x in q[5]), q
     return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/english/">English notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
 <div class="w">{N.BODY}</div>
-<div class="quiz"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {len(N.QUIZ)} questions in the JAMB style. They are not past questions.</p><div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div></div></div>
+<div class="quiz"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions in the JAMB style. They are not past {'passages' if PS else 'questions'}.</p>{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
 <div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/english/">All English topics</a><a href="/quizzes/practice/?subject=english">Practise Use of English</a></div></main>
-<script type="application/json" id="qdata">{json.dumps([(ip(a), [ip(x) for x in b], c, m(d)) for a, b, c, d in N.QUIZ], ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>{N.SCRIPT}'''
+<script type="application/json" id="qdata">{js([(ip(a), [ip(x) for x in b], c, m(d), *r) for a, b, c, d, *r in N.QUIZ])}</script>{f'<script type="application/json" id="pdata">{js([(t, [gaps(x) for x in l]) for t, l in PS])}</script>' if PS else ''}{N.SCRIPT}'''
 def build(name): N = importlib.import_module(name); return N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/english/{name}/', body(N), ['note'], ['note'])
 if __name__ == '__main__':
     if len(sys.argv) > 2:

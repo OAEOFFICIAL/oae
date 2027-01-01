@@ -1,19 +1,31 @@
 /* Full-length notes: the quiz, the story and the "Mark as read" button. */
 {
 const $ = i => document.getElementById(i), Q = JSON.parse($('qdata').textContent);
-let at = 0, got = 0;
+let at = 0, got = 0, on = -1;
+/* Some quizzes have passages. q[4] is the passage, and q[5] is the proof in it, or the number of a gap. */
+const PS = $('pdata') ? JSON.parse($('pdata').textContent) : null;
+const paint = done => {
+  const q = Q[at], P = PS[q[4]], fresh = on !== q[4]; on = q[4];
+  let h = `<p class="pn">Passage ${on + 1} of ${PS.length}</p><h3>${P[0]}</h3>` + P[1].map(x => `<p>${x}</p>`).join('');
+  if (done && Array.isArray(q[5])) q[5].forEach(x => { h = h.replace(x, () => `<mark>${x}</mark>`); });
+  $('ps').innerHTML = h;
+  $('ps').querySelectorAll('.gp').forEach(g => { const k = Q.findIndex(x => x[4] === on && x[5] === +g.dataset.g); if (k < at || (done && k === at)) { g.textContent = Q[k][1][Q[k][2]]; g.classList.add('in'); } if (k === at) g.classList.add('now'); });
+  return fresh;
+};
 const show = () => {
   const q = Q[at]; $('qn').textContent = `Question ${at + 1} of ${Q.length}`; $('qt').innerHTML = q[0]; $('qy').textContent = ''; $('next').hidden = true; $('qo').textContent = '';
+  const fresh = PS && paint(false);
   q[1].forEach((t, i) => { const b = document.createElement('button'), k = document.createElement('b'), s = document.createElement('span'); b.type = 'button'; k.textContent = 'ABCD'[i]; s.innerHTML = t; b.append(k, s); b.onclick = () => pick(i); $('qo').append(b); });
+  return fresh;
 };
 const pick = i => {
   const q = Q[at], bs = [...$('qo').children], ok = i === q[2]; bs.forEach(b => { b.disabled = true; }); bs[q[2]].className = 'ok'; if (ok) got++; else bs[i].className = 'no';
-  $('qy').innerHTML = (ok ? 'Correct. ' : 'Not this one. The answer is ' + 'ABCD'[q[2]] + '. ') + q[3]; $('next').textContent = at === Q.length - 1 ? 'See my score' : 'Next question'; $('next').hidden = false;
+  $('qy').innerHTML = (ok ? 'Correct. ' : 'Not this one. The answer is ' + 'ABCD'[q[2]] + '. ') + q[3]; if (PS) paint(true); $('next').textContent = at === Q.length - 1 ? 'See my score' : 'Next question'; $('next').hidden = false;
 };
 $('next').onclick = () => {
-  if (at === Q.length) { at = got = 0; show(); return; }
-  if (++at < Q.length) { show(); $('qt').focus({ preventScroll: true }); return; }
-  const r = got / Q.length; $('qn').textContent = 'Your score'; $('qt').textContent = `${got} out of ${Q.length}. ` + (r >= .9 ? 'You understand this topic very well.' : r >= .6 ? 'Good work. Read the parts you missed, then try again.' : 'Read the note again slowly, then try again. It gets easier.');
+  if (at === Q.length) { at = got = 0; on = -1; if (PS) $('ps').hidden = false; show(); if (PS) $('ps').scrollIntoView(); return; }
+  if (++at < Q.length) { const fresh = show(); (fresh ? $('ps') : $('qt')).focus({ preventScroll: true }); if (fresh) $('ps').scrollIntoView(); return; }
+  if (PS) $('ps').hidden = true; const r = got / Q.length; $('qn').textContent = 'Your score'; $('qt').textContent = `${got} out of ${Q.length}. ` + (r >= .9 ? 'You understand this topic very well.' : r >= .6 ? 'Good work. Read the parts you missed, then try again.' : 'Read the note again slowly, then try again. It gets easier.');
   $('qo').textContent = $('qy').textContent = ''; $('next').textContent = 'Start again';
 };
 show();

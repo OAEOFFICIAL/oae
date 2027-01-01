@@ -49,3 +49,9 @@ a{color:var(--g);text-underline-offset:4px}.skip{position:absolute;left:-999px}.
 .voice{display:none}.novoice .voice{display:block;background:#fff3cd;padding:12px 14px;border-radius:8px}.snd td:first-child{width:5.2em;font-weight:700}.o u,.quiz h3 u{text-decoration-thickness:2px;text-underline-offset:4px}.quiz .hear{color:var(--ink)}
 .chips{margin-top:14px}.chips .hear{margin:4px 3px 4px 0}
 .try+.hint{margin-top:18px}.rule h4 .ipa{margin-right:4px}
+.pass{background:#fff;color:var(--ink);border:1px solid var(--line);border-top:6px solid var(--gold);border-radius:10px;padding:20px 18px 22px;margin-top:20px}.pass h3{font-size:1.35rem;margin-bottom:10px;color:var(--ink)}.pass p+p{margin-top:14px}.quiz .pass{border:0;border-top:6px solid var(--gold);scroll-margin-top:12px;outline:0}.quiz .pass h3{min-height:0;margin:0 0 10px;font-size:1.35rem}.pass .pn{color:var(--mute);font-size:15px;font-weight:600}.pass .pn+h3{margin-top:2px!important}
+.pass mark{color:inherit;background:linear-gradient(#ffe08a,#ffe08a) 0/100% 100% no-repeat;border-radius:3px;animation:hl .6s ease-out}@keyframes hl{from{background-size:0 100%}}
+.gp{display:inline-block;min-width:3.4em;text-align:center;border-bottom:3px solid var(--g);color:var(--mute);line-height:1.25;padding:0 6px}.gp.now{background:#ffe08a;color:var(--ink);border-radius:5px 5px 0 0}.gp.in{min-width:0;color:var(--deep)}.blank{display:inline-block;min-width:2.6em;text-align:center;border-bottom:3px solid var(--gold);color:var(--gold);line-height:1.2}.quiz h3 u{text-decoration:none}
+@media(min-width:1000px){.quiz .w:has(.read){max-width:1120px}.read{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}.read .pass{position:sticky;top:16px}.read:has(.pass[hidden]){display:block}}
+.pass+p,.pass+.story,p+.pass,.pass+.ex{margin-top:20px}
+.quiz .why{margin-bottom:16px}
