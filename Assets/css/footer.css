@@ -244,3 +244,5 @@
 .legal-links a { display: inline-block; padding: 7px 0; }
 @media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid .footer-col:last-child { grid-column: 1 / -1; } .footer-bottom { padding-left: 16px; padding-right: 16px; } }
 @media (max-width: 420px) { .socials-bar { gap: 6px; padding: 0 12px; } }
+@media (min-width: 761px) and (max-width: 1080px) { .footer-grid { grid-template-columns: 1fr 1fr 1fr; } .footer-grid .footer-col:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; } .footer-grid .footer-col:last-child h3 { grid-column: 1 / -1; } }
+.footer-col > * { min-width: 0; overflow-wrap: anywhere; }
