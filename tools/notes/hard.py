@@ -153,6 +153,7 @@ def tags(q): return [
  q('"Congratulations! You have won," the man said to Ibrahim.', 'The man congratulated Ibrahim and told him that he had won.', ['The man congratulated Ibrahim that you had won.', 'The man said congratulations that Ibrahim has won.', 'The man told Ibrahim to win.'], ['Words like "Congratulations!" become a verb: congratulated.', '"You have won" becomes "he had won".']),
 ]
 MAKE = {'concord': concord, 'tenses': tenses, 'synonyms-and-antonyms': synonyms_and_antonyms, 'sentence-interpretation': sentence_interpretation, 'prepositions': prepositions, 'nouns-pronouns-and-articles': nouns, 'conditionals': conditionals, 'question-tags-and-reported-speech': tags}
+import hard2; MAKE.update(hard2.MAKE); EASY.update(hard2.EASY)
 def add(name, N):
     """Turns the questions of an English note into three levels."""
     if name not in MAKE or hasattr(N, 'LEVELS'): return
