@@ -155,7 +155,7 @@
       var li = el('li'); li.style.setProperty('--i', i); var sure = x === 'ENG' || !!A.SUBJECTS[x]; if (sure) li.className = 'sure';
       if (x === 'ENG') { li.appendChild(el('b', 'Use of English')); li.appendChild(el('span', 'For every course')); }
       else if (sure) { li.appendChild(el('b', A.SUBJECTS[x])); li.appendChild(el('span', 'You must have this')); }
-      else { var t = A.slotName(x), again = same.indexOf(x) > -1 && k++ > 0, grp = /[@*]/.test(x); li.appendChild(el('b', again ? 'One more from the same list' : grp ? t : 'Choose one')); li.appendChild(el('span', again ? 'Not the one you already chose' : grp ? x === '*' ? 'Pick one that helps your course' : 'Like ' + A.allowed(x).slice(0, 4).map(function (y) { return A.SUBJECTS[y]; }).join(', ') : t)); }
+      else { var t = A.slotName(x), again = same.indexOf(x) > -1 && k++ > 0, grp = /[@*]/.test(x); li.appendChild(el('b', again ? 'One more from the same list' : grp ? t : 'Choose one')); li.appendChild(el('span', again ? 'Not the one you already chose' : grp ? x === '*' ? 'Pick one that helps your course' : 'Like ' + A.allowed(x).filter(function (y) { return c.indexOf(y) < 0; }).slice(0, 4).map(function (y) { return A.SUBJECTS[y]; }).join(', ') : t)); }
       four.appendChild(li);
     });
     $('olv').textContent = 'You need five credits: English Language, Mathematics and the subjects above.' + (c.slice(1).indexOf('MAT') > -1 ? ' Add any other subject that fits your course to make five.' : '');
