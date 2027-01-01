@@ -22,7 +22,7 @@ def graph(x0, x1, y0, y1, curves, pts=(), shade=(), label='', sx=1, sy=1):
     """A graph. curves = functions of x. pts = (x, y, text). shade = corners of a coloured region."""
     X = lambda v: 20 + (v - x0) * 360 / (x1 - x0); Y = lambda v: 300 - (v - y0) * 280 / (y1 - y0); h = ''
     for v in range(x0, x1 + 1, sx): h += f'<line class="gd" x1="{X(v):.1f}" y1="20" x2="{X(v):.1f}" y2="300"/>' + (f'<text x="{X(v):.1f}" y="{Y(0) + 17:.1f}">{str(v).replace("-", "−")}</text>' if v else '')
-    for v in range(y0, y1 + 1, sy): h += f'<line class="gd" x1="20" y1="{Y(v):.1f}" x2="380" y2="{Y(v):.1f}"/>' + (f'<text x="{X(0) - 13:.1f}" y="{Y(v) + 4:.1f}">{str(v).replace("-", "−")}</text>' if v else '')
+    for v in range(y0, y1 + 1, sy): h += f'<line class="gd" x1="20" y1="{Y(v):.1f}" x2="380" y2="{Y(v):.1f}"/>' + (f'<text x="{max(X(0) - 13, 9):.1f}" y="{Y(v) + 4:.1f}">{str(v).replace("-", "−")}</text>' if v else '')
     h = h.replace('<text', '<!--t--><text'); tx = ''.join(x.split('/text>')[0] + '/text>' for x in h.split('<!--t-->')[1:]); import re; h = re.sub(r'<!--t--><text.*?</text>', '', h)
     if shade: h += '<path class="sh" d="M' + 'L'.join(f'{X(a):.1f} {Y(b):.1f}' for a, b in shade) + 'z"/>'
     h += f'<line class="ax" x1="20" y1="{Y(0):.1f}" x2="380" y2="{Y(0):.1f}"/><line class="ax" x1="{X(0):.1f}" y1="20" x2="{X(0):.1f}" y2="300"/>'
@@ -88,3 +88,25 @@ def pie(label, parts):
 def dv(f, x, h=1e-4): return (f(x + h) - f(x - h)) / (2 * h)
 def ig(f, a, b, n=3000): h = (b - a) / n; return h * sum(f(a + (k + .5) * h) for k in range(n))
 def near(a, b, t=1e-3): return abs(a - b) < t
+# ---- for the beginner pages ----
+def S(*x): return [str(i) for i in x]
+def fr(a, b, w=''): return f'${w}\\frac{{{a}}}{{{b}}}$'
+def bdesc(what): return f'{what} in very simple English, for children and for beginners of any age. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.'
+def svg(label, h, w=340, t=200): return f'<div class="fg"><svg viewBox="0 0 {w} {t}" role="img" aria-label="{label}">{h}</svg></div>'
+def strips(label, rows):
+    """Rows of boxes: (how many boxes, how many are coloured, text beside them)."""
+    o = ''
+    for i, (n, k, t) in enumerate(rows):
+        y = 10 + i * 48; w = 264 / n
+        for j in range(n): o += f'<rect class="{"fs" if j < k else "fp"}" x="{8 + j * w:.1f}" y="{y}" width="{w:.1f}" height="34"/>'
+        o += f'<text x="306" y="{y + 23}">{t}</text>'
+    return svg(label, o, t=14 + len(rows) * 48)
+def clock(label, *times):
+    """One or more clocks. times = (hour, minute, text under it)."""
+    o = ''; n = len(times); W = 340 / n; r = min(70, W / 2 - 8)
+    for i, (hh, mm, t) in enumerate(times):
+        c = (W * (i + .5), r + 8); o += f'<circle class="fc" cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="{r:.1f}"/>'
+        for k in range(1, 13): z = at(c, r - 13, 90 - k * 30); o += f'<text style="font-size:{13 if r > 60 else 11}px" x="{z[0]:.1f}" y="{z[1] + 4.5:.1f}">{k}</text>'
+        for d, l, s in ((90 - (hh % 12) * 30 - mm / 2, .45, 5), (90 - mm * 6, .68, 3)): z = at(c, r * l, d); o += f'<line x1="{c[0]:.1f}" y1="{c[1]:.1f}" x2="{z[0]:.1f}" y2="{z[1]:.1f}" stroke="{"#008000" if s == 5 else "#b88608"}" stroke-width="{s}" stroke-linecap="round"/>'
+        o += f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="4" fill="#121712"/><text x="{c[0]:.1f}" y="{2 * r + 34:.1f}">{t}</text>'
+    return svg(label, o, t=round(2 * r + 44))

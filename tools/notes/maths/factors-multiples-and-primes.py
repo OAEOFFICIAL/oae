@@ -6,7 +6,7 @@ NAME, OLD = 'Factors, multiples and primes', 'factors-multiples-and-primes'
 TITLE = 'Factors, multiples, primes, H.C.F. and L.C.M.: notes, examples and 45 questions'
 DESC = 'Factors, multiples, prime numbers, tests of divisibility, H.C.F. and L.C.M. in very simple English, with worked examples and 45 Easy, Medium and Hard questions with full solutions.'
 LEAD = 'Every number has a secret. Some can be broken into smaller ones. Some refuse to break. The ones that refuse are called <b>prime numbers</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/number-bases/">Next: Number bases</a>'
+NEXT = '<a href="/quizzes/study-notes/mathematics/fractions-from-zero/">Next: Fractions from zero</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Tap a number. Its multiples will light up.</p><div class="sv" id="sv"></div><p class="big2" id="st" aria-live="polite"></p><p class="say" id="su"></p></div>''' + SL + '''.top h1{font-size:clamp(2.1rem,9.8vw,4.6rem)}.sv{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-top:14px;max-width:430px}.sv button{aspect-ratio:1;border:0;border-radius:7px;background:var(--soft);font:700 16px Archivo,sans-serif;padding:0;transition:background .2s}.sv .on{background:var(--gold)}.sv .me{background:var(--g);color:#fff}</style>'''
 SCRIPT = '''<script>{
