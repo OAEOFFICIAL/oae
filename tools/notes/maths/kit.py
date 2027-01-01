@@ -63,3 +63,28 @@ def fig(label, *parts, w=340, h=220):
             else:
                 r = a[4] if len(a) > 4 else 24; b, c = at(v, r, d[0]), at(v, r, d[1]); o += f'<path class="fa" d="M{n(b[0])} {n(b[1])}A{r} {r} 0 {int(g > 180)} 0 {n(c[0])} {n(c[1])}"/>'; z = at(v, r + (19 if g > 28 else 30), d[0] + g / 2); top += f'<text x="{n(z[0])}" y="{n(z[1] + 5)}">{a[3]}</text>'
     return f'<div class="fg"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{label}">{o}{top}</svg></div>'
+
+def bars(label, names, vals, step=5, hist=False, polygon=False, xt='', yt='', ymax=None):
+    """A bar chart. hist=True: a histogram, and names are the class boundaries (one more than vals)."""
+    top = ymax or -(-max(vals) // step) * step; Y = lambda v: 250 - v * 215 / top; h = ''
+    if polygon: vals = [0, *vals, 0]; names = ['', *names, '']
+    n = len(vals); w = 340 / n
+    for v in range(0, top + 1, step): h += f'<line class="gd" x1="42" y1="{Y(v):.1f}" x2="390" y2="{Y(v):.1f}"/><text x="26" y="{Y(v) + 4:.1f}">{v}</text>'
+    for i, v in enumerate(vals):
+        g = 0 if hist else w * .14; x = 46 + i * w + g; h += '' if polygon and not v else f'<rect class="hb" x="{x:.1f}" y="{Y(v):.1f}" width="{w - 2 * g:.1f}" height="{250 - Y(v):.1f}"/>'
+        if not hist: h += f'<text x="{46 + (i + .5) * w:.1f}" y="268">{names[i]}</text>'
+    if hist: h += ''.join(f'<text x="{46 + i * w:.1f}" y="268">{t}</text>' for i, t in enumerate(names))
+    if polygon: h += '<path class="cv c2" d="M' + 'L'.join(f'{46 + (i + .5) * w:.1f} {Y(v):.1f}' for i, v in enumerate(vals)) + '"/>'
+    h += '<line class="ax" x1="42" y1="250" x2="392" y2="250"/><line class="ax" x1="42" y1="28" x2="42" y2="250"/>'
+    if yt: h += f'<text class="lb" x="8" y="16">{yt}</text>'
+    if xt: h += f'<text x="216" y="290">{xt}</text>'
+    return f'<div class="gf"><svg viewBox="0 0 400 300" role="img" aria-label="{label}">{h}</svg></div>'
+def pie(label, parts):
+    """A pie chart. parts = (name, angle in degrees, text inside); the angles add up to 360."""
+    assert sum(x[1] for x in parts) == 360, label; h = ''; d = 90; c = (130, 130)
+    for i, (n, a, t) in enumerate(parts):
+        p, q = at(c, 115, d), at(c, 115, d - a); z = at(c, 74, d - a / 2); h += f'<path class="p{i % 5}" stroke="#fff" stroke-width="2.5" d="M130 130L{p[0]:.1f} {p[1]:.1f}A115 115 0 {int(a > 180)} 1 {q[0]:.1f} {q[1]:.1f}z"/><text class="{"pw" if i % 5 in (0, 2) else ""}" x="{z[0]:.1f}" y="{z[1] + 5:.1f}">{t}</text><rect class="p{i % 5}" x="264" y="{40 + i * 34}" width="18" height="18" rx="3"/><text class="lb" x="290" y="{54 + i * 34}">{n}</text>'; d -= a
+    return f'<div class="gf"><svg viewBox="0 0 400 262" role="img" aria-label="{label}">{h}</svg></div>'
+def dv(f, x, h=1e-4): return (f(x + h) - f(x - h)) / (2 * h)
+def ig(f, a, b, n=3000): h = (b - a) / n; return h * sum(f(a + (k + .5) * h) for k in range(n))
+def near(a, b, t=1e-3): return abs(a - b) < t

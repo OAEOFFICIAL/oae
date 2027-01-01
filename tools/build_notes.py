@@ -5,10 +5,10 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path[:0] = ['tools/notes', 'tools/notes/maths']
-LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants', 'angles-polygons-and-circles', 'mensuration', 'loci', 'coordinate-geometry', 'trigonometry', 'counting-and-place-value', 'the-four-operations', 'factors-multiples-and-primes']
+LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants', 'angles-polygons-and-circles', 'mensuration', 'loci', 'coordinate-geometry', 'trigonometry', 'counting-and-place-value', 'the-four-operations', 'factors-multiples-and-primes', 'differentiation', 'uses-of-differentiation', 'integration', 'charts-and-tables', 'mean-median-and-mode', 'range-variance-and-standard-deviation', 'permutation-and-combination', 'probability']
 LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation', 'nouns-pronouns-and-articles', 'adjectives-adverbs-and-conjunctions', 'verbs-and-voice', 'clauses-and-sentences', 'figures-of-speech', 'essay-writing', 'letters-and-speeches', 'summary-writing', 'word-building', 'common-mistakes', 'intonation', 'reading-from-zero', 'first-sentences', 'jamb-english-guide']
 MATH = False  # True while a mathematics page is being built
-SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞'}
+SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞', 'int': '<span class="ig">∫</span>', 'sum': 'Σ', 'sigma': 'σ', 'delta': 'δ'}
 def tex(s):
     """A small maths writer: \\frac{a}{b}, \\sqrt{x}, \\sqrt[3]{x}, x^2, x^{-1}, a_2, \\times and so on."""
     out, i = '', 0
@@ -24,7 +24,7 @@ def tex(s):
         c = s[i]
         if c == '\\':
             k = re.match(r'\\([a-zA-Z]+|.)', s[i:])[1]; i += len(k) + 1
-            if k in ('pi', 'theta', 'alpha', 'beta') and re.match(r' [a-zA-Z]', s[i:]): i += 1
+            if k in ('pi', 'theta', 'alpha', 'beta', 'delta') and re.match(r' [a-zA-Z]', s[i:]): i += 1
             if k == 'frac': a, i = group(i); b, i = group(i); out += f'<span class="fr"><span>{a}</span><span>{b}</span></span>'
             elif k == 'sqrt':
                 n = ''
@@ -35,12 +35,17 @@ def tex(s):
                 while d: d += (s[j] == '{') - (s[j] == '}'); j += 1
                 rows = [r.split(',') for r in s[i + 1:j - 1].split(';')]; i = j
                 out += f'<span class="mt {k}" style="grid-template-columns:repeat({len(rows[0])},auto)">' + ''.join(f'<span>{tex(c.strip())}</span>' for r in rows for c in r) + '</span>'
+            elif k == 'dint': a, i = group(i); b, i = group(i); out += f'<span class="ig">∫</span><span class="lm"><span>{b}</span><span>{a}</span></span>'
+            elif k == 'br': c, i = group(i); a, i = group(i); b, i = group(i); out += f'<span class="nw"><span class="sb">[</span>{c}<span class="sb">]</span><span class="lm"><span>{b}</span><span>{a}</span></span></span>'
+            elif k == 'lim': a, i = group(i); out += f'<span class="li"><span>lim</span><span>{a}</span></span> '
+            elif k == 'bar': a, i = group(i); out += f'<span class="ov">{a}</span>'
             elif k == 'text': j = s.index('}', i); out += s[i + 1:j]; i = j + 1
-            else: out += SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k]
+            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
         elif c == '(' and '\\frac' in s[i:close(s, i)]:
             j = close(s, i); out += f'<span class="pb">(</span>{tex(s[i + 1:j - 1])}<span class="pb">)</span>'; i = j
         elif c in '^_': a, i = group(i + 1); out += f'<{"sup" if c == "^" else "sub"}>{a}</{"sup" if c == "^" else "sub"}>'
         elif c == '-': out += '−'; i += 1
+        elif c == "'": out += '′'; i += 1
         elif c == '*': out += '×'; i += 1
         elif c == '<': out += '&lt;'; i += 1
         elif c == '>': out += '&gt;'; i += 1
@@ -59,7 +64,7 @@ def mathed(fn):
     """Keeps $...$ away from the other marks, then puts the finished maths back."""
     def g(t):
         t = t.replace("\\'", "'"); box = []
-        if MATH: t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
+        if MATH: t = re.sub(r'\b([xy])-axis', r'<span class="nw">\1-axis</span>', t); t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
         def take(k): h = tex(k[1]); box.append(f'<span class="mx{" nw" if len(plain(h)) < 20 else ""}">{h}</span>'); return f'\x00{len(box) - 1}\x01'
         r = fn(re.sub(r'\$([^$]+)\$', take, t)); return re.sub('\x00(\\d+)\x01', lambda k: box[int(k[1])], r)
     return g
@@ -101,7 +106,7 @@ def work(l, n=0):
     for x in l:
         n += 1; q, s, a = x; h += f'<article class="wk"><h4><span class="no">Example {n}</span>{ip(q)}</h4><ol>' + ''.join(f'<li>{y if y.startswith("<div") else m(y)}</li>' for y in s) + f'</ol><p class="an"><b>Answer</b> {m(a)}</p></article>'
     return h
-def steps(l): return '<ol class="steps">' + ''.join(f'<li><div><b class="q">{a}</b>{b}</div></li>' for a, b in l) + '</ol>'
+def steps(l): return '<ol class="steps">' + ''.join(f'<li><div><b class="q">{a}</b>{ip(b) if MATH else b}</div></li>' for a, b in l) + '</ol>'
 def bank(l):
     """(word, sentence, meaning) cards with a button that covers the meanings."""
     return '<button type="button" class="cover" aria-pressed="false">Hide the answers and test me</button><div class="bank">' + ''.join(f'<article><h4>{w}</h4><p>{s}</p><div class="mean"><i>Meaning</i><span><b class="s">{a}</b></span></div></article>' for w, s, a in l) + '</div>'
@@ -173,5 +178,5 @@ if __name__ == '__main__':
             for old_id in N.OLD.split():
                 a = h.index(f'<article id="{old_id}"'); b = h.index('</article>', a); old = h[a:b]; nav = re.search(r'<nav class="pn".*?</nav>', old, re.S)[0]; h1 = re.search(r'<h1.*?</h1>', old)[0]; where = re.search(r'<p class="where">.*?</p>', old)[0]
                 h = h[:a] + f'<article id="{old_id}" data-full="{u}" hidden>{where}{h1}\n<p>{N.DESC}</p><p><a href="{u}"><b>Open the full note</b></a></p>\n{nav}' + h[b:]
-        h = h.replace("const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\n", "const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\nif(a&&a.dataset.full){location.replace(a.dataset.full);return}\n")
+        if "a.dataset.full);return}" not in h: h = h.replace("const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\n", "const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\nif(a&&a.dataset.full){location.replace(a.dataset.full);return}\n")
         write(F, h)

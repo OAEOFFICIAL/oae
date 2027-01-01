@@ -9,8 +9,8 @@ STAGES = [
   ('Number and numeration', [('Number bases', 'number-bases'), ('Fractions, percentages and business maths', 'fractions-and-percentages'), ('Indices, logarithms and surds', 'indices-logarithms-and-surds'), ('Sets', 'sets')]),
   ('Algebra', [('Polynomials', 'polynomials'), ('Variation', 'variation'), ('Inequalities', 'inequalities'), ('Progression: A.P. and G.P.', 'progression'), ('Binary operations', 'binary-operations'), ('Matrices and determinants', 'matrices-and-determinants')]),
   ('Geometry and trigonometry', [('Angles, polygons and circles', 'angles-polygons-and-circles'), ('Mensuration', 'mensuration'), ('Loci', 'loci'), ('Coordinate geometry', 'coordinate-geometry'), ('Trigonometry', 'trigonometry')]),
-  ('Calculus', ['Differentiation', 'Uses of differentiation', 'Integration']),
-  ('Statistics', ['Charts and tables', 'Mean, median and mode', 'Range, variance and standard deviation', 'Permutation and combination', 'Probability'])]),
+  ('Calculus', [('Differentiation', 'differentiation'), ('Uses of differentiation', 'uses-of-differentiation'), ('Integration', 'integration')]),
+  ('Statistics', [('Charts and tables', 'charts-and-tables'), ('Mean, median and mode', 'mean-median-and-mode'), ('Range, variance and standard deviation', 'range-variance-and-standard-deviation'), ('Permutation and combination', 'permutation-and-combination'), ('Probability', 'probability')])]),
  ('further', 'Further Mathematics', 'For WAEC and NECO Further Mathematics, and a strong start for university.', [
   ('Pure mathematics', ['Logic and truth tables', 'Functions', 'Rational functions and partial fractions', 'The binomial theorem', 'Sequences, series and recurrence', 'Linear transformations', 'Compound and multiple angles', 'Trigonometric equations', 'Circles and parabolas', 'More differentiation', 'More integration']),
   ('Statistics, vectors and mechanics', ['Correlation', 'Binomial and Poisson distributions', 'Vectors', 'Forces and friction', 'Motion, momentum and projectiles'])]),

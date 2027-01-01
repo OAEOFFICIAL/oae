@@ -7,7 +7,7 @@ NAME, OLD = 'Trigonometry', 'trigonometry'
 TITLE = 'Trigonometry: ratios, bearings, sine and cosine rules, with drawings and 45 questions'
 DESC = desc('Trigonometry', 'sine, cosine and tangent, special angles, elevation and depression, bearings, the sine and cosine rules, and graphs')
 LEAD = 'How do you measure a tall mast without climbing it? Stand far away, measure <b>one angle</b>, and let trigonometry climb for you.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/">Next: choose another topic</a>'
+NEXT = '<a href="/quizzes/study-notes/mathematics/differentiation/">Next: Differentiation</a>'
 HERO = '''<div class="play"><p>Turn the line. Its tip gives you the sine and the cosine.</p><svg viewBox="0 0 320 250" id="us" aria-hidden="true"></svg><label class="sl" for="ur">Turn it</label><input type="range" id="ur" min="0" max="360" step="5" value="35"><p class="big2" id="ut" aria-live="polite"></p><p class="say" id="uw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.3rem,11.2vw,5.2rem)}#us{width:100%;max-width:400px;display:block;margin:auto}#us text{font:800 14px Archivo,sans-serif;text-anchor:middle}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),f=v=>{const t=(Math.abs(v)<.005?0:v).toFixed(2);return t.replace('-','\\u2212')};
