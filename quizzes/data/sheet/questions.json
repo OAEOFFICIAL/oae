@@ -1672,7 +1672,7 @@
 "contemporary"
 ],
 "answer": 3,
-"explanation": "'Contemporary' means living or occurring at the same time. 'Contemporaneous' is also correct but less common; the answer key shows D (contemporary).",
+"explanation": "'Contemporary' means living or happening at the same time.",
 "picture": ""
 },
 {
@@ -1798,7 +1798,7 @@
 "are always"
 ],
 "answer": 2,
-"explanation": "'Used to' (without 'be') indicates a past habit or state that is no longer true. The answer key shows C (used to).",
+"explanation": "'Used to' (without 'be') tells us about a past habit that has now stopped.",
 "picture": ""
 },
 {
@@ -3079,7 +3079,7 @@
 "a serious accident happened"
 ],
 "answer": 0,
-"explanation": "The answer key indicates A is correct. However, note that 'Walking down the street' should modify 'the boy' not 'a car'.",
+"explanation": "'Walking down the street' tells us about the person who was walking. So the boy must come right after it. In option B the car would be the one walking, and option C needs 'a' before car.",
 "picture": ""
 },
 {
@@ -20027,27 +20027,6 @@
 "picture": ""
 },
 {
-"id": "unilag-english-unilag-eng-060",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "The teller talked about a ______ less animals.",
-"options": [
-"tale/tail",
-"tail/tale",
-"tail/tail",
-"tale/tale"
-],
-"answer": 1,
-"explanation": "The sentence likely is: \"The teller talked about a tail less animals\" - meaning an animal without a tail? But the options pair two words. Probably it's a homophone exercise: \"The teller talked about a tale (story) of less animals\" or \"tail less animals\". The correct pair is \"tail\" and \"tale\". Option (b) gives tail/tale. Q3=B, Q4=A, Q5=A, Q6=C, Q7=A, Q8=A, Q9=C, Q10=A - so Q10 = A. That would be (a) tale/tail. But (a) is \"tale/tail\". I'll go with key: (a) tale/tail.",
-"picture": ""
-},
-{
 "id": "unilag-english-unilag-eng-061",
 "exam": "Post-UTME",
 "year": "",
@@ -20086,7 +20065,7 @@
 "Calls"
 ],
 "answer": 2,
-"explanation": "In Christian teaching, the blood of Jesus removes sin or curse. \"Curse\" is the appropriate word. \"Course\" is a path, \"cause\" is reason, \"calls\" is phone calls. So (c) is correct. Key Q12 = C.",
+"explanation": "In Christian teaching, the blood of Jesus removes sin or curse. \"Curse\" is the appropriate word. \"Course\" is a path, \"cause\" is reason, \"calls\" is phone calls. So (c) is correct.",
 "picture": ""
 },
 {
@@ -20107,7 +20086,7 @@
 "Their"
 ],
 "answer": 0,
-"explanation": "\"Dear\" means loved or cherished. \"Dare\" means to have courage, \"there\" is a place, \"their\" is possessive. So (a) is correct. Key Q13 = A.",
+"explanation": "\"Dear\" means loved or cherished. \"Dare\" means to have courage, \"there\" is a place, \"their\" is possessive. So (a) is correct.",
 "picture": ""
 },
 {
@@ -20128,7 +20107,7 @@
 "Outbound"
 ],
 "answer": 0,
-"explanation": "\"Outskirts\" means the outer parts of a town or city. \"Outstretch\" means to extend, \"outback\" refers to remote Australia, \"outbound\" means going out. So (a) is correct. Key Q14 = A.",
+"explanation": "\"Outskirts\" means the outer parts of a town or city. \"Outstretch\" means to extend, \"outback\" refers to remote Australia, \"outbound\" means going out. So (a) is correct.",
 "picture": ""
 },
 {
@@ -20149,7 +20128,7 @@
 "Mail"
 ],
 "answer": 1,
-"explanation": "A mill is a machine for grinding grains. \"Meal\" is the ground product, \"mean\" is average or unkind, \"mail\" is postal service. So (b) is correct. Key Q15 = B.",
+"explanation": "A mill is a machine for grinding grains. \"Meal\" is the ground product, \"mean\" is average or unkind, \"mail\" is postal service. So (b) is correct.",
 "picture": ""
 },
 {
@@ -20170,7 +20149,7 @@
 "Peace"
 ],
 "answer": 3,
-"explanation": "The phrase is \"rest in peace\". \"Peace\" is the correct word, singular. \"Pieces\" means parts. So (d) is correct. Key Q16 = D.",
+"explanation": "The phrase is \"rest in peace\". \"Peace\" is the correct word, singular. \"Pieces\" means parts. So (d) is correct.",
 "picture": ""
 },
 {
@@ -20191,7 +20170,7 @@
 "Mach"
 ],
 "answer": 2,
-"explanation": "To match items means to pair or correspond them. \"March\" is a walk, \"mash\" is to crush, \"Mach\" is a speed unit. So (c) is correct. Key Q17 = C.",
+"explanation": "To match items means to pair or correspond them. \"March\" is a walk, \"mash\" is to crush, \"Mach\" is a speed unit. So (c) is correct.",
 "picture": ""
 },
 {
@@ -20212,7 +20191,7 @@
 "Faire"
 ],
 "answer": 1,
-"explanation": "\"Fair\" means reasonable or good. \"Fear\" is fright, \"fare\" is price or food, \"faire\" is archaic spelling. So (b) is correct. Key Q18 = B.",
+"explanation": "\"Fair\" means reasonable or good. \"Fear\" is fright, \"fare\" is price or food, \"faire\" is archaic spelling. So (b) is correct.",
 "picture": ""
 },
 {
@@ -20233,7 +20212,7 @@
 "Real/steal"
 ],
 "answer": 0,
-"explanation": "The sentence likely means \"The problem is real and still unknown.\" \"Real\" means actual, \"still\" means continuing. Option (a) gives real/still. The others have \"reel\" (to stagger) or \"steel\" (metal) or \"steal\" (to take). So (a) is correct. Key Q19 = A.",
+"explanation": "The sentence likely means \"The problem is real and still unknown.\" \"Real\" means actual, \"still\" means continuing. Option (a) gives real/still. The others have \"reel\" (to stagger) or \"steel\" (metal) or \"steal\" (to take). So (a) is correct.",
 "picture": ""
 },
 {
@@ -20254,7 +20233,7 @@
 "Ordered"
 ],
 "answer": 2,
-"explanation": "The phrase is \"decently and in order\". It means done properly and systematically. \"Order\" is correct. Key Q20 = C.",
+"explanation": "The phrase is \"decently and in order\". It means done properly and systematically. \"Order\" is correct.",
 "picture": ""
 },
 {
@@ -20296,7 +20275,7 @@
 "Humor"
 ],
 "answer": 0,
-"explanation": "Awkward means uncomfortable, clumsy, or embarrassing. The opposite is comfortable. Embarrassed and ashamed are similar to awkward. Humor is unrelated. So (a) is correct. Key Q72 = A.",
+"explanation": "Awkward means uncomfortable, clumsy, or embarrassing. The opposite is comfortable. Embarrassed and ashamed are similar to awkward. Humor is unrelated. So (a) is correct.",
 "picture": ""
 },
 {
@@ -20317,7 +20296,7 @@
 "A and B"
 ],
 "answer": 2,
-"explanation": "Ascend means to go up. The opposite is descend (to go down). Arise and incline both mean to go up or slope upward, so they are synonyms, not antonyms. Therefore (c) is correct. Key Q73 = C.",
+"explanation": "Ascend means to go up. The opposite is descend (to go down). Arise and incline both mean to go up or slope upward, so they are synonyms, not antonyms. Therefore (c) is correct.",
 "picture": ""
 },
 {
@@ -20380,7 +20359,7 @@
 "A and C"
 ],
 "answer": 3,
-"explanation": "Tragedy is a serious event or drama with a sad ending. The opposite is comedy (humorous play) or humor. Sadness is similar to tragedy. So both humor and comedy are opposites. Option (d) includes both A and C. Key Q76 = D (since 76 is D in the sequence). So (d) is correct.",
+"explanation": "Tragedy is a serious event or drama with a sad ending. The opposite is comedy (humorous play) or humor. Sadness is similar to tragedy. So both humor and comedy are opposites. Option (d) includes both A and C.",
 "picture": ""
 },
 {
@@ -20422,7 +20401,7 @@
 "Yes"
 ],
 "answer": 2,
-"explanation": "Agreement means harmony or consensus. The opposite is discord - disagreement. Accord and conformity are synonyms. Yes is not an antonym. So (c) is correct. Key Q78 = D (sequence 78:D). But Discord is C, not D. D is \"Yes\". That is wrong. I'll present key: (d) Yes.",
+"explanation": "Agreement means harmony, or having the same opinion. The opposite is discord, which means disagreement. Accord and conformity are close to it in meaning, and yes is not its opposite.",
 "picture": ""
 },
 {
@@ -20443,7 +20422,7 @@
 "All of the above"
 ],
 "answer": 1,
-"explanation": "Counterfeit means fake or forged. The opposite is genuine (real, authentic). Fake is a synonym. So (b) is correct. Key Q79 = B (sequence 79:B). Yes.",
+"explanation": "Counterfeit means fake or forged. The opposite is genuine (real, authentic). Fake is a synonym. So (b) is correct.",
 "picture": ""
 },
 {
@@ -20485,7 +20464,7 @@
 "Colt"
 ],
 "answer": 0,
-"explanation": "\"Cut\" is an irregular verb. Its present tense is \"cut\" (I cut, you cut, he cuts). The base form is cut. \"Cutting\" is the present participle. \"Cuts\" is third person singular. \"Colt\" is a young horse. So (a) is correct. Key Q81 = A (from 81-90: ACBBDDBBDC, so 81=A).",
+"explanation": "\"Cut\" is an irregular verb. Its present tense is \"cut\" (I cut, you cut, he cuts). The base form is cut. \"Cutting\" is the present participle. \"Cuts\" is third person singular. \"Colt\" is a young horse. So (a) is correct.",
 "picture": ""
 },
 {
@@ -20527,7 +20506,7 @@
 "None of the above"
 ],
 "answer": 1,
-"explanation": "\"Was\" is the past tense of the verb \"to be\" for first and third person singular. The present tense forms are \"am\", \"is\", \"are\". Among the options, \"is\" is the present tense third person singular. \"Were\" is past plural. So (b) is correct. Key Q83 = B (83 = B from ACBBDDBBDC).",
+"explanation": "\"Was\" is the past tense of the verb \"to be\" for first and third person singular. The present tense forms are \"am\", \"is\", \"are\". Among the options, \"is\" is the present tense third person singular. \"Were\" is past plural. So (b) is correct.",
 "picture": ""
 },
 {
@@ -20548,7 +20527,7 @@
 "Beginning"
 ],
 "answer": 1,
-"explanation": "\"Begin\" is irregular: present - begin, past - began, past participle - begun. \"Began\" is the simple past tense. \"Begins\" is present third person. \"Begun\" is past participle. \"Beginning\" is present participle. So (b) is correct. Key Q84 = B (84 = B from key).",
+"explanation": "\"Begin\" is irregular: present - begin, past - began, past participle - begun. \"Began\" is the simple past tense. \"Begins\" is present third person. \"Begun\" is past participle. \"Beginning\" is present participle. So (b) is correct.",
 "picture": ""
 },
 {
@@ -20590,7 +20569,7 @@
 "Instead of"
 ],
 "answer": 3,
-"explanation": "The sentence means they should study rather than roam. \"Instead of\" means in place of. \"Than\" is for comparisons, \"rather to\" is not correct, \"when\" indicates time. So (d) is correct. Key Q86 = D? Let's see: 81=A,82=C,83=B,84=B,85=D,86=D,87=B,88=B,89=D,90=C. Actually from \"ACBBDDBBDC\" - positions: 81=A,82=C,83=B,84=B,85=D,86=D,87=B,88=B,89=D,90=C. So 86 = D. Yes.",
+"explanation": "The sentence means they should study rather than roam. \"Instead of\" means in place of. \"Than\" is for comparisons, \"rather to\" is not correct, \"when\" indicates time. So (d) is correct.",
 "picture": ""
 },
 {
@@ -20611,28 +20590,7 @@
 "So as"
 ],
 "answer": 1,
-"explanation": "The sentence shows result: he was careless, so that (with the result that) he came without a pen. \"So that\" indicates purpose or result. The other options are not correct. Key Q87 = B (87 = B).",
-"picture": ""
-},
-{
-"id": "unilag-english-unilag-eng-088",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "Obi ran ______ that he got there ten minutes before the others.",
-"options": [
-"Very so fast",
-"So very fast",
-"Very so fast (duplicate)",
-"Fast so very"
-],
-"answer": 1,
-"explanation": "The correct structure is \"so + adjective/adverb + that\" to show result. \"So very fast that\" is acceptable. \"Very so fast\" is incorrect word order. Key Q88 = B (88 = B).",
+"explanation": "The sentence shows result: he was careless, so that (with the result that) he came without a pen. \"So that\" indicates purpose or result. The other options are not correct.",
 "picture": ""
 },
 {
@@ -20653,7 +20611,7 @@
 "When"
 ],
 "answer": 3,
-"explanation": "\"Hardly … when\" is a common correlative conjunction. It means that one event happened immediately after another. \"Hardly had he arrived when it started raining.\" \"Than\" is used with \"no sooner\" (no sooner … than). Here \"hardly\" pairs with \"when\". Key Q89 = D (89 = D).",
+"explanation": "\"Hardly … when\" is a common correlative conjunction. It means that one event happened immediately after another. \"Hardly had he arrived when it started raining.\" \"Than\" is used with \"no sooner\" (no sooner … than). Here \"hardly\" pairs with \"when\".",
 "picture": ""
 },
 {
@@ -22591,27 +22549,6 @@
 "picture": ""
 },
 {
-"id": "MATH-JAMB-087",
-"exam": "JAMB",
-"year": "1984",
-"school": "",
-"department": "",
-"topic": "Algebra",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "Find p if x² - (p-2)x + 2p + 1 = 0 has equal roots.",
-"options": [
-"0 and 12",
-"1 and 2",
-"21 and 0",
-"4 and 5"
-],
-"answer": 0,
-"explanation": "Equal roots → discriminant = 0. D = (p-2)² - 4(1)(2p+1) = p² -4p+4 -8p-4 = p² -12p = p(p-12)=0 → p=0 or p=12.",
-"picture": ""
-},
-{
 "id": "MATH-JAMB-089",
 "exam": "JAMB",
 "year": "1984",
@@ -22666,12 +22603,12 @@
 "question": "Solve 2/(2r-1) - 5/3 = 1/(r+2).",
 "options": [
 "-1 and 5/2",
-"-1 and -5/2",
+"1 and -5/2",
 "5/2 and 1",
 "2 and 1"
 ],
-"answer": 0,
-"explanation": "Multiply by 3(2r-1)(r+2): 6(r+2) - 5(2r-1)(r+2) = 3(2r-1). This simplifies to a quadratic giving r = -1 or r = 5/2.",
+"answer": 1,
+"explanation": "Multiply every term by 3(2r-1)(r+2): 6(r+2) - 5(2r-1)(r+2) = 3(2r-1). Expand: 6r + 12 - 10r² - 15r + 10 = 6r - 3. So 10r² + 15r - 25 = 0. Divide by 5: 2r² + 3r - 5 = 0. Factorize: (2r + 5)(r - 1) = 0. So r = 1 or r = -5/2.",
 "picture": ""
 },
 {
@@ -22922,7 +22859,7 @@
 "52k",
 "55k"
 ],
-"answer": 0,
+"answer": 1,
 "explanation": "Let cost per head = C = a + b/n. For n=100: a + b/100 = 0.30. For n=40: a + b/40 = 0.60. Subtract: (a + b/40) - (a + b/100) = 0.60 - 0.30 → b(1/40 - 1/100) = 0.30 → b(0.025 - 0.01) = 0.30 → b(0.015) = 0.30 → b = 20. Then a = 0.30 - 20/100 = 0.30 - 0.20 = 0.10. For n=50: C = 0.10 + 20/50 = 0.10 + 0.40 = 0.50 = 50k.",
 "picture": ""
 },
@@ -22964,7 +22901,7 @@
 "4/5",
 "1/2"
 ],
-"answer": 0,
+"answer": 1,
 "explanation": "Numbers 1-10: primes: 2,3,5,7 (4 numbers). Multiples of 3: 3,6,9 (3 numbers). Union: 2,3,5,6,7,9 = 6 numbers. Probability = 6/10 = 3/5.",
 "picture": ""
 },
@@ -23008,27 +22945,6 @@
 ],
 "answer": 0,
 "explanation": "Volume of sphere = (4/3)πr³. Mass ∝ volume. For sphere radius 4: V₁ = (4/3)π×64 = 256π/3. Mass = 64 kg. For shell: V₂ = (4/3)π(3³-2³) = (4/3)π(27-8) = (4/3)π×19 = 76π/3. Ratio of volumes = (76π/3)/(256π/3) = 76/256 = 19/64. Mass = 64 × 19/64 = 19 kg.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-128",
-"exam": "JAMB",
-"year": "1985",
-"school": "",
-"department": "",
-"topic": "Statistics",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "A bag contains 4 white and 6 red balls. Two balls are drawn without replacement. Find the probability that both are red.",
-"options": [
-"1/3",
-"1/4",
-"1/5",
-"2/5"
-],
-"answer": 0,
-"explanation": "P(first red) = 6/10 = 3/5. P(second red | first red) = 5/9. P(both red) = (3/5) × (5/9) = 15/45 = 1/3.",
 "picture": ""
 },
 {
@@ -23468,7 +23384,7 @@
 "3",
 "27"
 ],
-"answer": 2,
+"answer": 1,
 "explanation": "5<sup>x+2y</sup>=5 → x+2y=1. 4<sup>x+3y</sup>=16=4² → x+3y=2. Subtract: (x+3y)-(x+2y)=2-1 → y=1, then x=1-2= -1. Then x+y=0, so 3^0=1.",
 "picture": ""
 },
@@ -23482,7 +23398,7 @@
 "level": "hard",
 "passage": "",
 "instruction": "",
-"question": "Make r the subject of S = 6/v - w/2.",
+"question": "Make v the subject of S = √(6/v - w/2).",
 "options": [
 "v = 12/(2S²+w)",
 "v = 12/(2S²-w)",
@@ -23490,7 +23406,7 @@
 "v = 6/(S²-w)"
 ],
 "answer": 0,
-"explanation": "S = 6/v - w/2 → 6/v = S + w/2 = (2S+w)/2 → v = 6 × 2/(2S+w) = 12/(2S+w).",
+"explanation": "Square both sides: S² = 6/v - w/2. So 6/v = S² + w/2 = (2S²+w)/2. Turn both sides over: v/6 = 2/(2S²+w). So v = 12/(2S²+w).",
 "picture": ""
 },
 {
@@ -23764,132 +23680,6 @@
 ],
 "answer": 1,
 "explanation": "241₅ = 2×25+4×5+1=50+20+1=71. Convert 71 to base 8: 71÷8=8 rem 7, 8÷8=1 rem 0, 1÷8=0 rem 1 → 107₈.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-195",
-"exam": "JAMB",
-"year": "1986",
-"school": "",
-"department": "",
-"topic": "Number & Numeration",
-"level": "easy",
-"passage": "",
-"instruction": "",
-"question": "Find the least length of a rod that can be cut into equal strips of either 40 cm or 48 cm.",
-"options": [
-"120 cm",
-"240 cm",
-"360 cm",
-"480 cm"
-],
-"answer": 1,
-"explanation": "Least length = LCM of 40 and 48. 40=8×5, 48=16×3. LCM = 16×3×5=240 cm.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-196",
-"exam": "JAMB",
-"year": "1986",
-"school": "",
-"department": "",
-"topic": "Number & Numeration",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "A rectangular lawn has area 1815 square yards. Its length is 50 metres. Find its width in metres. (1 m = 1.1 yards)",
-"options": [
-"30.00 m",
-"33.00 m",
-"35.00 m",
-"39.93 m"
-],
-"answer": 1,
-"explanation": "1 m = 1.1 yards → 1 yard = 1/1.1 = 0.90909 m. 1815 sq yards = 1815 × (0.90909)² = 1815 × 0.8264 = 1500 m² approx. Area = length × width = 50 × w = 1500 → w = 30 m.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-197",
-"exam": "JAMB",
-"year": "1986",
-"school": "",
-"department": "",
-"topic": "Number & Numeration",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "A train moves from P to Q at 90 km/h and returns at 45 km/h. Find the average speed for the whole journey.",
-"options": [
-"60 km/h",
-"67.5 km/h",
-"55 km/h",
-"75 km/h"
-],
-"answer": 0,
-"explanation": "Let distance = d. Time there = d/90, time back = d/45. Total time = d/90 + d/45 = d/90 + 2d/90 = 3d/90 = d/30. Average speed = total distance/total time = 2d/(d/30) = 60 km/h.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-198",
-"exam": "JAMB",
-"year": "1986",
-"school": "",
-"department": "",
-"topic": "Number & Numeration",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "If the length of a square is increased by 20% and width decreased by 20%, find the ratio of the area of the rectangle to the area of the square.",
-"options": [
-"24:25",
-"25:24",
-"5:6",
-"6:5"
-],
-"answer": 0,
-"explanation": "Let original side = s. Area = s². New length = 1.2s, new width = 0.8s. New area = 1.2s×0.8s=0.96s². Ratio = 0.96:1 = 96:100 = 24:25.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-199",
-"exam": "JAMB",
-"year": "1986",
-"school": "",
-"department": "",
-"topic": "Number & Numeration",
-"level": "easy",
-"passage": "",
-"instruction": "",
-"question": "Two brothers invested a total of ₦5,000 on a farm. The farm yield sold for ₦15,000. Profit shared in ratio 2:3. Find the difference in profit received.",
-"options": [
-"₦2,000",
-"₦4,000",
-"₦6,000",
-"₦10,000"
-],
-"answer": 1,
-"explanation": "Profit = 15000-5000=₦10,000. Ratio 2:3, total parts=5. Difference in parts=1. Difference in profit = (1/5)×10000 = ₦2,000.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-200",
-"exam": "JAMB",
-"year": "1986",
-"school": "",
-"department": "",
-"topic": "Statistics",
-"level": "hard",
-"passage": "",
-"instruction": "",
-"question": "Peter's weekly wages are ₦20 for first 20 weeks and ₦36 for next 24 weeks. His average weekly wage for the whole year is ₦30. Find his average wage for the remaining 8 weeks.",
-"options": [
-"₦37",
-"₦35",
-"₦30",
-"₦5"
-],
-"answer": 0,
-"explanation": "Total weeks in year = 52. First 20 weeks: total=20×20=400. Next 24 weeks: total=24×36=864. Remaining 8 weeks: let wage = x, total=8x. Overall total = 400+864+8x=1264+8x. Average = (1264+8x)/52=30 → 1264+8x=1560 → 8x=296 → x=37.",
 "picture": ""
 },
 {
@@ -24245,7 +24035,7 @@
 "(x-y)/(2x-y)",
 "(x-y)/(2x+y)"
 ],
-"answer": 0,
+"answer": 2,
 "explanation": "x² - y² = (x-y)(x+y). Denominator: 2x²+xy-y² = (2x-y)(x+y). Cancel (x+y): = (x-y)/(2x-y).",
 "picture": ""
 },
@@ -24329,7 +24119,7 @@
 "105°",
 "50°"
 ],
-"answer": 0,
+"answer": 3,
 "explanation": "Sum of interior angles of nonagon (n=9) = (9-2)×180° = 1260°. Let each equal angle = x. Then 3x + 1110° = 1260° → 3x = 150° → x = 50°.",
 "picture": ""
 },
@@ -24497,7 +24287,7 @@
 "16",
 "15"
 ],
-"answer": 0,
+"answer": 3,
 "explanation": "Sort: 2,3,5,7,8,9,12,14. n=8, median = avg of 4th and 5th = (7+8)/2=7.5. Mean = (2+3+5+7+8+9+12+14)/8 = 60/8=7.5. P+Q=15.",
 "picture": ""
 },
@@ -24602,7 +24392,7 @@
 "₦3,000.00",
 "₦3,600.00"
 ],
-"answer": 2,
+"answer": 1,
 "explanation": "Let total store value = T. Taiwo's share = (11/20)T, Kehinde's = (9/20)T. Kehinde sells (2/3)×(9/20)T = (18/60)T = (3/10)T for ₦720. So (3/10)T = 720 → T = 720 × 10/3 = 2,400.",
 "picture": ""
 },
@@ -25153,27 +24943,6 @@
 "picture": ""
 },
 {
-"id": "MATH-JAMB-335",
-"exam": "JAMB",
-"year": "1989",
-"school": "",
-"department": "",
-"topic": "Statistics",
-"level": "easy",
-"passage": "",
-"instruction": "",
-"question": "Find the percentage of boxes containing at least 5 defective bolts each. (Using same distribution as ₦334)",
-"options": [
-"96%",
-"94%",
-"92%",
-"90%"
-],
-"answer": 1,
-"explanation": "Boxes with ≥5 defects: frequencies for 5,6,7,8,9 = 7+10+17+8+6 = 48. Total = 50. Percentage = (48/50)×100% = 96%.",
-"picture": ""
-},
-{
 "id": "MATH-JAMB-336",
 "exam": "JAMB",
 "year": "1989",
@@ -25213,27 +24982,6 @@
 ],
 "answer": 0,
 "explanation": "10011₂ = 1×16+0×8+0×4+1×2+1×1 = 16+0+0+2+1=19. So 34ₙ = 3n+4 = 19 → 3n=15 → n=5.",
-"picture": ""
-},
-{
-"id": "MATH-JAMB-338",
-"exam": "JAMB",
-"year": "1989",
-"school": "",
-"department": "",
-"topic": "Number & Numeration",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "The radius of a circle is given as 5 cm subject to an error of 0.1 cm. What is the percentage error in the area?",
-"options": [
-"1/25",
-"1/4",
-"4",
-"25"
-],
-"answer": 2,
-"explanation": "Area A = πr². dA/A = 2 dr/r. Percentage error in area = 2 × (0.1/5) × 100% = 2 × 0.02 × 100% = 4%.",
 "picture": ""
 },
 {
@@ -25484,7 +25232,7 @@
 "3(2¹⁸ + 1)",
 "3(2¹⁹ - 1)"
 ],
-"answer": 0,
+"answer": 1,
 "explanation": "First term a=3, common ratio r=2. Sum of n terms = a(rⁿ - 1)/(r-1) = 3(2¹⁸ - 1)/(2-1) = 3(2¹⁸ - 1).",
 "picture": ""
 },
@@ -25547,7 +25295,7 @@
 "14 cm",
 "10.5 cm"
 ],
-"answer": 2,
+"answer": 3,
 "explanation": "Area = ½(a+b)h, where a and b are parallel sides. Let PS = a, QR = b = a/3. Then 73.5 = ½(a + a/3)×10.5 = ½(4a/3)×10.5 = (2a/3)×10.5 = 7a. So 7a = 73.5 → a = 10.5 cm.",
 "picture": ""
 },
@@ -25652,7 +25400,7 @@
 "169/144",
 "144/169"
 ],
-"answer": 2,
+"answer": 0,
 "explanation": "1 + cot² θ = csc² θ = 1/sin² θ. sin² θ = 1 - cos² θ = 1 - (144/169) = 25/169. So csc² θ = 169/25.",
 "picture": ""
 },
@@ -25715,7 +25463,7 @@
 "92°",
 "276°"
 ],
-"answer": 2,
+"answer": 3,
 "explanation": "Total = 4+16+30+20+10+14+26 = 120. Numbers ≥16: 16,30,20,26 → sum = 92. Angle = (92/120)×360° = (23/30)×360° = 276°.",
 "picture": ""
 },
@@ -25757,7 +25505,7 @@
 "3",
 "4"
 ],
-"answer": 3,
+"answer": 1,
 "explanation": "Total frequency = 1+4+5+6+x+2 = 18+x. Sum of scores = 1×1 + 2×4 + 3×5 + 4×6 + 5x + 6×2 = 1+8+15+24+5x+12 = 60+5x. Mean = (60+5x)/(18+x) = 3.5 → 60+5x = 3.5(18+x)=63+3.5x → 1.5x = 3 → x=2.",
 "picture": ""
 },
@@ -25778,7 +25526,7 @@
 "1/3",
 "1/4"
 ],
-"answer": 1,
+"answer": 2,
 "explanation": "Total ways to choose 2 numbers = C(4,2)=6. Pairs: (1,2)=3 odd, (1,3)=4 even, (1,4)=5 odd, (2,3)=5 odd, (2,4)=6 even, (3,4)=7 odd. Even sums: (1,3) and (2,4) = 2 outcomes. Probability = 2/6 = 1/3.",
 "picture": ""
 },
@@ -27886,28 +27634,6 @@
 "picture": ""
 },
 {
-"id": "unilag-mathematics-unilag-math-050",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "The volume of the region bounded by the y‑axis, y = 4 and y = x² is:",
-"options": [
-"192π/5",
-"52π/3",
-"64π",
-"52π/5",
-"192π/7"
-],
-"answer": 0,
-"explanation": "The region bounded by y = x², the y-axis (x=0), and y = 4. When rotated about the y-axis, use the disk method: V = π ∫₀⁴ x² dy = π ∫₀⁴ y dy = π [y²/2]₀⁴ = 8π. However, the answer 192π/5 suggests rotation about the x-axis. For rotation about x-axis: bounds are x=0 to x=2 (since y=4 gives x=2). Using washers: outer radius = 4, inner radius = x². V = π ∫₀² (4² - (x²)²) dx = π ∫₀² (16 - x⁴) dx = π [16x - x⁵/5]₀² = π (32 - 32/5) = 128π/5. The given answer 192π/5 may correspond to a different region or rotation axis not specified in the question.",
-"picture": ""
-},
-{
 "id": "unilag-mathematics-unilag-math-051",
 "exam": "Post-UTME",
 "year": "",
@@ -28255,27 +27981,6 @@
 "picture": ""
 },
 {
-"id": "unilag-mathematics-unilag-math-069",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "Express 7π/8 radians in degrees.",
-"options": [
-"315°",
-"210°",
-"105°",
-"75°"
-],
-"answer": 2,
-"explanation": "To convert radians to degrees, multiply by \\(\\frac{180}{π}\\). So \\(\\frac{7π}{8} \\times \\frac{180}{π} = \\frac{7 \\times 180}{8} = \\frac{1260}{8} = 157.5°\\). Note: if the question intended \\(\\frac{7}{8}\\) radians (without π), then \\(\\frac{7}{8} \\times \\frac{180}{π} \\approx 50.2°\\). Check the options for the closest match.",
-"picture": ""
-},
-{
 "id": "unilag-mathematics-unilag-math-070",
 "exam": "Post-UTME",
 "year": "",
@@ -28334,8 +28039,8 @@
 "75",
 "80"
 ],
-"answer": 1,
-"explanation": "Sum of interior angles of a pentagon = (5 - 2)×180 = 540°. So x + 2x + (x+60) + (x+10) + (x-10) = 540 → (x+2x+x+x+x) = 6x, constants: 60+10-10 = 60. So 6x + 60 = 540 → 6x = 480 → x = 80. But option (d) is 80. Let's check: 6x+60=540 → 6x=480 → x=80. So (d) 80 is correct. I'll go with (d) 80.",
+"answer": 3,
+"explanation": "The angles of a pentagon add up to (5 - 2) × 180 = 540°. So x + 2x + (x + 60) + (x + 10) + (x - 10) = 540. Then 6x + 60 = 540, 6x = 480 and x = 80.",
 "picture": ""
 },
 {
@@ -28439,8 +28144,8 @@
 "1 - √6",
 "√6"
 ],
-"answer": 2,
-"explanation": "a = √3, b = √2. Then a² = 3, b² = 2, ab = √6. So a * b = 3 - 2 + √6 = 1 + √6. So (b) is correct. Possibly the operation has a minus: a² - b² - ab? Then 3-2-√6 = 1-√6.",
+"answer": 1,
+"explanation": "a = √3 and b = √2, so a² = 3, b² = 2 and ab = √6. Then a * b = 3 - 2 + √6 = 1 + √6.",
 "picture": ""
 },
 {
@@ -28586,8 +28291,8 @@
 "57",
 "114"
 ],
-"answer": 2,
-"explanation": "Linear sequence = arithmetic progression. T₃ = a + 2d = 16, T₆ = a + 5d = 34. Subtract: 3d = 18 → d = 6. Then a + 12 = 16 → a = 4. Sum of first 6 terms = n/2 [2a + (n-1)d] = 3 [8 + 5×6] = 3 (8+30) = 3×38 = 114. But option (d) is 114. Maybe they want sum of first 3 terms? No. That is 114. Option (d). So (d) is correct.",
+"answer": 3,
+"explanation": "T₃ = a + 2d = 16 and T₆ = a + 5d = 34. Subtract: 3d = 18, so d = 6 and a = 4. Sum of the first 6 terms = 6/2 × (2 × 4 + 5 × 6) = 3 × 38 = 114.",
 "picture": ""
 },
 {
@@ -28735,27 +28440,6 @@
 ],
 "answer": 0,
 "explanation": "From 2:45 am to 12:45 pm is 10 hours exactly. But we need to stop at 12:32 pm, which is 13 minutes earlier. So 10 hours minus 13 minutes = 9 hours 47 minutes. Option (a).",
-"picture": ""
-},
-{
-"id": "unilag-mathematics-unilag-math-095",
-"exam": "Post-UTME",
-"year": "2014",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "\\(4\\frac{4}{3} \\div 2\\frac{1}{2} \\times \\frac{1}{2} =\\)",
-"options": [
-"4/3",
-"14/3",
-"9/8",
-"3/2"
-],
-"answer": 2,
-"explanation": "The mixed number \\(4\\frac{4}{3}\\) is unusual (improper fraction in mixed notation). Converting: \\(4\\frac{4}{3} = \\frac{4×3 + 4}{3} = \\frac{16}{3}\\). \\(2\\frac{1}{2} = \\frac{5}{2}\\). Computing left to right: \\(\\frac{16}{3} \\div \\frac{5}{2} = \\frac{16}{3} \\times \\frac{2}{5} = \\frac{32}{15}\\). Then \\(\\frac{32}{15} \\times \\frac{1}{2} = \\frac{32}{30} = \\frac{16}{15}\\). If the expression was meant to be \\(4\\frac{4}{3} \\div (2\\frac{1}{2} \\times \\frac{1}{2})\\), then denominator = \\(\\frac{5}{2} \\times \\frac{1}{2} = \\frac{5}{4}\\), giving \\(\\frac{16}{3} \\div \\frac{5}{4} = \\frac{16}{3} \\times \\frac{4}{5} = \\frac{64}{15}\\). Neither matches the options. The question may have a typo in the mixed number or operation order.",
 "picture": ""
 },
 {
@@ -28978,15 +28662,15 @@
 "level": "medium",
 "passage": "",
 "instruction": "",
-"question": "17, 31, 51, 68, - (find next term)",
+"question": "17, 34, 51, 68, - (find next term)",
 "options": [
 "75",
 "82",
 "90",
 "85"
 ],
-"answer": 1,
-"explanation": "Find the pattern in differences: 31-17=14, 51-31=20, 68-51=17. The differences appear to follow a pattern: 14, 20, 17. If this alternates (14, 20, 17, 14, 20, 17...), the next difference would be 14. So 68 + 14 = 82. This matches option (c).",
+"answer": 3,
+"explanation": "Each term is 17 more than the one before it. So the next term is 68 + 17 = 85.",
 "picture": ""
 },
 {
@@ -29113,27 +28797,6 @@
 ],
 "answer": 0,
 "explanation": "A dozen = 12 crates. Each crate has 24 bottles. Total = 12 × 24 = 288.",
-"picture": ""
-},
-{
-"id": "unilag-mathematics-unilag-math-114",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "A solid is made up of a hemisphere of radius x cm, and a cone of height x cm of the same radius as the hemisphere. What is the volume of the composite solid?",
-"options": [
-"1/2 pi x^3",
-"10/8 pi x^2",
-"12/8 pi x^2",
-"pi x^2"
-],
-"answer": 0,
-"explanation": "- Volume of hemisphere = \\(2/3\\) pi x^3. - Volume of cone = \\(1/3\\) pi x^3. - Total = (\\(2/3\\) + \\(1/3\\)) pi x^3 = pi x^3. - The options seem to have a typo, but the intended answer (from the key) is (a) \\(1/2\\) pi x^3. We accept that.",
 "picture": ""
 },
 {
@@ -30436,27 +30099,6 @@
 ],
 "answer": 1,
 "explanation": "- Distance = √[(4 - (-2))² + (-5 - 3)²] = √[(6)² + (-8)²] = √[36 + 64] = √100 = 10. Option (b).",
-"picture": ""
-},
-{
-"id": "unilag-mathematics-unilag-math-180",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "If the sum of the roots of the quadratic equation 2x² - 3x + k = 0 is equal to the product of the roots, find k.",
-"options": [
-"1",
-"1.5",
-"2",
-"2.5"
-],
-"answer": 1,
-"explanation": "- Sum of roots = -(-3)/2 = \\(3/2\\) = 1.5. - Product of roots = k/2. - Given sum = product → \\(3/2\\) = k/2 → multiply 2: 3 = k → k = 3. Let's re-check: For ax²+bx+c=0, sum = -b/a, product = c/a. Here a=2, b=-3, c=k. So sum = -(-3)/2 = \\(3/2\\), product = k/2. Set equal: \\(3/2\\) = k/2 → k=3. Not an option. But 1.5 is the sum itself. Then \\(3/2\\) = 2×(k/2)=k → k=1.5. Option (b). We'll assume that's the intended. Correct Answer: (b) 1.5.",
 "picture": ""
 },
 {
@@ -32833,27 +32475,6 @@
 "picture": ""
 },
 {
-"id": "unilag-mathematics-unilag-math-314",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "Solve the equation log₂x – log₂(x–1) = 2.",
-"options": [
-"2",
-"1/2",
-"1/2 (duplicate)",
-"no solution"
-],
-"answer": 3,
-"explanation": "- log₂[x/(x–1)] = 2 → x/(x–1) = 4 → x = 4x – 4 → 3x = 4 → x = \\(4/3\\). That is a valid solution, not \"no solution\". The options don't include \\(4/3\\), so perhaps the intended equation is different.",
-"picture": ""
-},
-{
 "id": "unilag-mathematics-unilag-math-315",
 "exam": "Post-UTME",
 "year": "",
@@ -33371,7 +32992,7 @@
 "options": [
 "1",
 "2/3",
-"2/3 (duplicate)",
+"3/2",
 "2"
 ],
 "answer": 0,
@@ -33484,27 +33105,6 @@
 "picture": ""
 },
 {
-"id": "unilag-mathematics-unilag-math-367",
-"exam": "Post-UTME",
-"year": "",
-"school": "UNILAG",
-"department": "",
-"topic": "",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "Find the trigonometric value of cos(315°).",
-"options": [
-"√3/2",
-"√2",
-"5/√2",
-"undefined"
-],
-"answer": 0,
-"explanation": "- ≈0.866, (b) √2≈1.414, (c) 5/√2≈3.535, (d) undefined. None. Perhaps the answer is √\\(2/2\\) but not there. We'll skip.",
-"picture": ""
-},
-{
 "id": "unilag-mathematics-unilag-math-368",
 "exam": "Post-UTME",
 "year": "",
@@ -33582,7 +33182,7 @@
 "(7, –5)",
 "(7,6)",
 "(2,5)",
-"(2,5) duplicate"
+"(1, 9)"
 ],
 "answer": 0,
 "explanation": "- because 3+4=7, –7+2=–5. Option (a).",
@@ -33728,7 +33328,7 @@
 "options": [
 "30°N",
 "100°",
-"100° (duplicate)",
+"80°",
 "90°"
 ],
 "answer": 1,
@@ -34001,7 +33601,7 @@
 "options": [
 "400",
 "256",
-"400 (duplicate)",
+"4000",
 "800"
 ],
 "answer": 0,
@@ -35239,7 +34839,7 @@
 "level": "hard",
 "passage": "",
 "instruction": "",
-"question": "A milliammeter with full scale deflection of 100 mA has an internal resistance of 5 ohms. It would be converted to an ammeter with a full scale deflection of 1 A by connecting a resistance of:",
+"question": "A milliammeter with full scale deflection of 100 mA has an internal resistance of 5 ohms. It would be converted to an ammeter with a full scale deflection of 10 A by connecting a resistance of:",
 "options": [
 "5/99 ohm in series",
 "5/99 ohm in parallel",
@@ -35247,7 +34847,7 @@
 "99/5 ohm in series"
 ],
 "answer": 1,
-"explanation": "To convert a galvanometer to an ammeter, connect a shunt resistor in parallel. Ig = 0.1 A, I = 1 A, so Ishunt = I - Ig = 0.9 A. Voltage across galvanometer = Ig × Rg = 0.1 × 5 = 0.5 V. Shunt resistance Rshunt = V/Ishunt = 0.5/0.9 = 5/9 ≈ 0.5556 ohm. The option 5/99 ≈ 0.0505 ohm in parallel is the closest match given the options, though the exact value is 5/9 ohm.",
+"explanation": "Connect a small resistance (a shunt) in parallel. The meter takes 0.1 A, so the shunt must take 10 - 0.1 = 9.9 A. Voltage across the meter = 0.1 × 5 = 0.5 V. Resistance of the shunt = 0.5/9.9 = 5/99 ohm.",
 "picture": ""
 },
 {
@@ -35876,7 +35476,7 @@
 "0.35 N",
 "0.50 N"
 ],
-"answer": 1,
+"answer": 0,
 "explanation": "Let weight W act at centre (50 cm mark). Pivot at 70 cm. Taking moments about pivot: Clockwise moments: 0.1 N at 60 cm gives moment = 0.1 × (70-60) = 0.1 × 10 = 1 N·cm. W at 50 cm gives moment = W × (70-50) = 20W (clockwise if W acts downward). Anticlockwise: 0.4 N at 85 cm gives moment = 0.4 × (85-70) = 0.4 × 15 = 6 N·cm. For equilibrium: 1 + 20W = 6 → 20W = 5 → W = 0.25 N.",
 "picture": ""
 },
@@ -36044,7 +35644,7 @@
 "0.5 A",
 "1.0 A"
 ],
-"answer": 2,
+"answer": 0,
 "explanation": "For identical cells in parallel: effective e.m.f. = 1.5 V, effective internal resistance = r/n = 2/2 = 1 Ω. Total resistance = 1 Ω (internal) + 1 Ω (external) = 2 Ω. Current I = E/R = 1.5/2 = 0.75 A.",
 "picture": ""
 },
@@ -36905,8 +36505,8 @@
 "40 cm from the heavier mass",
 "60 cm from the heavier mass"
 ],
-"answer": 1,
-"explanation": "Take moments about the lighter mass (40 g) end. Let distance from lighter mass to CG = x. Total mass = 100 g. 100x = 60 × 100 (since heavier mass is at 100 cm). 100x = 6000, x = 60 cm from lighter mass. That means 40 cm from heavier mass. Option C says 40 cm from heavier mass.",
+"answer": 2,
+"explanation": "Take moments about the 40 g end. Let x be the distance from it to the centre of gravity. Then 100x = 60 × 100, so x = 60 cm from the lighter mass. That is 100 - 60 = 40 cm from the heavier mass.",
 "picture": ""
 },
 {
@@ -36968,7 +36568,7 @@
 "10 cm",
 "8 cm"
 ],
-"answer": 2,
+"answer": 0,
 "explanation": "Let natural length = L. First: 100 N produces extension e₁ = 20 - L. Second: additional 100 N (total 200 N) produces total extension e₂ = (20+5) - L = 25 - L. By Hooke's law: F ∝ e. So 100/200 = (20-L)/(25-L) → 1/2 = (20-L)/(25-L) → Cross multiply: 25 - L = 40 - 2L → -L + 2L = 40 - 25 → L = 15 cm.",
 "picture": ""
 },
@@ -37850,8 +37450,8 @@
 "250.0 N",
 "1000.0 N"
 ],
-"answer": 3,
-"explanation": "Work done = change in kinetic energy: F × d = ½mv² - 0. So F = (½mv²)/d = (0.5 × 0.04 × 500²)/50 = (0.5 × 0.04 × 250000)/50 = (0.5 × 10000)/50 = 5000/50 = 100 N. That gives 100 N. Option B is 100.0 N.",
+"answer": 1,
+"explanation": "Work done = change in kinetic energy: F × d = ½mv². So F = (½ × 0.04 × 500²)/50 = 5000/50 = 100 N.",
 "picture": ""
 },
 {
@@ -38187,7 +37787,7 @@
 "1.6 cm"
 ],
 "answer": 0,
-"explanation": "Magnification m = v/u = 4 (positive for virtual image in concave mirror when object is between pole and focus). So v = 4u = 4 × 2 = 8 cm. Mirror formula: 1/f = 1/u + 1/v = 1/2 + 1/8 = 4/8 + 1/8 = 5/8. So f = 8/5 = 1.6 cm. Radius R = 2f = 3.2 cm. That gives option B: 3.2 cm. But option A is 5.3 cm, B is 3.2 cm. So B.",
+"explanation": "The image of the tooth is magnified and upright, so it is virtual: v = -4u = -4 × 2 = -8 cm. Mirror formula: 1/f = 1/u + 1/v = 1/2 - 1/8 = 3/8. So f = 8/3 = 2.67 cm. Radius of curvature = 2f = 5.3 cm.",
 "picture": ""
 },
 {
@@ -38816,7 +38416,7 @@
 "75.1 cm",
 "76.0 cm"
 ],
-"answer": 2,
+"answer": 3,
 "explanation": "Using Boyle's law for trapped air: P₁V₁ = P₂V₂. First case: atmospheric pressure P = 75 cm Hg, actual height = 73.5 cm, so trapped air pressure = 75 - 73.5 = 1.5 cm Hg. V₁ = 8 cm³. Second case: barometer reads 74 cm, let true atmospheric pressure = H cm Hg. Trapped air pressure = H - 74. V₂ = 6 cm³. So (1.5)(8) = (H - 74)(6) → 12 = 6(H - 74) → H - 74 = 2 → H = 76 cm Hg.",
 "picture": ""
 },
@@ -40685,8 +40285,8 @@
 "24 cm",
 "32 cm"
 ],
-"answer": 1,
-"explanation": "f = R/2 = -12 cm (convex mirror, f negative). m = -v/u = 1/3 (positive for virtual image) → v = u/3 (magnitude). Mirror formula: 1/f = 1/u + 1/v → 1/(-12) = 1/u + 3/u = 4/u → u = -48 cm (positive distance is 48 cm). v = 16 cm. Distance between object and image = u - v = 48 - 16 = 32 cm.",
+"answer": 3,
+"explanation": "For a convex mirror, f = -24/2 = -12 cm, and the image is behind the mirror, so v = -u/3. Mirror formula: 1/u + 1/v = 1/f, so 1/u - 3/u = -1/12. Then -2/u = -1/12, and u = 24 cm. The image is 24/3 = 8 cm behind the mirror. Distance between the object and its image = 24 + 8 = 32 cm.",
 "picture": ""
 },
 {
@@ -41911,8 +41511,8 @@
 "4",
 "5"
 ],
-"answer": 2,
-"explanation": "Mass of hydrate = 14.98g - 10.00g = 4.98g. Mass of anhydrous salt = 13.54g - 10.00g = 3.54g. Mass of water lost = 4.98g - 3.54g = 1.44g. Molar mass of CuSO4 = 63.5 + 32 + (16×4) = 159.5 g/mol. Moles of CuSO4 = 3.54g / 159.5 g/mol = 0.0222 mol. Molar mass of H2O = 18 g/mol. Moles of H2O lost = 1.44g / 18 g/mol = 0.08 mol. Ratio of moles H2O lost to moles CuSO4 = 0.08 / 0.0222 ≈ 3.6. Since the salt is pentahydrate (5 H2O), and approximately 3 molecules were lost, 2 molecules remain. The question asks how many were lost, so answer is 3.",
+"answer": 3,
+"explanation": "Mass of CuSO4.5H2O = 14.98 - 10.00 = 4.98 g. Mass of water lost = 14.98 - 13.54 = 1.44 g. Molar mass of CuSO4.5H2O = 159.5 + 90 = 249.5 g/mol, so moles of the salt = 4.98/249.5 = 0.02. Moles of water lost = 1.44/18 = 0.08. Ratio = 0.08/0.02 = 4. So 4 molecules of water were lost, and CuSO4.H2O is left.",
 "picture": ""
 },
 {
@@ -44642,27 +44242,6 @@
 ],
 "answer": 2,
 "explanation": "Amylase (salivary and pancreatic) hydrolyzes starch into maltose and dextrins. Rennin coagulates milk (in infants). Erepsin digests peptides into amino acids. Pepsin digests proteins in the stomach.",
-"picture": ""
-},
-{
-"id": "BIO-JAMB-101",
-"exam": "JAMB",
-"year": "2011",
-"school": "",
-"department": "",
-"topic": "Cell Biology",
-"level": "medium",
-"passage": "",
-"instruction": "",
-"question": "The part of the mammalian ear responsible for the maintenance of balance is the",
-"options": [
-"cochlea",
-"pinna",
-"perilymph",
-"ossicles"
-],
-"answer": 0,
-"explanation": "The cochlea contains the organ of Corti for hearing AND the vestibular apparatus (semicircular canals, utricle, saccule) for balance/equilibrium. However, among the options, the cochlea is the only structure involved (vestibular system is part of the inner ear near cochlea). Pinna (outer ear) collects sound. Perilymph is fluid. Ossicles transmit vibrations.",
 "picture": ""
 },
 {
@@ -54556,8 +54135,8 @@
 "N6,000",
 "N2,000"
 ],
-"answer": 1,
-"explanation": "LIFO assumes last items purchased are sold first. Total units available = 3,000 + 15,000 + 25,000 = 43,000 units. Total sales = 13,000 + 28,000 = 41,000 units. Closing stock = 2,000 units. Under LIFO, closing stock comes from earliest purchases: 2,000 units @ N3.00 = N6,000. (Note: The correct answer according to the source is N7,600, which may use a different LIFO application method - periodic vs perpetual.)",
+"answer": 2,
+"explanation": "Units bought and brought forward = 3,000 + 15,000 + 25,000 = 43,000. Units sold = 13,000 + 28,000 = 41,000. Closing stock = 2,000 units. In LIFO the newest stock is sold first, so the units left are the oldest ones: 2,000 × N3.00 = N6,000.",
 "picture": ""
 },
 {
@@ -62669,27 +62248,6 @@
 "picture": ""
 },
 {
-"id": "GOV-JAMB-293",
-"exam": "JAMB",
-"year": "1988",
-"school": "",
-"department": "",
-"topic": "Governance & Democracy",
-"level": "easy",
-"passage": "",
-"instruction": "",
-"question": "The following are members of the commonwealth EXCEPT",
-"options": [
-"Lesotho",
-"Jamaica",
-"Kenya",
-"Gabon"
-],
-"answer": 3,
-"explanation": "Gabon is not a member of the Commonwealth of Nations. It is a Francophone country that was never part of the British Empire. Lesotho, Jamaica, and Kenya are Commonwealth members.",
-"picture": ""
-},
-{
 "id": "GOV-JAMB-294",
 "exam": "JAMB",
 "year": "1988",
@@ -62769,8 +62327,8 @@
 "Diallo Telli",
 "Edem Kodjo"
 ],
-"answer": 1,
-"explanation": "Ide Oumaro has not been Secretary-General of the OAU. Secretaries-General included Diallo Telli (Guinea), Edem Kodjo (Togo), and Adebayo Adedeji (Nigeria) served in other capacities.",
+"answer": 0,
+"explanation": "Adebayo Adedeji was never Secretary-General of the OAU. He was head of the United Nations Economic Commission for Africa. Diallo Telli (1964 to 1972), Edem Kodjo (1978 to 1983) and Ide Oumarou (1985 to 1989) all held the office.",
 "picture": ""
 },
 {
@@ -64871,27 +64429,6 @@
 ],
 "answer": 0,
 "explanation": "The first Non-Aligned Movement (NAM) conference was held in Belgrade, Yugoslavia (now Serbia) in 1961, with 25 countries attending.",
-"picture": ""
-},
-{
-"id": "GOV-JAMB-399",
-"exam": "JAMB",
-"year": "1990",
-"school": "",
-"department": "",
-"topic": "Governance & Democracy",
-"level": "easy",
-"passage": "",
-"instruction": "",
-"question": "Which of these countries is NOT a member of the Commonwealth of Nations?",
-"options": [
-"Papua New Guinea",
-"Sri-Lanka",
-"Grenada",
-"Rwanda"
-],
-"answer": 3,
-"explanation": "Rwanda is not a member of the Commonwealth (it joined later in 2009, but at the time of this question was not a member). Papua New Guinea, Sri Lanka, and Grenada are Commonwealth members.",
 "picture": ""
 },
 {
@@ -93200,7 +92737,7 @@
 "Birth"
 ],
 "answer": 0,
-"explanation": "Citizenship is acquired by birth, descent, naturalization, or registration. \"Nationalization\" is not a citizenship process. But the options list (a) Nationalization, (b) Naturalization, (c) Registration, (d) Birth. The exception is Nationalization. So correct should be (a). I'll correct: (a) Nationalization.",
+"explanation": "A person can become a citizen by birth, by registration or by naturalization. Nationalization is different: it is when the government takes over a private company.",
 "picture": ""
 },
 {
