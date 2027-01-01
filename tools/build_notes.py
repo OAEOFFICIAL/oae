@@ -1,12 +1,12 @@
 """Full-length notes, one page per topic. The words are in tools/notes/<topic>.py.
 Run: python3 tools/build_notes.py            (live pages)
      python3 tools/build_notes.py tenses out.html   (one file to check before it goes live)
-In the text, {words} are the subject (green) and [words] are the verb (yellow)."""
+In the text, {words} are the subject (green), [words] are the verb (yellow) and ~words~ are red."""
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path.insert(0, 'tools/notes')
-LIVE = ['concord']
-def m(t): return re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t))
+LIVE = ['concord', 'tenses', 'synonyms-and-antonyms']
+def m(t): return re.sub(r'~(.+?)~', r'<b class="op">\1</b>', re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t)))
 def ex(l):
     w = {'r': 'Right', 'w': 'Wrong'}
     return '<ul class="ex">' + ''.join(f'<li class="{k}"><i>{w[k]}</i><span>{m(t)}</span></li>' if k in w else f'<li><span>{m(t)}</span></li>' for k, t in l) + '</ul>' if l else ''
