@@ -335,10 +335,10 @@ document.addEventListener('DOMContentLoaded', () => {
         const { aggregate, meritCutoff, catchmentCutoff, verdict, chancePct, details, tips, uniName, courseName, state, channel, alternatives } = params;
 
         const verdictLabels = {
-            safe: { title: '✅ Safe — Merit Admission Likely', icon: 'fa-check', sub: 'Your score qualifies for direct merit admission' },
-            'catchment-safe': { title: '🏠 Safe via Catchment', icon: 'fa-home', sub: `Your state (${state}) grants you a catchment advantage` },
-            borderline: { title: '⚠️ Borderline — Consider Alternatives', icon: 'fa-exclamation', sub: 'You are within striking range but not guaranteed' },
-            unlikely: { title: '❌ Unlikely — Act Now', icon: 'fa-times', sub: 'Your score is significantly below cut-off' }
+            safe: { title: 'Safe — Merit Admission Likely', icon: 'fa-check', sub: 'Your score qualifies for direct merit admission' },
+            'catchment-safe': { title: 'Safe via Catchment', icon: 'fa-home', sub: `Your state (${state}) grants you a catchment advantage` },
+            borderline: { title: 'Borderline — Consider Alternatives', icon: 'fa-exclamation', sub: 'You are within striking range but not guaranteed' },
+            unlikely: { title: 'Unlikely — Act Now', icon: 'fa-times', sub: 'Your score is significantly below cut-off' }
         };
         const lbl = verdictLabels[verdict];
 

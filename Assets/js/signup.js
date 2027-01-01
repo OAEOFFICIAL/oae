@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // 2. Check if email already exists
     const userExists = users.find(u => u.email === email);
     if (userExists) {
-        showMsg("⚠️ An account with this email already exists. Please log in.");
+        showMsg("An account with this email already exists. Please log in.");
         return;
     }
     

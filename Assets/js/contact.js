@@ -158,7 +158,7 @@
       window.location.href = mailto;
 
       // Show success toast
-      showToast('Opening your email client… Thank you for reaching out! 🎉', 'success');
+      showToast('Opening your email client… Thank you for reaching out!', 'success');
 
       // Reset the form after short delay
       setTimeout(() => {

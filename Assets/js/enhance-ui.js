@@ -65,7 +65,7 @@ document.addEventListener('DOMContentLoaded', function() {
         '/gce/',
         '/exams/',
         '/quizzes/',
-        '/Syllabus/JAMB/index.htm',
+        '/jamb/syllabus/',
         '/notes/index.htm',
         '/admission/post-jamb/index.html',
         '/admission/aggregate-calculator/index.html',

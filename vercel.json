@@ -3,6 +3,141 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/Syllabus/JAMB/JambEnglishSyllabus.htm",
+      "destination": "/jamb/syllabus/english/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambMathematicsSyllabus.htm",
+      "destination": "/jamb/syllabus/mathematics/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambPhysicsSyllabus.htm",
+      "destination": "/jamb/syllabus/physics/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambChemistrySyllabus.htm",
+      "destination": "/jamb/syllabus/chemistry/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambBiologySyllabus.htm",
+      "destination": "/jamb/syllabus/biology/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambAgriculturalScienceSyllabus.htm",
+      "destination": "/jamb/syllabus/agricultural-science/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambComputerStudiesSyllabus.htm",
+      "destination": "/jamb/syllabus/computer-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambGeographySyllabus.htm",
+      "destination": "/jamb/syllabus/geography/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambPhysicalAndHealthEducationSyllabus.htm",
+      "destination": "/jamb/syllabus/physical-and-health-education/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambHomeEconomicsSyllabus.htm",
+      "destination": "/jamb/syllabus/home-economics/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambEconomicsSyllabus.htm",
+      "destination": "/jamb/syllabus/economics/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambGovernmentSyllabus.htm",
+      "destination": "/jamb/syllabus/government/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambCommerceSyllabus.htm",
+      "destination": "/jamb/syllabus/commerce/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambAccountingSyllabus.htm",
+      "destination": "/jamb/syllabus/accounts/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambLiteratureSyllabus.htm",
+      "destination": "/jamb/syllabus/literature/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambHistorySyllabus.htm",
+      "destination": "/jamb/syllabus/history/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambCRSSyllabus.htm",
+      "destination": "/jamb/syllabus/crs/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambIRSSyllabus.htm",
+      "destination": "/jamb/syllabus/irs/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambFineArtsSyllabus.htm",
+      "destination": "/jamb/syllabus/art/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambMusicSyllabus.htm",
+      "destination": "/jamb/syllabus/music/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambYorubaSyllabus.htm",
+      "destination": "/jamb/syllabus/yoruba/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambIgboSyllabus.htm",
+      "destination": "/jamb/syllabus/igbo/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambHausaSyllabus.htm",
+      "destination": "/jamb/syllabus/hausa/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambArabicSyllabus.htm",
+      "destination": "/jamb/syllabus/arabic/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/JAMB/JambFrenchSyllabus.htm",
+      "destination": "/jamb/syllabus/french/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus",
+      "destination": "/jamb/syllabus/",
+      "permanent": true
+    },
+    {
+      "source": "/Syllabus/:rest(.*)",
+      "destination": "/jamb/syllabus/",
+      "permanent": true
+    },
+    {
       "source": "/Exams/JAMB/Jamb-Process.htm",
       "destination": "/jamb/registration/",
       "permanent": false
@@ -280,11 +415,6 @@
     {
       "source": "/quizzes/waec/mock/",
       "destination": "/quizzes/papers/?exam=waec",
-      "permanent": false
-    },
-    {
-      "source": "/Syllabus/JAMB/JambCivicEducationSyllabus.htm",
-      "destination": "/Syllabus/JAMB/index.htm",
       "permanent": false
     },
     {

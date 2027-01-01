@@ -24,7 +24,7 @@
   // Alert under maintenance
   function alertMaintenance(name = '') {
     const title = name ? ` "${name}"` : '';
-    alert(`🚧 The section${title} is under maintenance. Coming soon!`);
+    alert(`The section${title} is under maintenance. Coming soon!`);
   }
 
   // Dropdown toggle for desktop Explore menu
