@@ -1,8 +1,8 @@
 """Question tags and reported speech. Edit the words here, then run: python3 tools/build_notes.py"""
 from __main__ import asker, ex, p, rules, sec, solve, steps, story, table, turn
 NAME, OLD = 'Question tags and reported speech', 'question-tags direct-and-reported-speech'
-TITLE = 'Question tags and reported speech: simple notes and 30 questions'
-DESC = 'Question tags and reported speech explained in very simple English for JAMB and WAEC students. Learn each rule with examples, try the exercises, then answer 30 questions.'
+TITLE = 'Question tags and reported speech: simple notes and 40 questions'
+DESC = 'Question tags and reported speech explained in very simple English for JAMB and WAEC students. Learn each rule with examples, try the exercises, then answer 40 questions.'
 LEAD = 'Two topics on one page. A <b>question tag</b> is the small question at the end of a sentence. <b>Reported speech</b> is how you tell people what somebody else said.'
 NEXT = '<a href="/quizzes/study-notes/english/concord/">Next: Concord</a>'
 HERO = '''<div class="play tagg"><p>Tap the right tag.</p><div class="see" aria-hidden="true"><div class="beam" id="bm"><span id="s1">+</span><span id="s2">?</span></div><div class="foot"></div></div><p class="sent" id="st" aria-live="polite">She is ready, <b id="tg">...</b></p><div class="opts" id="to"></div><p class="say" id="say" aria-live="polite"></p></div>
@@ -50,19 +50,38 @@ TAGS = [('The main rules', [
   [('r', 'Open the door, {will you}?'), ('r', 'Don\'t make noise, {will you}?')],
   'You may also hear "Open the door, won\'t you?" It sounds like a polite invitation. But after "Don\'t", use only "will you".',
   'Don\'t be late, ___?', 'Don\'t be late, {will you}?'),
- ('Be careful with have, had and \'d', 'Sometimes "have" is a helping verb. Sometimes it is the main verb.',
+ ('Be careful with have and had', 'Sometimes "have" is a helping verb. Sometimes it is the main verb.',
   [('r', 'You [have finished], {haven\'t you}? ("Have" is helping "finished".)'), ('r', 'You [have to] go, {don\'t you}? ("Have to" is the main verb, so we borrow "do".)'), ('r', 'You [had] a car, {didn\'t you}?'), ('r', 'You [had better] go, {hadn\'t you}?'), ('r', 'He [would rather] stay, {wouldn\'t he}?'), ('r', 'He [used to] smoke, {didn\'t he}?')],
-  'The short forms can trick you. "He<b>\'s</b> gone" means "He <b>has</b> gone", so the tag is "hasn\'t he?" "He<b>\'s</b> here" means "He <b>is</b> here", so the tag is "isn\'t he?"',
-  'She\'s eaten, ___? (isn\'t she/hasn\'t she)', 'She\'s eaten, {hasn\'t she}? It means "She has eaten".')])]
+  'If you can put another verb immediately after "have", as in "have <b>finished</b>", it is a helping verb. If not, borrow do, does or did.',
+  'She had a baby last year, ___? (hadn\'t she/didn\'t she)', 'She had a baby last year, {didn\'t she}? Here "had" is the main verb.'),
+ ('Short forms that trick you', 'In short forms, \'s and \'d can each mean two different things. Open them up first, then choose the tag.',
+  table(['Short form', 'Open it up', 'The tag'], [('He\'s here', 'He <b>is</b> here', '{isn\'t he?}'), ('He\'s gone', 'He <b>has</b> gone', '{hasn\'t he?}'), ('She\'d like tea', 'She <b>would</b> like tea', '{wouldn\'t she?}'), ('She\'d left', 'She <b>had</b> left', '{hadn\'t she?}')]),
+  'How do you know? Look at the next word. After "has" and "had", you see the third form of the verb, like "gone" and "left". After "would", you see the simple verb, like "like" and "go".',
+  'She\'s eaten, ___? (isn\'t she/hasn\'t she)', 'She\'s eaten, {hasn\'t she}? It means "She has eaten".'),
+ ('Must, should, need and "I think"', 'These are less common, but examiners like them.',
+  [('r', 'We [must] go, {mustn\'t we}?'), ('r', 'He [should] rest, {shouldn\'t he}?'), ('r', 'You [needn\'t] worry, {need you}?'), ('r', 'They [need to] leave, {don\'t they}? (Here "need to" is a main verb.)')],
+  'When a sentence begins with "I think" or "I believe", the tag follows the <b>other</b> part, because that is the real news.',
+  [('r', 'I think [he is] sick, {isn\'t he}?'), ('w', 'I think he is sick, don\'t I?'), ('r', 'I don\'t think [he is] sick, {is he}?')],
+  'You should apologise, ___?', 'You should apologise, {shouldn\'t you}?'),
+ ('How to answer a question tag', 'This one confuses many of us. Don\'t answer the tag. Answer the <b>truth</b>. If it happened, say yes. If it didn\'t, say no.',
+  [('e', '<b>Question:</b> You haven\'t eaten, have you?'), ('r', '{No, I haven\'t.} (You have not eaten.)'), ('r', '{Yes, I have.} (You have eaten.)'), ('w', 'Yes, I haven\'t.'), ('w', 'No, I have.')],
+  'In many of our languages, we say "yes" to mean "yes, you are right, I haven\'t". In English, you can\'t mix them. "Yes" goes with "I have". "No" goes with "I haven\'t".',
+  'You don\'t smoke, do you? (You don\'t smoke.) What is your answer?', '{No, I don\'t}.')])]
 REP = [('What changes', [
  ('Direct speech and reported speech', 'There are two ways to tell people what Ada said.',
   [('e', '<b>Direct speech:</b> Ada said, "I am tired." {These are her exact words.}'), ('e', '<b>Reported speech:</b> Ada said that she was tired. {You are telling us in your own words.}')],
   'In reported speech, we remove the quotation marks. We often add "that". And some words change, because you are speaking now, and she spoke before.',
   'Which one is reported speech? (a) He said, "I am hungry." (b) He said that he was hungry.', '(b) is {reported speech}. It has no quotation marks.'),
+ ('How to write direct speech', 'When you write somebody\'s exact words, the marks are important. Look at this sentence carefully:',
+  [('e', 'Ada said<b>,</b> <b>"</b><b>I</b> am going home<b>."</b>')],
+  'There are four things to see: a comma after "said", quotation marks to open and close, a capital letter for the first word she spoke, and the full stop <b>inside</b> the marks.',
+  [('e', 'You can also put her words first: "I am going home," Ada said.'), ('e', 'If it is a question, keep the question mark: "Where are you going?" Ada asked.')],
+  'Correct this: Musa said "the bus is here".', 'Musa said{,} "{T}he bus is here{.}" It needs a comma, a capital letter, and the full stop inside.'),
  ('The verb takes one step back', 'If the reporting verb is in the past, like "said" or "told", the other verbs move one step back into the past.',
   table(['She said', 'We report'], [('am, is, are', '{was, were}'), ('play, plays', '{played}'), ('is playing', '{was playing}'), ('has played', '{had played}'), ('played', '{had played}'), ('will', '{would}'), ('can', '{could}'), ('may', '{might}'), ('must', '{had to}, or must')]),
   [('e', '"I [live] in Jos," he said. He said that he {lived} in Jos.'), ('e', '"I [will] help you," she told me. She told me that she {would} help me.')],
   'Think of a staircase. Each verb goes down one step. "Had played" is already at the bottom, so it stays there.',
+  'You don\'t need to memorise the whole table in one day. Start with these three, because you will meet them most: <b>is</b> becomes <b>was</b>, <b>will</b> becomes <b>would</b>, and <b>has</b> becomes <b>had</b>.',
   '"I have finished," Musa said. Musa said that he ___ finished.', 'Musa said that he {had} finished.'),
  ('The people change', 'Ask, "Who is speaking? Who is listening?" Then change the pronouns to match.',
   [('e', 'Obi said, "[I] love [my] school." Obi said that {he} loved {his} school.'), ('e', 'She told me, "[You] are late." She told me that {I} was late.'), ('e', 'They said, "[We] need help." They said that {they} needed help.')],
@@ -76,7 +95,8 @@ REP = [('What changes', [
  ('Reporting a question', 'When you report a question, it is no longer a question. So remove the question mark, and use the normal order: subject first, then the verb.',
   [('e', '"Where [do you live]?" he asked me.'), ('r', 'He asked me where {I lived}.'), ('w', 'He asked me where did I live.'), ('w', 'He asked me where I lived?')],
   'If the answer to the question is yes or no, use <b>if</b> or <b>whether</b>.',
-  [('e', '"Are you hungry?" she asked. She asked {if} I was hungry.')],
+  [('e', '"Are you hungry?" she asked. She asked {if} I was hungry.'), ('e', '"[Do you] like yam?" he asked. He asked {whether} I {liked} yam.'), ('e', '"[Did she] call?" he asked. He asked {if} she {had called}.')],
+  'Look at the last two. "Do" and "did" disappear. They were only there to make a question.',
   '"What is your name?" he asked her. He asked her what ___. (was her name/her name was)', 'He asked her what {her name was}. The subject comes first.'),
  ('Reporting an order or a request', 'Use <b>to</b> and the verb. If the order has "don\'t", use <b>not to</b>.',
   [('e', '"Sit down," he told us. He told us {to sit} down.'), ('e', '"Don\'t run," she told me. She told me {not to run}.'), ('e', '"Please help me," he said. He {begged} me {to help} him.')],
@@ -91,29 +111,43 @@ REP = [('What changes', [
  ('Suggestions and wishes', 'For "Let\'s", use <b>suggested</b>. For greetings and feelings, use a verb that says what the person did.',
   [('e', '"Let\'s go home," Ada said. Ada {suggested going} home. Or: Ada {suggested that they should go} home.'), ('e', '"Congratulations!" he told me. He {congratulated} me.'), ('e', '"What a big snake!" she said. She {exclaimed that it was} a big snake.')],
   'Be careful. We never say "suggested to go".',
-  '"Let\'s play football," he said. He suggested ___ football. (playing/to play)', 'He suggested {playing} football.')])]
+  '"Let\'s play football," he said. He suggested ___ football. (playing/to play)', 'He suggested {playing} football.'),
+ ('When there are two sentences', 'Sometimes the person says two or three things. Join them with words like "and", "and added that", "but" or "because".',
+  [('e', '"I am tired. I want to sleep," Ada said.'), ('r', 'Ada said that she was tired {and that} she wanted to sleep.'), ('e', '"The gate is locked. Where is the key?" he asked.'), ('r', 'He said that the gate was locked {and asked} where the key was.')],
+  'In the second one, the first part is a statement, and the second part is a question. So we need two reporting verbs: "said" and "asked".',
+  '"I am hungry. Is there any food?" Obi said. Obi said that he was hungry and ___ there was any food. (said that/asked if)', 'Obi said that he was hungry and {asked if} there was any food.'),
+ ('From reported speech back to direct speech', 'An exam can turn the question around. Then you do everything in reverse. Go <b>up</b> the staircase.',
+  [('e', '<b>Reported:</b> She said that she would travel the next day.'), ('e', '<b>Direct:</b> She said, "{I will} travel {tomorrow}."')],
+  'Was becomes is, would becomes will, and "the next day" becomes "tomorrow". "She" becomes "I" again, because she is speaking for herself.',
+  'He said that he was sick. What were his exact words?', 'He said, "{I am sick}."')])]
 BODY = (
  sec('Part 1: Question tags', 'You use question tags every day. When you say, "You\'re coming, abi?", the word "abi" is doing the work of a tag. You want the other person to agree with you.',
   'In English, one word is not enough. The tag must match the sentence:', ex([('r', 'You are coming, {aren\'t you}?'), ('r', 'He is coming, {isn\'t he}?'), ('w', 'You are coming, isn\'t it?')]),
-  'Many people put "isn\'t it" at the end of every sentence. It is only correct when the sentence has "is" and talks about a thing: "It <b>is</b> hot, isn\'t it?"',
+  'Many people put "isn\'t it" at the end of every sentence. It is correct only when the sentence has "is" and its subject is a thing or an idea: "It <b>is</b> hot, isn\'t it?"',
   turn('Is this correct? "They are your friends, isn\'t it?"', '{No}. They are your friends, {aren\'t they}?'))
  + sec('Three steps for every tag', steps([('Is the sentence yes or no?', 'The tag will be the opposite. Look for hidden "no" words like "never" and "hardly".'), ('Which helping verb can you see?', 'Use it again. If there is none, borrow do, does or did.'), ('Who is the sentence about?', 'Change the name to a pronoun, and put it last.')]),
   ex([('e', '<b>Try it:</b> Your sister speaks French, ___?<br><b>1.</b> It says yes, so the tag says no.<br><b>2.</b> "Speaks" has no helping verb, so borrow "does": doesn\'t.<br><b>3.</b> Your sister is "she".<br>The tag is {doesn\'t she}?')]))
- + sec('Nine rules for question tags', 'Read one rule, answer the question under it, then go to the next.', rules(TAGS), id='tags')
+ + sec('Twelve rules for question tags', 'Read one rule, answer the question under it, then go to the next.', rules(TAGS), id='tags')
+ + sec('Twelve tags to practise', 'Cover the second column. Say the tag aloud, then check it. Do this every day for one week, and tags will become easy.', table(['The sentence', 'The tag'], [('It is raining,', '{isn\'t it?}'), ('You weren\'t there,', '{were you?}'), ('Ada and Obi are friends,', '{aren\'t they?}'), ('Your mother cooks well,', '{doesn\'t she?}'), ('The boys broke it,', '{didn\'t they?}'), ('We shouldn\'t go,', '{should we?}'), ('He rarely talks,', '{does he?}'), ('That was your phone,', '{wasn\'t it?}'), ('There were no seats,', '{were there?}'), ('Everybody has left,', '{haven\'t they?}'), ('I am early,', '{aren\'t I?}'), ('Let\'s pray,', '{shall we?}')]))
  + sec('Part 2: Reported speech', 'Your mother sends you to your uncle. She says, "I will come tomorrow." When you get there, do you tell him, "I will come tomorrow"? No! He will think that <b>you</b> are the one coming. You say, "She said that she would come the next day."',
   'That is reported speech. You carry somebody\'s message, and you change a few words so that the meaning stays correct. Four things may change:', ex([('e', '<b>The verb:</b> will becomes {would}'), ('e', '<b>The person:</b> I becomes {she}'), ('e', '<b>The time:</b> tomorrow becomes {the next day}'), ('e', '<b>The place:</b> here becomes {there}')]),
   'If you report it on the same day, you can still say "tomorrow". But in an exam, change it, unless the question tells you something different.')
- + sec('Nine rules for reported speech', 'Go slowly here. If one rule is hard, read its examples aloud.', rules(REP, 9), id='reported')
+ + sec('Twelve rules for reported speech', 'Go slowly here. If one rule is hard, read its examples aloud.', rules(REP, 12), id='reported')
  + sec('Watch one sentence change', 'Let us change this sentence one step at a time:', table(['Step', 'The sentence'], [('Direct', 'Emeka said, "I will see you here tomorrow."'), ('Remove the marks', 'Emeka said that ...'), ('Change the person', 'Emeka said that {he} ... see {me} ...'), ('Change the verb', 'Emeka said that he {would} see me ...'), ('Change the place', 'Emeka said that he would see me {there} ...'), ('Change the time', 'Emeka said that he would see me there {the next day}.')]))
- + sec('Let us solve six together', 'Cover the steps with your hand first, and try each one yourself.', solve([
+ + sec('Better words than "said"', 'A good report does not use "said" every time. These verbs tell us <b>how</b> the person spoke. Look at what comes after each one.', table(['Direct speech', 'Reported speech'], [('"I broke the plate."', 'He {admitted breaking} the plate.'), ('"I didn\'t steal it."', 'He {denied stealing} it.'), ('"I won\'t go."', 'She {refused to go}.'), ('"I will pay you back."', 'He {promised to pay} me back.'), ('"I will carry it for you."', 'She {offered to carry} it for me.'), ('"You should see a doctor."', 'He {advised me to see} a doctor.'), ('"Don\'t forget your pen."', 'She {reminded me to take} my pen.'), ('"Don\'t swim there. It is deep."', 'He {warned us not to swim} there.'), ('"Come to my party."', 'She {invited me to} her party.'), ('"You stole my money!"', 'He {accused me of stealing} his money.'), ('"I am sorry I am late."', 'She {apologised for being} late.'), ('"If you shout, I will punish you."', 'He {threatened to punish} me if I shouted.')]),
+  turn('"I will help you," Tunde said. Which is better: "Tunde offered to help me" or "Tunde offered helping me"?', '"Tunde {offered to help} me." After "offer", use "to".'))
+ + sec('Common mistakes', 'Read the wrong one, find the problem, then read the correct one.', table(['Wrong', 'Correct'], [('~You are coming, isn\'t it?~', 'You are coming, {aren\'t you}?'), ('~He don\'t like it, does he?~', 'He {doesn\'t} like it, does he?'), ('~She never calls, doesn\'t she?~', 'She never calls, {does she}?'), ('~He asked me what is my name.~', 'He asked me what {my name was}.'), ('~He said me to go.~', 'He {told} me to go.'), ('~She asked that if I was coming.~', 'She asked {if} I was coming.'), ('~He suggested me to rest.~', 'He {suggested that I should rest}.'), ('~He told me that don\'t cry.~', 'He told me {not to cry}.')]))
+ + sec('Let us solve eight together', 'Cover the steps with your hand first, and try each one yourself.', solve([
   ('The children hardly sleep in the afternoon, ___?<br>A.&nbsp;don\'t they &nbsp; B.&nbsp;do they<br>C.&nbsp;isn\'t it &nbsp; D.&nbsp;did they', ['"Hardly" already means no, so the tag says yes. A is out.', '"Sleep" is in the present and has no helping verb. I borrow "do".', 'The children are "they".', 'The answer is B, {do they}?']),
   ('Let\'s invite the principal, ___?<br>A.&nbsp;will we &nbsp; B.&nbsp;don\'t we<br>C.&nbsp;shall we &nbsp; D.&nbsp;let us', ['"Let\'s" is one of the special ones.', 'It always takes "shall we".', 'The answer is C, {shall we}?']),
   ('Your uncle used to live in Kano, ___?<br>A.&nbsp;usedn\'t he &nbsp; B.&nbsp;wasn\'t he<br>C.&nbsp;doesn\'t he &nbsp; D.&nbsp;didn\'t he', ['"Used to" talks about the past.', 'There is no helping verb, so I borrow "did". The sentence says yes, so the tag says no.', 'The answer is D, {didn\'t he}?']),
   ('"Where are you going?" he asked me. In reported speech:<br>A.&nbsp;He asked me where was I going.<br>B.&nbsp;He asked me where I was going.<br>C.&nbsp;He asked me where are you going.<br>D.&nbsp;He asked me where I am going.', ['It is a report now, so the subject comes before the verb: "I was", not "was I". A is out.', '"Are" goes one step back to "was". C and D are out.', 'The answer is B.']),
   ('"I bought this phone last week," she said. In reported speech:<br>A.&nbsp;She said that she had bought that phone the week before.<br>B.&nbsp;She said that I bought that phone last week.<br>C.&nbsp;She said that she has bought this phone the week before.<br>D.&nbsp;She said that she would buy that phone the next week.', ['"Bought" takes one step back: "had bought".', '"I" becomes "she", "this" becomes "that", and "last week" becomes "the week before".', 'The answer is A.']),
-  ('"Don\'t open the door," my father told us. In reported speech:<br>A.&nbsp;My father told us to don\'t open the door.<br>B.&nbsp;My father told us don\'t open the door.<br>C.&nbsp;My father told us not to open the door.<br>D.&nbsp;My father said us not to open the door.', ['It is an order with "don\'t", so I need "not to".', 'D has "not to", but "said us" is wrong.', 'The answer is C.'])]))
+  ('"Don\'t open the door," my father told us. In reported speech:<br>A.&nbsp;My father told us to don\'t open the door.<br>B.&nbsp;My father told us don\'t open the door.<br>C.&nbsp;My father told us not to open the door.<br>D.&nbsp;My father said us not to open the door.', ['It is an order with "don\'t", so I need "not to".', 'D has "not to", but "said us" is wrong.', 'The answer is C.']),
+  ('I don\'t think she will come, ___?<br>A.&nbsp;do I &nbsp; B.&nbsp;don\'t I<br>C.&nbsp;will she &nbsp; D.&nbsp;won\'t she', ['The sentence begins with "I don\'t think", so the tag follows the other part: "she will come".', 'The helping verb is "will". The person is "she".', 'The real meaning is "she will not come". It says no, so the tag says yes.', 'The answer is C, {will she}?']),
+  ('"Did you lock the gate?" my father asked me. In reported speech:<br>A.&nbsp;My father asked me did I lock the gate.<br>B.&nbsp;My father asked me if I had locked the gate.<br>C.&nbsp;My father asked me that I locked the gate.<br>D.&nbsp;My father asked me if had I locked the gate.', ['The answer to the question is yes or no, so I need "if" or "whether". A and C are out.', 'D has "if", but the order is wrong: "had I".', '"Did lock" takes one step back: "had locked".', 'The answer is B.'])]))
  + sec('Choose the right words in this story', 'Tap the words that fit.', story('Yesterday, Kunle told me that he (was*/is) hungry. He asked me if I (had*/have) any food. I said that I (would*/will) cook rice. He told me (not to*/to don\'t) worry. Then he asked me where the kitchen (was*/is). "You can cook, (can\'t you*/isn\'t it)?" I said. "I have never cooked before," he replied. "But it isn\'t hard, (is it*/isn\'t it)?" I laughed. "Let\'s do it together, (shall we*/will you)?"'))
- + sec('The whole note in one table', 'Take a screenshot and read it again before your exam.', table(['If you see', 'Remember'], [('a "yes" sentence', 'a "no" tag'), ('a "no" sentence', 'a "yes" tag'), ('never, hardly, few, nobody', 'These already mean no.'), ('no helping verb', 'Borrow do, does or did.'), ('I am', 'aren\'t I?'), ('Let\'s', 'shall we?'), ('an order', 'will you?'), ('said, told', 'The verb goes one step back.'), ('a reported question', 'Subject first. No question mark.'), ('a yes or no question', 'Use "if" or "whether".'), ('an order, reported', 'to go, not to go'), ('something always true', 'The verb can stay the same.')], 'sum')))
+ + sec('The whole note in one table', 'Take a screenshot and read it again before your exam.', table(['If you see', 'Remember'], [('a "yes" sentence', 'a "no" tag'), ('a "no" sentence', 'a "yes" tag'), ('never, hardly, few, nobody', 'These already mean no.'), ('no helping verb', 'Borrow do, does or did.'), ('I am', 'aren\'t I?'), ('Let\'s', 'shall we?'), ('an order', 'will you?'), ('I think he is', 'isn\'t he?'), ('the answer', 'Say the truth: "No, I haven\'t."'), ('said, told', 'The verb goes one step back.'), ('a reported question', 'Subject first. No question mark.'), ('a yes or no question', 'Use "if" or "whether".'), ('an order, reported', 'to go, not to go'), ('something always true', 'The verb can stay the same.')], 'sum')))
 _q = asker(8)
 def T(s, right, others, why): return _q(s + ', ___?', right, others.split('/'), why)
 def R(s, right, others, why): return _q(s, right, others, why)
@@ -148,4 +182,14 @@ QUIZ = [
  R('She told me that she ___ help me if she had time.', 'would', ['will', 'can', 'shall'], '"Told" is in the past, so "will" becomes "would".'),
  R('He said, "I must go now." In reported speech:', 'He said that he had to go then.', ['He said that I had to go now.', 'He said that he must went then.', 'He said that he has to go now.'], '"Must" becomes "had to", "I" becomes "he", and "now" becomes "then".'),
  R('She\'s finished her food, ___?', 'hasn\'t she', ['isn\'t she', 'doesn\'t she', 'has she'], '"She\'s finished" means "She has finished". So the helping verb is "has".'),
+ T('We must hurry', 'mustn\'t we', 'must we/don\'t we/isn\'t it', 'The helping verb is "must", and the sentence says yes.'),
+ T('I think Bayo is angry', 'isn\'t he', 'don\'t I/is he/doesn\'t he', 'After "I think", the tag follows the other part: "Bayo is angry".'),
+ T('He\'d rather stay at home', 'wouldn\'t he', 'hadn\'t he/didn\'t he/would he', '"He\'d rather" means "He would rather".'),
+ R('"You haven\'t paid, have you?" You have not paid. What is the correct answer?', 'No, I haven\'t.', ['Yes, I haven\'t.', 'No, I have.', 'Yes, I didn\'t.'], 'Answer the truth. You have not paid, so say "No, I haven\'t."'),
+ R('"Did you see my dog?" she asked him. In reported speech:', 'She asked him if he had seen her dog.', ['She asked him did he see her dog.', 'She asked him if he has seen my dog.', 'She asked him that he had seen her dog.'], 'Use "if" for a yes or no question. "Did see" becomes "had seen", and "my" becomes "her".'),
+ R('"I didn\'t take the money," Femi said. Femi ___ the money.', 'denied taking', ['denied to take', 'refused taking', 'admitted taking'], '"Deny" means to say that you didn\'t do it. It takes an -ing word.'),
+ R('"I will carry your bag," he told me. He ___ my bag.', 'offered to carry', ['offered carrying', 'suggested to carry', 'ordered me to carry'], 'He wanted to help, so he offered. After "offer", use "to".'),
+ R('She said that she would come the next day. What were her exact words?', '"I will come tomorrow."', ['"She will come tomorrow."', '"I would come the next day."', '"I came yesterday."'], 'Go back up the staircase: would becomes will, she becomes I, and the next day becomes tomorrow.'),
+ R('Which sentence has the correct punctuation?', 'Ngozi said, "The food is ready."', ['Ngozi said "the food is ready".', 'Ngozi said, the food is ready.', 'Ngozi, said "The food is ready."'], 'You need a comma after "said", quotation marks, a capital letter, and the full stop inside the marks.'),
+ R('"The shop is closed. When does it open?" he said. He said that the shop was closed and ___.', 'asked when it opened', ['asked when did it open', 'said that when it opens', 'asked that it opened when'], 'The second part is a question, so use "asked". Then put the subject before the verb.'),
 ]

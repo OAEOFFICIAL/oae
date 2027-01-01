@@ -50,13 +50,20 @@ def gapq(P, k, n, right, others, why, rnd):
     s = next(x for t in P[k][1] for x in re.split(r'(?<=[.!?])\s+', t) if f'__{n}__' in x)
     s = re.sub(r'__(\d+)__', lambda g: '<b class="blank">?</b>' if int(g[1]) == n else f'<u>{right[int(g[1])]}</u>' if int(g[1]) < n else f'({g[1]})', s)
     o = [right[n], *others]; rnd.shuffle(o); return (f'Gap {n}. {s}', o, o.index(right[n]), why, k, n)
+def contents(h):
+    """Gives every section an id and lists them at the top of the page."""
+    n, l = iter(range(1, 99)), []
+    def f(x):
+        i = x[1] or f'sec{next(n)}'; l.append((i, x[2])); return f'<section id="{i}"><h2>{x[2]}</h2>'
+    h = re.sub(r'<section(?: id="?([^">]+)"?)?><h2>(.*?)</h2>', f, h)
+    return '<details class="toc"><summary>What is on this page</summary><ol>' + ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in l + [('test', 'Now test yourself')]) + '</ol></details>' + h
 def body(N):
     PS = getattr(N, 'PASS', []); js = lambda x: json.dumps(x, ensure_ascii=False).replace('<', chr(92) + 'u003c')
     for q in N.QUIZ:
         if PS and isinstance(q[5], list): assert q[5] and all(any(x in t for t in PS[q[4]][1]) for x in q[5]), q
     return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/english/">English notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
-<div class="w">{N.BODY}</div>
-<div class="quiz"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions in the JAMB style. They are not past {'passages' if PS else 'questions'}.</p>{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
+<div class="w">{contents(N.BODY)}</div>
+<div class="quiz" id="test"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions in the JAMB style. They are not past {'passages' if PS else 'questions'}.</p>{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
 <div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/english/">All English topics</a><a href="/quizzes/practice/?subject=english">Practise Use of English</a></div></main>
 <script type="application/json" id="qdata">{js([(ip(a), [ip(x) for x in b], c, m(d), *r) for a, b, c, d, *r in N.QUIZ])}</script>{f'<script type="application/json" id="pdata">{js([(t, [gaps(x) for x in l]) for t, l in PS])}</script>' if PS else ''}{N.SCRIPT}'''
 def build(name): N = importlib.import_module(name); return N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/english/{name}/', body(N), ['note'], ['note'])
