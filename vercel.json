@@ -283,6 +283,11 @@
       "permanent": false
     },
     {
+      "source": "/Syllabus/JAMB/JambCivicEducationSyllabus.htm",
+      "destination": "/Syllabus/JAMB/index.htm",
+      "permanent": false
+    },
+    {
       "source": "/notes/english/concord.htm",
       "destination": "/quizzes/study-notes/english/#concord-subject-verb-agreement",
       "permanent": false
