@@ -17,8 +17,6 @@ const pick=s=>{if(busy)return;busy=true;const g=G[i],ok=(s===g[2]),b=g[2]?$('gs'
  if(!still)w.animate([{transform:'none',opacity:1},{transform:`translate(${t.left+t.width/2-r.left-r.width/2}px,${t.top-r.top}px) scale(.4)`,opacity:0}],{duration:600,easing:'ease-in',fill:'forwards'});
  setTimeout(()=>{w.getAnimations().forEach(a=>a.cancel());b.setAttribute('aria-pressed','false');i++;if(i===G.length){$('say').textContent='You got '+right+' out of '+G.length+'. Starting again.';i=0;right=0}show();busy=false},still?1500:1900)};
 $('gs').onclick=()=>pick(1);$('ga').onclick=()=>pick(0);
-document.querySelectorAll('.cover').forEach(b=>{b.onclick=()=>{const k=b.nextElementSibling,h=k.classList.toggle('hid');b.setAttribute('aria-pressed',h);b.textContent=h?'Show the answers':'Hide the answers and test me';k.querySelectorAll('.open').forEach(x=>x.classList.remove('open'))}});
-document.addEventListener('click',e=>{const x=e.target.closest('.hid .mean b');if(x)x.classList.add('open')});
 }</script>'''
 def bank(l): return '<button type="button" class="cover" aria-pressed="false">Hide the answers and test me</button><div class="bank">' + ''.join(f'<article><h4>{w}</h4><p>{s}</p><div class="mean"><i>Same</i><span><b class="s">{a}</b></span><i>Opposite</i><span><b class="op">{b}</b></span></div></article>' for w, s, a, b in l) + '</div>'
 IDEAS = [('Finding the meaning', [

@@ -5,7 +5,7 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path.insert(0, 'tools/notes')
-LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze']
+LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech']
 def ip(t): return re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
 def hear(k):
     a = k[1].split('|'); w = re.sub('<.*?>', '', a[-1]); return f'<button type="button" class="hear" data-t="{w}" aria-label="Hear {w}">{a[0]}</button>'
@@ -31,6 +31,17 @@ def story(t):
     def pair(k): o = (k[1], k[2]) if next(n) else (k[2], k[1]); return f'<span class="ch" data-a="{e(k[1])}">' + ''.join(f'<button type="button">{x}</button>' for x in o) + '</span>'
     return '<div class="story">' + re.sub(r'\(([^()/]+)\*/([^()]+)\)', pair, t) + '</div><p class="tell" aria-live="polite"></p>'
 def sec(title, *parts, id=''): return f'<section{f" id={id}" if id else ""}><h2>{title}</h2>' + ''.join(x if x.startswith('<') else p(x) for x in parts) + '</section>'
+def steps(l): return '<ol class="steps">' + ''.join(f'<li><div><b class="q">{a}</b>{b}</div></li>' for a, b in l) + '</ol>'
+def bank(l):
+    """(word, sentence, meaning) cards with a button that covers the meanings."""
+    return '<button type="button" class="cover" aria-pressed="false">Hide the answers and test me</button><div class="bank">' + ''.join(f'<article><h4>{w}</h4><p>{s}</p><div class="mean"><i>Meaning</i><span><b class="s">{a}</b></span></div></article>' for w, s, a in l) + '</div>'
+def asker(seed):
+    """Makes questions. The right answer goes to A, B, C and D equally often."""
+    import random; r, pos = random.Random(seed), []
+    def q(s, right, others, why):
+        if not pos: pos.extend(r.sample(range(4), 4))
+        i = pos.pop(); o = r.sample(others, 3); o.insert(i, right); assert len(set(o)) == 4, s; return (s, o, i, why)
+    return q
 # a passage is (title, [paragraphs]); in a cloze passage __3__ is gap number 3
 def gaps(t): return re.sub(r'__(\d+)__', r'<b class="gp" data-g="\1">\1</b>', t)
 def passage(title, paras): return f'<div class="pass"><h3>{title}</h3>' + ''.join(f'<p>{gaps(x)}</p>' for x in paras) + '</div>'

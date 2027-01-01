@@ -43,6 +43,10 @@ const mark = () => { const l = list(), r = ids.every(x => l.includes(x)); d.setA
 d.onclick = () => { const l = list(), r = ids.every(x => l.includes(x)), rest = l.filter(x => !ids.includes(x)); try { localStorage.oaeEnglishRead = JSON.stringify(r ? rest : [...rest, ...ids]); } catch {} mark(); };
 mark();
 
+/* Word banks: hide the meanings, then tap one to see it. */
+document.querySelectorAll('.cover').forEach(b=>{b.onclick=()=>{const k=b.nextElementSibling,h=k.classList.toggle('hid');b.setAttribute('aria-pressed',h);b.textContent=h?'Show the answers':'Hide the answers and test me';k.querySelectorAll('.open').forEach(x=>x.classList.remove('open'))}});
+document.addEventListener('click',e=>{const x=e.target.closest('.hid .mean b');if(x)x.classList.add('open')});
+
 /* Words that speak. The voice belongs to the phone or computer, so a British voice is used when there is one. */
 const syn = window.speechSynthesis, hears = document.querySelectorAll('.hear');
 if (hears.length) {
