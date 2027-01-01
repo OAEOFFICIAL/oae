@@ -2,7 +2,7 @@
 from shell import page, e
 SEC = [
  ('Number and numeration', [('Number bases', 'number-bases'), ('Fractions, percentages and business maths', 'fractions-and-percentages'), ('Indices, logarithms and surds', 'indices-logarithms-and-surds'), ('Sets', 'sets')]),
- ('Algebra', [('Polynomials', ''), ('Variation', ''), ('Inequalities', ''), ('Progression: A.P. and G.P.', ''), ('Binary operations', ''), ('Matrices and determinants', '')]),
+ ('Algebra', [('Polynomials', 'polynomials'), ('Variation', 'variation'), ('Inequalities', 'inequalities'), ('Progression: A.P. and G.P.', 'progression'), ('Binary operations', 'binary-operations'), ('Matrices and determinants', 'matrices-and-determinants')]),
  ('Geometry and trigonometry', [('Angles, polygons and circles', ''), ('Mensuration', ''), ('Loci', ''), ('Coordinate geometry', ''), ('Trigonometry', '')]),
  ('Calculus', [('Differentiation', ''), ('Uses of differentiation', ''), ('Integration', '')]),
  ('Statistics', [('Charts and tables', ''), ('Mean, median and mode', ''), ('Range, variance and standard deviation', ''), ('Permutation and combination', ''), ('Probability', '')])]
