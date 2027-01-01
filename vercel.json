@@ -873,7 +873,7 @@
       "permanent": true
     },
     {
-      "source": "/admission/:name-cutoffs",
+      "source": "/admission/:name([a-z]+)-cutoffs",
       "destination": "/admission/cut-off-marks/",
       "permanent": true
     },
