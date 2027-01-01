@@ -107,7 +107,7 @@
 
   // Keep "All of the above" last, and never move options that the explanation calls by letter
   function shuffleOptions(q, rng) {
-    if (/\boptions?\s+\(?[A-E]\b/.test(q.e || '')) return q;
+    if (/\boptions?\s+\(?[A-E]\b|\([a-e]\)/i.test(q.e || '')) return q;
     const fixed = /\b(all|none|both|neither|any)\b.*\b(above|these|options)\b/i;
     // JAMB now gives four options, so an old question with five loses one wrong option
     let idx = q.o.map((_, i) => i);

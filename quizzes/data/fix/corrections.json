@@ -1,0 +1,881 @@
+{
+ "rows": [
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-108",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "A"
+   },
+   "set": {
+    "Answer": "B"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-124",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "A"
+   },
+   "set": {
+    "Answer": "B"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-173",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "B"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-223",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "A"
+   },
+   "set": {
+    "Answer": "C"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-227",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "A"
+   },
+   "set": {
+    "Answer": "D"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-237",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "A"
+   },
+   "set": {
+    "Answer": "D"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-244",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "B"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-366",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "A"
+   },
+   "set": {
+    "Answer": "B"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-369",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "D"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-374",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "A"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-378",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "D"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-380",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "D"
+   },
+   "set": {
+    "Answer": "B"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-381",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B"
+   },
+   "set": {
+    "Answer": "C"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-091",
+   "why": "No option was right",
+   "was": {
+    "B": "-1 and -5/2",
+    "Answer": "A",
+    "Explanation": "Multiply by 3(2r-1)(r+2): 6(r+2) - 5(2r-1)(r+2) = 3(2r-1). This simplifies to a quadratic giving r = -1 or r = 5/2."
+   },
+   "set": {
+    "B": "1 and -5/2",
+    "Answer": "B",
+    "Explanation": "Multiply every term by 3(2r-1)(r+2): 6(r+2) - 5(2r-1)(r+2) = 3(2r-1). Expand: 6r + 12 - 10r² - 15r + 10 = 6r - 3. So 10r² + 15r - 25 = 0. Divide by 5: 2r² + 3r - 5 = 0. Factorize: (2r + 5)(r - 1) = 0. So r = 1 or r = -5/2."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-175",
+   "why": "The letter was wrong and the square root was missing",
+   "was": {
+    "Question": "Make r the subject of S = 6/v - w/2.",
+    "Explanation": "S = 6/v - w/2 → 6/v = S + w/2 = (2S+w)/2 → v = 6 × 2/(2S+w) = 12/(2S+w)."
+   },
+   "set": {
+    "Question": "Make v the subject of S = √(6/v - w/2).",
+    "Explanation": "Square both sides: S² = 6/v - w/2. So 6/v = S² + w/2 = (2S²+w)/2. Turn both sides over: v/6 = 2/(2S²+w). So v = 12/(2S²+w)."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-335",
+   "why": "Removed: it needs a table that is not there.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: it needs a table that is not there."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-128",
+   "why": "Removed: the same question is at MATH-JAMB-041.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-041."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-195",
+   "why": "Removed: the same question is at MATH-JAMB-202.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-202."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-196",
+   "why": "Removed: the same question is at MATH-JAMB-203.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-203."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-197",
+   "why": "Removed: the same question is at MATH-JAMB-205.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-205."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-198",
+   "why": "Removed: the same question is at MATH-JAMB-206.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-206."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-199",
+   "why": "Removed: the same question is at MATH-JAMB-207.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-207."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-200",
+   "why": "Removed: the same question is at MATH-JAMB-208.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-208."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-338",
+   "why": "Removed: the same question is at MATH-JAMB-352.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-352."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "MATH-JAMB-087",
+   "why": "Removed: the same question is at MATH-JAMB-107.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the same question is at MATH-JAMB-107."
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-052",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B"
+   },
+   "set": {
+    "Answer": "A"
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-060",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "A"
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-111",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "A"
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-107",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B",
+    "Explanation": "Take moments about the lighter mass (40 g) end. Let distance from lighter mass to CG = x. Total mass = 100 g. 100x = 60 × 100 (since heavier mass is at 100 cm). 100x = 6000, x = 60 cm from lighter mass. That means 40 cm from heavier mass. Option C says 40 cm from heavier mass."
+   },
+   "set": {
+    "Answer": "C",
+    "Explanation": "Take moments about the 40 g end. Let x be the distance from it to the centre of gravity. Then 100x = 60 × 100, so x = 60 cm from the lighter mass. That is 100 - 60 = 40 cm from the heavier mass."
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-156",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "D",
+    "Explanation": "Work done = change in kinetic energy: F × d = ½mv² - 0. So F = (½mv²)/d = (0.5 × 0.04 × 500²)/50 = (0.5 × 0.04 × 250000)/50 = (0.5 × 10000)/50 = 5000/50 = 100 N. That gives 100 N. Option B is 100.0 N."
+   },
+   "set": {
+    "Answer": "B",
+    "Explanation": "Work done = change in kinetic energy: F × d = ½mv². So F = (½ × 0.04 × 500²)/50 = 5000/50 = 100 N."
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-210",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C"
+   },
+   "set": {
+    "Answer": "D"
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-309",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B",
+    "Explanation": "f = R/2 = -12 cm (convex mirror, f negative). m = -v/u = 1/3 (positive for virtual image) → v = u/3 (magnitude). Mirror formula: 1/f = 1/u + 1/v → 1/(-12) = 1/u + 3/u = 4/u → u = -48 cm (positive distance is 48 cm). v = 16 cm. Distance between object and image = u - v = 48 - 16 = 32 cm."
+   },
+   "set": {
+    "Answer": "D",
+    "Explanation": "For a convex mirror, f = -24/2 = -12 cm, and the image is behind the mirror, so v = -u/3. Mirror formula: 1/u + 1/v = 1/f, so 1/u - 3/u = -1/12. Then -2/u = -1/12, and u = 24 cm. The image is 24/3 = 8 cm behind the mirror. Distance between the object and its image = 24 + 8 = 32 cm."
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-174",
+   "why": "The explanation was wrong",
+   "was": {
+    "Explanation": "Magnification m = v/u = 4 (positive for virtual image in concave mirror when object is between pole and focus). So v = 4u = 4 × 2 = 8 cm. Mirror formula: 1/f = 1/u + 1/v = 1/2 + 1/8 = 4/8 + 1/8 = 5/8. So f = 8/5 = 1.6 cm. Radius R = 2f = 3.2 cm. That gives option B: 3.2 cm. But option A is 5.3 cm, B is 3.2 cm. So B."
+   },
+   "set": {
+    "Explanation": "The image of the tooth is magnified and upright, so it is virtual: v = -4u = -4 × 2 = -8 cm. Mirror formula: 1/f = 1/u + 1/v = 1/2 - 1/8 = 3/8. So f = 8/3 = 2.67 cm. Radius of curvature = 2f = 5.3 cm."
+   }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-020",
+   "why": "The question had 1 A instead of 10 A",
+   "was": {
+    "Question": "A milliammeter with full scale deflection of 100 mA has an internal resistance of 5 ohms. It would be converted to an ammeter with a full scale deflection of 1 A by connecting a resistance of:",
+    "Explanation": "To convert a galvanometer to an ammeter, connect a shunt resistor in parallel. Ig = 0.1 A, I = 1 A, so Ishunt = I - Ig = 0.9 A. Voltage across galvanometer = Ig × Rg = 0.1 × 5 = 0.5 V. Shunt resistance Rshunt = V/Ishunt = 0.5/0.9 = 5/9 ≈ 0.5556 ohm. The option 5/99 ≈ 0.0505 ohm in parallel is the closest match given the options, though the exact value is 5/9 ohm."
+   },
+   "set": {
+    "Question": "A milliammeter with full scale deflection of 100 mA has an internal resistance of 5 ohms. It would be converted to an ammeter with a full scale deflection of 10 A by connecting a resistance of:",
+    "Explanation": "Connect a small resistance (a shunt) in parallel. The meter takes 0.1 A, so the shunt must take 10 - 0.1 = 9.9 A. Voltage across the meter = 0.1 × 5 = 0.5 V. Resistance of the shunt = 0.5/9.9 = 5/99 ohm."
+   }
+  },
+  {
+   "tab": "Chemistry",
+   "id": "CHEM-JAMB-0006",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C",
+    "Explanation": "Mass of hydrate = 14.98g - 10.00g = 4.98g. Mass of anhydrous salt = 13.54g - 10.00g = 3.54g. Mass of water lost = 4.98g - 3.54g = 1.44g. Molar mass of CuSO4 = 63.5 + 32 + (16×4) = 159.5 g/mol. Moles of CuSO4 = 3.54g / 159.5 g/mol = 0.0222 mol. Molar mass of H2O = 18 g/mol. Moles of H2O lost = 1.44g / 18 g/mol = 0.08 mol. Ratio of moles H2O lost to moles CuSO4 = 0.08 / 0.0222 ≈ 3.6. Since the salt is pentahydrate (5 H2O), and approximately 3 molecules were lost, 2 molecules remain. The question asks how many were lost, so answer is 3."
+   },
+   "set": {
+    "Answer": "D",
+    "Explanation": "Mass of CuSO4.5H2O = 14.98 - 10.00 = 4.98 g. Mass of water lost = 14.98 - 13.54 = 1.44 g. Molar mass of CuSO4.5H2O = 159.5 + 90 = 249.5 g/mol, so moles of the salt = 4.98/249.5 = 0.02. Moles of water lost = 1.44/18 = 0.08. Ratio = 0.08/0.02 = 4. So 4 molecules of water were lost, and CuSO4.H2O is left."
+   }
+  },
+  {
+   "tab": "Accounting",
+   "id": "ACC-JAMB-018",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B",
+    "Explanation": "LIFO assumes last items purchased are sold first. Total units available = 3,000 + 15,000 + 25,000 = 43,000 units. Total sales = 13,000 + 28,000 = 41,000 units. Closing stock = 2,000 units. Under LIFO, closing stock comes from earliest purchases: 2,000 units @ N3.00 = N6,000. (Note: The correct answer according to the source is N7,600, which may use a different LIFO application method - periodic vs perpetual.)"
+   },
+   "set": {
+    "Answer": "C",
+    "Explanation": "Units bought and brought forward = 3,000 + 15,000 + 25,000 = 43,000. Units sold = 13,000 + 28,000 = 41,000. Closing stock = 2,000 units. In LIFO the newest stock is sold first, so the units left are the oldest ones: 2,000 × N3.00 = N6,000."
+   }
+  },
+  {
+   "tab": "Government",
+   "id": "GOV-JAMB-297",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B",
+    "Explanation": "Ide Oumaro has not been Secretary-General of the OAU. Secretaries-General included Diallo Telli (Guinea), Edem Kodjo (Togo), and Adebayo Adedeji (Nigeria) served in other capacities."
+   },
+   "set": {
+    "Answer": "A",
+    "Explanation": "Adebayo Adedeji was never Secretary-General of the OAU. He was head of the United Nations Economic Commission for Africa. Diallo Telli (1964 to 1972), Edem Kodjo (1978 to 1983) and Ide Oumarou (1985 to 1989) all held the office."
+   }
+  },
+  {
+   "tab": "Government",
+   "id": "GOV-JAMB-293",
+   "why": "Removed: Gabon joined the Commonwealth in 2022, so no option is right now.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: Gabon joined the Commonwealth in 2022, so no option is right now."
+   }
+  },
+  {
+   "tab": "Government",
+   "id": "GOV-JAMB-399",
+   "why": "Removed: Rwanda joined the Commonwealth in 2009, so no option is right now.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: Rwanda joined the Commonwealth in 2009, so no option is right now."
+   }
+  },
+  {
+   "tab": "Biology",
+   "id": "BIO-JAMB-101",
+   "why": "Removed: the answer and the explanation need to be checked in a textbook.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the answer and the explanation need to be checked in a textbook."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-072",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "B",
+    "Explanation": "Sum of interior angles of a pentagon = (5 - 2)×180 = 540°. So x + 2x + (x+60) + (x+10) + (x-10) = 540 → (x+2x+x+x+x) = 6x, constants: 60+10-10 = 60. So 6x + 60 = 540 → 6x = 480 → x = 80. But option (d) is 80. Let's check: 6x+60=540 → 6x=480 → x=80. So (d) 80 is correct. I'll go with (d) 80."
+   },
+   "set": {
+    "Answer": "D",
+    "Explanation": "The angles of a pentagon add up to (5 - 2) × 180 = 540°. So x + 2x + (x + 60) + (x + 10) + (x - 10) = 540. Then 6x + 60 = 540, 6x = 480 and x = 80."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-086",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C",
+    "Explanation": "Linear sequence = arithmetic progression. T₃ = a + 2d = 16, T₆ = a + 5d = 34. Subtract: 3d = 18 → d = 6. Then a + 12 = 16 → a = 4. Sum of first 6 terms = n/2 [2a + (n-1)d] = 3 [8 + 5×6] = 3 (8+30) = 3×38 = 114. But option (d) is 114. Maybe they want sum of first 3 terms? No. That is 114. Option (d). So (d) is correct."
+   },
+   "set": {
+    "Answer": "D",
+    "Explanation": "T₃ = a + 2d = 16 and T₆ = a + 5d = 34. Subtract: 3d = 18, so d = 6 and a = 4. Sum of the first 6 terms = 6/2 × (2 × 4 + 5 × 6) = 3 × 38 = 114."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-077",
+   "why": "The wrong option was marked",
+   "was": {
+    "Answer": "C",
+    "Explanation": "a = √3, b = √2. Then a² = 3, b² = 2, ab = √6. So a * b = 3 - 2 + √6 = 1 + √6. So (b) is correct. Possibly the operation has a minus: a² - b² - ab? Then 3-2-√6 = 1-√6."
+   },
+   "set": {
+    "Answer": "B",
+    "Explanation": "a = √3 and b = √2, so a² = 3, b² = 2 and ab = √6. Then a * b = 3 - 2 + √6 = 1 + √6."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-107",
+   "why": "34 was typed as 31",
+   "was": {
+    "Question": "17, 31, 51, 68, - (find next term)",
+    "Answer": "B",
+    "Explanation": "Find the pattern in differences: 31-17=14, 51-31=20, 68-51=17. The differences appear to follow a pattern: 14, 20, 17. If this alternates (14, 20, 17, 14, 20, 17...), the next difference would be 14. So 68 + 14 = 82. This matches option (c)."
+   },
+   "set": {
+    "Question": "17, 34, 51, 68, - (find next term)",
+    "Answer": "D",
+    "Explanation": "Each term is 17 more than the one before it. So the next term is 68 + 17 = 85."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-050",
+   "why": "Removed: the region and the turning axis are not clear, and no option fits.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the region and the turning axis are not clear, and no option fits."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-069",
+   "why": "Removed: 7π/8 is 157.5°, which is not in the options.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: 7π/8 is 157.5°, which is not in the options."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-095",
+   "why": "Removed: no option is right.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: no option is right."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-114",
+   "why": "Removed: the volume is πx³, which is not in the options.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the volume is πx³, which is not in the options."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-180",
+   "why": "Removed: k is 3, which is not in the options.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: k is 3, which is not in the options."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-314",
+   "why": "Removed: x is 4/3, which is not in the options.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: x is 4/3, which is not in the options."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-367",
+   "why": "Removed: cos 315° is √2/2, which is not in the options.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: cos 315° is √2/2, which is not in the options."
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-358",
+   "why": "Two options were the same",
+   "was": {
+    "C": "2/3 (duplicate)"
+   },
+   "set": {
+    "C": "3/2"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-372",
+   "why": "Two options were the same",
+   "was": {
+    "D": "(2,5) duplicate"
+   },
+   "set": {
+    "D": "(1, 9)"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-381",
+   "why": "Two options were the same",
+   "was": {
+    "C": "100° (duplicate)"
+   },
+   "set": {
+    "C": "80°"
+   }
+  },
+  {
+   "tab": "Mathematics",
+   "id": "unilag-mathematics-unilag-math-394",
+   "why": "Two options were the same",
+   "was": {
+    "C": "400 (duplicate)"
+   },
+   "set": {
+    "C": "4000"
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-060",
+   "why": "Removed: the question is not complete.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: the question is not complete."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-088",
+   "why": "Removed: two options are the same.",
+   "set": {
+    "Approved?": "No",
+    "Notes": "Removed: two options are the same."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-078",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "Agreement means harmony or consensus. The opposite is discord - disagreement. Accord and conformity are synonyms. Yes is not an antonym. So (c) is correct. Key Q78 = D (sequence 78:D). But Discord is C, not D. D is \"Yes\". That is wrong. I'll present key: (d) Yes."
+   },
+   "set": {
+    "Explanation": "Agreement means harmony, or having the same opinion. The opposite is discord, which means disagreement. Accord and conformity are close to it in meaning, and yes is not its opposite."
+   }
+  },
+  {
+   "tab": "General Paper",
+   "id": "unilag-general-paper-unilag-gen-232",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "Citizenship is acquired by birth, descent, naturalization, or registration. \"Nationalization\" is not a citizenship process. But the options list (a) Nationalization, (b) Naturalization, (c) Registration, (d) Birth. The exception is Nationalization. So correct should be (a). I'll correct: (a) Nationalization."
+   },
+   "set": {
+    "Explanation": "A person can become a citizen by birth, by registration or by naturalization. Nationalization is different: it is when the government takes over a private company."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "ENG-JAMB-056",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "'Contemporary' means living or occurring at the same time. 'Contemporaneous' is also correct but less common; the answer key shows D (contemporary)."
+   },
+   "set": {
+    "Explanation": "'Contemporary' means living or happening at the same time."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "ENG-JAMB-062",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "'Used to' (without 'be') indicates a past habit or state that is no longer true. The answer key shows C (used to)."
+   },
+   "set": {
+    "Explanation": "'Used to' (without 'be') tells us about a past habit that has now stopped."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "ENG-JAMB-132",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "The answer key indicates A is correct. However, note that 'Walking down the street' should modify 'the boy' not 'a car'."
+   },
+   "set": {
+    "Explanation": "'Walking down the street' tells us about the person who was walking. So the boy must come right after it. In option B the car would be the one walking, and option C needs 'a' before car."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-062",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "In Christian teaching, the blood of Jesus removes sin or curse. \"Curse\" is the appropriate word. \"Course\" is a path, \"cause\" is reason, \"calls\" is phone calls. So (c) is correct. Key Q12 = C."
+   },
+   "set": {
+    "Explanation": "In Christian teaching, the blood of Jesus removes sin or curse. \"Curse\" is the appropriate word. \"Course\" is a path, \"cause\" is reason, \"calls\" is phone calls. So (c) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-063",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Dear\" means loved or cherished. \"Dare\" means to have courage, \"there\" is a place, \"their\" is possessive. So (a) is correct. Key Q13 = A."
+   },
+   "set": {
+    "Explanation": "\"Dear\" means loved or cherished. \"Dare\" means to have courage, \"there\" is a place, \"their\" is possessive. So (a) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-064",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Outskirts\" means the outer parts of a town or city. \"Outstretch\" means to extend, \"outback\" refers to remote Australia, \"outbound\" means going out. So (a) is correct. Key Q14 = A."
+   },
+   "set": {
+    "Explanation": "\"Outskirts\" means the outer parts of a town or city. \"Outstretch\" means to extend, \"outback\" refers to remote Australia, \"outbound\" means going out. So (a) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-065",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "A mill is a machine for grinding grains. \"Meal\" is the ground product, \"mean\" is average or unkind, \"mail\" is postal service. So (b) is correct. Key Q15 = B."
+   },
+   "set": {
+    "Explanation": "A mill is a machine for grinding grains. \"Meal\" is the ground product, \"mean\" is average or unkind, \"mail\" is postal service. So (b) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-066",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "The phrase is \"rest in peace\". \"Peace\" is the correct word, singular. \"Pieces\" means parts. So (d) is correct. Key Q16 = D."
+   },
+   "set": {
+    "Explanation": "The phrase is \"rest in peace\". \"Peace\" is the correct word, singular. \"Pieces\" means parts. So (d) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-067",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "To match items means to pair or correspond them. \"March\" is a walk, \"mash\" is to crush, \"Mach\" is a speed unit. So (c) is correct. Key Q17 = C."
+   },
+   "set": {
+    "Explanation": "To match items means to pair or correspond them. \"March\" is a walk, \"mash\" is to crush, \"Mach\" is a speed unit. So (c) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-068",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Fair\" means reasonable or good. \"Fear\" is fright, \"fare\" is price or food, \"faire\" is archaic spelling. So (b) is correct. Key Q18 = B."
+   },
+   "set": {
+    "Explanation": "\"Fair\" means reasonable or good. \"Fear\" is fright, \"fare\" is price or food, \"faire\" is archaic spelling. So (b) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-069",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "The sentence likely means \"The problem is real and still unknown.\" \"Real\" means actual, \"still\" means continuing. Option (a) gives real/still. The others have \"reel\" (to stagger) or \"steel\" (metal) or \"steal\" (to take). So (a) is correct. Key Q19 = A."
+   },
+   "set": {
+    "Explanation": "The sentence likely means \"The problem is real and still unknown.\" \"Real\" means actual, \"still\" means continuing. Option (a) gives real/still. The others have \"reel\" (to stagger) or \"steel\" (metal) or \"steal\" (to take). So (a) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-070",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "The phrase is \"decently and in order\". It means done properly and systematically. \"Order\" is correct. Key Q20 = C."
+   },
+   "set": {
+    "Explanation": "The phrase is \"decently and in order\". It means done properly and systematically. \"Order\" is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-072",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "Awkward means uncomfortable, clumsy, or embarrassing. The opposite is comfortable. Embarrassed and ashamed are similar to awkward. Humor is unrelated. So (a) is correct. Key Q72 = A."
+   },
+   "set": {
+    "Explanation": "Awkward means uncomfortable, clumsy, or embarrassing. The opposite is comfortable. Embarrassed and ashamed are similar to awkward. Humor is unrelated. So (a) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-073",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "Ascend means to go up. The opposite is descend (to go down). Arise and incline both mean to go up or slope upward, so they are synonyms, not antonyms. Therefore (c) is correct. Key Q73 = C."
+   },
+   "set": {
+    "Explanation": "Ascend means to go up. The opposite is descend (to go down). Arise and incline both mean to go up or slope upward, so they are synonyms, not antonyms. Therefore (c) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-076",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "Tragedy is a serious event or drama with a sad ending. The opposite is comedy (humorous play) or humor. Sadness is similar to tragedy. So both humor and comedy are opposites. Option (d) includes both A and C. Key Q76 = D (since 76 is D in the sequence). So (d) is correct."
+   },
+   "set": {
+    "Explanation": "Tragedy is a serious event or drama with a sad ending. The opposite is comedy (humorous play) or humor. Sadness is similar to tragedy. So both humor and comedy are opposites. Option (d) includes both A and C."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-079",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "Counterfeit means fake or forged. The opposite is genuine (real, authentic). Fake is a synonym. So (b) is correct. Key Q79 = B (sequence 79:B). Yes."
+   },
+   "set": {
+    "Explanation": "Counterfeit means fake or forged. The opposite is genuine (real, authentic). Fake is a synonym. So (b) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-081",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Cut\" is an irregular verb. Its present tense is \"cut\" (I cut, you cut, he cuts). The base form is cut. \"Cutting\" is the present participle. \"Cuts\" is third person singular. \"Colt\" is a young horse. So (a) is correct. Key Q81 = A (from 81-90: ACBBDDBBDC, so 81=A)."
+   },
+   "set": {
+    "Explanation": "\"Cut\" is an irregular verb. Its present tense is \"cut\" (I cut, you cut, he cuts). The base form is cut. \"Cutting\" is the present participle. \"Cuts\" is third person singular. \"Colt\" is a young horse. So (a) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-083",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Was\" is the past tense of the verb \"to be\" for first and third person singular. The present tense forms are \"am\", \"is\", \"are\". Among the options, \"is\" is the present tense third person singular. \"Were\" is past plural. So (b) is correct. Key Q83 = B (83 = B from ACBBDDBBDC)."
+   },
+   "set": {
+    "Explanation": "\"Was\" is the past tense of the verb \"to be\" for first and third person singular. The present tense forms are \"am\", \"is\", \"are\". Among the options, \"is\" is the present tense third person singular. \"Were\" is past plural. So (b) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-084",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Begin\" is irregular: present - begin, past - began, past participle - begun. \"Began\" is the simple past tense. \"Begins\" is present third person. \"Begun\" is past participle. \"Beginning\" is present participle. So (b) is correct. Key Q84 = B (84 = B from key)."
+   },
+   "set": {
+    "Explanation": "\"Begin\" is irregular: present - begin, past - began, past participle - begun. \"Began\" is the simple past tense. \"Begins\" is present third person. \"Begun\" is past participle. \"Beginning\" is present participle. So (b) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-086",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "The sentence means they should study rather than roam. \"Instead of\" means in place of. \"Than\" is for comparisons, \"rather to\" is not correct, \"when\" indicates time. So (d) is correct. Key Q86 = D? Let's see: 81=A,82=C,83=B,84=B,85=D,86=D,87=B,88=B,89=D,90=C. Actually from \"ACBBDDBBDC\" - positions: 81=A,82=C,83=B,84=B,85=D,86=D,87=B,88=B,89=D,90=C. So 86 = D. Yes."
+   },
+   "set": {
+    "Explanation": "The sentence means they should study rather than roam. \"Instead of\" means in place of. \"Than\" is for comparisons, \"rather to\" is not correct, \"when\" indicates time. So (d) is correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-087",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "The sentence shows result: he was careless, so that (with the result that) he came without a pen. \"So that\" indicates purpose or result. The other options are not correct. Key Q87 = B (87 = B)."
+   },
+   "set": {
+    "Explanation": "The sentence shows result: he was careless, so that (with the result that) he came without a pen. \"So that\" indicates purpose or result. The other options are not correct."
+   }
+  },
+  {
+   "tab": "English",
+   "id": "unilag-english-unilag-eng-089",
+   "why": "Notes were left in the explanation",
+   "was": {
+    "Explanation": "\"Hardly … when\" is a common correlative conjunction. It means that one event happened immediately after another. \"Hardly had he arrived when it started raining.\" \"Than\" is used with \"no sooner\" (no sooner … than). Here \"hardly\" pairs with \"when\". Key Q89 = D (89 = D)."
+   },
+   "set": {
+    "Explanation": "\"Hardly … when\" is a common correlative conjunction. It means that one event happened immediately after another. \"Hardly had he arrived when it started raining.\" \"Than\" is used with \"no sooner\" (no sooner … than). Here \"hardly\" pairs with \"when\"."
+   }
+  }
+ ]
+}

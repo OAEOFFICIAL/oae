@@ -27,7 +27,7 @@ const STYLED = ['Question', 'A', 'B', 'C', 'D', 'E', 'Explanation', 'Instruction
 const WIDTHS = { Status: 220, Question: 380, 'Model answer': 420, Explanation: 320, Title: 220, Subject: 150, Topic: 160, Exam: 130, A: 150, B: 150, C: 150, D: 150, E: 110, Picture: 160, Instruction: 200, Notes: 260 };
 
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu('OAE').addItem('Check this tab', 'checkThis').addItem('Check all tabs', 'checkAll').addToUi();
+  SpreadsheetApp.getUi().createMenu('OAE').addItem('Check this tab', 'checkThis').addItem('Check all tabs', 'checkAll').addSeparator().addItem('Apply corrections', 'correct').addToUi();
 }
 
 /* ---------- making the tabs and bringing the questions in ---------- */
@@ -100,6 +100,30 @@ function repair() {
     console.log(name + ': ' + cells.length + ' cells corrected' + (still ? ', ' + still + ' STILL WRONG' : '')); if (still) left += still; else done.setProperty('repaired ' + name, '1');
   }
   say(book, left ? 'REPAIR STOPPED: ' + left + ' cells are still wrong. Send Claude a picture of this.' : 'REPAIR FINISHED. All tabs are correct.');
+}
+// Applies the corrections that were prepared for some questions (quizzes/data/fix/corrections.json on the website).
+// It changes a cell only when it still holds the old text, so it never touches what you edited yourself. It is safe to run it again.
+function correct() {
+  const book = SpreadsheetApp.getActiveSpreadsheet(), list = JSON.parse(UrlFetchApp.fetch(SITE + '/quizzes/data/fix/corrections.json?' + Date.now()).getContentText('UTF-8')).rows, tabs = {}; let changed = 0, before = 0; const skipped = [];
+  list.forEach(c => { (tabs[c.tab] = tabs[c.tab] || []).push(c); });
+  Object.keys(tabs).forEach(tab => {
+    const heads = TABS[tab], sheet = book.getSheetByName(tab), at = h => heads.indexOf(h) + 1, same = t => String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
+    const values = sheet.getRange(2, 1, sheet.getLastRow() - 1, heads.length).getDisplayValues(), rowOf = {}; values.forEach((v, i) => { rowOf[v[at('ID') - 1].trim()] = i; });
+    tabs[tab].forEach(c => {
+      const i = rowOf[c.id]; if (i === undefined) { skipped.push(c.id + ' (not found)'); return; }
+      const r = toRow(heads, values[i]), set = Object.keys(c.set), was = c.was || {};
+      if (set.every(h => h === 'Notes' || same(r[h]) === same(c.set[h]))) { before++; return; }
+      if (Object.keys(was).some(h => same(r[h]) !== same(was[h]))) { skipped.push(c.id + ' (you edited it)'); return; }
+      const wasApproved = r['Approved?'] === 'Yes' && r.Check === fingerprint(tab, r);
+      set.forEach(h => { sheet.getRange(i + 2, at(h)).setRichTextValue(rich(c.set[h], STYLED.indexOf(h) >= 0)); }); SpreadsheetApp.flush();
+      const now = toRow(heads, sheet.getRange(i + 2, 1, 1, heads.length).getDisplayValues()[0]);
+      if (set.some(h => same(now[h]) !== same(c.set[h]))) { skipped.push(c.id + ' (the Sheet did not keep the new text)'); return; }
+      if (wasApproved && now['Approved?'] === 'Yes' && !problem(tab, now)) { now.Check = fingerprint(tab, now); sheet.getRange(i + 2, at('Check')).setValue(now.Check); }
+      sheet.getRange(i + 2, at('Status')).setValue(statusOf(tab, now)); changed++; console.log(c.id + ': ' + c.why);
+    });
+  });
+  skipped.forEach(t => console.log('LEFT ALONE: ' + t));
+  say(book, 'CORRECTIONS FINISHED. ' + changed + ' questions corrected' + (before ? ', ' + before + ' were already correct' : '') + (skipped.length ? ', ' + skipped.length + ' left alone' : '') + '.');
 }
 function typed(book, name) {
   const sheet = book.getSheetByName(name); if (!sheet || sheet.getLastRow() < 2) return [];
