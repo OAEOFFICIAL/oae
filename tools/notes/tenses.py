@@ -1,6 +1,6 @@
 """Tenses. Edit the words here, then run: python3 tools/build_notes.py"""
 from __main__ import ex, m, p, rules, sec, solve, story, table, turn
-NAME, OLD = 'Tenses', 'tense-and-aspect-all-12-forms'
+NAME, OLD = 'Tenses', 'tense-and-aspect-all-12-forms present-tenses past-tenses future-forms'
 TITLE = 'Tenses: all 12 explained simply, with examples and 20 questions'
 DESC = 'All 12 English tenses explained in very simple English for JAMB and WAEC students. See each one on a time line, learn how to build it, then answer 20 questions.'
 LEAD = 'Tense tells us <b>when</b> something happens: before now, now, or later.'

@@ -5,7 +5,7 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path.insert(0, 'tools/notes')
-LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation']
+LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation', 'nouns-pronouns-and-articles', 'adjectives-adverbs-and-conjunctions', 'verbs-and-voice', 'clauses-and-sentences', 'figures-of-speech']
 def ip(t): return re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
 def hear(k):
     a = k[1].split('|'); w = re.sub('<.*?>', '', a[-1]); return f'<button type="button" class="hear" data-t="{w}" aria-label="Hear {w}">{a[0]}</button>'
@@ -22,7 +22,7 @@ def rules(groups, n=0):
     for g, l in groups:
         h += f'<h3 class="grp">{g}</h3>' if g else ''
         for t, *parts, q, a in l:
-            n += 1; h += f'<article class="rule" id="r{n}"><h4><span>{n}</span><div>{ip(t)}</div></h4>' + ''.join(ex(x) if isinstance(x, list) else x if x.startswith("<table") else p(x) for x in parts) + turn(q, a) + '</article>'
+            n += 1; h += f'<article class="rule" id="r{n}"><h4><span>{n}</span><div>{ip(t)}</div></h4>' + ''.join(ex(x) if isinstance(x, list) else x if x.startswith(("<table", "<ol")) else p(x) for x in parts) + turn(q, a) + '</article>'
     return h
 def table(head, rows, cls=''): return f'<table class="{cls}"><tr>' + ''.join(f'<th>{x}</th>' for x in head) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{m(x)}</td>' for x in r) + '</tr>' for r in rows) + '</table>'
 def solve(l): return ''.join(f'<article class="solve"><h3>{ip(q)}</h3><ol>{"".join(f"<li>{m(x)}</li>" for x in s)}</ol></article>' for q, s in l)
@@ -42,6 +42,13 @@ def asker(seed):
         if not pos: pos.extend(r.sample(range(4), 4))
         i = pos.pop(); o = r.sample(others, 3); o.insert(i, right); assert len(set(o)) == 4, s; return (s, o, i, why)
     return q
+def count(groups): return sum(len(l) for _, l in groups)
+def game(title, rounds):
+    """A small opening game: (sentence, [choices], right index, reason, effect). The effect is a class that moves the sentence."""
+    H = f'<div class="play pk"><p>{title}</p><div class="pkb"><p id="pkq" aria-live="polite"></p></div><div class="opts" id="pko"></div><p class="say" id="pks" aria-live="polite"></p></div>'
+    return H, '<script>{const G=' + json.dumps(rounds, ensure_ascii=False).replace('<', chr(92) + 'u003c') + ''',$=i=>document.getElementById(i);let i=0,busy=false;
+const show=()=>{const g=G[i];$('pkq').innerHTML=g[0];$('pkq').className='';$('pks').textContent='';$('pko').textContent='';g[1].forEach((t,k)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>{if(busy)return;if(k!==g[2]){b.className='no';b.disabled=true;$('pks').textContent='Not that one. Look again.';return}
+busy=true;b.className='ok';$('pkq').className=g[4]||'good';$('pks').innerHTML=g[3];setTimeout(()=>{i=(i+1)%G.length;show();busy=false},4300)};$('pko').append(b)})};show()}</script>'''
 # a passage is (title, [paragraphs]); in a cloze passage __3__ is gap number 3
 def gaps(t): return re.sub(r'__(\d+)__', r'<b class="gp" data-g="\1">\1</b>', t)
 def passage(title, paras): return f'<div class="pass"><h3>{title}</h3>' + ''.join(f'<p>{gaps(x)}</p>' for x in paras) + '</div>'
