@@ -5,7 +5,7 @@ NAME, OLD = 'Word problems', 'word-problems'
 TITLE = 'Word problems: how to read them, draw them and solve them, with 45 questions'
 DESC = bdesc('Word problems: how to read a story, choose the right sign, draw boxes, work backwards and check your answer')
 LEAD = 'You can add. You can divide. But when the numbers are hiding inside a <b>story</b>, you freeze. Don\'t worry. There is a way to open every story.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/number-bases/">Next: Number bases</a>'
+NEXT = '<a href="/quizzes/study-notes/mathematics/directed-numbers/">Next: Directed numbers</a>'
 STYLE = ' for beginners'
 HERO, SCRIPT = game('Which sign does the story need?', [
  ('Ada has 7 mangoes. Her uncle gives her 5 more. How many does she have now?', ['+', '−', '×', '÷'], 0, '7 + 5 = <b>12</b>. She received more.', 'good'),

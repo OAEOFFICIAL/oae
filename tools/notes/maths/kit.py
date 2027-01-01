@@ -110,3 +110,16 @@ def clock(label, *times):
         for d, l, s in ((90 - (hh % 12) * 30 - mm / 2, .45, 5), (90 - mm * 6, .68, 3)): z = at(c, r * l, d); o += f'<line x1="{c[0]:.1f}" y1="{c[1]:.1f}" x2="{z[0]:.1f}" y2="{z[1]:.1f}" stroke="{"#008000" if s == 5 else "#b88608"}" stroke-width="{s}" stroke-linecap="round"/>'
         o += f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="4" fill="#121712"/><text x="{c[0]:.1f}" y="{2 * r + 34:.1f}">{t}</text>'
     return svg(label, o, t=round(2 * r + 44))
+# ---- for the junior secondary pages ----
+def head(name, slug, title, what, lead, nx, nslug):
+    import os
+    if nslug and not os.path.exists(f'tools/notes/maths/{nslug}.py'): nx, nslug = 'choose another topic', ''
+    return (name, slug, title + ', with 45 questions', f'{what} in very simple English for JSS 1 to JSS 3 students. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.', __import__('re').sub(r'(\d) (?=\d{3})', '\\1\u00a0', lead), f'<a href="/quizzes/study-notes/mathematics/{nslug + '/' if nslug else ''}">Next: {nx}</a>', ' for junior secondary students')
+def sl(id, label, lo, hi, val, step=1): return f'<label class="sl" for="{id}">{label}</label><input type="range" id="{id}" min="{lo}" max="{hi}" step="{step}" value="{val}">'
+def hero(p, inner, css, h1='clamp(2.1rem,9.8vw,4.6rem)'): return f'<div class="play"><p>{p}</p>{inner}</div>' + SL + f'.top h1{{font-size:{h1}}}{css}</style>'
+def big(a, b): return f'<p class="big2" id="{a}" aria-live="polite"></p><p class="say" id="{b}"></p>'
+def scr(js): return "<script>{\nconst $=i=>document.getElementById(i),M=v=>String(v).replace('-','\\u2212'),f=v=>M(String(v).replace(/(\\d)(?=(\\d{3})+$)/g,'$1\\u00a0')),T=(x,y,t,s=14,c='#121712')=>'<text x=\"'+x+'\" y=\"'+y+'\" font-family=\"Archivo,sans-serif\" font-weight=\"700\" font-size=\"'+s+'\" fill=\"'+c+'\" text-anchor=\"middle\">'+t+'</text>';\n" + js + "\n}</script>"
+def maker(seed):
+    a = asker(seed); return lambda s, right, others, why, ok: a(s, right, others, why, bool(ok))
+def N(*x): return ['₦' + (f'{i:,}'.replace(',', ' ') if isinstance(i, int) else str(i)) for i in x]
+def U(u, *x): return [f'{i} {u}' for i in x]
