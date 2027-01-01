@@ -10,7 +10,7 @@ TICK = '<svg viewBox="0 0 30 30" aria-hidden="true"><path pathLength="1" d="M7 1
 STEPS = [
  ('Check your NIN', 'Look at the name and date of birth on your NIN. They must be correct, because JAMB copies them. If anything is wrong, correct it at NIMC before you go on.', ''),
  ('Get your profile code', 'Text <b>NIN</b>, a space, then your 11-digit NIN to <b>55019</b> or <b>66019</b>. Use your own SIM and have some airtime. Your code comes back on the same line. Keep it safe.', ''),
- ('Get your e-PIN by 15 January', 'You need your profile code for this. The e-PIN comes to your phone by SMS. Choose the right type, because JAMB does not refund a wrong one.', f'<a href="{PIN}">Ask OAE about your e-PIN</a>'),
+ ('Get your e-PIN by 15 January', 'You need your profile code for this. The e-PIN comes to your phone by SMS. Choose the right type, because JAMB does not refund a wrong one.', f'<a href="{PIN}">Get your e-PIN sorted faster with OAE</a>'),
  ('Fill your form at home', "Use JAMB's pre-registration app with your profile code and e-PIN. Choose your schools, your course, your four subjects and your exam town.", '<a href="/admission/subject-combinations/">Check my four subjects</a><a href="/admission/schools/">Look at a school</a>'),
  ('Go to an approved CBT centre by 17 January', "They take all ten fingerprints and your photo, so you must go yourself. The centre's charge is already inside your e-PIN, so don't pay them anything extra.", ''),
  ('Check everything, then print your slip', 'Read your name, subjects, course, schools and exam town again before you confirm. Then print your slip with your fingerprint and keep it.', ''),
@@ -30,9 +30,9 @@ QA = [
 ]
 unit = lambda k, n: f'<div><b id="{k}">--</b><span>{n}</span></div>'
 body = f'''<main id="main">
-<div class="hero reg"><div class="wide"><div class="say"><p class="crumb"><a href="/jamb/">JAMB</a></p><h1>Register for JAMB 2027</h1><p class="lead">Six steps, from your NIN to your slip. Registration closes on 17 January.</p>
+<div class="hero reg"><div class="wide"><div class="say"><p class="crumb"><a href="/jamb/">JAMB</a></p><h1>Register for JAMB 2027</h1><p class="lead">Six steps, from your NIN to your slip. Do it yourself, or get it done faster with us.</p>
 <div class="count" id="count" role="timer" aria-live="off"><p id="what">Get your e-PIN by 15 January</p><div class="units">{unit('cd','days')}{unit('ch','hours')}{unit('cm','minutes')}{unit('cs','seconds')}</div></div>
-<div class="acts"><a class="btn" href="{ASK}">{icon('brands/whatsapp')} Get help on WhatsApp</a><a href="#steps">See the six steps</a></div></div>
+<div class="acts"><a class="btn" href="{ASK}">{icon('brands/whatsapp')} Get it done with OAE</a><a href="#steps">See the six steps</a></div></div>
 <div class="phone" id="phone" role="img" aria-label="Example: text NIN and your 11-digit NIN to 55019, and your profile code comes back"><div class="scr" aria-hidden="true"><p class="to">55019</p><p class="me show" id="sent">NIN 12345678901</p><p class="them show" id="reply">Your profile code is <b>0000000000</b></p><p class="box"><span id="typing"></span><i></i></p></div><p class="cap" aria-hidden="true">Example</p></div></div></div>
 <div class="wide">
 <section class="road" id="steps"><h2>The six steps</h2><ol id="road"><li class="line" aria-hidden="true"><i id="ink"></i></li>{''.join(f'<li class="st"><span class="n">{i}</span><div><h3>{a}</h3><p>{b}</p>{f"<p class=go>{g}</p>" if g else ""}</div></li>' for i, (a, b, g) in enumerate(STEPS, 1))}</ol></section>
@@ -43,7 +43,7 @@ body = f'''<main id="main">
 <section class="sec"><h2>If something goes wrong</h2><div><ul class="lost">{''.join(f'<li><h3>{a}</h3><p>Text <b>{b}</b> to 55019 or 66019 from the same line you used before.</p></li>' for a, b in LOST)}<li><h3>I lost my SIM</h3><p>JAMB lets you change your number, but only once. Try to get the same number back first.</p></li></ul></div></section>
 <section class="sec qa"><h2>Questions students ask</h2><div>{''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in QA)}</div></section>
 </div>
-<section class="turn"><div class="wide"><h2>Don't do it alone. <span>OAE will guide you.</span></h2><div class="two-b"><a class="btn" href="{ASK}">{icon('brands/whatsapp')} Chat with OAE</a><a class="btn line-b" href="{SHARE}">Share with a friend</a></div></div></section>
+<section class="turn"><div class="wide"><h2>Get it done faster with OAE. <span>We help you get everything right before you go to the centre.</span></h2><div class="two-b"><a class="btn" href="{ASK}">{icon('brands/whatsapp')} Chat with OAE</a><a class="btn line-b" href="{SHARE}">Share with a friend</a></div></div></section>
 <section class="more"><div class="wide"><a href="/quizzes/practice/?exam=jamb">Take a full mock<small>180 questions, 2 hours</small></a><a href="/jamb/syllabus/">Open the 2027 syllabus<small>25 subjects</small></a><a href="/admission/updates/">News and updates<small>JAMB and school news</small></a></div></section>
 </main>'''
 write('jamb/registration/index.html', page('How to register for JAMB 2027, step by step', 'JAMB 2027 registration closes on 17 January. Six simple steps from your NIN and profile code to your slip, with a checklist, dates and help.', '/jamb/registration/', body, ['syllabus', 'jamb-page', 'register'], ['register']))
