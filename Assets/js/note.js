@@ -3,8 +3,8 @@
 const $ = i => document.getElementById(i), Q = JSON.parse($('qdata').textContent);
 let at = 0, got = 0;
 const show = () => {
-  const q = Q[at]; $('qn').textContent = `Question ${at + 1} of ${Q.length}`; $('qt').textContent = q[0]; $('qy').textContent = ''; $('next').hidden = true; $('qo').textContent = '';
-  q[1].forEach((t, i) => { const b = document.createElement('button'), k = document.createElement('b'), s = document.createElement('span'); b.type = 'button'; k.textContent = 'ABCD'[i]; s.textContent = t; b.append(k, s); b.onclick = () => pick(i); $('qo').append(b); });
+  const q = Q[at]; $('qn').textContent = `Question ${at + 1} of ${Q.length}`; $('qt').innerHTML = q[0]; $('qy').textContent = ''; $('next').hidden = true; $('qo').textContent = '';
+  q[1].forEach((t, i) => { const b = document.createElement('button'), k = document.createElement('b'), s = document.createElement('span'); b.type = 'button'; k.textContent = 'ABCD'[i]; s.innerHTML = t; b.append(k, s); b.onclick = () => pick(i); $('qo').append(b); });
 };
 const pick = i => {
   const q = Q[at], bs = [...$('qo').children], ok = i === q[2]; bs.forEach(b => { b.disabled = true; }); bs[q[2]].className = 'ok'; if (ok) got++; else bs[i].className = 'no';
@@ -26,8 +26,22 @@ document.querySelectorAll('.story').forEach(box => {
   }; }));
 });
 
-const d = $('done'), list = () => { try { return JSON.parse(localStorage.oaeEnglishRead || '[]'); } catch { return []; } };
-const mark = () => { const r = list().includes(d.dataset.s); d.setAttribute('aria-pressed', r); d.textContent = r ? 'Read. Tap to undo' : 'Mark as read'; };
-d.onclick = () => { const s = d.dataset.s, l = list(); try { localStorage.oaeEnglishRead = JSON.stringify(l.includes(s) ? l.filter(x => x !== s) : [...l, s]); } catch {} mark(); };
+const d = $('done'), ids = d.dataset.s.split(' '), list = () => { try { return JSON.parse(localStorage.oaeEnglishRead || '[]'); } catch { return []; } };
+const mark = () => { const l = list(), r = ids.every(x => l.includes(x)); d.setAttribute('aria-pressed', r); d.textContent = r ? 'Read. Tap to undo' : 'Mark as read'; };
+d.onclick = () => { const l = list(), r = ids.every(x => l.includes(x)), rest = l.filter(x => !ids.includes(x)); try { localStorage.oaeEnglishRead = JSON.stringify(r ? rest : [...rest, ...ids]); } catch {} mark(); };
 mark();
+
+/* Words that speak. The voice belongs to the phone or computer, so a British voice is used when there is one. */
+const syn = window.speechSynthesis, hears = document.querySelectorAll('.hear');
+if (hears.length) {
+  let voice = null;
+  const find = () => { const v = syn ? syn.getVoices() : [], of = r => v.find(x => r.test(x.lang.replace('_', '-'))); voice = of(/^en-GB/i) || of(/^en-(AU|NZ|ZA|IE|NG|KE)/i) || of(/^en/i) || null; };
+  if (syn) { find(); if (syn.addEventListener) syn.addEventListener('voiceschanged', find); }
+  window.oaeSay = (t, b) => {
+    if (!syn || !window.SpeechSynthesisUtterance) { document.documentElement.classList.add('novoice'); return; }
+    syn.cancel(); const u = new SpeechSynthesisUtterance(t); u.lang = 'en-GB'; if (voice) u.voice = voice; u.rate = .8;
+    if (b) { b.classList.add('on'); u.onend = u.onerror = () => b.classList.remove('on'); setTimeout(() => b.classList.remove('on'), 4000); } syn.speak(u);
+  };
+  document.addEventListener('click', e => { const b = e.target.closest('.hear'); if (b) window.oaeSay(b.dataset.t, b); });
+}
 }

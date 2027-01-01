@@ -5,22 +5,27 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 from shell import page, write, e
 sys.path.insert(0, 'tools/notes')
-LIVE = ['concord', 'tenses', 'synonyms-and-antonyms']
-def m(t): return re.sub(r'~(.+?)~', r'<b class="op">\1</b>', re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t)))
+LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress']
+def ip(t): return re.sub(r'\^([^^]+)\^', r'<span class="ipa">/\1/</span>', t)
+def hear(k):
+    a = k[1].split('|'); w = re.sub('<.*?>', '', a[-1]); return f'<button type="button" class="hear" data-t="{w}" aria-label="Hear {w}">{a[0]}</button>'
+def W(t): return ' '.join(f'%{x}%' for x in t.split())
+def m(t): return ip(re.sub(r'%([^%\s][^%]*)%', hear, mark(t)))
+def mark(t): return re.sub(r'~(.+?)~', r'<b class="op">\1</b>', re.sub(r'\[(.+?)\]', r'<b class="v">\1</b>', re.sub(r'\{(.+?)\}', r'<b class="s">\1</b>', t)))
 def ex(l):
     w = {'r': 'Right', 'w': 'Wrong'}
     return '<ul class="ex">' + ''.join(f'<li class="{k}"><i>{w[k]}</i><span>{m(t)}</span></li>' if k in w else f'<li><span>{m(t)}</span></li>' for k, t in l) + '</ul>' if l else ''
 def p(t): return f'<p>{m(t)}</p>' if t else ''
-def turn(q, a, label='Your turn'): return f'<details class="try"><summary><small>{label}</small>{q}</summary><p>{m(a)}</p></details>'
+def turn(q, a, label='Your turn'): return f'<details class="try"><summary><small>{label}</small>{ip(q)}</summary><p>{m(a)}</p></details>'
 def rules(groups, n=0):
     h = ''
     for g, l in groups:
         h += f'<h3 class="grp">{g}</h3>' if g else ''
         for t, *parts, q, a in l:
-            n += 1; h += f'<article class="rule" id="r{n}"><h4><span>{n}</span>{t}</h4>' + ''.join(ex(x) if isinstance(x, list) else x if x.startswith("<table") else p(x) for x in parts) + turn(q, a) + '</article>'
+            n += 1; h += f'<article class="rule" id="r{n}"><h4><span>{n}</span><div>{ip(t)}</div></h4>' + ''.join(ex(x) if isinstance(x, list) else x if x.startswith("<table") else p(x) for x in parts) + turn(q, a) + '</article>'
     return h
 def table(head, rows, cls=''): return f'<table class="{cls}"><tr>' + ''.join(f'<th>{x}</th>' for x in head) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{m(x)}</td>' for x in r) + '</tr>' for r in rows) + '</table>'
-def solve(l): return ''.join(f'<article class="solve"><h3>{q}</h3><ol>{"".join(f"<li>{m(x)}</li>" for x in s)}</ol></article>' for q, s in l)
+def solve(l): return ''.join(f'<article class="solve"><h3>{ip(q)}</h3><ol>{"".join(f"<li>{m(x)}</li>" for x in s)}</ol></article>' for q, s in l)
 def story(t):
     n = iter([0, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0])
     def pair(k): o = (k[1], k[2]) if next(n) else (k[2], k[1]); return f'<span class="ch" data-a="{e(k[1])}">' + ''.join(f'<button type="button">{x}</button>' for x in o) + '</span>'
@@ -30,8 +35,8 @@ def body(N):
     return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/english/">English notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
 <div class="w">{N.BODY}</div>
 <div class="quiz"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {len(N.QUIZ)} questions in the JAMB style. They are not past questions.</p><div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div></div></div>
-<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}">Mark as read</button><a href="/quizzes/study-notes/english/">All English topics</a><a href="/quizzes/practice/?subject=english">Practise Use of English</a></div></main>
-<script type="application/json" id="qdata">{json.dumps([(a, b, c, m(d)) for a, b, c, d in N.QUIZ], ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>{N.SCRIPT}'''
+<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/english/">All English topics</a><a href="/quizzes/practice/?subject=english">Practise Use of English</a></div></main>
+<script type="application/json" id="qdata">{json.dumps([(ip(a), [ip(x) for x in b], c, m(d)) for a, b, c, d in N.QUIZ], ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>{N.SCRIPT}'''
 def build(name): N = importlib.import_module(name); return N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/english/{name}/', body(N), ['note'], ['note'])
 if __name__ == '__main__':
     if len(sys.argv) > 2:
@@ -45,8 +50,9 @@ if __name__ == '__main__':
         F = 'quizzes/study-notes/english/index.html'; h = open(F, encoding='utf-8').read()
         for n in LIVE:
             N, out = build(n); u = f'/quizzes/study-notes/english/{n}/'; write(u[1:] + 'index.html', out); print(n)
-            # the short note on the big page becomes a link to the full one
-            a = h.index(f'<article id="{N.OLD}"'); b = h.index('</article>', a); old = h[a:b]; nav = re.search(r'<nav class="pn".*?</nav>', old, re.S)[0]; h1 = re.search(r'<h1.*?</h1>', old)[0]; where = re.search(r'<p class="where">.*?</p>', old)[0]
-            h = h[:a] + f'<article id="{N.OLD}" data-full="{u}" hidden>{where}{h1}\n<p>{N.DESC}</p><p><a href="{u}"><b>Open the full note</b></a></p>\n{nav}' + h[b:]
+            # the short notes on the big page become links to the full one
+            for old_id in N.OLD.split():
+                a = h.index(f'<article id="{old_id}"'); b = h.index('</article>', a); old = h[a:b]; nav = re.search(r'<nav class="pn".*?</nav>', old, re.S)[0]; h1 = re.search(r'<h1.*?</h1>', old)[0]; where = re.search(r'<p class="where">.*?</p>', old)[0]
+                h = h[:a] + f'<article id="{old_id}" data-full="{u}" hidden>{where}{h1}\n<p>{N.DESC}</p><p><a href="{u}"><b>Open the full note</b></a></p>\n{nav}' + h[b:]
         h = h.replace("const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\n", "const go=()=>{const id=location.hash.slice(1),a=arts.find(x=>x.id===id);\nif(a&&a.dataset.full){location.replace(a.dataset.full);return}\n")
         write(F, h)
