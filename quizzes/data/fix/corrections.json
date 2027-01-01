@@ -876,6 +876,42 @@
    "set": {
     "Explanation": "\"Hardly … when\" is a common correlative conjunction. It means that one event happened immediately after another. \"Hardly had he arrived when it started raining.\" \"Than\" is used with \"no sooner\" (no sooner … than). Here \"hardly\" pairs with \"when\"."
    }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-226",
+   "why": "The plus sign was lost",
+   "set": {
+    "B": "+5 mm",
+    "D": "+5 cm"
+   }
+  },
+  {
+   "tab": "Chemistry",
+   "id": "ui-chemistry-ui-chem-005",
+   "why": "The plus sign was lost",
+   "set": {
+    "D": "+2"
+   }
+  },
+  {
+   "tab": "General Paper",
+   "id": "unilag-general-paper-unilag-gen-085",
+   "why": "The plus sign was lost",
+   "set": {
+    "Explanation": "+234 is the country calling code for Nigeria. 080 is a mobile prefix."
+   }
+  },
+  {
+   "tab": "General Paper",
+   "id": "unilag-general-paper-unilag-gen-356",
+   "why": "The plus sign was lost",
+   "set": {
+    "A": "+3",
+    "B": "+6",
+    "C": "+5",
+    "D": "+7"
+   }
   }
  ]
 }
