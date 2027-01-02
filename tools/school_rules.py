@@ -11,6 +11,9 @@ MARK = {'uni': 150, 'poly': 100, 'nursing': 150}
 EDU = set('aceondo alvan fcekano fcezaria fcepankshin eacoed fceasaba fceobudu fcetakoka eaebonyi kscoe mocped'.split())
 U, P = MARK['uni'], MARK['poly']
 
+HIGH = r'(Highly Competitive[^<]*</h4>\s*<p><strong>[^<]*</strong> )(.*?)(</p>)'
+LOW = r'(Less Competitive[^<]*</h4>\s*<p><strong>[^<]*</strong> )(.*?)(</p>)'
+
 def words(i, a, kind):
     """Each part of the guide: (pattern, new words)"""
     edu, poly = i in EDU, 'Polytechnic' in kind; m = P if poly else U; group = 'polytechnics' if poly else 'universities'
@@ -31,7 +34,7 @@ def words(i, a, kind):
             (r'(</i> )(Departmental Cut-Off Insights|Main Cut-Off Mark)(</h2>)', 'Main Cut-Off Mark'), (r'(Main Cut-Off Mark</h2>\s*<p[^>]*>)(.*?)(</p>)', main),
             (r'(</i> Aggregate Calculation</h4>\s*<p>)(.*?)(</p>)', f"We don't have {a}'s own formula yet. You can use our general one, which counts JAMB and Post-UTME half and half."),
             (r'(</i> )(Calculate your [^<]* aggregate score|Work out a general aggregate)(</a>)', 'Work out a general aggregate'),
-            (r'(<strong>Medicine, Pharmacy, Law[^<]*</strong> )(.*?)(</p>)', high), (r'(<strong>Education Courses, Adult[^<]*</strong> )(.*?)(</p>)', low),
+            (HIGH, high), (LOW, low),
             (r"(<h4>Assess Your O'Levels Early</h4>\s*<p>)(.*?)(</p>)", "Many schools look at your O'Level grades as well as your JAMB score, so good grades can help you."),
             (r"(<li[^>]*><strong>)(Combining O'Level Results:</strong>.*?|Missing a Credit:</strong>.*?)(</li>)", f'Missing a Credit:</strong> {miss}')]
 
@@ -45,9 +48,36 @@ GROUP = {i: g for g, ids in {
     'poly': 'statepoly techcollege cotech fednorth ap yyl yabatech enug oi oeo cru pted unipoly',
     'ask': 'medical-colleges business-schools professional-institutes vocational-centers cohs colmas naemb rhi laredopoly nasfaal ncue fdtee fireacademy prisonacademy aptech nazk mma'}.items() for i in ids.split()}
 
+def group_of(i, kind): return GROUP.get(i) or ('poly' if 'Polytechnic' in kind else 'nce' if 'Education' in kind else 'uni' if 'University' in kind else None)
+
+# Courses to name on guides for schools that don't run university courses: (many applicants, in between, fewer, smart alternatives)
+POLY = ('Computer Science, Accountancy, Electrical Engineering, Mass Communication.', 'Business Administration, Civil Engineering, Science Laboratory Technology, Public Administration.', 'Statistics, Agricultural Technology, Office Technology and Management.',
+        'If your score is low for Computer Science, consider Statistics. If it is low for Accountancy, consider Business Administration. First check that the school runs the course and that your subjects fit it.')
+NCE = ('English, Economics, Computer Science Education, Primary Education.', 'Mathematics, Biology, Social Studies, Business Education.', 'Agricultural Science Education, Home Economics, French, Fine and Applied Arts.',
+       'If the course you want is full, ask about another teaching subject that you have credits in. First check that the school runs it.')
+NO_COURSES = ('ask', 'nursing')  # we can't name courses for these, so the course part is left out
+
+def courses(i, t):
+    """Takes out the Competition box and the promise of admission, and names courses the school type really runs"""
+    kind = CARD.search(t)[2].strip(); g = 'nce' if i in EDU else group_of(i, kind)
+    t = re.sub(r'\s*<div class="fact-card">\s*<i[^>]*></i>\s*<h3>\s*Competition\s*</h3>\s*<p[^>]*>[^<]*</p>\s*</div>', '', t, count=1)
+    t = re.sub(r'(</strong> )Solid JAMB scores and a (?:good|strong) POST-UTME performance will guarantee admission here\.', r'\1A good JAMB score and a good Post-UTME give you a better chance, but no score can promise you admission.', t)
+    if g in NO_COURSES:
+        t = re.sub(r'\s*<!-- PHASE 6: POPULAR COURSES -->.*?(?=\s*<!-- PHASE 7)', '\n', t, count=1, flags=re.S)
+        return re.sub(r'\s*<div class="tip-card">\s*<i[^>]*></i>\s*<h4>Smart Alternatives</h4>\s*<p>[^<]*</p>\s*</div>', '', t, count=1)
+    L = {'poly': POLY, 'agric': POLY, 'nce': NCE}.get(g)
+    if not L: return t
+    for head, new in zip(('Highly Competitive', 'Moderately Competitive', 'Less Competitive'), L):
+        t, n = re.subn(r'(' + head + r'[^<]*</h4>\s*<p><strong>)([^<]*)(</strong>)', lambda m: m[1] + new + m[3], t, count=1)
+        if n != 1: raise SystemExit(f'{i}: no {head}')
+    t, n = re.subn(r'(<h4>Smart Alternatives</h4>\s*<p>)([^<]*)(</p>)', lambda m: m[1] + L[3] + m[3], t, count=1)
+    if g != 'nce': t = t.replace('These courses attract thousands of applicants for very limited slots. You need an outstanding aggregate to qualify.', "Many people often apply for these courses, so aim for a strong JAMB score and good O'Level grades.")
+    else: t = t.replace('These courses attract thousands of applicants for very limited slots. You need an outstanding aggregate to qualify.', "Many people often apply for these courses, so good O'Level grades help you.").replace('A good JAMB score and a good Post-UTME give you a better chance, but no score can promise you admission.', "Good O'Level grades give you a better chance, but nothing can promise you admission.")
+    return t
+
 def marks(i, a, kind):
     """The lines that hold a mark: (card, JAMB line, cut-off paragraph, should you apply, less competitive courses)"""
-    g = GROUP.get(i) or ('poly' if 'Polytechnic' in kind else 'nce' if 'Education' in kind else 'uni' if 'University' in kind else None)
+    g = group_of(i, kind)
     if not g: raise SystemExit(f'{i}: no rule for {kind}')
     many = 'colleges' in a.lower() or kind == 'Several schools'; who = 'Each school' if many else a; less = 'These courses usually have fewer applicants, so they can be easier to get.'
     if i in OWN_MARK:
@@ -78,9 +108,9 @@ def fix(i, t):
     card, jamb, main, apply, less = marks(i, a, kind)
     for pat, new in [(r'(<h3>\s*Est\. Cut-off\s*</h3>\s*<p[^>]*>)(.*?)(</p>)', card), (r'(<li><strong>JAMB Expectation:</strong> )(.*?)(</li>)', jamb),
                      (r'(</i> )(Departmental Cut-Off Insights|Main Cut-Off Mark)(</h2>)', 'Main Cut-Off Mark'), (r'(Main Cut-Off Mark</h2>\s*<p[^>]*>)(.*?)(</p>)', main),
-                     (r'(<h4>Should You Apply\?</h4>\s*<p>)(.*?)(</p>)', apply), (r'(<strong>Education Courses, [^<]*</strong> )(.*?)(</p>)', less)]:
+                     (r'(<h4>Should You Apply\?</h4>\s*<p>)(.*?)(</p>)', apply), (LOW, less)]:
         t, n = re.subn(pat, lambda m: m[1] + new + m[3], t, count=1, flags=re.S)
-        if n != 1 and not (i in ('ui', 'unilag') and 'Should You' in pat): raise SystemExit(f'{i}: nothing matched {pat[:60]}')
+        if n != 1 and not (i in ('ui', 'unilag') and 'Should You' in pat) and not (pat == LOW and group_of(i, kind) in NO_COURSES): raise SystemExit(f'{i}: nothing matched {pat[:60]}')
     t = re.sub(r'(<strong>Medicine, Pharmacy, Law[^<]*</strong> )([^<]*(?:75%|280)[^<]*)(</p>)', r"\1Many people apply for these courses and places are few. You need a strong aggregate and good O'Level grades.\3", t)
     return re.sub(r'\s*<div class="cutoff-table">.*?(?=\s*<div style="margin-top: 20px; text-align: center;">)', '', t, count=1, flags=re.S)
 
@@ -93,11 +123,12 @@ if __name__ == '__main__':
             if n != 1: raise SystemExit(f'{i}: nothing matched {pat[:60]}')
         t = re.sub(r'\s*<div class="cutoff-table">.*?(?=\s*<div style="margin-top: 20px; text-align: center;">)', '', t, count=1, flags=re.S)
         t = re.sub(r'href="/admission/aggregate-calculator/?(?:\?school=general)?"( style="display: inline-block; margin-top: 12px)', r'href="/admission/aggregate-calculator/?school=general"\1', t, count=1)
+        t = courses(i, t)
         open(f, 'w', encoding='utf-8', newline='').write(t)
     done = 0
     for f in sorted(glob.glob('admission/schools/*.html')):
         i = os.path.basename(f)[:-5]; t = open(f, encoding='utf-8', newline='').read()
         if i in PLACES or 'JAMB Expectation:' not in t: continue
-        t = fix(i, t)  # work it out first, so a mistake can never empty the page
+        t = courses(i, fix(i, t))  # work it out first, so a mistake can never empty the page
         open(f, 'w', encoding='utf-8', newline='').write(t); done += 1
     print(len(PLACES), 'guides with the full rules,', done, 'with the right marks')
