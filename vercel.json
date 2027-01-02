@@ -2,9 +2,15 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "headers": [
-    { "source": "/quizzes/bank/(.*)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] }
+    { "source": "/quizzes/bank/(.*)", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }] },
+    { "source": "/scoreforge/version.json", "headers": [{ "key": "Access-Control-Allow-Origin", "value": "*" }, { "key": "Cache-Control", "value": "no-cache" }] }
   ],
   "redirects": [
+    {
+      "source": "/scoreforge/",
+      "destination": "/jamb/",
+      "permanent": false
+    },
     {
       "source": "/Syllabus/JAMB/JambEnglishSyllabus.htm",
       "destination": "/jamb/syllabus/english/",
