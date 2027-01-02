@@ -121,7 +121,7 @@ def work(l, n=0):
     for x in l:
         n += 1; q, s, a = x; h += f'<article class="wk"><h4><span class="no">Example {n}</span>{ip(q)}</h4><ol>' + ''.join(f'<li>{y if y.startswith("<div") else m(y)}</li>' for y in s) + f'</ol><p class="an"><b>Answer</b> {m(a)}</p></article>'
     return h
-def steps(l): return '<ol class="steps">' + ''.join(f'<li><div><b class="q">{a}</b>{ip(b) if MATH else b}</div></li>' for a, b in l) + '</ol>'
+def steps(l): return '<ol class="steps">' + ''.join(f'<li><div><b class="q">{ip(a) if MATH else a}</b>{ip(b) if MATH else b}</div></li>' for a, b in l) + '</ol>'
 def bank(l):
     """(word, sentence, meaning) cards with a button that covers the meanings."""
     return '<button type="button" class="cover" aria-pressed="false">Hide the answers and test me</button><div class="bank">' + ''.join(f'<article><h4>{w}</h4><p>{s}</p><div class="mean"><i>Meaning</i><span><b class="s">{a}</b></span></div></article>' for w, s, a in l) + '</div>'
