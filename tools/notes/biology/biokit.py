@@ -2,9 +2,13 @@
 import os
 from __main__ import asker, count, game, rules, sec, table, work
 from kit import SL, S, big, hero, scr, sl, svg
-def head(name, slug, title, what, lead, nx):
-    ns = nx.lower().replace(',', '').replace(' ', '-'); ok = os.path.exists(f'tools/notes/biology/{ns}.py')
-    return (name, slug, title + ', with 45 questions', f'{what}, in very simple English for JAMB, WAEC and NECO Biology. With labelled drawings, theory answers and 45 Easy, Medium and Hard questions with explanations.', lead, f'<a href="/quizzes/study-notes/biology/{ns + "/" if ok else ""}">Next: {nx if ok else "choose another topic"}</a>', ' in the style of JAMB and WAEC')
+def heading(sub, Name, ex='theory answers'):
+    """Makes head() for one subject."""
+    def head(name, slug, title, what, lead, nx):
+        ns = nx.lower().replace(',', '').replace(' ', '-'); ok = os.path.exists(f'tools/notes/{sub}/{ns}.py')
+        return (name, slug, title + ', with 45 questions', f'{what}, in very simple English for JAMB, WAEC and NECO {Name}. With labelled drawings, {ex} and 45 Easy, Medium and Hard questions with explanations.', lead, f'<a href="/quizzes/study-notes/{sub}/{ns + "/" if ok else ""}">Next: {nx if ok else "choose another topic"}</a>', ' in the style of JAMB and WAEC')
+    return head
+head = heading('biology', 'Biology', 'theory answers')
 def body(start, IDEAS, WORK, wrong, short):
     return (start + sec(f'{count(IDEAS)} lessons', 'Take a pen. Read one lesson, answer the question under it, then go to the next.', rules(IDEAS), id='ideas')
      + sec(f'{len(WORK)} theory answers', 'These are like WAEC and NECO theory questions. Write your own answer first. Then compare: each line here can earn a mark.', work(WORK).replace('<span class="no">Example ', '<span class="no">Question ').replace('<b>Answer</b>', '<b>In short</b>'), id='examples')

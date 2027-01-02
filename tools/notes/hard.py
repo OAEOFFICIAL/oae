@@ -153,10 +153,15 @@ def tags(q): return [
  q('"Congratulations! You have won," the man said to Ibrahim.', 'The man congratulated Ibrahim and told him that he had won.', ['The man congratulated Ibrahim that you had won.', 'The man said congratulations that Ibrahim has won.', 'The man told Ibrahim to win.'], ['Words like "Congratulations!" become a verb: congratulated.', '"You have won" becomes "he had won".']),
 ]
 MAKE = {'concord': concord, 'tenses': tenses, 'synonyms-and-antonyms': synonyms_and_antonyms, 'sentence-interpretation': sentence_interpretation, 'prepositions': prepositions, 'nouns-pronouns-and-articles': nouns, 'conditionals': conditionals, 'question-tags-and-reported-speech': tags}
-import hard2; MAKE.update(hard2.MAKE); EASY.update(hard2.EASY)
+import hard2, hard3
+for x in (hard2, hard3): MAKE.update(x.MAKE); EASY.update(x.EASY)
 def add(name, N):
     """Turns the questions of an English note into three levels."""
-    if name not in MAKE or hasattr(N, 'LEVELS'): return
-    Q, n = N.QUIZ, len(N.QUIZ); H = MAKE[name](asker(900 + len(name)))
+    if name not in MAKE and name not in hard3.WITH_PASS or hasattr(N, 'LEVELS'): return
+    Q, n, k, a = N.QUIZ, len(N.QUIZ), len(getattr(N, 'PASS', [])), asker(900 + len(name))
+    H = MAKE[name](a) if name in MAKE else hard3.WITH_PASS[name](a, N); k2 = len(getattr(N, 'PASS', []))
     N.LEVELS = {'Easy': [x for i, x in enumerate(Q) if i in EASY[name]], 'Medium': [x for i, x in enumerate(Q) if i not in EASY[name]], 'Hard': H}
-    for k in ('TITLE', 'DESC'): v = getattr(N, k); assert f'{n} questions' in v, (name, v); setattr(N, k, v.replace(f'{n} questions', f'{n + len(H)} Easy, Medium and Hard questions'))
+    for f in ('TITLE', 'DESC'):
+        v = getattr(N, f).replace(f'{k} passages', f'{k2} passages').replace(f'{n}-question', f'{n + len(H)}-question')
+        setattr(N, f, v.replace(f'{n} questions', f'{n + len(H)} Easy, Medium and Hard questions'))
+    assert f'{n + len(H)}' in N.TITLE, (name, N.TITLE)
