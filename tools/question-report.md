@@ -2,12 +2,13 @@
 
 Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it again to bring it back.
 
-## An OAE question that cannot stand alone (151)
+## An OAE question that cannot stand alone (157)
 
 - accounting `OAE-d7f16265 (accounting-concepts-and-conventions)`: An audit finds: the firm has lost money for six years, its loans fall due next month, and 
 - accounting `OAE-7364a40f (bookkeeping-and-accounting)`: And the profit so far is
 - accounting `OAE-8aff3622 (bookkeeping-and-accounting)`: His profit was ₦42 000, but his cash grew by only ₦2 000. The difference of ₦40 000 is
 - accounting `OAE-4ffbee8a (bookkeeping-and-accounting)`: If in the last question the profit had been one quarter of the cost , the net profit would
+- accounting `OAE-5499b355 (errors-and-the-suspense-account)`: The trial balance of the last question had
 - accounting `OAE-a7375374 (the-accounting-equation)`: Goodwill is
 - accounting `OAE-ac4e8e72 (the-accounting-equation)`: In the same business, current liabilities are ₦60 000. Working capital is
 - accounting `OAE-73be4893 (the-accounting-equation)`: And if, instead, it buys a fixed asset for ₦10 000 cash, the working capital is
@@ -22,6 +23,7 @@ Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it
 - biology `OAE-1278686c (inside-a-flowering-plant)`: Herbs such as waterleaf stand up mainly because of
 - biology `OAE-24f231d7 (inside-a-flowering-plant)`: Ginger is
 - biology `OAE-0c759a5c (invertebrate-animals)`: And if an earthworm stays in the hot sun, it dies. This is mainly because
+- biology `OAE-28320f64 (living-and-non-living-things)`: Respiration is
 - biology `OAE-d73fec52 (living-things-and-levels-of-organisation)`: In the same experiment, the flask with boiled seeds did not become warm. Why did the scien
 - biology `OAE-afe87b13 (movement-in-and-out-of-cells)`: From the same table, what is the percentage change in length in the 0% solution?
 - biology `OAE-87fa64ad (photosynthesis-and-plant-minerals)`: Plants respire
@@ -50,6 +52,7 @@ Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it
 - chemistry `OAE-859a3416 (tests-for-ions-and-gases)`: And which one shows that both others are in the filtrate? The filtrate is
 - chemistry `OAE-d4ed12a6 (the-periodic-table)`: Hydrogen is hard to place in the table. Which fact makes it similar to the halogens ?
 - chemistry `OAE-b5e3b044 (water)`: And how much slaked lime is needed to soften the same water exactly? [ Ca(OH) 2 = 74]
+- commerce `OAE-c0bb4ac1 (channels-of-distribution)`: In that case, the whole mark-up on the factory price is
 - commerce `OAE-72813f54 (commerce-and-its-functions)`: In the paper clip story, no new goods were produced, yet satisfaction grew. This shows tha
 - commerce `OAE-2c495dd3 (occupation)`: In the same group, the share in commercial occupations is
 - commerce `OAE-14b43aba (occupation)`: A new machine takes over the work of 50 weavers. At the same time, 15 repair and design jo
@@ -65,6 +68,8 @@ Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it
 - economics `OAE-8068e21a (demand)`: And what would show in the function that the good is inferior ?
 - economics `OAE-4fa0bc89 (economic-systems)`: After the change in Xiaogang, the land still belonged to the collective. So the harvest sh
 - economics `OAE-bb632166 (economic-systems)`: And if the plan had been set by the number of nails?
+- economics `OAE-4ada383f (elasticity-of-demand)`: For the same demand, revenue is highest at the price
+- economics `OAE-01c79f5d (elasticity-of-demand)`: The quantities in the last question were
 - economics `OAE-6cbdf0f3 (equilibrium-price)`: In the same market, the equilibrium quantity is
 - economics `OAE-c7644a94 (equilibrium-price)`: In the same market, at P = 12 there is
 - economics `OAE-12df0b18 (equilibrium-price)`: In that market, sellers keep for each unit, after tax,
@@ -85,6 +90,7 @@ Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it
 - government `OAE-a8364f80 (forms-of-government)`: In Aristotle's table, the good rule by many was called
 - government `OAE-a0a1f68a (forms-of-government)`: On 23 February 1981, the king's speech counted so much because the officers
 - government `OAE-35fff6aa (the-executive)`: The story of Cincinnatus is told above all to praise
+- government `OAE-4479ee7a (unitary-federal-and-confederal-systems)`: It was issued by
 - literature `OAE-33103cc3 (prose-and-its-types)`: And which one is mainly argumentative?
 - mathematics `OAE-27f5eda6 (algebra-from-zero)`: From the last idea: a two-digit number minus the same number with its digits exchanged is 
 - mathematics `OAE-2a4be0fc (base-two)`: From the last question, what is the heaviest load that you can balance with the five weigh

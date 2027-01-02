@@ -1,0 +1,587 @@
+[
+ {
+  "topic": "The Qur'an",
+  "level": "easy",
+  "question": "Where did Prophet Muhammad (SAW) receive the first revelation?",
+  "options": [
+   "Cave Hira",
+   "Cave Thawr",
+   "Mount Arafat",
+   "The Prophet's Mosque in Madinah"
+  ],
+  "answer": 0,
+  "explanation": "He used to go to Cave Hira, near Makkah, to think and worship. Cave Thawr is where he and Abu Bakr hid during the Hijrah."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "easy",
+  "question": "Which angel brought the revelation to Prophet Muhammad (SAW)?",
+  "options": [
+   "Mika'il",
+   "Israfil",
+   "Malik",
+   "Jibril"
+  ],
+  "answer": 3,
+  "explanation": "Jibril brought the revelation to the prophets. Israfil will blow the trumpet, and Malik is the keeper of Hell."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "easy",
+  "question": "Which surah comes first in the arrangement of the Qur'an?",
+  "options": [
+   "al-Baqarah",
+   "al-Alaq",
+   "al-Fatihah",
+   "an-Nas"
+  ],
+  "answer": 2,
+  "explanation": "Al-Fatihah means \"The Opening\". Al-Alaq holds the first verses that were <b>revealed</b>, but it is surah 96 in the arrangement. An-Nas is the last."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "easy",
+  "question": "How many surahs are in the Qur'an?",
+  "options": [
+   "30",
+   "114",
+   "60",
+   "99"
+  ],
+  "answer": 1,
+  "explanation": "The Qur'an has 114 surahs. It is also divided into 30 parts, each called a juz, and into 60 hizb."
+ },
+ {
+  "topic": "Worship",
+  "level": "easy",
+  "question": "How many obligatory prayers does a Muslim observe each day?",
+  "options": [
+   "Three",
+   "Five",
+   "Four",
+   "Seven"
+  ],
+  "answer": 1,
+  "explanation": "They are Subh (Fajr), Zuhr, Asr, Maghrib and Isha."
+ },
+ {
+  "topic": "Worship",
+  "level": "easy",
+  "question": "In which month do Muslims observe the obligatory fast?",
+  "options": [
+   "Ramadan",
+   "Rajab",
+   "Muharram",
+   "Shawwal"
+  ],
+  "answer": 0,
+  "explanation": "Fasting in Ramadan is one of the five pillars. Shawwal follows it and begins with Eid al-Fitr."
+ },
+ {
+  "topic": "Tawhid and faith",
+  "level": "easy",
+  "question": "The declaration that there is no god but Allah and that Muhammad is His Messenger is called",
+  "options": [
+   "sawm",
+   "tafsir",
+   "sunnah",
+   "shahadah"
+  ],
+  "answer": 3,
+  "explanation": "The shahadah is the first pillar of Islam. Sawm is fasting, tafsir is the explanation of the Qur'an, and sunnah is the practice of the Prophet."
+ },
+ {
+  "topic": "Worship",
+  "level": "easy",
+  "question": "To which city do Muslims travel to perform Hajj?",
+  "options": [
+   "Madinah",
+   "Jerusalem",
+   "Makkah",
+   "Baghdad"
+  ],
+  "answer": 2,
+  "explanation": "The Ka'bah is in Makkah. Many pilgrims also visit Madinah, but that visit is not part of Hajj."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "easy",
+  "question": "Prophet Muhammad (SAW) was born in the year known as the",
+  "options": [
+   "Year of Sorrow",
+   "Year of the Hijrah",
+   "Year of the Elephant",
+   "Year of Delegations"
+  ],
+  "answer": 2,
+  "explanation": "It was named after Abraha's army, which came with an elephant to destroy the Ka'bah. In the Year of Sorrow, the Prophet lost his wife Khadijah and his uncle Abu Talib."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "easy",
+  "question": "The mother of Prophet Muhammad (SAW) was",
+  "options": [
+   "Halimah",
+   "Aminah",
+   "Khadijah",
+   "Fatimah"
+  ],
+  "answer": 1,
+  "explanation": "Aminah died when he was about six years old. Halimah was his foster mother, Khadijah was his first wife and Fatimah was his daughter."
+ },
+ {
+  "topic": "The caliphs and Islamic history",
+  "level": "easy",
+  "question": "Who was the first caliph after the death of the Prophet (SAW)?",
+  "options": [
+   "Abu Bakr",
+   "Umar",
+   "Uthman",
+   "Ali"
+  ],
+  "answer": 0,
+  "explanation": "The order of the four caliphs, in Sunni history, is Abu Bakr, Umar, Uthman and Ali."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "easy",
+  "question": "The migration of the Prophet (SAW) from Makkah to Madinah is called the",
+  "options": [
+   "Hajj",
+   "Isra",
+   "Umrah",
+   "Hijrah"
+  ],
+  "answer": 3,
+  "explanation": "The Hijrah was in 622 CE, and the Muslim calendar counts from that year. The Isra was his night journey to Jerusalem."
+ },
+ {
+  "topic": "Worship",
+  "level": "easy",
+  "question": "Which direction do Muslims face when they pray?",
+  "options": [
+   "Towards Madinah",
+   "Towards the rising sun",
+   "Towards Mount Sinai",
+   "Towards the Ka'bah in Makkah"
+  ],
+  "answer": 3,
+  "explanation": "This direction is called the qiblah. In the early period Muslims faced Jerusalem, and it was changed in Madinah. From Nigeria the Ka'bah is roughly towards the east, but we do not face the sun itself."
+ },
+ {
+  "topic": "Worship",
+  "level": "easy",
+  "question": "The call to prayer is known as",
+  "options": [
+   "iqamah",
+   "khutbah",
+   "adhan",
+   "du'a"
+  ],
+  "answer": 2,
+  "explanation": "The adhan tells people that the time has come. The iqamah is a second, shorter call, made just before the prayer starts. A khutbah is a sermon."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "easy",
+  "question": "Who was the first muezzin in Islam?",
+  "options": [
+   "Salman al-Farisi",
+   "Bilal ibn Rabah",
+   "Zayd ibn Thabit",
+   "Khalid ibn al-Walid"
+  ],
+  "answer": 1,
+  "explanation": "Bilal had been a slave in Makkah and was tortured because of his faith. Abu Bakr bought him and set him free. A muezzin is the person who calls people to prayer."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "medium",
+  "question": "The first verses revealed to the Prophet (SAW), which begin with the command to read, are in Surah",
+  "options": [
+   "al-Alaq",
+   "al-Muddaththir",
+   "al-Fatihah",
+   "al-Qadr"
+  ],
+  "answer": 0,
+  "explanation": "They are the first five verses of Surah 96. Al-Qadr is about the night when the Qur'an was sent down."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "medium",
+  "question": "Who led the work of collecting the Qur'an into one book in the time of Abu Bakr?",
+  "options": [
+   "Zayd ibn Thabit",
+   "Abu Hurayrah",
+   "Bilal ibn Rabah",
+   "Imam al-Bukhari"
+  ],
+  "answer": 0,
+  "explanation": "Many people who knew the Qur'an by heart had died in the Battle of Yamamah, so Umar advised Abu Bakr to have it collected. Zayd had been one of the Prophet's scribes."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "medium",
+  "question": "Which caliph sent out standard copies of the Qur'an to the main Muslim cities?",
+  "options": [
+   "Abu Bakr",
+   "Umar",
+   "Ali",
+   "Uthman"
+  ],
+  "answer": 3,
+  "explanation": "People in different places had begun to differ in recitation. Uthman had copies made from the collection that Hafsah kept. The first collection was under Abu Bakr, which is the common trap."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "medium",
+  "question": "Which surah does <b>not</b> begin with the Basmalah?",
+  "options": [
+   "al-Baqarah",
+   "Yasin",
+   "at-Tawbah",
+   "al-Ikhlas"
+  ],
+  "answer": 2,
+  "explanation": "Surah 9, at-Tawbah, has no Basmalah at its beginning. Every other surah begins with it."
+ },
+ {
+  "topic": "Hadith",
+  "level": "medium",
+  "question": "The chain of people who passed on a hadith is called the",
+  "options": [
+   "matn",
+   "isnad",
+   "juz",
+   "ayah"
+  ],
+  "answer": 1,
+  "explanation": "The isnad is the chain of narrators, and the matn is the text itself. Scholars examined both of them. An ayah is a verse of the Qur'an."
+ },
+ {
+  "topic": "Worship",
+  "level": "medium",
+  "question": "Aisha has had savings of ₦4 000 000 for a full lunar year, and this is above the nisab. How much zakah should she pay on the money?",
+  "options": [
+   "₦40 000",
+   "₦100 000",
+   "₦400 000",
+   "₦200 000"
+  ],
+  "answer": 1,
+  "explanation": "Zakah on money is 2.5%, which is one-fortieth. 4 000 000 ÷ 40 = ₦100 000. The ₦400 000 comes from using 10%, which is a rate for some farm produce."
+ },
+ {
+  "topic": "Worship",
+  "level": "medium",
+  "question": "When a Muslim cannot find water, or cannot use it because of sickness, what may take the place of ablution?",
+  "options": [
+   "Tayammum",
+   "Ghusl",
+   "Istinja",
+   "Siwak"
+  ],
+  "answer": 0,
+  "explanation": "Tayammum is done with clean earth, and it covers the face and hands (Qur'an 5:6). Ghusl is a full bath, and it also needs water."
+ },
+ {
+  "topic": "Islamic law and economy",
+  "level": "medium",
+  "question": "Islam forbids riba. In trade and loans, riba means",
+  "options": [
+   "a fair profit from selling goods",
+   "a gift to the poor",
+   "wages for work",
+   "interest or an unfair extra on a loan"
+  ],
+  "answer": 3,
+  "explanation": "The Qur'an allows trade and forbids riba (2:275). In trade, the seller also takes a risk. With riba, the lender takes an extra amount just for lending."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "medium",
+  "question": "The first major battle between the Muslims and the Quraysh was the Battle of",
+  "options": [
+   "Uhud",
+   "Khandaq",
+   "Badr",
+   "Hunayn"
+  ],
+  "answer": 2,
+  "explanation": "Badr was in 2 AH. About 313 Muslims defeated a much bigger army. Uhud was in 3 AH and Khandaq was in 5 AH."
+ },
+ {
+  "topic": "Hadith",
+  "level": "medium",
+  "question": "Who compiled the early collection of hadith called al-Muwatta?",
+  "options": [
+   "Imam al-Bukhari",
+   "Imam Muslim",
+   "Imam Malik",
+   "Imam ash-Shafi'i"
+  ],
+  "answer": 2,
+  "explanation": "Imam Malik lived and taught in Madinah. Al-Bukhari and Muslim compiled the two collections known as the Sahihayn. The Muwatta is not one of the usual six collections."
+ },
+ {
+  "topic": "Islamic law and economy",
+  "level": "medium",
+  "question": "Which Sunni school of law do most Muslims in Nigeria follow?",
+  "options": [
+   "Hanafi",
+   "Maliki",
+   "Shafi'i",
+   "Hanbali"
+  ],
+  "answer": 1,
+  "explanation": "The Maliki school spread through North and West Africa. The Hanafi school is common in Turkey and South Asia, the Shafi'i in East Africa and South-East Asia, and the Hanbali in Saudi Arabia."
+ },
+ {
+  "topic": "Family and social life",
+  "level": "medium",
+  "question": "How long is the iddah of a widow who is not pregnant?",
+  "options": [
+   "Four months and ten days",
+   "Three months",
+   "One year",
+   "Forty days"
+  ],
+  "answer": 0,
+  "explanation": "This is stated in Qur'an 2:234. During this waiting period she does not remarry. If she is pregnant, most scholars say that the iddah ends when she gives birth."
+ },
+ {
+  "topic": "Tawhid and faith",
+  "level": "medium",
+  "question": "Which of these is one of the articles of faith, and <b>not</b> one of the five pillars?",
+  "options": [
+   "Giving zakah",
+   "Fasting in Ramadan",
+   "Performing Hajj",
+   "Belief in the angels"
+  ],
+  "answer": 3,
+  "explanation": "The articles of faith are things that a Muslim believes: Allah, His angels, His books, His messengers, the Last Day and destiny. The pillars are things that a Muslim does."
+ },
+ {
+  "topic": "Tawhid and faith",
+  "level": "medium",
+  "question": "To worship something else together with Allah, or to give Him a partner, is called",
+  "options": [
+   "nifaq",
+   "bid'ah",
+   "ghibah",
+   "shirk"
+  ],
+  "answer": 3,
+  "explanation": "Shirk is the opposite of Tawhid. Nifaq is hypocrisy, bid'ah is a new practice added to religion, and ghibah is backbiting."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "medium",
+  "question": "The peace agreement between the Muslims of Madinah and the Quraysh in 6 AH was the Treaty of",
+  "options": [
+   "Aqabah",
+   "Ta'if",
+   "Hudaybiyyah",
+   "Badr"
+  ],
+  "answer": 2,
+  "explanation": "The Muslims had come for Umrah and were stopped. They agreed to go back that year and return the next year. Aqabah was the place of the earlier pledges with people from Madinah."
+ },
+ {
+  "topic": "Worship",
+  "level": "hard",
+  "question": "A woman has owned 200 g of gold, kept as savings, for a full lunar year. The nisab is 85 g and the rate is 2.5%. How much gold is due as zakah?",
+  "options": [
+   "2.9 g",
+   "5 g",
+   "2.1 g",
+   "20 g"
+  ],
+  "answer": 1,
+  "explanation": "When wealth reaches the nisab, zakah is paid on <b>all</b> of it, and not only on the part above the nisab. So 200 × 2.5 ÷ 100 = 5 g. The trap is to take 200 − 85 = 115 g first, which gives about 2.9 g."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "hard",
+  "question": "Why did the Muslims lose their early advantage at the Battle of Uhud?",
+  "options": [
+   "Most of the archers left the position that the Prophet had given them",
+   "It rained heavily all day",
+   "The Quraysh dug a trench",
+   "The Muslims had no leader"
+  ],
+  "answer": 0,
+  "explanation": "The archers were told not to leave the hill. When they saw the enemy running, many came down to collect the goods. Khalid ibn al-Walid, who was not yet a Muslim, attacked from behind. The lesson is obedience and discipline."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "hard",
+  "question": "Who suggested digging a trench to defend Madinah in 5 AH?",
+  "options": [
+   "Salman al-Farisi",
+   "Umar ibn al-Khattab",
+   "Hamzah",
+   "Abu Sufyan"
+  ],
+  "answer": 0,
+  "explanation": "Salman was from Persia, where trenches were used in war. Abu Sufyan led the enemy, and Hamzah had been killed at Uhud."
+ },
+ {
+  "topic": "Hadith",
+  "level": "hard",
+  "question": "The text of a hadith sounds good, but one narrator in its chain is missing. How would scholars of hadith usually class it?",
+  "options": [
+   "Sahih (sound)",
+   "Hasan (good)",
+   "A verse of the Qur'an",
+   "Da'if (weak)"
+  ],
+  "answer": 3,
+  "explanation": "A sahih hadith must have an unbroken chain of reliable narrators. A good meaning is not enough to make a hadith sound. A missing link makes the chain weak, unless other proof supports it."
+ },
+ {
+  "topic": "Islamic law and economy",
+  "level": "hard",
+  "question": "Scholars say that cocaine is forbidden because it clouds the mind, just as wine does. Which source of law are they using?",
+  "options": [
+   "Ijma",
+   "Isnad",
+   "Qiyas",
+   "Tajwid"
+  ],
+  "answer": 2,
+  "explanation": "Qiyas takes a ruling that is known, such as the one on wine, and applies it to a new case with the same reason. Ijma is the agreement of scholars. Isnad and tajwid are not sources of law."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "hard",
+  "question": "Which features are most common in surahs revealed in Makkah?",
+  "options": [
+   "Long rules about inheritance and marriage",
+   "Short verses about the oneness of Allah and the Last Day",
+   "Laws about war and treaties",
+   "Details of how to share zakah"
+  ],
+  "answer": 1,
+  "explanation": "In Makkah the Muslims were few, and the message was mostly about faith. Detailed laws came in Madinah, when there was a Muslim community to govern."
+ },
+ {
+  "topic": "Family and social life",
+  "level": "hard",
+  "question": "A man dies and leaves a wife and children. After his debts are paid, his estate is ₦2 400 000. How much does his wife receive?",
+  "options": [
+   "₦600 000",
+   "₦300 000",
+   "₦1 200 000",
+   "₦800 000"
+  ],
+  "answer": 1,
+  "explanation": "When there are children, the wife's share is one-eighth (Qur'an 4:12). 2 400 000 ÷ 8 = ₦300 000. One-quarter, which is ₦600 000, is her share when the husband leaves no children."
+ },
+ {
+  "topic": "Islamic law and economy",
+  "level": "hard",
+  "question": "A trader buys all the rice in a town and hides it until people are desperate and the price is very high. Which wrong has he done?",
+  "options": [
+   "Ihtikar",
+   "Tatfif",
+   "Riba",
+   "Rishwah"
+  ],
+  "answer": 0,
+  "explanation": "Ihtikar is hoarding goods that people need. Tatfif is cheating with weights and measures, riba is interest and rishwah is bribery."
+ },
+ {
+  "topic": "Family and social life",
+  "level": "hard",
+  "question": "A wife who wants to end the marriage returns the dowry to her husband, and he agrees. This form of divorce is called",
+  "options": [
+   "talaq",
+   "iddah",
+   "li'an",
+   "khul'"
+  ],
+  "answer": 3,
+  "explanation": "Khul' starts from the wife, and she gives something back (Qur'an 2:229). Talaq is pronounced by the husband. Iddah is the waiting period and not a form of divorce."
+ },
+ {
+  "topic": "Life of the Prophet (SAW)",
+  "level": "hard",
+  "question": "Why did the Prophet (SAW) advise some early Muslims to move to Abyssinia?",
+  "options": [
+   "They wanted to trade in gold",
+   "It was the only Muslim country",
+   "They were being persecuted, and its king was known to be just",
+   "They were sent to fight the Romans"
+  ],
+  "answer": 2,
+  "explanation": "The king, the Negus (an-Najashi), was a Christian. He refused to hand the Muslims over to the Quraysh after Ja'far ibn Abi Talib spoke to him. This was before the Hijrah to Madinah."
+ },
+ {
+  "topic": "The caliphs and Islamic history",
+  "level": "hard",
+  "question": "The pilgrimage of Mansa Musa of Mali in 1324 is remembered mainly because",
+  "options": [
+   "he moved the capital of Mali to Makkah",
+   "he was the first Muslim in West Africa",
+   "he gave out so much gold in Cairo that its value fell",
+   "he stopped the trans-Saharan trade"
+  ],
+  "answer": 2,
+  "explanation": "The journey made Mali famous. He also came back with scholars and builders, which helped learning in Timbuktu. Islam had reached West Africa long before him."
+ },
+ {
+  "topic": "The caliphs and Islamic history",
+  "level": "hard",
+  "question": "Ahmad Baba is important in the history of Islamic learning because he was",
+  "options": [
+   "the first Sultan of Sokoto",
+   "a scholar of Timbuktu who wrote many books",
+   "the builder of the Ka'bah",
+   "a general in Umar's army"
+  ],
+  "answer": 1,
+  "explanation": "The Moroccans who conquered Songhai took him to Marrakesh in the 1590s. He later returned to Timbuktu. The first Sultan of Sokoto was Muhammad Bello."
+ },
+ {
+  "topic": "The caliphs and Islamic history",
+  "level": "hard",
+  "question": "Which caliph made the Hijrah the starting point of the Muslim calendar?",
+  "options": [
+   "Umar",
+   "Abu Bakr",
+   "Uthman",
+   "Ali"
+  ],
+  "answer": 0,
+  "explanation": "Letters and records needed dates, so Umar consulted the companions and they agreed on the year of the Hijrah. Many students choose Abu Bakr, because he travelled with the Prophet during the Hijrah."
+ },
+ {
+  "topic": "The Qur'an",
+  "level": "hard",
+  "question": "Which people does Surah al-Ma'un (107) speak against?",
+  "options": [
+   "Those who count their wealth and mock others",
+   "Those who came with an elephant to destroy the Ka'bah",
+   "Those who cheat with weights and measures",
+   "Those who push the orphan away and refuse small acts of kindness"
+  ],
+  "answer": 3,
+  "explanation": "Al-Ma'un also warns people who pray only to be seen. The other options come from al-Humazah (104), al-Fil (105) and al-Mutaffifin (83)."
+ },
+ {
+  "topic": "The caliphs and Islamic history",
+  "level": "hard",
+  "question": "Three of these pairs are correct. Which one is <b>wrong</b>?",
+  "options": [
+   "Umar: second caliph",
+   "Uthman: third caliph",
+   "Ali: fourth caliph",
+   "Abu Bakr: third caliph"
+  ],
+  "answer": 3,
+  "explanation": "Abu Bakr was the <b>first</b> caliph, from 632 to 634 CE. Uthman was the third. Read each pair to the end, because two of the options cannot both be right."
+ }
+]

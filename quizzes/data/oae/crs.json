@@ -1,0 +1,587 @@
+[
+ {
+  "topic": "Old Testament leaders",
+  "level": "easy",
+  "question": "According to Genesis, on which day did God rest from the work of creation?",
+  "options": [
+   "The seventh day",
+   "The first day",
+   "The third day",
+   "The sixth day"
+  ],
+  "answer": 0,
+  "explanation": "God finished his work and rested on the seventh day, and he blessed it (Genesis 2:2-3). Man was created on the sixth day."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "easy",
+  "question": "Who built the ark before the flood?",
+  "options": [
+   "Moses",
+   "Abraham",
+   "Lot",
+   "Noah"
+  ],
+  "answer": 3,
+  "explanation": "God told Noah to build the ark to save his family and the animals (Genesis 6). Do not mix it up with the Ark of the Covenant, which was made in the time of Moses."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "easy",
+  "question": "Who was the son born to Abraham and Sarah in their old age?",
+  "options": [
+   "Ishmael",
+   "Jacob",
+   "Isaac",
+   "Esau"
+  ],
+  "answer": 2,
+  "explanation": "Isaac was the child of the promise (Genesis 21). Ishmael was Abraham's son by Hagar. Jacob and Esau were sons of Isaac."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "easy",
+  "question": "Who gave Joseph a special coat?",
+  "options": [
+   "Pharaoh, the king",
+   "Jacob, his father",
+   "Potiphar, his master",
+   "Reuben, his brother"
+  ],
+  "answer": 1,
+  "explanation": "Jacob loved Joseph more than his other sons, and the coat made them jealous (Genesis 37:3-4). Later, Pharaoh also gave Joseph fine clothes, but that was in Egypt."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "easy",
+  "question": "Who led the Israelites out of Egypt?",
+  "options": [
+   "Joshua",
+   "Moses",
+   "Samuel",
+   "Gideon"
+  ],
+  "answer": 1,
+  "explanation": "God called Moses at the burning bush (Exodus 3). Joshua led the people after Moses died, and took them into Canaan."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "easy",
+  "question": "Who killed Goliath, the Philistine?",
+  "options": [
+   "David",
+   "Saul",
+   "Jonathan",
+   "Samson"
+  ],
+  "answer": 0,
+  "explanation": "David was a young shepherd, and he used a sling and a stone (1 Samuel 17). Saul was the king at that time."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "easy",
+  "question": "When God told Solomon to ask for anything, he asked for",
+  "options": [
+   "long life",
+   "riches",
+   "the death of his enemies",
+   "wisdom"
+  ],
+  "answer": 3,
+  "explanation": "He asked for an understanding mind to govern the people. God was pleased, and gave him riches and honour as well (1 Kings 3:5-14)."
+ },
+ {
+  "topic": "The prophets",
+  "level": "easy",
+  "question": "Daniel was thrown into the lions' den because he",
+  "options": [
+   "stole from the king",
+   "refused to eat with his friends",
+   "continued to pray to his God",
+   "ran away from Babylon"
+  ],
+  "answer": 2,
+  "explanation": "A new law said that nobody should pray to any god or man except King Darius for thirty days. Daniel still prayed three times a day (Daniel 6)."
+ },
+ {
+  "topic": "The prophets",
+  "level": "easy",
+  "question": "To which city did God send Jonah?",
+  "options": [
+   "Jericho",
+   "Damascus",
+   "Nineveh",
+   "Babylon"
+  ],
+  "answer": 2,
+  "explanation": "Jonah first ran away on a ship to Tarshish. Later he preached in Nineveh, and the people repented (Jonah 1-3)."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "easy",
+  "question": "In which town was Jesus born?",
+  "options": [
+   "Nazareth",
+   "Bethlehem",
+   "Jerusalem",
+   "Capernaum"
+  ],
+  "answer": 1,
+  "explanation": "Joseph and Mary went to Bethlehem for a census (Luke 2:1-7). Jesus grew up in Nazareth, which is why he was called Jesus of Nazareth."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "easy",
+  "question": "Who baptised Jesus in the River Jordan?",
+  "options": [
+   "John the Baptist",
+   "Simon Peter",
+   "John, the son of Zebedee",
+   "Philip"
+  ],
+  "answer": 0,
+  "explanation": "John first refused, because he felt that Jesus should baptise him (Matthew 3:13-15). John the son of Zebedee was one of the twelve disciples. He is a different person."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "easy",
+  "question": "Jesus turned water into wine at a wedding in",
+  "options": [
+   "Bethany",
+   "Jericho",
+   "Nain",
+   "Cana"
+  ],
+  "answer": 3,
+  "explanation": "John's Gospel calls this the first of his signs (John 2:1-11). At Nain, Jesus raised a widow's son, and at Bethany he raised Lazarus."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "easy",
+  "question": "Which disciple betrayed Jesus?",
+  "options": [
+   "Simon Peter",
+   "Thomas",
+   "Andrew",
+   "Judas Iscariot"
+  ],
+  "answer": 3,
+  "explanation": "Judas took thirty pieces of silver (Matthew 26:14-16). Peter <b>denied</b> Jesus three times, and Thomas doubted that he had risen."
+ },
+ {
+  "topic": "The early church",
+  "level": "easy",
+  "question": "On which day did the Holy Spirit come upon the disciples with a sound like a strong wind?",
+  "options": [
+   "Passover",
+   "Palm Sunday",
+   "Pentecost",
+   "The Day of Atonement"
+  ],
+  "answer": 2,
+  "explanation": "The story is in Acts 2. Peter then preached, and about three thousand people were baptised."
+ },
+ {
+  "topic": "The early church",
+  "level": "easy",
+  "question": "Saul met the risen Jesus on the road to",
+  "options": [
+   "Jericho",
+   "Damascus",
+   "Emmaus",
+   "Gaza"
+  ],
+  "answer": 1,
+  "explanation": "Saul was going to arrest Christians when a light from heaven shone round him (Acts 9). On the road to Emmaus, Jesus met two other disciples. Philip met the Ethiopian official on the Gaza road."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "medium",
+  "question": "What was the sign of God's covenant with Noah?",
+  "options": [
+   "The rainbow",
+   "Circumcision",
+   "Two tablets of stone",
+   "A pillar of fire"
+  ],
+  "answer": 0,
+  "explanation": "The rainbow was the sign that a flood would never again destroy the earth (Genesis 9:12-15). Circumcision was the sign of the covenant with Abraham."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "medium",
+  "question": "Which commander refused to go to battle unless Deborah went with him?",
+  "options": [
+   "Barak",
+   "Sisera",
+   "Gideon",
+   "Joab"
+  ],
+  "answer": 0,
+  "explanation": "Deborah agreed, but she told Barak that the honour would go to a woman (Judges 4:8-9). Sisera led the enemy army, and a woman named Jael killed him."
+ },
+ {
+  "topic": "Old Testament leaders",
+  "level": "medium",
+  "question": "Hannah kept her vow to God by giving her son to serve at Shiloh. Who was the son?",
+  "options": [
+   "Samson",
+   "Eli",
+   "Saul",
+   "Samuel"
+  ],
+  "answer": 3,
+  "explanation": "Hannah prayed for a child and promised to give him to God (1 Samuel 1). Eli was the priest who trained Samuel."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "medium",
+  "question": "Gehazi became a leper because he",
+  "options": [
+   "refused to wash in the Jordan",
+   "touched the Ark of the Covenant",
+   "lied in order to collect gifts from Naaman",
+   "mocked the prophet Elijah"
+  ],
+  "answer": 2,
+  "explanation": "Elisha had refused Naaman's gifts. Gehazi ran after Naaman, told a lie and took silver and clothes, and then he lied to Elisha too (2 Kings 5:20-27)."
+ },
+ {
+  "topic": "The prophets",
+  "level": "medium",
+  "question": "On which mountain did Elijah challenge the prophets of Baal?",
+  "options": [
+   "Mount Sinai",
+   "Mount Carmel",
+   "Mount Nebo",
+   "Mount Zion"
+  ],
+  "answer": 1,
+  "explanation": "God answered Elijah by sending fire on the wet sacrifice (1 Kings 18). Afterwards Elijah ran from Jezebel and reached Horeb, which is another name for Sinai. Moses died on Mount Nebo."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "medium",
+  "question": "What work did Nehemiah do for King Artaxerxes before he rebuilt the walls of Jerusalem?",
+  "options": [
+   "He was the king's army commander",
+   "He was the king's cupbearer",
+   "He was the king's scribe",
+   "He was the king's gatekeeper"
+  ],
+  "answer": 1,
+  "explanation": "A cupbearer served the king's wine, so the king trusted him (Nehemiah 1:11). Ezra was the priest and scribe."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "medium",
+  "question": "The religious reforms of King Josiah became stronger after",
+  "options": [
+   "the Book of the Law was found in the temple",
+   "the temple was burnt",
+   "Daniel explained his dream",
+   "he defeated Egypt"
+  ],
+  "answer": 0,
+  "explanation": "When Josiah heard the words of the book, he tore his clothes. He then renewed the covenant and removed the idols (2 Kings 22-23)."
+ },
+ {
+  "topic": "The prophets",
+  "level": "medium",
+  "question": "Which prophet's marriage to an unfaithful wife was a picture of God's love for Israel?",
+  "options": [
+   "Amos",
+   "Isaiah",
+   "Jeremiah",
+   "Hosea"
+  ],
+  "answer": 3,
+  "explanation": "Hosea married Gomer. He took her back after she left him, just as God was ready to take back Israel (Hosea 1-3). Jeremiah was told not to marry."
+ },
+ {
+  "topic": "The prophets",
+  "level": "medium",
+  "question": "Before God called him, Amos was a",
+  "options": [
+   "priest in Jerusalem",
+   "fisherman",
+   "herdsman and a dresser of sycamore trees",
+   "tax collector"
+  ],
+  "answer": 2,
+  "explanation": "Amos told Amaziah that he was not a professional prophet (Amos 7:14). He came from Tekoa in Judah, but he preached against injustice in Israel."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "medium",
+  "question": "Who came to Jesus by night and was told that he must be born anew?",
+  "options": [
+   "Zacchaeus",
+   "Joseph of Arimathea",
+   "Nicodemus",
+   "Jairus"
+  ],
+  "answer": 2,
+  "explanation": "Nicodemus was a Pharisee and a ruler of the Jews (John 3:1-8). Later he helped Joseph of Arimathea to bury Jesus."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "medium",
+  "question": "At the transfiguration, which two people appeared and talked with Jesus?",
+  "options": [
+   "Abraham and Isaac",
+   "Moses and Elijah",
+   "David and Solomon",
+   "Peter and James"
+  ],
+  "answer": 1,
+  "explanation": "Moses stands for the Law, and Elijah stands for the Prophets (Matthew 17:1-8). Peter, James and John were the disciples who saw it."
+ },
+ {
+  "topic": "The early church",
+  "level": "medium",
+  "question": "What was the sin of Ananias and Sapphira?",
+  "options": [
+   "They lied about the price of the land that they sold",
+   "They refused to be baptised",
+   "They stoned Stephen",
+   "They worshipped idols"
+  ],
+  "answer": 0,
+  "explanation": "They kept part of the money, but said that they had given all of it. Peter told them that the land was their own, so the sin was the lie (Acts 5:1-11)."
+ },
+ {
+  "topic": "The early church",
+  "level": "medium",
+  "question": "Who kept the clothes of the people who stoned Stephen?",
+  "options": [
+   "Barnabas",
+   "Gamaliel",
+   "Philip",
+   "Saul"
+  ],
+  "answer": 3,
+  "explanation": "Saul agreed with the killing (Acts 7:58, 8:1). Later he became Paul, the apostle. Stephen was the first Christian martyr."
+ },
+ {
+  "topic": "The letters",
+  "level": "medium",
+  "question": "Paul wrote to Philemon about a runaway slave named",
+  "options": [
+   "Timothy",
+   "Epaphroditus",
+   "Titus",
+   "Onesimus"
+  ],
+  "answer": 3,
+  "explanation": "Paul asked Philemon to receive Onesimus no longer as a slave only, but as a beloved brother. It is a letter about forgiveness."
+ },
+ {
+  "topic": "The early church",
+  "level": "medium",
+  "question": "Cornelius, the first Gentile that Peter baptised in Acts 10, was a",
+  "options": [
+   "Jewish priest",
+   "Greek teacher",
+   "Roman centurion",
+   "tax collector"
+  ],
+  "answer": 2,
+  "explanation": "Cornelius commanded soldiers at Caesarea. Peter learnt from his own vision that God shows no partiality (Acts 10:34)."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "hard",
+  "question": "In 1 Samuel 15, why did God reject Saul as king?",
+  "options": [
+   "He tried to kill David with a spear",
+   "He spared King Agag and the best of the animals",
+   "He visited a medium at Endor",
+   "He refused to fight Goliath"
+  ],
+  "answer": 1,
+  "explanation": "Saul was told to destroy everything that belonged to the Amalekites. He said that he kept the animals for sacrifice, but Samuel answered that to obey is better than sacrifice. The visit to the medium came much later, in chapter 28."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "hard",
+  "question": "Why did ten tribes break away from Rehoboam?",
+  "options": [
+   "He followed the advice of the young men and promised heavier burdens",
+   "He refused to build the temple",
+   "He married Jezebel",
+   "He sold the land of the northern tribes"
+  ],
+  "answer": 0,
+  "explanation": "The older men advised him to speak kindly and reduce the work. He chose the harsh advice of his friends (1 Kings 12:1-16). Solomon built the temple, and Jezebel was Ahab's wife."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "hard",
+  "question": "Naboth refused to give his vineyard to King Ahab because",
+  "options": [
+   "it was the inheritance of his fathers",
+   "Ahab offered him no money or other land",
+   "Jezebel had already bought it",
+   "the vineyard belonged to the temple"
+  ],
+  "answer": 0,
+  "explanation": "Ahab did offer a better vineyard or money. But in Israel, family land was not to be given away for ever (1 Kings 21:1-4). Jezebel then arranged false witnesses, and Naboth was killed."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "hard",
+  "question": "Arrange these events in order: (1) the trial before Pilate, (2) the Last Supper, (3) the crucifixion, (4) the prayer in Gethsemane.",
+  "options": [
+   "4, 2, 1, 3",
+   "2, 1, 4, 3",
+   "2, 4, 3, 1",
+   "2, 4, 1, 3"
+  ],
+  "answer": 3,
+  "explanation": "Jesus ate with his disciples, then went to Gethsemane to pray. He was arrested there, tried by the Jewish council and by Pilate, and then crucified."
+ },
+ {
+  "topic": "The early church",
+  "level": "hard",
+  "question": "What did the Council of Jerusalem decide about Gentile believers?",
+  "options": [
+   "They must first become Jews",
+   "They should have a separate church",
+   "They did not need to be circumcised to be saved",
+   "They must move to Jerusalem"
+  ],
+  "answer": 2,
+  "explanation": "Peter, Paul and Barnabas spoke, and James gave the judgement (Acts 15). The Gentiles were only asked to avoid certain things, such as food offered to idols and unchastity."
+ },
+ {
+  "topic": "The early church",
+  "level": "hard",
+  "question": "Seven men, including Stephen, were chosen in Acts 6 because",
+  "options": [
+   "the apostles had been killed",
+   "the widows of the Greek-speaking believers were neglected in the daily sharing",
+   "the church needed soldiers",
+   "Judas had to be replaced"
+  ],
+  "answer": 1,
+  "explanation": "The apostles wanted to give their time to prayer and preaching, so the seven took care of the sharing. Judas was replaced earlier by Matthias (Acts 1)."
+ },
+ {
+  "topic": "The letters",
+  "level": "hard",
+  "question": "In Romans 4, Paul says that Abraham was counted righteous <b>before</b> he was circumcised. What does he want to prove?",
+  "options": [
+   "Circumcision is a sin",
+   "Righteousness comes through faith and not through the law",
+   "Abraham never obeyed God",
+   "Only Jews can be saved"
+  ],
+  "answer": 1,
+  "explanation": "If Abraham was accepted before circumcision, then circumcision was not the reason. So Abraham is the father of all who believe, both Jews and Gentiles (Romans 4:9-12)."
+ },
+ {
+  "topic": "The letters",
+  "level": "hard",
+  "question": "In James 2, which action does the writer use as an example of partiality?",
+  "options": [
+   "Giving a good seat to a rich man and a poor place to a poor man",
+   "Paying workers late",
+   "Praying in order to be seen",
+   "Eating food offered to idols"
+  ],
+  "answer": 0,
+  "explanation": "A man with gold rings is given a good seat, but a poor man is told to stand or sit on the floor. James says that this makes them judges with evil thoughts (James 2:1-4). Paying workers badly is in James 5."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "hard",
+  "question": "In the parable of the unforgiving servant, what is the main lesson?",
+  "options": [
+   "We should never lend money",
+   "Kings should not have servants",
+   "A debt must always be paid at once",
+   "We should forgive others because God has forgiven us much more"
+  ],
+  "answer": 3,
+  "explanation": "The servant was forgiven a very great debt, but he put a fellow servant in prison for a small one (Matthew 18:23-35). The parable answers Peter, who asked how many times he should forgive."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "hard",
+  "question": "In the parable of the workers in the vineyard, those who came at the last hour received the same pay as those who came first. Why was this <b>not</b> unfair, according to the owner?",
+  "options": [
+   "The last workers did more work",
+   "The first workers came late",
+   "The first workers received what they had agreed to, and he was free to be generous",
+   "The last workers were his sons"
+  ],
+  "answer": 2,
+  "explanation": "He had agreed on one denarius with the first group, and he paid it (Matthew 20:1-16). The parable teaches that God's grace is a gift, and not something that we can earn by long service."
+ },
+ {
+  "topic": "The prophets",
+  "level": "hard",
+  "question": "In Ezekiel 37, the dry bones that came to life stood for",
+  "options": [
+   "the soldiers of Babylon",
+   "the sins of the priests",
+   "the restoration of the people of Israel",
+   "the birth of John the Baptist"
+  ],
+  "answer": 2,
+  "explanation": "The exiles felt that their hope was lost, like dry bones. God promised to put his Spirit in them and bring them back to their own land (Ezekiel 37:11-14)."
+ },
+ {
+  "topic": "The prophets",
+  "level": "hard",
+  "question": "Ezekiel 18 rejects the proverb about fathers who eat sour grapes and children whose teeth are set on edge. What is its teaching?",
+  "options": [
+   "Children must suffer for their fathers' sins",
+   "Each person answers for his own sin",
+   "Nobody can change his ways",
+   "Only priests can sin"
+  ],
+  "answer": 1,
+  "explanation": "The people said that they were suffering for what their fathers did. God answered that the person who sins shall die, and that a wicked person who turns from sin shall live (Ezekiel 18:20-21)."
+ },
+ {
+  "topic": "Kings of Israel and Judah",
+  "level": "hard",
+  "question": "The story of the rich man who took a poor man's only lamb was told to David by",
+  "options": [
+   "Nathan, after David took Uriah's wife",
+   "Samuel, before David was anointed",
+   "Gad, after David counted the people",
+   "Abigail, after Nabal's death"
+  ],
+  "answer": 0,
+  "explanation": "David became angry with the rich man, and Nathan said to him, in effect, that he was that man (2 Samuel 12:1-7). David then confessed his sin. Gad did visit David, but after the census."
+ },
+ {
+  "topic": "Life and teaching of Jesus",
+  "level": "hard",
+  "question": "Where did Peter confess that Jesus is the Christ, the Son of the living God?",
+  "options": [
+   "In the upper room",
+   "By the pool of Siloam",
+   "At the tomb of Lazarus",
+   "Near Caesarea Philippi"
+  ],
+  "answer": 3,
+  "explanation": "Jesus first asked who people said he was, and then asked the disciples (Matthew 16:13-16). Martha made a similar confession before Lazarus was raised (John 11:27), which is why the last option is tempting."
+ },
+ {
+  "topic": "The letters",
+  "level": "hard",
+  "question": "According to 2 Thessalonians 3, how did Paul answer people who stopped working?",
+  "options": [
+   "They should be given more food",
+   "They should be sent to Rome",
+   "They should all become teachers",
+   "Anyone who will not work should not eat"
+  ],
+  "answer": 3,
+  "explanation": "Some people were idle and troubled others. Paul reminded them that he worked day and night so that he would not be a burden (2 Thessalonians 3:6-12). He spoke of people who <b>would not</b> work, and not of those who could not."
+ }
+]

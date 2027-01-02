@@ -9,7 +9,7 @@ import collections, glob, hashlib, html, json, os, re
 # Tests that need their passage beside them, or are not about one topic
 SKIP = {'english': {'comprehension', 'cloze', 'summary-writing', 'essay-writing', 'letters-and-speeches', 'jamb-english-guide'}}
 # Groups on a subject's page that come before JAMB level. Students can choose these topics, but a mixed test does not use them.
-BASIC = {'Beginner', 'Junior secondary', 'Foundation'}
+BASIC = {'Beginner', 'Junior secondary', 'Foundation', 'Starting Biology'}
 FURTHER = 'Further Mathematics'
 # Questions found by reading that need something the student cannot see. Add a question's ID to the file to leave it out.
 LEAVE_OUT = set(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'oae_left_out.txt'), encoding='utf-8').read().split())
