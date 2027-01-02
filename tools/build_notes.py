@@ -47,8 +47,8 @@ def tex(s):
             elif k == 'vec': a, i = group(i); out += f'<b class="ve">{plain(a)}</b>'
             elif k == 'hat': a, i = group(i); out += f'<b class="ve hv">{plain(a)}</b>'
             elif k == 'bar': a, i = group(i); out += f'<span class="ov">{a}</span>'
-            elif k == 'text': j = s.index('}', i); out += s[i + 1:j].replace('\\%', '%'); i = j + 1
-            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
+            elif k == 'text': j = s.index('}', i); t = s[i + 1:j].replace('\\%', '%'); out += '\u00a0' + t[1:] if t[:1] == ' ' and len(t) < 7 else t; i = j + 1
+            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
             if k in ('sin', 'cos', 'tan', 'sec', 'cosec', 'cot', 'ln') and s[i:i + 1] == ' ': out += '\u00a0\u2060'; i += 1
         elif c == '(' and '\\frac' in s[i:close(s, i)]:
             j = close(s, i); out += f'<span class="pb">(</span>{tex(s[i + 1:j - 1])}<span class="pb">)</span>'; i = j
@@ -73,7 +73,7 @@ def mathed(fn):
     """Keeps $...$ away from the other marks, then puts the finished maths back."""
     def g(t):
         t = t.replace("\\'", "'"); box = []
-        if MATH: t = re.sub(r'\(([−-]?[\d.a-z]{1,4}), ([−-]?[\d.a-z]{1,4})\)', '(\\1,\u00a0\\2)', t); t = re.sub(r'\b([xy])-axis', r'<span class="nw">\1-axis</span>', t); t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
+        if MATH: t = re.sub(r'\(([−-]?[\d.a-z]{1,4}), ([−-]?[\d.a-z]{1,4})\)', '(\\1,\u00a0\\2)', t); t = re.sub(r'\b([xy])-axis', r'<span class="nw">\1-axis</span>', t); t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg|N|J)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
         def take(k): h = tex(k[1]); box.append(f'<span class="mx{" nw" if len(plain(h)) < 20 else ""}">{h}</span>'); return f'\x00{len(box) - 1}\x01'
         r = fn(re.sub(r'\$([^$]+)\$', take, t)); return re.sub('\x00(\\d+)\x01', lambda k: box[int(k[1])], r)
     return g
