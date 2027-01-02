@@ -12,7 +12,7 @@ const oaeNewsDatabase = [
         title: "Wounds to Wings: free notes on all 11 chapters",
         date: "2027-01-02",
         category: "JAMB",
-        content: "Our guide to the 2027 JAMB novel is ready. Each chapter has a summary, the characters, exact details to remember and 30 questions. You can also take a random test from our bank of 1,472 questions on the whole novel. Choose Easy, Medium or Hard.",
+        content: "Our guide to the 2027 JAMB novel is ready. Each chapter has a summary, the characters, exact details to remember and 30 questions. You can also take a random test from our bank of 1,500+ questions on the whole novel. Choose Easy, Medium or Hard.",
         link: "/quizzes/study-notes/english/wounds-to-wings/",
         linkText: "Open the novel guide"
     },

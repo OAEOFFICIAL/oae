@@ -25022,5 +25022,1705 @@
 "level": "hard",
 "year": "OAE practice",
 "instruction": "Wounds to Wings: the whole novel"
+},
+{
+"id": "WTW-8f0b782f",
+"chapter": 1,
+"question": "What did Ade say he loved, to Jerry’s surprise?",
+"options": [
+"The outfit",
+"The pressure",
+"The crowd",
+"The prize"
+],
+"answer": 1,
+"explanation": "He told Jerry that pressure is a privilege. (Page 7)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-ceabab16",
+"chapter": 1,
+"question": "Why was Jerry afraid of the other people in the talent hunt?",
+"options": [
+"They were older relatives of Ade",
+"They had refused to talk to him",
+"They had more experience",
+"They were his old enemies"
+],
+"answer": 2,
+"explanation": "He felt that they had done such contests before. (Page 7)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-4e4609e0",
+"chapter": 1,
+"question": "What did Jerry rest his back on as he listened to Ade?",
+"options": [
+"The door",
+"The bed",
+"The sofa",
+"The wall"
+],
+"answer": 2,
+"explanation": "He sat back and thought deeply about Ade’s words. (Page 7)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-0f555105",
+"chapter": 1,
+"question": "Ade says people who believe in us are our “heroes”. How should we thank them, in his view?",
+"options": [
+"By praising them in public every day",
+"By asking them to stop",
+"By giving our best",
+"By returning their money"
+],
+"answer": 2,
+"explanation": "He says it is better than stopping them from believing in us. (Page 7)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-c6434486",
+"chapter": 1,
+"question": "What two choices does Ade give Jerry for his energy?",
+"options": [
+"To win or to leave the contest",
+"To sleep or to go back to school",
+"To borrow money or to buy a new outfit",
+"To regret or to start building again"
+],
+"answer": 3,
+"explanation": "He advises Jerry to pick up the pieces. (Page 7)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-3451b147",
+"chapter": 1,
+"question": "What did Jerry run through his hair as he spoke of his fear?",
+"options": [
+"A pencil",
+"A comb",
+"A towel",
+"His fingers"
+],
+"answer": 3,
+"explanation": "He said that he felt pressured. (Page 7)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-48560997",
+"chapter": 1,
+"question": "According to Ade’s father, how should each day compare with the day before when he has a goal?",
+"options": [
+"He should do much less",
+"He should do nothing new",
+"He should start the whole goal again",
+"He should do a little more"
+],
+"answer": 3,
+"explanation": "He says he will challenge himself to do more than the previous day. (Page 9)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-519ddc2c",
+"chapter": 1,
+"question": "What did Ade shout when he heard that Agbara carried five blocks at once?",
+"options": [
+"That he was too slow",
+"That he was powerful",
+"That he was a thief",
+"That he was foolish"
+],
+"answer": 1,
+"explanation": "He was surprised by the man’s strength. (Page 9)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-6eb6f23f",
+"chapter": 1,
+"question": "What was the distance like in the task of Ara and Agbara?",
+"options": [
+"The blocks had to cross a river",
+"The blocks had to go up a tree",
+"The blocks had to go next door",
+"The blocks had to go far"
+],
+"answer": 3,
+"explanation": "The place where they were to take the blocks was far away. (Page 9)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 1: Reality Check"
+},
+{
+"id": "WTW-019ce174",
+"chapter": 2,
+"question": "In what order did things happen at the talent hunt?",
+"options": [
+"The clapping, the talk with the drummer, the drumming",
+"The drumming, the clapping, the talk with the drummer",
+"The talk with the drummer, the clapping, the drumming",
+"The talk with the drummer, the drumming, the clapping"
+],
+"answer": 1,
+"explanation": "Ade met the man only after the show. (Page 14)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 2: Fragility"
+},
+{
+"id": "WTW-7bac8413",
+"chapter": 2,
+"question": "The “Doctor” play is happy, but it is placed beside the father’s death. What is the effect?",
+"options": [
+"It tells us that his father will return",
+"It makes the loss feel deeper",
+"It shows that Ade is not sad",
+"It makes the death look like a joke"
+],
+"answer": 1,
+"explanation": "The happy memory shows us what Ade has lost. (Page 13)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 2: Fragility"
+},
+{
+"id": "WTW-52d522da",
+"chapter": 2,
+"question": "How did Uncle Deji sound when he told Ade that the doctors had tried?",
+"options": [
+"His voice was angry",
+"His voice shook",
+"He was shouting",
+"He was laughing"
+],
+"answer": 1,
+"explanation": "He had just lost his only brother. (Page 12)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 2: Fragility"
+},
+{
+"id": "WTW-44d92801",
+"chapter": 3,
+"question": "According to Simi, when did Mr Fredrick travel?",
+"options": [
+"In the middle of a class",
+"During his leave",
+"After his wedding",
+"Before the exams"
+],
+"answer": 1,
+"explanation": "This was why Ade had not seen him for long. (Page 22)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-03445901",
+"chapter": 3,
+"question": "How did Ade speak when he first saw Mr Fredrick’s name on the letter?",
+"options": [
+"He shouted",
+"He cried",
+"He sang",
+"He whispered"
+],
+"answer": 0,
+"explanation": "Simi had to tell him to reduce his voice. (Page 22)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-23a60a43",
+"chapter": 3,
+"question": "What did Mr Fredrick’s letter ask Ade to come and do?",
+"options": [
+"Clean his library",
+"Talk and share stories",
+"Sell drinks to his students",
+"Repair his laptop"
+],
+"answer": 1,
+"explanation": "He wanted to hear about all that had been happening to Ade. (Page 22)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-b49a58d6",
+"chapter": 3,
+"question": "When did Mr Fredrick want Ade to visit him?",
+"options": [
+"The next day",
+"That same night",
+"After a year",
+"The next month"
+],
+"answer": 0,
+"explanation": "The letter gave the time and the place. (Page 22)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-a05d711c",
+"chapter": 3,
+"question": "What was Mrs Deji’s secretary doing when Ade and Simi came?",
+"options": [
+"Reading a novel",
+"Answering a call",
+"Sweeping the floor",
+"Eating lunch"
+],
+"answer": 1,
+"explanation": "She only pointed at the door for them. (Page 20)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-3ac0864d",
+"chapter": 3,
+"question": "What hung on the walls of Mrs Deji’s office?",
+"options": [
+"Framed certificates",
+"Curtains for sale",
+"Wall clocks",
+"Family photos"
+],
+"answer": 0,
+"explanation": "They showed that she was well trained in her work. (Page 20)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-2aa3e65a",
+"chapter": 3,
+"question": "What colour were the big bags in Mrs Deji’s car boot?",
+"options": [
+"White",
+"Black",
+"Green",
+"Yellow"
+],
+"answer": 1,
+"explanation": "Some other items were tied in them, beside the noodles. (Page 20)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-104c0588",
+"chapter": 3,
+"question": "What did Mrs Deji ask her visitors first, in her office?",
+"options": [
+"If they had eaten",
+"If they came for the pay",
+"If they came from school",
+"If they had closed the shop"
+],
+"answer": 1,
+"explanation": "Simi said yes with a smile. (Page 20)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-3c9f847c",
+"chapter": 3,
+"question": "Mr Gideon says water leaks even from a basket that is well made. What is he telling Ade?",
+"options": [
+"Good baskets are hard to find",
+"Ade should learn to make baskets",
+"Lessons are lost without practice",
+"Water is more useful than a laptop"
+],
+"answer": 2,
+"explanation": "Ade was learning well, but he had nothing to practise on. (Page 18)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-b0bb1b6e",
+"chapter": 3,
+"question": "What feeling did reading with Amaka bring back to Ade?",
+"options": [
+"Fear of hospitals",
+"Hope for his own dream",
+"Anger against his aunt",
+"Sadness about his school days"
+],
+"answer": 1,
+"explanation": "The Nursing books made him think of medicine again. (Page 18)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 3: The Tides"
+},
+{
+"id": "WTW-c828640a",
+"chapter": 4,
+"question": "What did Mr Fredrick use to mark pages in his books?",
+"options": [
+"Stones",
+"Coins",
+"Highlighters",
+"Leaves"
+],
+"answer": 2,
+"explanation": "Different colours marked the parts he read often. (Page 24)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-08cf0aec",
+"chapter": 4,
+"question": "How did Ade greet Mr Fredrick, and why was it funny?",
+"options": [
+"He waved, and it looked like a goodbye",
+"He fell, and it looked like a Yoruba greeting",
+"He bowed, and it looked like a dance",
+"He sang, and it looked like a school song"
+],
+"answer": 1,
+"explanation": "Mr Fredrick praised him for something he did not plan. (Page 24)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-3596457c",
+"chapter": 4,
+"question": "Before whom did the brave hunter fall when he came back with the wolf?",
+"options": [
+"The king",
+"A farmer",
+"His wife",
+"The gods"
+],
+"answer": 0,
+"explanation": "He was breathing heavily after the fight. (Page 28)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-02e77bdf",
+"chapter": 4,
+"question": "What did the hunter look at before he chose “seven” as his target?",
+"options": [
+"The number of days he had left",
+"The gifts that the king had promised",
+"The number of bullets in his gun",
+"The wounds of hunters who had lost"
+],
+"answer": 3,
+"explanation": "The worst one among them had six wounds. (Page 28)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-d6cf7dc6",
+"chapter": 4,
+"question": "What did the brave hunter say would happen to the pain and the joy of his fight?",
+"options": [
+"The pain would be his, but many would share the joy",
+"The pain would be shared, but the joy would be his",
+"Both the pain and the joy would end in one day",
+"Both the pain and the joy would be for the king"
+],
+"answer": 0,
+"explanation": "He was ready to suffer so that the village could be at peace. (Page 28)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-69e1258a",
+"chapter": 4,
+"question": "What did Mr Fredrick ask Ade after he finished the hunter’s story?",
+"options": [
+"What the hunter’s name was",
+"What lesson he had learnt",
+"How much the gun had cost",
+"Where the village was"
+],
+"answer": 1,
+"explanation": "Ade answered well, and Mr Fredrick called him smart. (Page 28)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-d8eb5e23",
+"chapter": 4,
+"question": "What did complaining about Mrs Deji do to Ade, as he later understood?",
+"options": [
+"It stressed him but did not change her",
+"It helped him to read more at night",
+"It made his uncle come back home",
+"It made her kinder but made him weak"
+],
+"answer": 0,
+"explanation": "So he stopped it and put his mind on his own work. (Page 29)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-ac7da470",
+"chapter": 4,
+"question": "With whom did Ade want to share the news of his new phone?",
+"options": [
+"Mr Moses",
+"David",
+"Simi",
+"Mrs Deji"
+],
+"answer": 2,
+"explanation": "He was eager to show her the phone. (Page 29)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-e7983865",
+"chapter": 4,
+"question": "What was Mrs Deji wearing on the day her necklace was missing?",
+"options": [
+"Her night dress",
+"Her lawyer’s wig",
+"A lace dress",
+"A school uniform"
+],
+"answer": 2,
+"explanation": "She was dressed up for an event. (Page 29)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-c0103f54",
+"chapter": 4,
+"question": "Mr Fredrick says we do not need to “have much time”. What do we need?",
+"options": [
+"Friends who can do our work for us",
+"A bigger clock on the wall",
+"Money to buy more hours",
+"Discipline with the little we have"
+],
+"answer": 3,
+"explanation": "He says every small effort counts. (Page 29)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 4: Reasons and Reality"
+},
+{
+"id": "WTW-e8c05fdf",
+"chapter": 5,
+"question": "How did Jerry drive when Ade first entered his car?",
+"options": [
+"Slowly",
+"Very fast",
+"In circles",
+"Backwards"
+],
+"answer": 0,
+"explanation": "It was as if they would stop close by. He drove faster later. (Page 33)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-e9575436",
+"chapter": 5,
+"question": "Who joked that Jerry now cooks better than before?",
+"options": [
+"Ade’s father",
+"Mrs Bunmi",
+"One of Jerry’s men",
+"Uncle Deji"
+],
+"answer": 2,
+"explanation": "He said it in Pidgin while they were eating. (Page 33)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-09383535",
+"chapter": 5,
+"question": "Who held the briefcase when Jerry’s car got to his house?",
+"options": [
+"Ade",
+"Jerry",
+"One of his men",
+"The driver’s son"
+],
+"answer": 2,
+"explanation": "Two of the men opened the door while the third held it. (Page 33)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-a97280ae",
+"chapter": 5,
+"question": "What did Ade try to hide from Jerry on the road?",
+"options": [
+"His drawing",
+"His wet shoes",
+"His torn bag",
+"His new phone"
+],
+"answer": 2,
+"explanation": "Jerry looked at his dusty body and his bag. (Page 33)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-45745374",
+"chapter": 5,
+"question": "Who did Jerry ask about when Ade sat in his car?",
+"options": [
+"Ade’s uncle",
+"Ade’s sister",
+"Ade’s father",
+"Ade’s teacher"
+],
+"answer": 0,
+"explanation": "He asked, “How is uncle?” (Page 33)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-73fca783",
+"chapter": 5,
+"question": "“If destiny could be changed, maybe I would have changed mine.” What feeling is Ade showing?",
+"options": [
+"Anger at Jerry",
+"Pride in his work",
+"Sadness about his life",
+"Joy at the meal"
+],
+"answer": 2,
+"explanation": "He felt that his life had been too hard since his father died. (Page 33)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-05386ecb",
+"chapter": 5,
+"question": "What did Dominic’s driver call him as a joke?",
+"options": [
+"The fat cook",
+"The lost brother",
+"The kind boss",
+"The smart killer"
+],
+"answer": 3,
+"explanation": "It shows that the driver knew about the crime. (Page 36)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-6e963705",
+"chapter": 5,
+"question": "Dominic says he killed “for our sake”. What does this show about the driver?",
+"options": [
+"He shares in the guilt",
+"He is a policeman",
+"He is a stranger",
+"He does not understand"
+],
+"answer": 0,
+"explanation": "They both expected to gain from the crime. (Page 36)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-5c2c1cf9",
+"chapter": 5,
+"question": "What kind of weather did Ade’s father describe on the day he met Ade’s mother?",
+"options": [
+"A beautiful afternoon",
+"A cold morning",
+"A rainy night",
+"A windy evening"
+],
+"answer": 0,
+"explanation": "He had just come back from work. (Page 32)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-5e51e700",
+"chapter": 5,
+"question": "At the orphanage, Ade says of his parents, “May their souls both rest in peace.” Which fact does this confirm?",
+"options": [
+"His parents have travelled abroad",
+"His parents live in the orphanage",
+"Both of his parents are dead",
+"Only his father is dead"
+],
+"answer": 2,
+"explanation": "His mother died first, and his father died later. (Page 32)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-6ec0b86c",
+"chapter": 5,
+"question": "What first drew Ade’s father to the woman at the orphanage?",
+"options": [
+"Her car",
+"Her beauty",
+"Her money",
+"Her singing"
+],
+"answer": 1,
+"explanation": "He was so carried away that he did not remember all she said. (Page 32)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-64af65c2",
+"chapter": 5,
+"question": "What kind of face did Jerry have?",
+"options": [
+"Very round",
+"Oval",
+"Square",
+"Very long"
+],
+"answer": 1,
+"explanation": "He had a golden-brown skin too. (Page 32)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 5: Through the Milestone"
+},
+{
+"id": "WTW-f8030be6",
+"chapter": 6,
+"question": "By what time does Mr Nagoma normally eat breakfast?",
+"options": [
+"6 a.m.",
+"8 a.m.",
+"12 noon",
+"10 a.m."
+],
+"answer": 1,
+"explanation": "The food came at almost 9 a.m. that day. (Page 39)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-b0161365",
+"chapter": 6,
+"question": "What did the akara seller carry on her head?",
+"options": [
+"A basin of water",
+"A tray",
+"A sack",
+"A box of drinks"
+],
+"answer": 1,
+"explanation": "Mr Nagoma helped her to put it down. (Page 39)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-b54205d3",
+"chapter": 6,
+"question": "How many pieces of akara went into one loaf?",
+"options": [
+"Five",
+"Two",
+"Ten",
+"Eight"
+],
+"answer": 0,
+"explanation": "The woman opened the wrap and put them in the bread. (Page 39)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-75bc136d",
+"chapter": 6,
+"question": "How did Mr Nagoma praise Ade’s dream of being a doctor?",
+"options": [
+"He wrote it in a book",
+"He clapped without a sound",
+"He gave him a white coat",
+"He shouted at the gate"
+],
+"answer": 1,
+"explanation": "He moved his hands as if he was clapping. (Page 39)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-8dab2f91",
+"chapter": 6,
+"question": "For how long did Mr Nagoma first ask Ade to stay with him?",
+"options": [
+"Two hours",
+"One night",
+"Ten years",
+"A few days"
+],
+"answer": 3,
+"explanation": "He said they could not see the manager at that time. (Page 39)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-7f4b516b",
+"chapter": 6,
+"question": "What stopped Ade’s talk with Mr Nagoma about the murder case?",
+"options": [
+"A phone call",
+"A knock at the gate",
+"The arrival of the police",
+"Heavy rain"
+],
+"answer": 1,
+"explanation": "Ade had just whispered a question when it happened. (Page 39)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-e9567e6e",
+"chapter": 6,
+"question": "Mr Nagoma says Ade could not work in the poultry yet. What does he say about the birds?",
+"options": [
+"They are wild and can hurt people",
+"They are ready to be sold",
+"They are weak and need trained care",
+"They are too few to need a worker"
+],
+"answer": 2,
+"explanation": "He calls them “fragile lives”. (Page 39)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-ab70ae73",
+"chapter": 6,
+"question": "“If they can be committed … they can achieve what I achieved too.” Who is Mr Nagoma talking about?",
+"options": [
+"His cleaners",
+"His children",
+"The hotel guests",
+"The judges"
+],
+"answer": 0,
+"explanation": "He believes that any worker can succeed with effort. (Page 40)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-b65c0bd2",
+"chapter": 6,
+"question": "Who gives the bread and akara the name “burger” in the story?",
+"options": [
+"The akara seller, in a song",
+"Mrs Bunmi, in her letter",
+"Ade, as he tells the story",
+"The judge, in the court"
+],
+"answer": 2,
+"explanation": "He uses the word as a joke for the local food. (Page 39)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 6: Gratitude"
+},
+{
+"id": "WTW-b0ddc62f",
+"chapter": 7,
+"question": "What did the bailiff use to help the court hear the recording?",
+"options": [
+"Audio equipment",
+"A written note",
+"A school bell",
+"A second phone"
+],
+"answer": 0,
+"explanation": "The recording was not clear when it was played on the phone alone. (Page 44)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-77acd630",
+"chapter": 7,
+"question": "Why did Ade bow before he left the courtroom?",
+"options": [
+"To show respect to the judge",
+"To hide from Dominic",
+"To greet Zani",
+"To look for his phone"
+],
+"answer": 0,
+"explanation": "He walked out quietly after that. (Page 43)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-e0524f6b",
+"chapter": 7,
+"question": "What did Mr Nagoma put across his lips as he tried to remember that night?",
+"options": [
+"His cap",
+"A cup",
+"A pen",
+"His finger"
+],
+"answer": 3,
+"explanation": "He was thinking about when Dominic came. (Page 43)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-02fde9d6",
+"chapter": 7,
+"question": "Who had just finished speaking when Ade and Mr Nagoma came back into court?",
+"options": [
+"Mrs Bunmi",
+"Zani",
+"Barrister Jide",
+"Dominic"
+],
+"answer": 2,
+"explanation": "He was going back to his seat. (Page 43)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-10a055eb",
+"chapter": 7,
+"question": "Mr Nagoma asks, “Are you sure?” about Dominic’s visit. Why does he doubt it?",
+"options": [
+"He thinks that Dominic is a good man",
+"He believes that Ade cannot see well",
+"He knows that Dominic lives in the hotel",
+"He had not seen Dominic at the hotel for long"
+],
+"answer": 3,
+"explanation": "Dominic had stopped coming after the death. (Page 43)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-cac0a6b2",
+"chapter": 7,
+"question": "Ade is happy when the recording is found, and then his voice drops to a whisper. Why?",
+"options": [
+"He remembers that he must go home",
+"He drops the phone and breaks it",
+"He sees Dominic behind him",
+"He learns that it may not be usable"
+],
+"answer": 3,
+"explanation": "The sound was not clear, so their hope became weak. (Page 43)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-fc5325bc",
+"chapter": 7,
+"question": "Ade’s look moves from Dominic to Mr Nagoma before he stands up. What pushes him to act?",
+"options": [
+"Mr Nagoma’s tears",
+"Dominic’s smile",
+"The judge’s wig",
+"The bailiff’s order"
+],
+"answer": 0,
+"explanation": "He was touched by the pain of the man who helped him. (Page 44)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-22c9f524",
+"chapter": 7,
+"question": "How did Mrs Bunmi look at Ade as he walked up to speak?",
+"options": [
+"With hunger and fear",
+"With surprise and sorrow",
+"With anger and pride",
+"With a loud laugh"
+],
+"answer": 1,
+"explanation": "She did not know who he was. (Page 44)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-75fb1321",
+"chapter": 7,
+"question": "What did Dominic’s hand look like after the recording was played?",
+"options": [
+"It was in his pocket",
+"It was a tight fist",
+"It was on his head",
+"It was raised up"
+],
+"answer": 1,
+"explanation": "His face was also full of shame. (Page 44)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-5b0ac8b3",
+"chapter": 7,
+"question": "The relatives in court made noise when the recording was played. What does this tell us?",
+"options": [
+"They wanted the trial to start",
+"They were angry with Ade",
+"They did not like the music",
+"They were shocked by the truth"
+],
+"answer": 3,
+"explanation": "The recording changed what everybody believed. (Page 44)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 7: The Verdict"
+},
+{
+"id": "WTW-55c00924",
+"chapter": 8,
+"question": "What did Mrs Bunmi do with her hand when Ade cried during his story?",
+"options": [
+"She covered her eyes with it",
+"She hit the table with it",
+"She raised it to stop him",
+"She pointed at the door with it"
+],
+"answer": 2,
+"explanation": "She then came over to embrace him. (Page 47)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-88877114",
+"chapter": 8,
+"question": "What did Mr Nagoma do when Barrister Jide ended his speech?",
+"options": [
+"He argued",
+"He walked out",
+"He slept",
+"He clapped"
+],
+"answer": 3,
+"explanation": "The speech touched him. (Page 47)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-21ede7e3",
+"chapter": 8,
+"question": "What gave Ade the courage to speak at the meeting?",
+"options": [
+"The judge’s order",
+"Barrister Jide’s words",
+"Uncle Deji’s letter",
+"A cup of wine"
+],
+"answer": 1,
+"explanation": "He was inspired by the lawyer’s speech. (Page 47)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-5a8cd9fe",
+"chapter": 8,
+"question": "Ade says he saved Mrs Bunmi also because other people may need her. What does he see her as?",
+"options": [
+"A person who needs a job",
+"A blessing to many people",
+"A woman who owes him money",
+"A danger to the town"
+],
+"answer": 1,
+"explanation": "He felt that her life would help many others. (Page 47)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-0e7afd77",
+"chapter": 8,
+"question": "Barrister Jide and Mrs Bunmi both say great people’s stories have struggles. Why do they tell Ade this?",
+"options": [
+"To show him that history is easy",
+"To stop him from going to school",
+"To ask him to write their stories",
+"To help him see meaning in his pain"
+],
+"answer": 3,
+"explanation": "They wanted to give him hope. (Page 47)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-74fa07b5",
+"chapter": 8,
+"question": "Who asked Ade to be her son?",
+"options": [
+"Zani",
+"Clara",
+"Mrs Bunmi",
+"Mrs Deji"
+],
+"answer": 2,
+"explanation": "He answered with a hug. (Page 47)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-2ddc0277",
+"chapter": 8,
+"question": "Which part of his story did Ade find hard to present at the meeting, besides his uncle?",
+"options": [
+"The visit to the zoo",
+"The lesson on colours",
+"The gun at Jerry’s house",
+"The price of the laptop"
+],
+"answer": 2,
+"explanation": "He did not know how to talk about the danger he had passed through. (Page 47)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-34e503eb",
+"chapter": 8,
+"question": "How long after the adoption did Ade get admission?",
+"options": [
+"Ten years",
+"One day",
+"A few months",
+"Three weeks"
+],
+"answer": 2,
+"explanation": "He prepared first, and then he was admitted. (Page 48)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 8: The Written Words"
+},
+{
+"id": "WTW-f2c4870d",
+"chapter": 9,
+"question": "Who had his hands on the wheel during the talk about love?",
+"options": [
+"Mr Nagoma",
+"Ade",
+"Simi",
+"Mrs Bunmi"
+],
+"answer": 0,
+"explanation": "He nodded as he listened to Mrs Bunmi. (Page 51)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-46da307f",
+"chapter": 9,
+"question": "What company is Steve Jobs linked with in the novel?",
+"options": [
+"De-Classic Group",
+"Apple",
+"Nokia",
+"Honda"
+],
+"answer": 1,
+"explanation": "He is called its co-founder. (Page 51)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-378cd220",
+"chapter": 9,
+"question": "What did Mr Nagoma ask Mrs Bunmi to explain in front of the supermarket?",
+"options": [
+"Loving all your neighbours",
+"The price of the gift items",
+"The meaning of the sign",
+"The way to the prison"
+],
+"answer": 0,
+"explanation": "She answered him with the picture of flowers and a vase. (Page 51)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-b51e2f87",
+"chapter": 9,
+"question": "Ade says the few who obey the supermarket sign “will certainly” gain. Which other idea in the novel is close to this?",
+"options": [
+"Dominic’s point that fools need wisdom",
+"David’s point that his father is not Ade’s father",
+"Mr Fredrick’s point that good advice is often ignored",
+"Jerry’s point that money is the greatest achievement"
+],
+"answer": 2,
+"explanation": "Mr Fredrick used Andre Gide’s words to say the same thing. (Page 51)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-ee9a7f35",
+"chapter": 9,
+"question": "“You look like what you eat” is used by Mrs Bunmi to explain",
+"options": [
+"how to lose weight",
+"how to choose good fruit",
+"how to cook for a family",
+"how our surroundings shape us"
+],
+"answer": 3,
+"explanation": "She uses it beside “Show me your friend and I will tell you who you are.” (Page 52)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-c7cdb9e9",
+"chapter": 9,
+"question": "What happened three days after Ade started his school relationship?",
+"options": [
+"They wrote their last paper",
+"They travelled to another town",
+"They got results and went on holiday",
+"They were caught by a teacher"
+],
+"answer": 2,
+"explanation": "So they were not together for long. (Page 52)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-7fcb0439",
+"chapter": 9,
+"question": "Why was Ade afraid to end his school relationship when school resumed?",
+"options": [
+"He had feelings for the girl",
+"He was afraid of her brother",
+"He owed the girl money",
+"He did not know her class"
+],
+"answer": 0,
+"explanation": "He says he was being emotional about it. (Page 52)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-5fcfe6a9",
+"chapter": 9,
+"question": "What was Ade about to do when he first saw Simi in the traffic?",
+"options": [
+"Squeeze an orange",
+"Start the car",
+"Drink some water",
+"Call his office"
+],
+"answer": 0,
+"explanation": "He had just bought oranges from a boy. (Page 53)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-2412851b",
+"chapter": 9,
+"question": "Where was Simi standing when Ade first saw her in the traffic?",
+"options": [
+"Beside the next car",
+"Under a tree",
+"At the traffic police post",
+"In front of a shop"
+],
+"answer": 0,
+"explanation": "She was in the other lane. (Page 53)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-d1678287",
+"chapter": 9,
+"question": "What did Ade call Mrs Bunmi after her advice on the past and the future?",
+"options": [
+"His best friend",
+"His best coach",
+"His best doctor",
+"His best cook"
+],
+"answer": 1,
+"explanation": "He thanked her with a smile. (Page 53)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-ff97b95d",
+"chapter": 9,
+"question": "Mrs Bunmi says our interests and our focus share the same place in the mind. What is the danger?",
+"options": [
+"A goal makes us forget our family",
+"A distraction takes our goal’s place",
+"A full mind cannot sleep at night",
+"A good mind never needs to rest"
+],
+"answer": 1,
+"explanation": "She was talking about relationships at school age. (Page 53)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-7010a31e",
+"chapter": 9,
+"question": "How did Simi answer when Mrs Bunmi invited her to join the trip?",
+"options": [
+"She refused at once",
+"She asked for money",
+"She said she would ask her mother",
+"She agreed politely"
+],
+"answer": 3,
+"explanation": "She looked at the three of them before she answered. (Page 54)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-c6446555",
+"chapter": 9,
+"question": "What did Ade and Mrs Bunmi finish before they went back to the car?",
+"options": [
+"Their bread",
+"Their letters",
+"Their drinks",
+"Their oranges"
+],
+"answer": 2,
+"explanation": "Mr Nagoma took his own drink along with him. (Page 51)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 9: The Four Letters of ‘Love’"
+},
+{
+"id": "WTW-51917841",
+"chapter": 10,
+"question": "Which two prisoners planned to go into business?",
+"options": [
+"Jimmy and Duke",
+"Tope and Jimmy",
+"Emeka and Bayo",
+"Jerry and Tope"
+],
+"answer": 2,
+"explanation": "They talked about their new business plans with Ade’s family. (Page 56)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-9455c2f7",
+"chapter": 10,
+"question": "What did the other men call Jimmy when Mrs Bunmi admired his drawing?",
+"options": [
+"The number one artist",
+"The good doctor",
+"The best cook",
+"The fastest runner"
+],
+"answer": 0,
+"explanation": "One of them patted his head. (Page 56)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-ee556ba3",
+"chapter": 10,
+"question": "Who supported Tope’s plan to start a fashion company?",
+"options": [
+"His family",
+"The officers",
+"The judge",
+"Ade’s hospital"
+],
+"answer": 0,
+"explanation": "He had the skill and his family’s help. (Page 56)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-590e4e8f",
+"chapter": 10,
+"question": "Jimmy says he falls back into drugs “after a few days of trying”. What does this show?",
+"options": [
+"He enjoys telling lies",
+"Trying without a new plan fails",
+"He has never tried to stop",
+"He has been healed already"
+],
+"answer": 1,
+"explanation": "That is why Ade teaches him to replace the habit. (Page 56)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-0665ded8",
+"chapter": 10,
+"question": "Ade says you can avoid the bed and still sleep on the floor. What is the floor in Jimmy’s case?",
+"options": [
+"The hard floor of his prison cell",
+"The ground outside the prison gate",
+"Any new place he moves to",
+"The place where he keeps his drawing"
+],
+"answer": 2,
+"explanation": "The problem is in the person, not only in the place. (Page 57)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-33585701",
+"chapter": 10,
+"question": "Why does Ade choose exercise to replace cocaine?",
+"options": [
+"It is the only thing allowed in prison",
+"It helps a person to forget his family",
+"It can give a good feeling in a healthy way",
+"It makes the officers respect a prisoner"
+],
+"answer": 2,
+"explanation": "He says both lead the brain to make dopamine. (Page 57)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-5323c879",
+"chapter": 10,
+"question": "What did Ade cover with his hand as he left Jerry?",
+"options": [
+"His wound",
+"His ears",
+"His face",
+"His phone"
+],
+"answer": 2,
+"explanation": "He could not bear what he saw. (Page 60)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-251809fa",
+"chapter": 10,
+"question": "How did Officer Duke show the family that it was time to go?",
+"options": [
+"He rang a loud bell",
+"He put off the lights",
+"He made a sign and pointed",
+"He locked them in"
+],
+"answer": 2,
+"explanation": "He looked at them with pity. (Page 60)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-e562b535",
+"chapter": 10,
+"question": "What kind of worker does Ade say our brain is?",
+"options": [
+"A forgetful one",
+"A slow one",
+"A lazy one",
+"A hard-working one"
+],
+"answer": 3,
+"explanation": "It keeps what we say to ourselves often. (Page 57)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 10: The Cost of Freedom"
+},
+{
+"id": "WTW-b5ea2039",
+"chapter": 11,
+"question": "How was Mrs Deji taken into the operating room?",
+"options": [
+"In Simi’s arms",
+"On wheels",
+"On her feet",
+"On Ade’s back"
+],
+"answer": 1,
+"explanation": "The book says she was wheeled in. (Page 62)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
+},
+{
+"id": "WTW-a88687ee",
+"chapter": 11,
+"question": "Where did some of Ade’s surgical team come from?",
+"options": [
+"Simi’s school",
+"The prison",
+"Outside his hospital",
+"A foreign army"
+],
+"answer": 2,
+"explanation": "Not all of them were workers in his hospital. (Page 62)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
+},
+{
+"id": "WTW-8f49be0d",
+"chapter": 11,
+"question": "Ade says he would not forget Simi’s “small impact” when he looks at the past. What is he talking about?",
+"options": [
+"The day she refused to help him",
+"Her kindness to him in her parents’ house",
+"The money she paid for the surgery",
+"Her work in his hospital"
+],
+"answer": 1,
+"explanation": "She brought him books and gave him hope. (Page 62)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
+},
+{
+"id": "WTW-5bcfee7d",
+"chapter": 11,
+"question": "After the surgery, which part of Mrs Deji’s face was a little swollen?",
+"options": [
+"Around her eyes",
+"Her lips",
+"Her ears",
+"Her chin"
+],
+"answer": 0,
+"explanation": "But she still could not see light. (Page 62)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
+},
+{
+"id": "WTW-b7972488",
+"chapter": 11,
+"question": "Why did Mrs Deji’s relatives look at one another in the ward?",
+"options": [
+"They wanted to leave without paying the bill",
+"They were planning to send Ade away again",
+"They were surprised and did not know what to say",
+"They did not believe that she was sick"
+],
+"answer": 2,
+"explanation": "A heavy silence fell when she called Ade’s name. (Page 64)",
+"topic": "Reading text",
+"level": "medium",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
+},
+{
+"id": "WTW-8db520d8",
+"chapter": 11,
+"question": "Ade tells Mrs Deji, “You didn’t offend me.” What is he trying to do?",
+"options": [
+"Hide his anger from Simi",
+"Make her pay him later",
+"Show that he has lost his memory",
+"Free her from guilt"
+],
+"answer": 3,
+"explanation": "He explains that she acted by what she knew. (Page 64)",
+"topic": "Reading text",
+"level": "hard",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
+},
+{
+"id": "WTW-0865b52b",
+"chapter": 11,
+"question": "What was Ade looking at before he slept in his office?",
+"options": [
+"The window",
+"A photo",
+"The clock",
+"The ceiling"
+],
+"answer": 3,
+"explanation": "He had just read a message on his phone and smiled. (Page 64)",
+"topic": "Reading text",
+"level": "easy",
+"year": "OAE practice",
+"instruction": "Wounds to Wings, Chapter 11: Collision"
 }
 ]
