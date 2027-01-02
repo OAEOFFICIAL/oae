@@ -15,7 +15,8 @@ Q = [('Biology', 'biology', 'The vector of the malaria parasite is the', ['Femal
      ('Economics', 'economics', 'If demand increases while supply stays the same, the equilibrium price will', ['Rise', 'Fall', 'Remain constant', 'Become zero'], 0, 'More people want the same quantity of goods, so the price goes up.')]
 
 # Numbers on the page are counted from the site's own files, then rounded down
-COUNT = sum(len(json.load(open(f, encoding='utf-8'))['questions']) for f in glob.glob('quizzes/bank/*.json') if not f.endswith(('index.json', 'general-paper.json'))) // 500 * 500
+# Past questions and OAE practice questions together, rounded down to the last 10,000
+COUNT = sum(len(json.load(open(f, encoding='utf-8'))['questions']) for f in glob.glob('quizzes/bank/*.json') + glob.glob('quizzes/bank/oae/*.json') if not f.endswith(('index.json', 'general-paper.json'))) // 10000 * 10000
 TOPICS = sum(len(s['topics']) for d in json.load(open('tools/syllabus/jamb.json', encoding='utf-8')) for s in d['sections']) // 10 * 10
 GUIDES = len(S) // 10 * 10
 def li(rows): return ''.join(rows)
