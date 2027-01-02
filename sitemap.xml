@@ -1,14 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://official-oae.vercel.app/Tech/</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://official-oae.vercel.app/Universities/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/about/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://official-oae.vercel.app/admission/after-jamb/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/aggregate-calculator/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/career-advisor/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/chance-predictor/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/cut-off-marks/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://official-oae.vercel.app/admission/post-jamb/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/schools/aa/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/schools/aaa/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/schools/aaau/</loc><lastmod>2027-01-02</lastmod></url>
@@ -487,6 +485,7 @@
 <url><loc>https://official-oae.vercel.app/admission/schools/zamsu/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/subject-combinations/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/admission/updates/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://official-oae.vercel.app/community/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/contact/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/exams/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/gce/</loc><lastmod>2027-01-02</lastmod></url>
@@ -676,6 +675,7 @@
 <url><loc>https://official-oae.vercel.app/learn/mathematics/vectors/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/learn/mathematics/word-problems-that-become-equations/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/learn/mathematics/word-problems/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://official-oae.vercel.app/learn/novels/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/learn/physics/circular-and-simple-harmonic-motion/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/learn/physics/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/learn/physics/measurements-and-units/</loc><lastmod>2027-01-02</lastmod></url>
@@ -707,7 +707,6 @@
 <url><loc>https://official-oae.vercel.app/notes/mathematics/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/notes/science/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/notes/social-sciences/</loc><lastmod>2027-01-02</lastmod></url>
-<url><loc>https://official-oae.vercel.app/novel/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/quizzes/department/arts/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/quizzes/department/commercial/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/quizzes/department/science/</loc><lastmod>2027-01-02</lastmod></url>
@@ -752,6 +751,8 @@
 <url><loc>https://official-oae.vercel.app/quizzes/waec/literature/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/quizzes/waec/mathematics/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/quizzes/waec/physics/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://official-oae.vercel.app/skills/</loc><lastmod>2027-01-02</lastmod></url>
+<url><loc>https://official-oae.vercel.app/skills/tech/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/tools/legal/terms-and-conditions/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/university/cgpa-calculator/</loc><lastmod>2027-01-02</lastmod></url>
 <url><loc>https://official-oae.vercel.app/university/</loc><lastmod>2027-01-02</lastmod></url>

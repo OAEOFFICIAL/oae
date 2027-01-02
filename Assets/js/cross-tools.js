@@ -48,7 +48,7 @@
             label: 'Subjects'
         },
         postjamb: {
-            href: '/admission/post-jamb/',
+            href: '/admission/after-jamb/',
             icon: 'fa-pencil-alt',
             title: 'Post-JAMB Guide',
             desc: 'Screening dates, tips, and everything you need for Post-UTME success.',
@@ -66,7 +66,7 @@
     else if (path.includes('aggregate-calculator')) currentKey = 'calculator';
     else if (path.includes('chance-predictor'))     currentKey = 'predictor';
     else if (path.includes('subject-combinations')) currentKey = 'subjects';
-    else if (path.includes('post-jamb'))            currentKey = 'postjamb';
+    else if (path.includes('after-jamb'))            currentKey = 'postjamb';
 
     // Nothing to render if not on a known tool page
     if (!currentKey) return;

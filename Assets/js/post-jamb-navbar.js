@@ -34,7 +34,7 @@
                 { title: "JAMB Past Questions & Preparation", keywords: "jamb utme past questions cbt exam practice", url: "/jamb/", type: "Exam Hub" },
                 { title: "WAEC Resources", keywords: "waec weac past questions theory objective", url: "/waec/", type: "Exam Hub" },
                 { title: "NECO Preparation", keywords: "neco exams past questions secondary", url: "/neco/", type: "Exam Hub" },
-                { title: "Post-UTME Guide & Resources", keywords: "post utme post-jamb screening guide admission", url: "/admission/post-jamb/index.html", type: "Admission" },
+                { title: "Post-UTME Guide & Resources", keywords: "post utme post-jamb screening guide admission", url: "/admission/after-jamb/index.html", type: "Admission" },
                 { title: "Aggregate Score Calculator", keywords: "aggregate calculator calculate score chances ui unilag oau", url: "/admission/aggregate-calculator/index.html", type: "Tool" },
                 { title: "Subject Combination Verifier", keywords: "subject combination jamb subjects course requirements", url: "/admission/subject-combinations/index.html", type: "Tool" },
                 { title: "Admission News & Updates", keywords: "news updates admission list forms board", url: "/admission/updates/index.html", type: "News" },
@@ -46,7 +46,7 @@
                 { title: "Lagos State University (LASU)", keywords: "lasu lagos state university ojo", url: "/admission/schools/lasu.html", type: "University" },
                 { title: "Ahmadu Bello University (ABU)", keywords: "abu ahmadu bello zaria", url: "/admission/schools/abu.html", type: "University" },
                 { title: "Smart Quiz Arena", keywords: "quiz test cbt exam practice", url: "/quizzes/", type: "Practice" },
-                { title: "Coding Lessons & Tech", keywords: "tech coding programming html css javascript", url: "/Tech/index.html", type: "Tech" }
+                { title: "Coding Lessons & Tech", keywords: "tech coding programming html css javascript", url: "/skills/tech/index.html", type: "Tech" }
             ];
 
             let resultsContainer = null;

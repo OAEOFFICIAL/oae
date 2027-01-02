@@ -7,6 +7,96 @@
   ],
   "redirects": [
     {
+      "source": "/admission/post-jamb",
+      "destination": "/admission/after-jamb/",
+      "permanent": true
+    },
+    {
+      "source": "/admission/post-jamb/",
+      "destination": "/admission/after-jamb/",
+      "permanent": true
+    },
+    {
+      "source": "/admission/post-jamb/:path(.*)",
+      "destination": "/admission/after-jamb/:path",
+      "permanent": true
+    },
+    {
+      "source": "/Tech",
+      "destination": "/skills/tech/",
+      "permanent": true
+    },
+    {
+      "source": "/Tech/",
+      "destination": "/skills/tech/",
+      "permanent": true
+    },
+    {
+      "source": "/Tech/:path(.*)",
+      "destination": "/skills/tech/:path",
+      "permanent": true
+    },
+    {
+      "source": "/Universities",
+      "destination": "/community/",
+      "permanent": true
+    },
+    {
+      "source": "/Universities/",
+      "destination": "/community/",
+      "permanent": true
+    },
+    {
+      "source": "/Universities/:path(.*)",
+      "destination": "/community/:path",
+      "permanent": true
+    },
+    {
+      "source": "/novel",
+      "destination": "/learn/novels/",
+      "permanent": true
+    },
+    {
+      "source": "/novel/",
+      "destination": "/learn/novels/",
+      "permanent": true
+    },
+    {
+      "source": "/novel/:path(.*)",
+      "destination": "/learn/novels/:path",
+      "permanent": true
+    },
+    {
+      "source": "/tech",
+      "destination": "/skills/tech/",
+      "permanent": true
+    },
+    {
+      "source": "/tech/",
+      "destination": "/skills/tech/",
+      "permanent": true
+    },
+    {
+      "source": "/novels",
+      "destination": "/learn/novels/",
+      "permanent": true
+    },
+    {
+      "source": "/novels/",
+      "destination": "/learn/novels/",
+      "permanent": true
+    },
+    {
+      "source": "/universities",
+      "destination": "/community/",
+      "permanent": true
+    },
+    {
+      "source": "/universities/",
+      "destination": "/community/",
+      "permanent": true
+    },
+    {
       "source": "/notes/mathematics/coordinate-geometry",
       "destination": "/learn/mathematics/coordinate-geometry/",
       "permanent": true

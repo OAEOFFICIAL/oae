@@ -40,7 +40,7 @@ out('admission/chance-predictor/index.html', 'Admission chances: compare your sc
 
 FIND = f'<div class="find">{LENS}<input id="hq" type="search" placeholder="Type a school, like UNILAG" aria-label="Find a school" autocomplete="off"></div><p id="hs" role="status"></p><ul class="opts" id="hl"></ul>'
 def rows(l): return '<ul class="hub">' + ''.join(f'<li><a href="{u}">{icon(i)}<span><b>{n}</b>{t}</span></a></li>' for i, n, t, u in l) + '</ul>'
-MORE = [('graduation-cap', 'Career advisor', 'Answer a few questions and see courses that may fit you', '/admission/career-advisor/index.html'), ('clipboard-list', 'What to do after JAMB', 'Every step from your result to your admission letter', '/admission/post-jamb/index.html')]
+MORE = [('graduation-cap', 'Career advisor', 'Answer a few questions and see courses that may fit you', '/admission/career-advisor/index.html'), ('clipboard-list', 'What to do after JAMB', 'Every step from your result to your admission letter', '/admission/after-jamb/index.html')]
 hub = f'''<main id="main"><div class="wide head"><h1>Admission</h1><p>Find your school, check your subjects and see where your score stands.</p></div>
 <div class="wide sub"><section><h2 class="h">Find your school</h2>{FIND}<p><a class="txt" href="/admission/schools/index.html">See every school</a></p></section><section class="gap"><h2 class="h">Check yourself</h2>{rows(TOOLS + MORE)}</section></div></main>'''
 out('admission/index.html', 'Admission: schools, cut-off marks and aggregate', 'Admission help for Nigerian students: guides for 470+ schools, aggregate calculator, subject checker, cut-off marks and admission chances. Free.', hub)

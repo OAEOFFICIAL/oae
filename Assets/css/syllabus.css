@@ -89,3 +89,4 @@ table{width:100%;border-collapse:collapse}td{padding:11px 0;border-top:1px solid
 
 /* School pages that are still being written: room above and below the title */
 .hero[class="hero"] .wide{padding-top:34px;padding-bottom:42px}
+.subs.flat li>div:has(.new){grid-template-columns:28px 1fr auto}

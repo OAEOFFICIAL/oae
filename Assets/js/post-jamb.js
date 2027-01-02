@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
     if (viewSchoolGuidesBtn) {
         viewSchoolGuidesBtn.addEventListener('click', function() {
             // Placeholder: update this URL when schools page is ready
-            window.location.href = '/Universities/';
+            window.location.href = '/community/';
         });
     }
 

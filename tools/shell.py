@@ -23,10 +23,10 @@ def footer():
 # The menu follows a student's journey. A new page goes under the stage it belongs to, and every page gets it.
 # (stage, its own page, [(name, address)]). An empty address shows "Coming soon".
 STAGES = [('Secondary school', '/#school', [('WAEC', '/waec/'), ('NECO', '/neco/'), ('GCE', '/gce/'), ('Study notes', '/learn/'), ('All subjects', '/notes/'), ('Practise a subject', '/quizzes/')]),
-          ('Admission', '/#admission', [('JAMB', '/jamb/'), ('Post-UTME', '/quizzes/post-utme/'), ('After JAMB', '/admission/post-jamb/'), ('Schools', '/admission/schools/'), ('Cut-off marks', '/admission/cut-off-marks/'), ('Aggregate calculator', '/admission/aggregate-calculator/'), ('Subject checker', '/admission/subject-combinations/'), ('Admission chances', '/admission/chance-predictor/'), ('Career advisor', '/admission/career-advisor/'), ('Exam novels', '/novel/'), ('News and updates', '/admission/updates/')]),
+          ('Admission', '/#admission', [('JAMB', '/jamb/'), ('Post-UTME', '/quizzes/post-utme/'), ('After JAMB', '/admission/after-jamb/'), ('Schools', '/admission/schools/'), ('Cut-off marks', '/admission/cut-off-marks/'), ('Aggregate calculator', '/admission/aggregate-calculator/'), ('Subject checker', '/admission/subject-combinations/'), ('Admission chances', '/admission/chance-predictor/'), ('Career advisor', '/admission/career-advisor/'), ('Exam novels', '/learn/novels/'), ('News and updates', '/admission/updates/')]),
           ('University', '/university/', [('University home', '/university/'), ('CGPA calculator', '/university/cgpa-calculator/'), ('University English', '/learn/english/#university-english'), ('University Maths', ''), ('GST courses', ''), ('SIWES and projects', '')]),
-          ('Skills', '/#skills', [('Learn tech', '/Tech/'), ('CVs and internships', '')]),
-          ('Community', '/#community', [('Groups and channels', '/Universities/'), ('Volunteer', '/volunteer/'), ('About OAE', '/about/'), ('Contact', '/contact/')])]
+          ('Skills', '/skills/', [('Skills home', '/skills/'), ('Learn tech', '/skills/tech/'), ('CVs and internships', '')]),
+          ('Community', '/#community', [('Groups and channels', '/community/'), ('Volunteer', '/volunteer/'), ('About OAE', '/about/'), ('Contact', '/contact/')])]
 def bar():
     item = lambda n, u: f'<li><a href="{u}">{e(n)}</a></li>' if u else f'<li><span>{e(n)} <i>Coming soon</i></span></li>'
     return f'''<header class="oae-bar"><link rel="stylesheet" href="/Assets/css/site-nav.css"><div class="ob-in"><a class="ob-home" href="/" aria-label="OAE home"><img src="/Assets/img/oae-logo-small.webp" width="99" height="50" alt="OAE home"></a><nav class="ob-top" aria-label="Main">{"".join(f'<a href="{u}">{e(n)}</a>' for n, u, _ in STAGES)}</nav>

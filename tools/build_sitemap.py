@@ -2,7 +2,7 @@
 Blank notes, private pages and pages marked noindex are left out on purpose."""
 import datetime, os, re, subprocess
 from shell import SITE, e, write
-SKIP = re.compile(r'^(Assets/|brain/|template|test-backend|dashboard|404|login/|signup/|novel/render|media/|resources/|quizzes/post-utme/arena/)')
+SKIP = re.compile(r'^(Assets/|brain/|template|test-backend|dashboard|404|login/|signup/|learn/novels/render|media/|resources/|quizzes/post-utme/arena/)')
 def words(h): return len(re.sub(r'<[^>]+>|\s+', ' ', re.sub(r'<(script|style|nav|header|footer|title)\b.*?</\1>', '', h, flags=re.S)).split())
 def address(f): return '/' + re.sub(r'(^|/)index\.html$', r'\1', f) if f.endswith('index.html') else '/' + f[:-5] + '/'
 def pages():
