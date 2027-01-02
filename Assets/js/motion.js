@@ -21,7 +21,7 @@
     '.socials-bar>a', '.mission-container', '.footer-grid>.footer-col'
   ].join(',');
   /* Parts that must never be hidden: menus, exams in progress and pages that do this themselves */
-  var SKIP = 'nav, header.bar, [role="dialog"], .modal-overlay, .mobile-menu, .xm, .reveal, #quizForm, .prep-card, .road, #readerView, #read, .school-item';
+  var SKIP = 'nav, header.bar, .oae-bar, [role="dialog"], .modal-overlay, .mobile-menu, .xm, .reveal, #quizForm, .prep-card, .road, #readerView, #read, .school-item';
 
   var ease = 'cubic-bezier(.2,.8,.3,1)';
   function play(x, n) {
@@ -78,7 +78,7 @@
   function mark(id) {
     var x = id && document.getElementById(id); if (!x || !x.offsetHeight || x.closest(SKIP)) return;
     var h = /^H[1-6]$/.test(x.tagName) ? x : x.querySelector('h2, h3, h4'); if (!h) return;
-    var bar = document.querySelector('nav, header.bar'), pos = bar && getComputedStyle(bar).position;
+    var bar = document.querySelector('.oae-bar, nav, header.bar'), pos = bar && getComputedStyle(bar).position;
     if ((pos === 'fixed' || pos === 'sticky') && !parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)) x.style.scrollMarginTop = bar.offsetHeight + 16 + 'px';
     var go = function () { h.classList.remove('mo-here'); void h.offsetWidth; h.classList.add('mo-here'); setTimeout(function () { h.classList.remove('mo-here'); }, 2000); };
     if (!still) setTimeout(go, 450);

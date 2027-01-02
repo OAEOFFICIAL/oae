@@ -1,0 +1,27 @@
+/* The top bar on every page. The links are in tools/shell.py (STAGES).
+   It stands on its own, so it looks the same on old and new pages. */
+@font-face{font-family:Archivo;src:url(/Assets/fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+body{padding-top:0!important}html,body{overflow-x:clip!important}
+.oae-bar,.oae-bar *{box-sizing:border-box;font-family:Archivo,system-ui,sans-serif;margin:0;padding:0}
+.oae-bar{position:sticky;top:0;z-index:1500;background:#fff;border-bottom:1px solid #d5ddd5;color:#121712;font-size:16px;line-height:1.4;text-align:left}
+.oae-bar a{color:inherit;text-decoration:none}.oae-bar ul{list-style:none}.oae-bar :focus-visible{outline:3px solid #ffc62b;outline-offset:3px;border-radius:4px}
+.ob-in{display:flex;align-items:center;max-width:1160px;height:66px;margin:0 auto;padding:0 20px}.ob-home img{display:block;width:99px;height:50px}
+.ob-top{display:none;margin-left:auto;gap:26px}.ob-top a{position:relative;font-weight:600;padding:12px 0}.ob-top a:after{content:"";position:absolute;left:0;right:0;bottom:6px;height:3px;border-radius:2px;background:#ffc62b;scale:0 1;transform-origin:left;transition:scale .25s}.ob-top a:hover:after,.ob-top .here:after{scale:1 1}
+.ob-menu{margin-left:auto}.ob-menu summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-radius:8px;background:#008000;color:#fff;font-weight:700;cursor:pointer;list-style:none;transition:background .15s,scale .15s}.ob-menu summary::-webkit-details-marker{display:none}.ob-menu summary:hover{background:#006400}.ob-menu summary:active{scale:.97}
+.ob-x{position:relative;width:18px;height:12px}.ob-x:before,.ob-x:after{content:"";position:absolute;left:0;right:0;height:2.5px;border-radius:2px;background:#fff;transition:top .2s,rotate .2s}.ob-x:before{top:1px}.ob-x:after{top:9px}[open]>summary .ob-x:before{top:5px;rotate:45deg}[open]>summary .ob-x:after{top:5px;rotate:-45deg}
+.ob-panel{position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow:auto;overscroll-behavior:contain;background:#fff;border-bottom:3px solid #008000;padding:20px max(20px,calc(50vw - 560px)) 26px;animation:ob-in .28s cubic-bezier(.2,.8,.3,1)}
+.ob-find input{display:block;width:100%;max-width:560px;height:52px;padding:0 16px;border:2px solid #008000;border-radius:8px;background:#fff;color:#121712;font-size:17px;-webkit-appearance:none}.ob-hits{max-width:560px}.ob-hits li+li{border-top:1px solid #d5ddd5}.ob-hits a,.ob-hits span{display:flex;justify-content:space-between;gap:14px;padding:12px 2px;font-weight:600}.ob-hits small{color:#566056;font-size:15px;font-weight:400;white-space:nowrap}.ob-hits:not(:empty){padding:6px 0 4px}.ob-hits:not(:empty)~*,.ob-find:has(.ob-hits li)+.ob-cols{display:none}
+.ob-cols section{padding:18px 0 14px;border-bottom:1px solid #d5ddd5}.ob-cols h2{font-size:1.2rem;font-weight:800;font-stretch:108%;letter-spacing:-.01em;line-height:1.2;color:#008000;text-align:left}.ob-cols ul{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:6px}.ob-cols li a,.ob-cols li span{display:block;padding:9px 0;font-weight:500;line-height:1.3}.ob-cols a:hover,.ob-hits a:hover{text-decoration:underline;text-underline-offset:4px}.ob-cols a.here{font-weight:800;color:#008000}.ob-cols li span{color:#566056}.ob-cols i{display:block;font:600 13px/1.3 Archivo,sans-serif}
+.ob-me{display:flex;gap:12px;padding-top:20px!important}.ob-me a{padding:12px 20px;border:2px solid #008000;border-radius:8px;font-weight:700;color:#008000}.ob-me a:first-child{background:#008000;color:#fff}
+@media(min-width:940px){.ob-top{display:flex}.ob-menu{margin-left:30px}.ob-cols{display:grid;grid-template-columns:1fr 1.9fr 1.1fr 1fr 1.1fr;gap:0 34px;margin-top:10px}.ob-cols section{border:0}.ob-cols ul{grid-template-columns:1fr}.ob-cols section:nth-child(2) ul{grid-template-columns:1fr 1fr}}
+@keyframes ob-in{from{opacity:0;translate:0 -14px}}
+body.xm-open .oae-bar{display:none}
+@media print{.oae-bar{display:none}}
+@media(prefers-reduced-motion:reduce){.oae-bar *{animation:none!important;transition:none!important}}
+/* Old pages left room for a fixed bar, and had their own side menus */
+.oae-bar~.main.body,.oae-bar~.main-content{margin-top:0!important}.oae-bar~.main-content{padding-top:0!important}
+.oae-bar~.mobile-menu,.oae-bar~.mobile-menu-overlay,.oae-bar~.settings-modal{display:none!important}
+.oae-bar~.main-content>.hero{margin-top:0!important}
+/* Some old pages style every list, so the menu resets its own */
+.oae-bar ul,.oae-bar li{background:none!important;box-shadow:none!important;border-radius:0!important;padding-left:0!important;padding-right:0!important;margin:0!important;transform:none!important;opacity:1!important}.ob-cols li{padding:0!important;border:0!important}.ob-cols h2{border:0!important;background:none!important;padding:0!important}.ob-cols h2:before,.ob-cols h2:after,.oae-bar li:before{display:none!important}
+.ob-cols ul{margin-top:6px!important}

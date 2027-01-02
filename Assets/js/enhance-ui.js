@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Add section header styles to h2 elements
     document.querySelectorAll('h2').forEach(heading => {
-        if (!heading.classList.contains('section-header')) {
+        if (!heading.closest('.oae-bar') && !heading.classList.contains('section-header')) {
             heading.classList.add('section-header');
         }
     });

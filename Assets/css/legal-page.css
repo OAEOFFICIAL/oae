@@ -7,8 +7,7 @@ article{max-width:42em;overflow-wrap:break-word}article p{margin-bottom:14px}art
 article section{padding-top:34px;margin-top:34px;border-top:1px solid var(--line)}
 article h2{font-size:1.55rem;line-height:1.2;color:var(--g);margin-bottom:14px}article h3{font-size:1.08rem;margin:20px 0 8px}article .in{font-weight:600;margin-bottom:8px}
 article ul{list-style:disc;padding-left:22px;margin-bottom:16px}article li{margin-bottom:7px;padding-left:3px}article li::marker{color:var(--g)}
-article .mark{background:var(--tint);border:0;border-radius:14px;padding:26px 20px}.mark+section{border-top:0;padding-top:0}
 .reach{line-height:1.9}.other{padding-top:34px;padding-bottom:64px}.other h2{font-size:1.4rem;margin-bottom:8px}.other ul{display:flex;flex-wrap:wrap;gap:0 26px}.other a{display:block;padding:10px 0;font-weight:600;text-underline-offset:5px}
-@media(min-width:560px){article .short{columns:2;column-gap:34px}article .short li{break-inside:avoid}article .mark{padding:32px 34px}}
+@media(min-width:560px){article .short{columns:2;column-gap:34px}article .short li{break-inside:avoid}}
 @media(min-width:900px){.law{grid-template-columns:280px 1fr;gap:64px}.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;overscroll-behavior:contain}.js .toc summary{display:none}.toc details{border:0}.toc h3{margin-left:0}.toc h3:first-of-type{margin-top:0}.toc a{padding:6px 0;font-size:15px}}
 @media print{.bar,.toc,.head .go,.other,.oae-footer{display:none}}

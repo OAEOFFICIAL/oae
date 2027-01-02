@@ -15,7 +15,7 @@
 .stat-label { font-size: .92rem; margin-top: 6px; }
 
 /* Search and filters */
-.schools-toolbar { position: sticky; top: 70px; z-index: 900; background: #fff; border-bottom: 1px solid #d3dad5; padding: 14px 20px 12px; transition: box-shadow .25s ease; }
+.schools-toolbar { position: sticky; top: 66px; z-index: 900; background: #fff; border-bottom: 1px solid #d3dad5; padding: 14px 20px 12px; transition: box-shadow .25s ease; }
 .schools-toolbar.stuck { box-shadow: 0 8px 20px rgba(0, 40, 0, .09); }
 .toolbar-row { display: flex; gap: 10px; max-width: 1000px; margin: 0 auto 12px; }
 .school-search, .state-select { position: relative; display: flex; align-items: center; }
