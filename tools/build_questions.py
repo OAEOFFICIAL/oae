@@ -207,10 +207,14 @@ def english(passages):
         c = {'id': f'ORAL-{i:03}', 'q': q['q'], 'o': q['o'], 'a': 0, 'e': q['e'], 'level': 'medium', 'part': q['part'], 'oae': True}
         if not q.get('full'): c['note'] = NOTE[q['part']]
         yield c
-    if os.path.exists(f'{SRC}/extra/novel.json'):                    # add the current JAMB novel here: [{question, options, answer, explanation}]
-        for i, q in enumerate(read(f'{SRC}/extra/novel.json'), 1):
-            c = clean({'id': f'NOVEL-{i:03}', **q}, 'english')
-            if c: c['part'] = 'novel'; yield c
+    yield from novel()
+
+def novel():
+    """The current JAMB novel. tools/build_novel.py writes this file from tools/novel/."""
+    if not os.path.exists(f'{SRC}/extra/novel.json'): return
+    for q in read(f'{SRC}/extra/novel.json'):
+        c = clean(q, 'english', checked=True)
+        if c: c['part'], c['ch'] = 'novel', q['chapter']; yield c
 
 def check(name, questions, passages):
     ids = set()
@@ -269,6 +273,7 @@ def from_sheet(tabs):
                 schools.setdefault(sch, {}).setdefault(sid, []).append({k: v for k, v in c.items() if k not in ('part', 'note', 'passage')} if sid == 'english' else dict(c))
                 if sid == 'general-paper' and sch == 'unilag' and not re.search(r'unilag|university of lagos|akoka', c['q'] + str(c['o']), re.I): bank.append({**c, 'tag': c.get('tag', 'general')})
             if exam in PAPER_EXAMS and c.get('year'): papers.setdefault((exam.lower(), sid, c['year']), []).append(c)
+        if sid == 'english': bank += novel()                          # these are not in the Sheet
         bank = unique(bank, sid); notes = question_notes.match(sid, bank); drawn.draw_all(sid, bank); used = {c['passage'] for c in bank if c.get('passage')}; ps = {k: v for k, v in passages.items() if k in used}
         check(sid, bank, ps); th = [{k: v for k, v in t.items() if k not in ('subject', 'exam', 'year')} for t in theory if t['subject'] == sid and not t['year']]
         write(f'{OUT}/{sid}.json', {'subject': sid, 'name': name, 'passages': ps, **({'notes': notes} if notes else {}), 'questions': bank, 'theory': th})

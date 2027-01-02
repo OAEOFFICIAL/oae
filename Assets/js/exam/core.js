@@ -130,6 +130,7 @@
       if (!r.hasNovel) note = 'novel';
     } else {
       if (want.topic) pool = pool.filter(q => q.topic === want.topic);
+      if (want.chapter !== undefined && want.chapter !== '') pool = pool.filter(q => q.ch === +want.chapter);
       if (want.year) pool = pool.filter(q => q.year === +want.year);
       if (want.tag) pool = pool.filter(q => !q.tag || q.tag === 'general' || q.tag === want.tag);
       if (want.level) {

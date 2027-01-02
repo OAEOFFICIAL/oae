@@ -38,6 +38,9 @@
       <div data-for="subject study"><label><span class="lab">Subject</span><select name="subject">${ids.map(id => opt(id, `${subs[id].name} (${subs[id].count} questions)`, id === subject)).join('')}</select></label></div>
       <div data-for="study" class="xm-pickers"><label><span class="lab">Topic</span><select name="topic"></select></label><label><span class="lab">Year</span><select name="year"></select></label></div>
       <div data-for="subject study" class="xm-pickers"><label><span class="lab">Number of questions</span><select name="n"></select></label><label data-for="subject"><span class="lab">Level</span><select name="level">${opt('', 'Mixed')}${['easy', 'medium', 'hard'].map(l => opt(l, l[0].toUpperCase() + l.slice(1), l === level)).join('')}</select></label></div>
+      <div data-for="novel" class="xm-pickers"><label><span class="lab">Number of questions</span><select name="nn">${[10, 20, 40, 60].map(k => opt(k, k === 10 ? '10 (like JAMB)' : k, k === 20)).join('')}</select></label>
+        <label><span class="lab">Level</span><select name="nl">${opt('', 'Mixed', true)}${['easy', 'medium', 'hard'].map(l => opt(l, l[0].toUpperCase() + l.slice(1))).join('')}</select></label>
+        <label><span class="lab">Chapter</span><select name="nc">${opt('', 'The whole novel', true)}${Array.from({ length: 11 }, (_, i) => opt(i + 1, `Chapter ${i + 1}`)).join('')}</select></label></div>
       <div class="about" aria-live="polite"></div>
       <div class="xm-acts" style="margin:0"><button class="xm-btn main go" type="submit">Start</button></div>
       <p class="xm-say err" role="alert" hidden></p>
@@ -84,7 +87,7 @@
     try {
       const used = X.seen(), n = +v('n');
       const want = id => w === 'mock' ? { n: id === 'english' ? 60 : 40, pattern: 'jamb', level: group && level && id !== 'english' ? level : '' }
-        : w === 'novel' ? { n: Math.min(40, novelCount), topic: 'Reading text' } : w === 'study' ? { n, topic: v('topic'), year: v('year') } : { n, level: v('level'), pattern: n === 60 ? 'jamb' : '' };
+        : w === 'novel' ? { n: Math.min(+v('nn'), novelCount), topic: 'Reading text', level: v('nl'), chapter: v('nc') } : w === 'study' ? { n, topic: v('topic'), year: v('year') } : { n, level: v('level'), pattern: n === 60 ? 'jamb' : '' };
       const set = (await Promise.all(list.map(id => X.load(id)))).map((b, i) => X.setSubject(b, want(list[i]), Math.random, used));
       if (!set[0].items.length) throw new Error('empty');
       const total = set.reduce((t, s) => t + s.items.length, 0);
