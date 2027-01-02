@@ -7,7 +7,7 @@ NAME, OLD = 'Range, variance and standard deviation', 'measures-of-dispersion'
 TITLE = 'Range, variance and standard deviation: step by step, with worked examples and 45 questions'
 DESC = desc('Range, variance and standard deviation', 'range, mean deviation, variance, standard deviation, quartile range, and frequency tables')
 LEAD = 'Two classes can have the same mean, and still be very different. In one, everybody is average. In the other, some are flying and some are drowning. This topic measures the <b>spread</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/permutation-and-combination/">Next: Permutation and combination</a>'
+NEXT = '<a href="/learn/mathematics/permutation-and-combination/">Next: Permutation and combination</a>'
 HERO = '''<div class="play"><p>These are the marks of five students. Pull them apart, and watch what changes and what doesn't.</p><svg viewBox="0 0 320 120" id="vs" aria-hidden="true"></svg><label class="sl" for="vk">Pull them apart</label><input type="range" id="vk" min="0" max="20" value="3"><p class="big2" id="vm" aria-live="polite"></p><p class="say" id="vw"></p></div>''' + SL + '''.top h1{font-size:clamp(2rem,9.2vw,4.4rem)}#vs{width:100%;max-width:440px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),X=v=>20+v*2.8;

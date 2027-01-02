@@ -8,7 +8,7 @@ NAME, OLD = 'Mensuration', 'mensuration'
 TITLE = 'Mensuration: area, volume, sectors and the earth, with drawings and 45 questions'
 DESC = desc('Mensuration', 'perimeter, area, arcs, sectors, segments, surface area, volume, and longitude and latitude')
 LEAD = '<b>Mensuration</b> means measuring. How much paint for this wall? How much water in this tank? How far is Lagos from another city? One topic answers all three.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/loci/">Next: Loci</a>'
+NEXT = '<a href="/learn/mathematics/loci/">Next: Loci</a>'
 HERO = '''<div class="play"><p>Change the tank. Which one holds more water: a wider tank, or a taller tank?</p><svg viewBox="0 0 320 210" id="ms" aria-hidden="true"></svg><label class="sl" for="mr">Radius</label><input type="range" id="mr" min="1" max="6" value="3"><label class="sl" for="mh">Height</label><input type="range" id="mh" min="1" max="10" value="5"><p class="big2" id="mt" aria-live="polite"></p><p class="say" id="mw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.4rem,11.4vw,5.2rem)}#ms{width:100%;max-width:400px;display:block;margin:auto}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i);let last=45;

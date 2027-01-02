@@ -5,7 +5,7 @@ NAME, OLD = 'Money and change', 'money-and-change'
 TITLE = 'Money and change: naira and kobo, bills, profit and best buys, with 45 questions'
 DESC = bdesc('Money: naira and kobo, adding prices, giving change, bills, unit price, profit and loss, and saving')
 LEAD = 'If you can count money well, nobody can cheat you in the market. And if you sell, you will not cheat yourself. This is mathematics that will <b>pay you back</b> every day.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/telling-the-time/">Next: Telling the time</a>'
+NEXT = '<a href="/learn/mathematics/telling-the-time/">Next: Telling the time</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>You are the seller. Give your customer the correct change. Tap the notes.</p><p class="big2" id="cq"></p><div class="sw" id="cn"></div><p class="big2" id="cv" aria-live="polite"></p><p class="say" id="cs"></p><div class="sw"><button type="button" id="cu">Take back the last note</button><button type="button" class="go1" id="cx">Next customer</button></div></div>''' + SL + '''.top h1{font-size:clamp(2.3rem,10.6vw,5rem)}#cn button{border-color:#b88608;background:#fff7dd;color:var(--ink);min-width:78px}</style>'''
 SCRIPT = '''<script>{

@@ -4,7 +4,7 @@ NAME, OLD = 'Adjectives, adverbs and joining words', 'parts-of-speech-the-big-pi
 TITLE = 'Word classes, adjectives, adverbs and conjunctions: notes and 40 questions'
 DESC = 'Word classes, adjectives, adverbs, conjunctions and interjections explained in very simple English for JAMB and WAEC students, with examples, exercises and 40 questions.'
 LEAD = 'Every word in a sentence has a job. On this page, you will learn how to find that job, then study the words that <b>describe</b> and the words that <b>join</b>.'
-NEXT = '<a href="/quizzes/study-notes/english/verbs-and-voice/">Next: Verbs and voice</a>'
+NEXT = '<a href="/learn/english/verbs-and-voice/">Next: Verbs and voice</a>'
 HERO = '''<div class="play ord"><p>Tap the words in the correct order.</p><div class="line2" id="ol" aria-live="polite"></div><div class="opts" id="oo"></div><p class="say" id="os" aria-live="polite"></p></div>
 <style>.top h1{font-size:clamp(2.1rem,9.6vw,4.4rem)}.ord .line2{min-height:120px;background:var(--soft);border-radius:10px;padding:16px;margin:14px 0;display:flex;flex-wrap:wrap;gap:8px;align-content:center;justify-content:center;font:800 clamp(1.35rem,6.4vw,2rem)/1.2 Archivo,sans-serif;letter-spacing:-.02em}.line2 span{background:var(--gold);border-radius:6px;padding:4px 10px;animation:pop .35s cubic-bezier(.3,1.5,.5,1)}@keyframes pop{from{transform:translateY(30px) scale(.7);opacity:0}}.ord .opts{display:flex;flex-wrap:wrap;gap:8px;min-height:50px}.ord .opts button{min-height:48px;padding:0 15px;border:2px solid var(--g);border-radius:8px;background:#fff;font-weight:700}.ord .opts button:disabled{opacity:.25}.ord .say{min-height:5em;margin-top:14px}</style>'''
 SCRIPT = '''<script>{

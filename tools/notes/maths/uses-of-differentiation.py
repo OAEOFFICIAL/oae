@@ -6,7 +6,7 @@ NAME, OLD = 'Uses of differentiation', 'application-of-differentiation'
 TITLE = 'Uses of differentiation: maximum and minimum, tangents and rates of change, with 45 questions'
 DESC = desc('Uses of differentiation', 'tangents and normals, turning points, maximum and minimum problems, rates of change, speed and acceleration')
 LEAD = 'You can differentiate now. But what is it for? It finds the <b>biggest</b>, the <b>smallest</b> and the <b>fastest</b>. Factories, pilots and traders need those three every day.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/integration/">Next: Integration</a>'
+NEXT = '<a href="/learn/mathematics/integration/">Next: Integration</a>'
 HERO = '''<div class="play"><p>You have a square sheet, 12 cm by 12 cm. Cut a small square from each corner and fold up the sides. You get an open box. What cut gives the biggest box?</p><svg viewBox="0 0 320 170" id="bx" aria-hidden="true"></svg><label class="sl" for="bc">Size of the cut</label><input type="range" id="bc" min="0" max="6" step="0.1" value="4.5"><p class="big2" id="bv" aria-live="polite"></p><p class="say" id="bw"></p></div>''' + SL + '''.top h1{font-size:clamp(2rem,9.6vw,4.6rem)}#bx{width:100%;max-width:440px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),V=x=>x*(12-2*x)**2,X=x=>178+x*22,Y=v=>150-v;let c='';for(let i=0;i<=6.01;i+=.1)c+=(c?'L':'M')+X(i).toFixed(1)+' '+Y(V(i)).toFixed(1);

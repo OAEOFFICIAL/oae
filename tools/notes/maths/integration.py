@@ -6,7 +6,7 @@ NAME, OLD = 'Integration', 'integration'
 TITLE = 'Integration: the reverse of differentiation, and area under a curve, with 45 questions'
 DESC = desc('Integration', 'the reverse of differentiation, the constant C, sine and cosine, definite integrals, and the area under a curve')
 LEAD = 'Differentiation breaks a thing into small changes. Integration <b>adds the small pieces together</b> and gives you the whole thing again.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/charts-and-tables/">Next: Charts and tables</a>'
+NEXT = '<a href="/learn/mathematics/charts-and-tables/">Next: Charts and tables</a>'
 HERO = '''<div class="play"><p>We want the area under the curve y&nbsp;=&nbsp;x², from 0 to 3. Use more rectangles, and watch the total.</p><svg viewBox="0 0 320 240" id="is" aria-hidden="true"></svg><label class="sl" for="im">Number of rectangles</label><input type="range" id="im" min="1" max="60" value="3"><p class="big2" id="ia" aria-live="polite"></p><p class="say" id="iw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.4rem,12vw,5.4rem)}#is{width:100%;max-width:420px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),X=x=>30+x*88,Y=y=>220-y*22;let c='';for(let i=0;i<=3.06;i+=.05)c+=(c?'L':'M')+X(i).toFixed(1)+' '+Y(i*i).toFixed(1);

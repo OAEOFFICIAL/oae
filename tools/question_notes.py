@@ -65,7 +65,7 @@ SECTION = {'mathematics': {s: part for part, slugs in {
 def finished(sid):
     """The notes that are ready for a subject: {page name: {t: title, u: address}}"""
     out = dict(ELSEWHERE.get(sid, {}))
-    for f in sorted(glob.glob(f'quizzes/study-notes/{sid}/*/index.html')):
+    for f in sorted(glob.glob(f'learn/{sid}/*/index.html')):
         h1 = re.search(r'<h1[^>]*>(.*?)</h1>', open(f, encoding='utf-8').read(), re.S)
         if h1: out[f.split('/')[3]] = {'t': html.unescape(re.sub(r'<[^>]+>', '', h1[1])).strip(), 'u': '/' + f[:-len('index.html')]}
     return out

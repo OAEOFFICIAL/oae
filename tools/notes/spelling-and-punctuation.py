@@ -4,7 +4,7 @@ NAME, OLD = 'Spelling and punctuation', 'punctuation-marks spelling-rules homoph
 TITLE = 'Spelling and punctuation: simple notes, a listening test and 40 questions'
 DESC = 'Spelling and punctuation explained in very simple English for JAMB and WAEC students. Learn every mark and the main spelling rules, listen and spell 48 words, then answer 40 questions.'
 LEAD = 'Two topics on one page. <b>Punctuation</b> means the small marks that help people to read your writing. <b>Spelling</b> means choosing the correct letters.'
-NEXT = '<a href="/quizzes/study-notes/english/concord/">Next: Concord</a>'
+NEXT = '<a href="/learn/english/concord/">Next: Concord</a>'
 HERO = '''<div class="play marks"><p>One small mark can change everything. Tap the button.</p><p class="sent" id="ms" aria-live="polite"></p><p class="what" id="mw"></p><div class="opts"><button type="button" id="mt"></button><button type="button" id="mn" class="nx">Next one</button></div></div>
 <style>.top h1{font-size:clamp(2.3rem,11vw,5rem)}.marks .sent{font:800 clamp(1.7rem,8.4vw,2.7rem)/1.3 Archivo,sans-serif;letter-spacing:-.02em;margin:18px 0 10px!important;min-height:2.6em}.mk{display:inline-block;color:#a3211a;font-size:1.35em;line-height:.6}.mk.drop{animation:dr .55s cubic-bezier(.3,1.5,.5,1)}@keyframes dr{from{transform:translateY(-70px) rotate(-30deg);opacity:0}}.marks .what{font-weight:400!important;min-height:5em}.marks .opts{display:flex;flex-wrap:wrap;gap:10px}.marks .opts button{min-height:50px;padding:0 18px;border:2px solid var(--g);border-radius:8px;background:var(--g);color:#fff;font-weight:700}.marks .opts .nx{background:#fff;color:var(--deep)}.say3 .hear{margin:0}.say3 h4{font-weight:400}</style>'''
 SCRIPT = '''<script>{

@@ -6,7 +6,7 @@ def heading(sub, Name, ex='theory answers'):
     """Makes head() for one subject."""
     def head(name, slug, title, what, lead, nx):
         ns = nx.lower().replace(',', '').replace(' ', '-'); ok = os.path.exists(f'tools/notes/{sub}/{ns}.py')
-        return (name, slug, title + ', with 45 questions', f'{what}, in very simple English for JAMB, WAEC and NECO {Name}. With labelled drawings, {ex} and 45 Easy, Medium and Hard questions with explanations.', lead, f'<a href="/quizzes/study-notes/{sub}/{ns + "/" if ok else ""}">Next: {nx if ok else "choose another topic"}</a>', ' in the style of JAMB and WAEC')
+        return (name, slug, title + ', with 45 questions', f'{what}, in very simple English for JAMB, WAEC and NECO {Name}. With labelled drawings, {ex} and 45 Easy, Medium and Hard questions with explanations.', lead, f'<a href="/learn/{sub}/{ns + "/" if ok else ""}">Next: {nx if ok else "choose another topic"}</a>', ' in the style of JAMB and WAEC')
     return head
 head = heading('biology', 'Biology', 'theory answers')
 def body(start, IDEAS, WORK, wrong, short):

@@ -6,7 +6,7 @@ NAME, OLD = 'Mean, median and mode', 'measures-of-location'
 TITLE = 'Mean, median and mode: ungrouped and grouped data, ogive and quartiles, with 45 questions'
 DESC = desc('Mean, median and mode', 'the three averages, frequency tables, grouped data, assumed mean, cumulative frequency, the ogive, quartiles and percentiles')
 LEAD = 'One number can speak for a whole crowd. But which number? There are three answers, and each one is honest in its own way: the <b>mean</b>, the <b>median</b> and the <b>mode</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/range-variance-and-standard-deviation/">Next: Range, variance and standard deviation</a>'
+NEXT = '<a href="/learn/mathematics/range-variance-and-standard-deviation/">Next: Range, variance and standard deviation</a>'
 HERO = '''<div class="play"><p>Five friends count their money. Make the last one richer, and watch the mean and the median.</p><svg viewBox="0 0 320 190" id="ms" aria-hidden="true"></svg><label class="sl" for="mr">Money of the fifth friend</label><input type="range" id="mr" min="500" max="5000" step="100" value="1500"><p class="big2" id="mm" aria-live="polite"></p><p class="say" id="mw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10.6vw,5rem)}#ms{width:100%;max-width:440px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),f=v=>'\\u20a6'+String(v).replace(/(\\d)(?=(\\d{3})+$)/g,'$1\\u00a0');

@@ -6,7 +6,7 @@ NAME, OLD = 'Loci', 'loci'
 TITLE = 'Loci: notes with drawings, worked examples and 45 questions'
 DESC = desc('Loci', 'the path of a point that moves by a rule: circles, parallel lines, perpendicular bisectors and angle bisectors')
 LEAD = 'A point is walking, but it must obey a rule. The path that it leaves behind is called a <b>locus</b>. The plural is <b>loci</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/coordinate-geometry/">Next: Coordinate geometry</a>'
+NEXT = '<a href="/learn/mathematics/coordinate-geometry/">Next: Coordinate geometry</a>'
 HERO = '''<div class="play"><p>A goat is tied to a pole with a tight rope. Make it walk.</p><svg viewBox="0 0 320 250" id="ls" aria-hidden="true"></svg><label class="sl" for="lw">Walk</label><input type="range" id="lw" min="0" max="360" value="40"><label class="sl" for="lr">Length of the rope</label><input type="range" id="lr" min="2" max="10" value="7"><p class="big2" id="gl" aria-live="polite"></p><p class="say" id="lx"></p></div>''' + SL + '''#ls{width:100%;max-width:400px;display:block;margin:auto}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),c=[160,125];

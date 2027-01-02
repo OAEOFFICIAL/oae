@@ -8,7 +8,7 @@ NAME, OLD = 'Probability', 'probability'
 TITLE = 'Probability: coins, dice, cards, "and", "or" and tree diagrams, with worked examples and 45 questions'
 DESC = desc('Probability', 'the scale from 0 to 1, coins, dice and cards, adding and multiplying probabilities, tree diagrams, and "at least one"')
 LEAD = 'Will it rain? Will the coin show a head? Nobody can be sure. But we can say <b>how likely</b> it is, and we can say it with a number.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/">Next: choose another topic</a>'
+NEXT = '<a href="/learn/mathematics/">Next: choose another topic</a>'
 HERO = '''<div class="play"><p>Throw a die many times. Do the six numbers come equally often?</p><svg viewBox="0 0 320 190" id="di" aria-hidden="true"></svg><div class="sw"><button type="button" data-k="1" class="go1">Throw once</button><button type="button" data-k="100" class="go1">100 times</button><button type="button" data-k="5000" class="go1">5 000 times</button><button type="button" data-k="0">Clear</button></div><p class="big2" id="dn" aria-live="polite"></p><p class="say" id="dt"></p></div>''' + SL + '''.top h1{font-size:clamp(2.4rem,12vw,5.4rem)}#di{width:100%;max-width:440px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),D=[[],[4],[0,8],[0,4,8],[0,2,6,8],[0,2,4,6,8],[0,2,3,5,6,8]];let c=[0,0,0,0,0,0],l=0;

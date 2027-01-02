@@ -7,7 +7,7 @@ NAME, OLD = 'Matrices and determinants', 'matrices-and-determinants'
 TITLE = 'Matrices and determinants: notes, worked examples and 45 questions'
 DESC = desc('Matrices and determinants', 'adding, multiplying, determinants of 2 by 2 and 3 by 3 matrices, inverses and simultaneous equations')
 LEAD = 'A <b>matrix</b> is numbers arranged in rows and columns, like a table without lines. Your phone uses matrices each time it turns or zooms a picture.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/">Next: choose another topic</a>'
+NEXT = '<a href="/learn/mathematics/">Next: choose another topic</a>'
 HERO = '''<div class="play"><p>Change the numbers. Can you make the determinant 0?</p><div class="mm" id="mm"></div><p class="big2" id="mt" aria-live="polite"></p><p class="say" id="ms"></p></div>''' + SL + '''.top h1{font-size:clamp(2rem,9.6vw,4.6rem)}.mm{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;border:solid var(--ink);border-width:0 3px;border-radius:22px;padding:10px 14px;margin-top:14px;max-width:420px}.stp{display:flex;align-items:center;justify-content:space-between;background:var(--soft);border-radius:10px;padding:5px}.stp button{width:44px;height:44px;border:0;border-radius:8px;background:var(--g);color:#fff;font-size:1.5rem;font-weight:700;line-height:1}.stp b{font:800 1.4rem/1 Archivo,sans-serif}.stp.g{background:#fff1c9}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),v=[3,2,4,5],N=['a','b','c','d'],m=n=>n<0?'\\u2212'+-n:''+n,b=n=>n<0?'('+m(n)+')':''+n,B=[];

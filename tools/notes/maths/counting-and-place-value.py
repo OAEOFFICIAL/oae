@@ -5,7 +5,7 @@ NAME, OLD = 'Counting and place value', 'counting-and-place-value'
 TITLE = 'Counting and place value for beginners: simple notes, examples and 45 questions'
 DESC = 'Learn numbers from zero in very simple English: counting, tens and ones, big numbers up to billions, comparing and rounding. With worked examples and 45 Easy, Medium and Hard questions.'
 LEAD = 'This is where mathematics begins. You need nothing before this page. If you can count your fingers, you can start.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/the-four-operations/">Next: The four operations</a>'
+NEXT = '<a href="/learn/mathematics/the-four-operations/">Next: The four operations</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Add beads. What happens when you reach ten?</p><div class="ab" id="ab" aria-hidden="true"></div><p class="big2" id="an" aria-live="polite"></p><p class="say" id="aw"></p><div class="sw"><button type="button" class="go1" id="a1">Add 1</button><button type="button" id="a10">Add 10</button><button type="button" id="a0">Start again</button></div></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10.4vw,4.8rem)}.ab{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;border-bottom:4px solid var(--ink)}.ab div{display:flex;flex-direction:column-reverse;align-items:center;gap:2px;height:170px;position:relative}.ab div::before{content:"";position:absolute;inset:0 auto 0 calc(50% - 2px);width:4px;background:#cfdccf}.ab i{width:44px;height:16px;border-radius:9px;background:var(--gold);border:2px solid #b88608;position:relative}.ab div:nth-child(2) i{background:var(--g);border-color:var(--deep)}.ab div:nth-child(1) i{background:#121712;border-color:#121712}</style>'''
 SCRIPT = '''<script>{

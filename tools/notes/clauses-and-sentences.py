@@ -4,7 +4,7 @@ NAME, OLD = 'Clauses and sentences', 'parts-of-a-sentence phrases clauses relati
 TITLE = 'Phrases, clauses and sentences: simple notes and 40 questions'
 DESC = 'Phrases, clauses, sentence patterns and sentence types explained in very simple English for JAMB and WAEC students. Learn to name them and say their function, then answer 40 questions.'
 LEAD = 'Words join to make a <b>phrase</b>. A phrase and a verb can make a <b>clause</b>. One or more clauses make a <b>sentence</b>. Here you will learn how the parts fit.'
-NEXT = '<a href="/quizzes/study-notes/english/nouns-pronouns-and-articles/">Next: Nouns, pronouns and articles</a>'
+NEXT = '<a href="/learn/english/nouns-pronouns-and-articles/">Next: Nouns, pronouns and articles</a>'
 HERO, SCRIPT = game('Can these words stand alone as a sentence?', [
  ('The baby cried.', ['It can stand', 'It will fall'], 0, 'It has a subject and a verb, and the thought is complete.', 'good'),
  ('because the baby cried', ['It can stand', 'It will fall'], 1, 'Because the baby cried, <b>what happened?</b> You are still waiting. It needs another part.', 'fall'),

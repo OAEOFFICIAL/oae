@@ -9,7 +9,7 @@ LENS = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="fill:none;
 SOCIAL = [('linkedin-in', 'LinkedIn', 'https://linkedin.com/in/oaeofficial123'), ('x-twitter', 'X', 'https://x.com/oaeofficial123'), ('youtube', 'YouTube', 'https://youtube.com/@oaeofficial123'), ('facebook-f', 'Facebook', 'https://facebook.com/oaeofficial123'), ('instagram', 'Instagram', 'https://instagram.com/oaeofficial123'), ('tiktok', 'TikTok', 'https://tiktok.com/@oaeofficial123'), ('telegram', 'Telegram', 'https://t.me/OAECONNECT')]
 LEGAL = [('Terms & Conditions', 'terms-and-conditions'), ('Privacy Policy', 'privacy-policy'), ('Community', 'community-guidelines'), ('Disclaimer', 'disclaimer'), ('Copyright', 'copyright-policy'), ('Advertising', 'advertising-policy'), ('Cookie Policy', 'cookie-policy')]
 COLS = [('About OAE', [('Who We Are', '/about/#who-we-are'), ('Our Mission', '/about/#mission'), ('Our Team', '/about/#team'), ('Our Story', '/about/#story'), ('Volunteer', '/volunteer/')]),
-        ('Navigation', [('News & Updates', '/admission/updates/'), ('Past Questions', '/quizzes/practice/'), ('Study Notes', '/quizzes/study-notes/'), ('University', '/university/'), ('Tutorials', ''), ('Coding Lessons', '')]),
+        ('Navigation', [('News & Updates', '/admission/updates/'), ('Past Questions', '/quizzes/practice/'), ('Study Notes', '/learn/'), ('University', '/university/'), ('Tutorials', ''), ('Coding Lessons', '')]),
         ('Exam Categories', [('JAMB Resources', '/jamb/'), ('WAEC Materials', '/waec/'), ('NECO Guides', '/neco/'), ('Post-UTME', '/quizzes/post-utme/'), ('Mock Exams', '/quizzes/practice/?exam=jamb')])]
 def footer():
     link = lambda n, u: f'<a href="{u}">{e(n)}</a>' if u else f'<span class="soon">{e(n)} <i>Coming soon</i></span>'
@@ -22,9 +22,9 @@ def footer():
 <div class="footer-bottom"><p>Trusted by <strong>15,000+ learners</strong> since 2023.</p><p>© 2023 to 2027 OAE, Oluwatosin Academy of Excellence. All rights reserved.</p><div class="legal-links">{''.join(f'<a href="/legal/{u}.html">{e(n)}</a>' for n, u in LEGAL)}</div></div></footer>'''
 # The menu follows a student's journey. A new page goes under the stage it belongs to, and every page gets it.
 # (stage, its own page, [(name, address)]). An empty address shows "Coming soon".
-STAGES = [('Secondary school', '/#school', [('WAEC', '/waec/'), ('NECO', '/neco/'), ('GCE', '/gce/'), ('Study notes', '/quizzes/study-notes/'), ('All subjects', '/notes/'), ('Practise a subject', '/quizzes/')]),
+STAGES = [('Secondary school', '/#school', [('WAEC', '/waec/'), ('NECO', '/neco/'), ('GCE', '/gce/'), ('Study notes', '/learn/'), ('All subjects', '/notes/'), ('Practise a subject', '/quizzes/')]),
           ('Admission', '/#admission', [('JAMB', '/jamb/'), ('Post-UTME', '/quizzes/post-utme/'), ('After JAMB', '/admission/post-jamb/'), ('Schools', '/admission/schools/'), ('Cut-off marks', '/admission/cut-off-marks/'), ('Aggregate calculator', '/admission/aggregate-calculator/'), ('Subject checker', '/admission/subject-combinations/'), ('Admission chances', '/admission/chance-predictor/'), ('Career advisor', '/admission/career-advisor/'), ('Exam novels', '/novel/'), ('News and updates', '/admission/updates/')]),
-          ('University', '/university/', [('University home', '/university/'), ('CGPA calculator', '/university/cgpa-calculator/'), ('University English', '/quizzes/study-notes/english/#university-english'), ('University Maths', ''), ('GST courses', ''), ('SIWES and projects', '')]),
+          ('University', '/university/', [('University home', '/university/'), ('CGPA calculator', '/university/cgpa-calculator/'), ('University English', '/learn/english/#university-english'), ('University Maths', ''), ('GST courses', ''), ('SIWES and projects', '')]),
           ('Skills', '/#skills', [('Learn tech', '/Tech/'), ('CVs and internships', '')]),
           ('Community', '/#community', [('Groups and channels', '/Universities/'), ('Volunteer', '/volunteer/'), ('About OAE', '/about/'), ('Contact', '/contact/')])]
 def bar():

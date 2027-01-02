@@ -19,7 +19,7 @@ def soon(path, covers=''):
     if subj in ('english-language', 'language-learning'): syl = 'english'; bank = 'english'
     here = os.path.dirname(path); kids = [] if topic else sorted(k for k in os.listdir(here) if os.path.isdir(os.path.join(here, k))) if os.path.isdir(here) else []
     links = []
-    if syl == 'english' or subj == 'literature': links.append(('/quizzes/study-notes/english/', 'pen-nib', 'Read our English notes', '93 topics, ready now' if syl == 'english' else 'Poetry, drama and prose are inside'))
+    if syl == 'english' or subj == 'literature': links.append(('/learn/english/', 'pen-nib', 'Read our English notes', '93 topics, ready now' if syl == 'english' else 'Poetry, drama and prose are inside'))
     if syl: links.append((f'/jamb/syllabus/{syl}/', 'list-check', f'See the JAMB {SYL[syl]} syllabus', 'Every topic and what you should know'))
     else: links.append(('/jamb/syllabus/', 'list-check', 'See the JAMB syllabus', 'Every topic in 25 subjects'))
     if COUNT.get(bank, 0) >= 40: links.append((f'/quizzes/practice/?subject={bank}', 'graduation-cap', f'Practise {SYL.get(syl, sname)}', 'Past questions with corrections'))

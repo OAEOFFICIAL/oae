@@ -5,7 +5,7 @@ NAME, OLD = 'Cloze passages', 'cloze-and-gap-filling register-words-for-special-
 TITLE = 'Cloze passages and register: simple notes, 4 passages and 40 questions'
 DESC = 'Cloze passages and register explained in very simple English for JAMB students. Learn the clues around each gap, study the words of 11 fields, then practise with 4 passages and 40 questions.'
 LEAD = 'A cloze passage has <b>missing words</b>. You choose the word that fits each gap. The words around the gap will help you.'
-NEXT = '<a href="/quizzes/study-notes/english/synonyms-and-antonyms/">Next: Synonyms and antonyms</a>'
+NEXT = '<a href="/learn/english/synonyms-and-antonyms/">Next: Synonyms and antonyms</a>'
 HERO = '''<div class="play fill"><p>Tap the word that fits the gap.</p><p class="sent"><span id="f1">The doctor wrote a</span> <span id="fg" class="hole"></span> <span id="f2">for my fever.</span></p><div class="opts" id="fo"></div><p class="say" id="say" aria-live="polite"></p></div>
 <style>.sent{font:800 clamp(1.5rem,7vw,2.3rem)/1.5 Archivo,sans-serif;letter-spacing:-.02em;margin:14px 0 18px!important;min-height:4.6em}.hole{display:inline-block;min-width:4.2em;height:1.35em;line-height:1.35em;vertical-align:bottom;text-align:center;border-bottom:4px solid var(--g);transition:background .2s}.hole.ok{background:var(--gold);border-radius:6px;border-color:transparent;padding:0 .25em}.opts{display:flex;flex-wrap:wrap;gap:10px;min-height:50px}.opts button{min-height:50px;padding:0 18px;border:2px solid var(--g);border-radius:8px;background:#fff;font-weight:700}.opts button:hover{background:var(--soft)}.fill .say{min-height:5em;margin-top:14px}</style>'''
 SCRIPT = '''<script>{

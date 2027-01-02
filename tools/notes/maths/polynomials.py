@@ -7,7 +7,7 @@ NAME, OLD = 'Polynomials', 'polynomials'
 TITLE = 'Polynomials: notes, worked examples and 45 questions'
 DESC = desc('Polynomials', 'change of subject, factorising, quadratic equations, remainder and factor theorems, simultaneous equations and graphs')
 LEAD = 'A <b>polynomial</b> is a sum of powers of x, like $x^2 + 5x + 6$. It looks dry, but it can tell you how high a ball will go, and when it will fall.'.replace('$x^2 + 5x + 6$', '<i>x</i>² + 5<i>x</i> + 6')
-NEXT = '<a href="/quizzes/study-notes/mathematics/variation/">Next: Variation</a>'
+NEXT = '<a href="/learn/mathematics/variation/">Next: Variation</a>'
 HERO = '''<div class="play"><p>This is y = x² − x − 6. Move x and watch the point. When does y become 0?</p><svg viewBox="0 0 360 230" id="ps" aria-hidden="true"></svg><label class="sl" for="pr">Move x</label><input type="range" id="pr" min="-4" max="5" step="0.5" value="1"><p class="big2" id="pb" aria-live="polite"></p><p class="say" id="pt"></p></div>''' + SL + '''.top h1{font-size:clamp(2.5rem,12vw,5.4rem)}#ps{width:100%;max-width:460px;display:block;margin-top:12px}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),f=x=>x*x-x-6,X=x=>180+(x-.5)*36,Y=y=>150-y*9,m=v=>String(v).replace('-','\\u2212');let d='';

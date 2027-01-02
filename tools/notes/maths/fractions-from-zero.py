@@ -6,7 +6,7 @@ NAME, OLD = 'Fractions from zero', 'fractions-from-zero'
 TITLE = 'Fractions from zero: halves, quarters, adding, multiplying and dividing, with 45 questions'
 DESC = bdesc('Fractions from the very beginning: equal parts, equal fractions, comparing, adding, subtracting, multiplying and dividing')
 LEAD = 'One loaf of bread, and four hungry children. Nobody will get a whole loaf. Each child will get a <b>part</b> of it. A number that talks about parts is called a <b>fraction</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/decimals-from-zero/">Next: Decimals from zero</a>'
+NEXT = '<a href="/learn/mathematics/decimals-from-zero/">Next: Decimals from zero</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Cut the bread. Then colour the parts that you will eat.</p><svg viewBox="0 0 320 90" id="fb" aria-hidden="true"></svg><label class="sl" for="fn">Cut it into</label><input type="range" id="fn" min="1" max="12" value="4"><label class="sl" for="fk">Eat this many parts</label><input type="range" id="fk" min="0" max="12" value="2"><p class="big2" id="ft" aria-live="polite"></p><p class="say" id="fw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10vw,4.7rem)}#fb{width:100%;max-width:460px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{

@@ -5,7 +5,7 @@ STYLE = ' for you'
 TITLE = 'Letters, articles, speeches and reports: formats, examples and 30 questions'
 DESC = 'Formal, semi-formal and informal letters, articles, speeches, reports, minutes and emails explained in very simple English for WAEC and NECO students, with full examples and 30 questions.'
 LEAD = 'Each kind of writing has its own <b>form</b>, like clothes. You don\'t wear pyjamas to a wedding. Here you will learn what each one should wear.'
-NEXT = '<a href="/quizzes/study-notes/english/summary-writing/">Next: Summary writing</a>'
+NEXT = '<a href="/learn/english/summary-writing/">Next: Summary writing</a>'
 HERO, SCRIPT = game('What kind of letter is this?', [
  ('Dear Sir,', ['Formal', 'Informal'], 0, 'You don\'t know him, or he is an official. End with "Yours faithfully".', 'good'),
  ('Hi Tunde, how far?', ['Formal', 'Informal'], 1, 'You are talking to a friend, so you can relax.', 'good'),

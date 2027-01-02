@@ -7,7 +7,7 @@ NAME, OLD = 'Decimals from zero', 'decimals-from-zero'
 TITLE = 'Decimals from zero: place value, adding, multiplying and dividing, with 45 questions'
 DESC = bdesc('Decimals from the very beginning: tenths and hundredths, comparing, fractions, adding, multiplying, dividing and rounding')
 LEAD = 'You have ₦5 and 50 kobo. You are 1.75 metres tall. What is that small <b>point</b> doing in the number? It shows you where the whole ends and the small pieces begin.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/money-and-change/">Next: Money and change</a>'
+NEXT = '<a href="/learn/mathematics/money-and-change/">Next: Money and change</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>This big square is 1 whole. It has 100 small squares. Colour some of them.</p><svg viewBox="0 0 212 212" id="dq" aria-hidden="true"></svg><label class="sl" for="dk">Small squares to colour</label><input type="range" id="dk" min="0" max="100" value="37"><p class="big2" id="dx" aria-live="polite"></p><p class="say" id="dy"></p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10.2vw,4.8rem)}#dq{width:100%;max-width:240px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{

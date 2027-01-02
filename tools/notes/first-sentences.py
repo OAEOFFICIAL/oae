@@ -5,7 +5,7 @@ STYLE = ' for beginners'
 TITLE = 'Your first English sentences: simple notes and 40 questions'
 DESC = 'Learn to make English sentences from the beginning: a and an, one and many, be, have and do, questions and capital letters, in very simple English, with 40 easy questions.'
 LEAD = 'You can read words. Now let us put them together and <b>say something</b>. By the end of this page, you will make your own sentences and ask questions.'
-NEXT = '<a href="/quizzes/study-notes/english/nouns-pronouns-and-articles/">Next: Nouns, pronouns and articles</a>'
+NEXT = '<a href="/learn/english/nouns-pronouns-and-articles/">Next: Nouns, pronouns and articles</a>'
 HERO = '''<div class="play mk2"><p>Choose one from each line and make a sentence.</p><div class="row" id="ra"></div><div class="row" id="rb"></div><div class="row" id="rc"></div><p class="out" id="ot" aria-live="polite"></p><p class="say" id="os"></p></div>
 <style>.top h1{font-size:clamp(2.6rem,13vw,5.4rem)}.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.row button{min-height:46px;padding:0 15px;border:2px solid var(--g);border-radius:8px;background:#fff;font-weight:700}.row [aria-pressed=true]{background:var(--g);color:#fff}.mk2 .out{font:800 clamp(1.5rem,7vw,2.3rem)/1.25 Archivo,sans-serif;letter-spacing:-.02em;background:var(--soft);border-radius:10px;padding:18px 16px;margin:18px 0 0!important;min-height:3.6em}.mk2 .out b{color:var(--g)}.mk2 .say{min-height:3.4em;margin-top:12px}</style>'''
 SCRIPT = '''<script>{

@@ -7,7 +7,7 @@ NAME, OLD = 'Permutation and combination', 'permutation-and-combination'
 TITLE = 'Permutation and combination: arranging and choosing, with worked examples and 45 questions'
 DESC = desc('Permutation and combination', 'the counting rule, factorials, arrangements in a line and in a circle, repeated letters, committees, and choosing')
 LEAD = 'How many passwords are possible? How many teams can a coach pick? You don\'t have to write them all. You only ask one question: <b>does the order matter?</b>'
-NEXT = '<a href="/quizzes/study-notes/mathematics/probability/">Next: Probability</a>'
+NEXT = '<a href="/learn/mathematics/probability/">Next: Probability</a>'
 HERO = '''<div class="play"><p>Take some letters from a bag. Each box is one <b>choice</b>. Inside it are all its <b>arrangements</b>.</p><label class="sl" for="cn">Letters in the bag</label><input type="range" id="cn" min="2" max="5" value="4"><label class="sl" for="cr">How many do you take?</label><input type="range" id="cr" min="1" max="3" value="2"><p class="big2" id="cm" aria-live="polite"></p><p class="say" id="cw"></p><div id="cg"></div></div>''' + SL + '''.top h1{font-size:clamp(2.1rem,10vw,4.7rem)}.play .say{min-height:0}#cg{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;min-height:150px;align-content:flex-start}#cg div{background:var(--soft);border:2px solid var(--g);border-radius:8px;padding:6px 10px;font-weight:700;font-size:15px;display:flex;flex-wrap:wrap;gap:2px 10px;max-width:150px}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i);const ch=(a,r)=>r===0?[[]]:a.flatMap((x,i)=>ch(a.slice(i+1),r-1).map(y=>[x,...y])),ar=a=>a.length<2?[a]:a.flatMap((x,i)=>ar(a.filter((_,k)=>k!==i)).map(y=>[x,...y]));

@@ -120,7 +120,7 @@ def clock(label, *times):
 def head(name, slug, title, what, lead, nx, nslug):
     import os
     if nslug and not os.path.exists(f'tools/notes/maths/{nslug}.py'): nx, nslug = 'choose another topic', ''
-    return (name, slug, title + ', with 45 questions', f'{what} in very simple English for JSS 1 to JSS 3 students. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.', __import__('re').sub(r'(\d) (?=\d{3})', '\\1\u00a0', lead), f'<a href="/quizzes/study-notes/mathematics/{nslug + '/' if nslug else ''}">Next: {nx}</a>', ' for junior secondary students')
+    return (name, slug, title + ', with 45 questions', f'{what} in very simple English for JSS 1 to JSS 3 students. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.', __import__('re').sub(r'(\d) (?=\d{3})', '\\1\u00a0', lead), f'<a href="/learn/mathematics/{nslug + '/' if nslug else ''}">Next: {nx}</a>', ' for junior secondary students')
 def sl(id, label, lo, hi, val, step=1): return f'<label class="sl" for="{id}">{label}</label><input type="range" id="{id}" min="{lo}" max="{hi}" step="{step}" value="{val}">'
 def hero(p, inner, css, h1='clamp(2.1rem,9.8vw,4.6rem)'): return f'<div class="play"><p>{p}</p>{inner}</div>' + SL + f'.top h1{{font-size:{h1}}}{css}</style>'
 def big(a, b): return f'<p class="big2" id="{a}" aria-live="polite"></p><p class="say" id="{b}"></p>'
@@ -133,5 +133,5 @@ def U(u, *x): return [f'{i} {u}' for i in x]
 def fhead(name, slug, title, what, lead, nx, nslug):
     import os
     if nslug and not os.path.exists(f'tools/notes/maths/{nslug}.py'): nx, nslug = 'choose another topic', ''
-    return (name, slug, title + ', with 45 questions', f'{what}, explained in very simple English for WAEC and NECO Further Mathematics. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.', lead, f'<a href="/quizzes/study-notes/mathematics/{nslug + '/' if nslug else ''}">Next: {nx}</a>', ' in the style of WAEC and NECO Further Mathematics')
+    return (name, slug, title + ', with 45 questions', f'{what}, explained in very simple English for WAEC and NECO Further Mathematics. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.', lead, f'<a href="/learn/mathematics/{nslug + '/' if nslug else ''}">Next: {nx}</a>', ' in the style of WAEC and NECO Further Mathematics')
 G, B, R_ = '#008000', '#b06f00', '#a3201a'

@@ -5,7 +5,7 @@ NAME, OLD = 'Length, weight and capacity', 'length-weight-and-capacity'
 TITLE = 'Length, weight and capacity: metres, kilograms and litres, with 45 questions'
 DESC = bdesc('Measuring: metres, kilograms and litres, choosing a unit, changing units, reading a scale, and word problems')
 LEAD = 'How long? How heavy? How much can it hold? Three questions, and three families of units: <b>metres</b>, <b>grams</b> and <b>litres</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/shapes-and-symmetry/">Next: Shapes and symmetry</a>'
+NEXT = '<a href="/learn/mathematics/shapes-and-symmetry/">Next: Shapes and symmetry</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Fill the jug, and read it in two units.</p><svg viewBox="0 0 240 220" id="jg" aria-hidden="true"></svg><label class="sl" for="jm">Pour the water</label><input type="range" id="jm" min="0" max="2000" step="50" value="750"><p class="big2" id="jt" aria-live="polite"></p><p class="say" id="jw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10vw,4.8rem)}#jg{width:100%;max-width:280px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{

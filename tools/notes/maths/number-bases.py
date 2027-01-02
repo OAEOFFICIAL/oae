@@ -4,7 +4,7 @@ NAME, OLD = 'Number bases', 'number-bases'
 TITLE = 'Number bases and modular arithmetic: notes, worked examples and 45 questions'
 DESC = 'Number bases and modular arithmetic explained in very simple English for JAMB and WAEC students, with worked examples and 45 Easy, Medium and Hard questions with full solutions.'
 LEAD = 'We count in tens because we have ten fingers. But you can also count in twos, fives or eights. That is all a <b>number base</b> is: <b>how many you put in one bag</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/fractions-and-percentages/">Next: Fractions and percentages</a>'
+NEXT = '<a href="/learn/mathematics/fractions-and-percentages/">Next: Fractions and percentages</a>'
 HERO = '''<div class="play bulb"><p>Tap the bulbs. Each one that is on adds its number.</p><div class="bl5" id="bl"></div><p class="big2" id="b2" aria-live="polite"></p><p class="say" id="bs"></p></div>
 <style>.top h1{font-size:clamp(2.7rem,13.4vw,5.6rem)}.bl5{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0}.bl5 button{border:0;background:none;padding:0;display:grid;justify-items:center;gap:6px;font-weight:700}.bl5 i{width:min(54px,13vw);aspect-ratio:1;border-radius:50%;background:#cfdccf;transition:background .25s,box-shadow .25s;display:grid;place-items:center;font:800 1.4rem/1 Archivo;color:#5d6b60}.bl5 [aria-pressed=true] i{background:var(--gold);color:#1f1a08;box-shadow:0 0 0 7px #ffe9a8}.big2{font:800 clamp(1.5rem,7vw,2.3rem)/1.3 Archivo,sans-serif;letter-spacing:-.02em}.big2 sub{font-size:.6em}.bulb .say{min-height:3.4em}</style>'''
 SCRIPT = '''<script>{

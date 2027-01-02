@@ -4,8 +4,8 @@ NAME, OLD = 'JAMB English guide', 'jamb-use-of-english-the-exam-at-a-glance'
 TITLE = 'JAMB Use of English 2027: the 60 questions, a study plan and a 20-question test'
 DESC = 'JAMB Use of English for the 2027 UTME explained in very simple English: what the 60 questions are, which note to read for each one, an eight-week plan and a 20-question mixed test.'
 LEAD = 'Every JAMB candidate must write Use of English. It has <b>60 questions</b>. This page shows you where they come from and how to prepare.'
-NEXT = '<a href="/quizzes/study-notes/english/comprehension/">Start: Comprehension</a>'
-N = '/quizzes/study-notes/english/'
+NEXT = '<a href="/learn/english/comprehension/">Start: Comprehension</a>'
+N = '/learn/english/'
 PARTS = [('Comprehension passage', 5), ('Cloze passage', 10), ('The novel', 10), ('Sentence interpretation', 5), ('Antonyms', 5), ('Synonyms', 5), ('Basic grammar', 10), ('Oral English', 10)]
 assert sum(n for _, n in PARTS) == 60
 HERO = '<div class="play six"><p>60 questions. Tap a part to see its share.</p><div class="dots" id="dt">' + ''.join(f'<i data-p="{k}"></i>' for k, (_, n) in enumerate(PARTS) for _ in range(n)) + '</div><p class="cap" id="dc" aria-live="polite"></p><div class="opts" id="dp">' + ''.join(f'<button type="button" data-n="{n}">{t}</button>' for t, n in PARTS) + '''</div></div>
@@ -24,7 +24,7 @@ IDEAS = [('How to prepare', [
   'Our oral notes have words that speak. Tap and repeat for ten minutes a day.',
   'How many questions come from Oral English?', '{10}: two each from vowels, consonants, rhymes, word stress and emphatic stress.'),
  ('Read the novel, not only a summary', 'The novel for the 2027 UTME is <b>Wounds to Wings</b> by Samuel Adekoya. It carries 10 questions. Questions can ask about a small thing that a summary has left out, like a name or a place.',
-  'Read it once like a story, and enjoy it. Then read it again with a pen. For each chapter, write who was there, where they were, what happened and why. Then check yourself with <a href="/quizzes/study-notes/english/wounds-to-wings/">our chapter guide</a>.',
+  'Read it once like a story, and enjoy it. Then read it again with a pen. For each chapter, write who was there, where they were, what happened and why. Then check yourself with <a href="/learn/english/wounds-to-wings/">our chapter guide</a>.',
   'Why is a summary not enough?', 'It {leaves out small details} that can become questions.')]),
 ('In the exam hall', [
  ('Share your time well', 'You don\'t get a separate time for English. You share one period with your three other subjects. So don\'t spend five minutes on one question.',

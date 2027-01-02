@@ -4,7 +4,7 @@ NAME, OLD = 'Figures of speech', 'figures-of-speech'
 TITLE = 'Figures of speech: simple notes and 40 questions'
 DESC = 'Figures of speech explained in very simple English for JAMB, WAEC and Literature students. Learn simile, metaphor, irony and many more with clear examples, then answer 40 questions.'
 LEAD = 'A <b>figure of speech</b> is a special way of using words. It paints a picture, and you should not take it word for word.'
-NEXT = '<a href="/quizzes/study-notes/english/sentence-interpretation/">Next: Sentence interpretation</a>'
+NEXT = '<a href="/learn/english/sentence-interpretation/">Next: Sentence interpretation</a>'
 HERO, SCRIPT = game('What is happening in this sentence?', [
  ('He is <b>as brave as</b> a lion.', ['Simile', 'Metaphor', 'Irony'], 0, 'It compares two things with "as". That is a <b>simile</b>.', 'good'),
  ('The bees went <b>buzz</b>.', ['Hyperbole', 'Onomatopoeia', 'Paradox'], 1, '"Buzz" sounds like the real thing. That is <b>onomatopoeia</b>.', 'shake'),

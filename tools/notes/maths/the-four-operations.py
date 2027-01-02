@@ -5,7 +5,7 @@ NAME, OLD = 'The four operations', 'the-four-operations'
 TITLE = 'Add, subtract, multiply and divide: beginner notes, examples and 45 questions'
 DESC = 'Learn addition, subtraction, multiplication and division from zero in very simple English, with carrying, borrowing, times tables and long division. With worked examples and 45 Easy, Medium and Hard questions.'
 LEAD = 'Everything in mathematics is made from only four actions: <b>add</b>, <b>subtract</b>, <b>multiply</b> and <b>divide</b>. Learn them well, and the rest will become lighter.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/factors-multiples-and-primes/">Next: Factors, multiples and primes</a>'
+NEXT = '<a href="/learn/mathematics/factors-multiples-and-primes/">Next: Factors, multiples and primes</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Multiplication is a rectangle. Change the rows and the columns.</p><div class="rc" id="rc" aria-hidden="true"></div><label class="sl" for="k1">Rows</label><input type="range" id="k1" min="1" max="12" value="4"><label class="sl" for="k2">In each row</label><input type="range" id="k2" min="1" max="12" value="6"><p class="big2" id="rt" aria-live="polite"></p><p class="say" id="rw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.3rem,11vw,5rem)}.rc{display:grid;gap:4px;margin:14px 0;max-width:330px}.rc i{aspect-ratio:1;border-radius:50%;background:var(--gold);border:1.5px solid #b88608}</style>'''
 SCRIPT = '''<script>{

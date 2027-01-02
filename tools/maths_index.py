@@ -42,15 +42,15 @@ def make(build, live, write, STAGES=STAGES, X=TXT):
                 k += 1; title, slug = x if isinstance(x, tuple) else (x, '')
                 if slug:
                     assert slug in live, slug; seen.add(slug)
-                    N, out = build(slug, SUB); write(f'quizzes/study-notes/{SUB}/{slug}/index.html', out); print(X['log'], slug); c = sum(len(v) for v in N.LEVELS.values()); q += c; r += 1
-                    g += f'<li><a href="/quizzes/study-notes/{SUB}/{slug}/"><b>{k}</b><span>{title}<small>{N.EX} {X['ex']} and {c} questions</small></span></a></li>'
+                    N, out = build(slug, SUB); write(f'learn/{SUB}/{slug}/index.html', out); print(X['log'], slug); c = sum(len(v) for v in N.LEVELS.values()); q += c; r += 1
+                    g += f'<li><a href="/learn/{SUB}/{slug}/"><b>{k}</b><span>{title}<small>{N.EX} {X['ex']} and {c} questions</small></span></a></li>'
                 else: g += f'<li class="wait"><b>{k}</b><span>{title}</span></li>'
             g += '</ul>'
         tot += k; n += r; s = f'{r} of {k} ready' if r else f'{k} topics, coming'
         nav += f'<a href="#{id}"><b>{name}</b><small>{s}</small></a>'
         h += f'<section id="{id}"><details{" open" if r else ""}><summary><h2>{name}</h2><small>{s}</small></summary><p>{who}</p>{g}</details></section>'
     assert seen == set(live), set(live) - seen
-    body = f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/">Study notes</a></p><h1>{X['name']}</h1><p class="lead">{X['lead'].replace('{n}', str(n))}</p></div></div>
+    body = f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/learn/">Study notes</a></p><h1>{X['name']}</h1><p class="lead">{X['lead'].replace('{n}', str(n))}</p></div></div>
 <div class="w"><section><h2>Where are you now?</h2><nav class="lad" aria-label="Stages">{nav}</nav></section>{h}<section><h2>How we chose these topics</h2>{X['how']}</section>
 <section><h2>How to use these notes</h2><ol class="steps">{X['use']}</ol></section></div>
 <div class="w end"><a href="/jamb/syllabus/{SUB}/">See the full syllabus</a><a href="/quizzes/practice/?subject={SUB}">Practise {X['name']}</a></div></main>
@@ -58,5 +58,5 @@ def make(build, live, write, STAGES=STAGES, X=TXT):
 <style>.top h1{{font-size:clamp(2.4rem,11.6vw,5.4rem)}}.lad{{display:grid;gap:8px;margin:18px 0 34px}}.lad a{{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:10px;background:var(--soft);color:var(--ink);text-decoration:none;border-left:6px solid var(--g)}}.lad b{{font-size:1.1rem}}.lad small{{font-size:15px;color:var(--mute)}}.lad a:hover{{background:#dfefdf}}@media(min-width:720px){{.lad a:nth-child(2){{margin-left:20px}}.lad a:nth-child(3){{margin-left:40px}}.lad a:nth-child(4){{margin-left:60px}}.lad a:nth-child(5){{margin-left:80px}}.lad a:nth-child(6){{margin-left:100px}}.lad a:nth-child(7){{margin-left:120px}}}}
 section[id]{{scroll-margin-top:84px;border-top:1px solid var(--line);padding-top:10px}}section[id] summary{{cursor:pointer;list-style:none;padding:14px 40px 14px 0;position:relative}}section[id] summary::-webkit-details-marker{{display:none}}section[id] summary::after{{content:"";position:absolute;right:8px;top:50%;width:11px;height:11px;border:solid var(--g);border-width:0 3px 3px 0;transform:translateY(-70%) rotate(45deg)}}section[id] details[open] summary::after{{transform:translateY(-20%) rotate(225deg)}}section[id] summary h2{{margin:0}}section[id] summary small{{font-size:16px;color:var(--mute)}}section[id] h3{{margin:26px 0 8px;font-size:1.15rem}}
 .tp{{list-style:none;margin:10px 0 0;padding:0}}.tp li{{border-top:1px solid var(--line)}}.tp a,.tp .wait{{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;padding:14px 0;color:var(--ink);text-decoration:none}}.tp li.wait{{padding:9px 0}}.tp b{{font:800 1.6rem/1 Archivo;color:var(--g)}}.tp span{{font-weight:700;font-size:1.1rem;line-height:1.3}}.tp a span{{text-decoration:underline;text-decoration-color:#9cc79c;text-underline-offset:4px}}.tp small{{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:2px}}.tp .wait b{{font-size:1.15rem}}.tp .wait b,.tp .wait span{{color:#5f6b61;font-weight:500}}.tp a:hover span{{color:var(--g)}}</style>'''
-    write(f'quizzes/study-notes/{SUB}/index.html', page(X['title'], X['desc'], f'/quizzes/study-notes/{SUB}/', body, ['note'], []))
+    write(f'learn/{SUB}/index.html', page(X['title'], X['desc'], f'/learn/{SUB}/', body, ['note'], []))
     print(X['log'], 'index', n, 'of', tot, 'topics,', q, 'questions')

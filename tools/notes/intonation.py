@@ -5,7 +5,7 @@ STYLE = ' for you'
 TITLE = 'Intonation: falling and rising voice, simple notes and 24 questions'
 DESC = 'Intonation explained in very simple English for WAEC and NECO students. Watch the voice rise and fall, learn which tune each sentence takes, then answer 24 questions.'
 LEAD = '<b>Intonation</b> is how your voice goes up and down when you speak. It is the music of a sentence.'
-NEXT = '<a href="/quizzes/study-notes/english/rhymes-and-emphatic-stress/">Next: Rhymes and emphatic stress</a>'
+NEXT = '<a href="/learn/english/rhymes-and-emphatic-stress/">Next: Rhymes and emphatic stress</a>'
 HERO = '''<div class="play tune"><p>Tap a tune and watch the voice move.</p><svg viewBox="0 0 320 130" role="img" aria-label="The line of the voice"><path id="tp" fill="none" stroke="#008000" stroke-width="7" stroke-linecap="round"/><circle id="td" r="11" fill="#ffc62b" stroke="#121712" stroke-width="3"/></svg><p class="cap" id="tc" aria-live="polite"></p><p class="say" id="tx"></p><div class="opts" id="to"></div></div>
 <style>.tune svg{width:100%;height:auto;background:var(--soft);border-radius:10px;margin-top:14px}.tune .cap{font:800 1.5rem/1.25 Archivo,sans-serif;letter-spacing:-.02em;margin:14px 0 6px}.tune .say{min-height:3.4em}.tune .opts{display:flex;flex-wrap:wrap;gap:8px}.tune .opts button{min-height:48px;padding:0 15px;border:2px solid var(--g);border-radius:8px;background:#fff;font-weight:700}.tune .opts [aria-pressed=true]{background:var(--g);color:#fff}.up{color:var(--g);font-weight:700}.dn{color:#a3211a;font-weight:700}</style>'''
 SCRIPT = '''<script>{

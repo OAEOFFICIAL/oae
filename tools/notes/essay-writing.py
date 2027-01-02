@@ -5,7 +5,7 @@ STYLE = ' for you'
 TITLE = 'How to write an essay: simple steps, full examples and 30 questions'
 DESC = 'Essay writing explained in very simple English for WAEC and NECO students. Learn how to plan, start, build and end an essay, study full examples of every type, then answer 30 questions.'
 LEAD = 'An essay is a piece of writing about <b>one topic</b>. It has a beginning, a middle and an end. If you can plan, you can write.'
-NEXT = '<a href="/quizzes/study-notes/english/letters-and-speeches/">Next: Letters, articles and speeches</a>'
+NEXT = '<a href="/learn/english/letters-and-speeches/">Next: Letters, articles and speeches</a>'
 HERO, SCRIPT = game('Which opening is stronger? The topic is exam malpractice.', [
  ('The topic: <b>Exam malpractice</b>', ['In this essay, I will talk about exam malpractice.', 'A boy who buys his result may one day treat a patient.'], 1, 'The second one makes you think. The first one only repeats the question.', 'good'),
  ('The topic: <b>My village</b>', ['You hear my village before you see it.', 'My village is a village in Ogun State.'], 0, 'Now the reader wants to know: what sound is it?', 'good'),

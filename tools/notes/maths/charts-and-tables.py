@@ -5,7 +5,7 @@ NAME, OLD = 'Charts and tables', 'representation-of-data'
 TITLE = 'Charts and tables: frequency tables, bar charts, pie charts and histograms, with 45 questions'
 DESC = desc('Charts and tables', 'frequency tables, grouped data, class boundaries, bar charts, pie charts, histograms and frequency polygons')
 LEAD = 'A long list of numbers makes the eyes tired. A good picture tells the same story in <b>three seconds</b>. Here you learn to draw the picture and to read it.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/mean-median-and-mode/">Next: Mean, median and mode</a>'
+NEXT = '<a href="/learn/mathematics/mean-median-and-mode/">Next: Mean, median and mode</a>'
 HERO = '''<div class="play"><p>Students chose their best food. Change the numbers, and watch the pie.</p><svg viewBox="0 0 320 200" id="pz" aria-hidden="true"></svg><label class="sl" for="p1">Rice</label><input type="range" id="p1" min="0" max="30" value="15"><label class="sl" for="p2">Beans</label><input type="range" id="p2" min="0" max="30" value="10"><label class="sl" for="p3">Yam</label><input type="range" id="p3" min="1" max="30" value="5"><p class="big2" id="pa" aria-live="polite"></p><p class="say" id="pb"></p></div>''' + SL + '''.top h1{font-size:clamp(2.3rem,11vw,5rem)}#pz{width:100%;max-width:420px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),N=['Rice','Beans','Yam'],C=['#008000','#ffc62b','#9ccf9c'],P=d=>[100+88*Math.sin(d*Math.PI/180),100-88*Math.cos(d*Math.PI/180)].map(v=>v.toFixed(1)).join(' ');

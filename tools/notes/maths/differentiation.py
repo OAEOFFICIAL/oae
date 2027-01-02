@@ -6,7 +6,7 @@ NAME, OLD = 'Differentiation', 'differentiation'
 TITLE = 'Differentiation: limits, the power rule, chain, product and quotient rules, with 45 questions'
 DESC = desc('Differentiation', 'limits, first principles, the power rule, sine and cosine, and the chain, product and quotient rules')
 LEAD = 'A car moves, a child grows, a price rises. Differentiation answers one question about all of them: <b>how fast is it changing now?</b>'
-NEXT = '<a href="/quizzes/study-notes/mathematics/uses-of-differentiation/">Next: Uses of differentiation</a>'
+NEXT = '<a href="/learn/mathematics/uses-of-differentiation/">Next: Uses of differentiation</a>'
 HERO = '''<div class="play"><p>The line cuts the curve y = x² at two points. Bring the second point close to the first one.</p><svg viewBox="0 0 320 250" id="ds" aria-hidden="true"></svg><label class="sl" for="dh">Gap between the two points</label><input type="range" id="dh" min="0.01" max="1.6" step="0.01" value="1.6"><p class="big2" id="dg" aria-live="polite"></p><p class="say" id="dw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10.2vw,4.8rem)}#ds{width:100%;max-width:420px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),X=x=>70+x*78,Y=y=>215-y*28;let c='';for(let i=-.8;i<=2.72;i+=.04)c+=(c?'L':'M')+X(i).toFixed(1)+' '+Y(i*i).toFixed(1);

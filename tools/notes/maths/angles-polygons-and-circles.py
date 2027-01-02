@@ -7,7 +7,7 @@ NAME, OLD = 'Angles, polygons and circles', 'angles-polygons-and-circles'
 TITLE = 'Angles, polygons and circle theorems: notes with drawings and 45 questions'
 DESC = desc('Plane geometry', 'angles, parallel lines, triangles, polygons, circle theorems, chords, tangents and construction')
 LEAD = 'Geometry is not about cramming theorems. It is about <b>seeing</b>. So every rule on this page has a drawing, and you should draw it again with your own hand.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/mensuration/">Next: Mensuration</a>'
+NEXT = '<a href="/learn/mathematics/mensuration/">Next: Mensuration</a>'
 HERO = '''<div class="play"><p>Move P around the circle. Watch the two angles.</p><svg viewBox="0 0 320 262" id="cs" aria-hidden="true"></svg><label class="sl" for="cr">Move P</label><input type="range" id="cr" min="5" max="175" value="70"><p class="big2" id="ct" aria-live="polite"></p><p class="say">P moves, but its angle never changes. And the angle at the centre is always two times the angle at P.</p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10.4vw,4.6rem)}#cs{width:100%;max-width:400px;display:block;margin:12px auto 0}#cs text{font:800 16px Archivo,sans-serif;text-anchor:middle}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),c=[160,130],R=104,at=d=>[c[0]+R*Math.cos(d*Math.PI/180),c[1]-R*Math.sin(d*Math.PI/180)],s=p=>p.map(v=>v.toFixed(1)).join(','),A=at(-150),B=at(-30);

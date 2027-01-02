@@ -4,7 +4,7 @@ NAME, OLD = 'Nouns, pronouns and articles', 'nouns pronouns determiners-and-arti
 TITLE = 'Nouns, pronouns and articles: simple notes and 40 questions'
 DESC = 'Nouns, pronouns and articles explained in very simple English for JAMB and WAEC students. Learn number, "I or me", "who or whom", "a, an, the" and more, then answer 40 questions.'
 LEAD = 'A <b>noun</b> is a name. A <b>pronoun</b> takes the place of a name. <b>Articles</b> are the small words a, an and the.'
-NEXT = '<a href="/quizzes/study-notes/english/adjectives-adverbs-and-conjunctions/">Next: Adjectives, adverbs and joining words</a>'
+NEXT = '<a href="/learn/english/adjectives-adverbs-and-conjunctions/">Next: Adjectives, adverbs and joining words</a>'
 HERO, SCRIPT = game('Can you count it? Tap your answer.', [
  ('chair', ['Yes, I can', "No, I can't"], 0, 'One chair, two <b>chairs</b>. You can count them, so it can take S.', 'good'),
  ('advice', ['Yes, I can', "No, I can't"], 1, 'We don\'t say "two advices". Say "two <b>pieces of</b> advice".', 'shake'),

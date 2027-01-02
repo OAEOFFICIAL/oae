@@ -4,7 +4,7 @@ NAME, OLD = 'Sets', 'sets'
 TITLE = 'Sets and Venn diagrams: notes, worked examples and 45 questions'
 DESC = 'Sets, subsets, union, intersection, complement and two-set and three-set Venn diagrams in very simple English for JAMB and WAEC students, with worked examples and 45 Easy, Medium and Hard questions with full solutions.'
 LEAD = 'A <b>set</b> is a group of things that belong together. Your WhatsApp contacts are a set. The people in your class group are another set. Some people are in both, and that is where the fun begins.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/">Next: choose another topic</a>'
+NEXT = '<a href="/learn/mathematics/">Next: choose another topic</a>'
 def venn2(a='', b='', c='', o='', A='A', B='B'):
     t = lambda x, y, s: f'<text x="{x}" y="{y}">{s}</text>'
     return f'<div class="vn"><svg viewBox="0 0 320 200" role="img" aria-label="Venn diagram of {A} and {B}. Only {A}: {a or "empty"}. Both: {b or "empty"}. Only {B}: {c or "empty"}. Outside: {o or "empty"}."><rect x="2" y="2" width="316" height="196" rx="8"/><circle cx="125" cy="106" r="68"/><circle cx="195" cy="106" r="68"/>{t(88, 112, a)}{t(160, 112, b)}{t(232, 112, c)}{t(296, 188, o)}<text class="nm" x="70" y="38">{A}</text><text class="nm" x="250" y="38">{B}</text></svg></div>'

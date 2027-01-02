@@ -5,7 +5,7 @@ NAME, OLD = 'Pictures and simple charts', 'pictures-and-simple-charts'
 TITLE = 'Pictures and simple charts: tallies, pictograms, bar charts and line graphs, with 45 questions'
 DESC = bdesc('Simple charts: sorting, tallies, tables, pictograms, bar charts, line graphs and circles that overlap')
 LEAD = 'Which food do your classmates like best? If you ask 40 people, you will forget what the first one said. So <b>write</b> it, <b>count</b> it, and then <b>draw</b> it.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/word-problems/">Next: Word problems</a>'
+NEXT = '<a href="/learn/mathematics/word-problems/">Next: Word problems</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Ask your friends, "Which fruit do you like best?" Tap one button for each answer.</p><div class="sw" id="vb"></div><svg viewBox="0 0 320 210" id="vg" aria-hidden="true"></svg><p class="big2" id="vt" aria-live="polite"></p><p class="say" id="vw"></p><div class="sw"><button type="button" id="vc">Start again</button></div></div>''' + SL + '''.top h1{font-size:clamp(2.1rem,9.8vw,4.6rem)}#vg{width:100%;max-width:440px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{

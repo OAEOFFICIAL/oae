@@ -8,7 +8,7 @@ NAME, OLD = 'Shapes and symmetry', 'shapes-and-symmetry'
 TITLE = 'Shapes and symmetry: triangles, polygons, solid shapes and mirror lines, with 45 questions'
 DESC = bdesc('Shapes: triangles, four-sided shapes, polygons, circles, solid shapes, mirror lines and turning')
 LEAD = 'Look around you. The door, the plate, the ball, the roof. Everything has a <b>shape</b>, and every shape has a name and a story.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/perimeter-and-area-from-zero/">Next: Perimeter and area from zero</a>'
+NEXT = '<a href="/learn/mathematics/perimeter-and-area-from-zero/">Next: Perimeter and area from zero</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Choose how many equal sides you want. The gold lines are mirror lines.</p><svg viewBox="0 0 240 230" id="sh" aria-hidden="true"></svg><label class="sl" for="sn">Number of sides</label><input type="range" id="sn" min="3" max="12" value="3"><div class="sw"><button type="button" id="so" aria-pressed="true">Show the mirror lines</button></div><p class="big2" id="st" aria-live="polite"></p><p class="say" id="su"></p></div>''' + SL + '''.top h1{font-size:clamp(2.3rem,10.8vw,5rem)}#sh{width:100%;max-width:270px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{

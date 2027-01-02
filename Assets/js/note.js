@@ -33,6 +33,8 @@ $('next').onclick = () => {
 /* Easy, Medium and Hard. Each level has its own questions, and the best score stays on this phone. */
 const lv = $('lv'); let level = 0, best = {};
 try { best = JSON.parse(localStorage.oaeBest || '{}'); } catch {}
+/* Notes moved from /quizzes/study-notes/ to /learn/ in January 2027. Scores saved under the old address still count. */
+Object.keys(best).forEach(k => { if (k.startsWith('/quizzes/study-notes/')) { const m = k.replace('/quizzes/study-notes/', '/learn/'); best[m] = Math.max(best[m] || 0, best[k]); delete best[k]; } });
 const save = () => { try { localStorage.oaeBest = JSON.stringify(best); } catch {} };
 const paintBest = () => [...lv.children].forEach((b, i) => { const v = best[`${location.pathname}|${i}`]; b.lastChild.textContent = v === undefined ? `${b.dataset.n} questions` : `Best: ${v} of ${b.dataset.n}`; });
 const setLevel = i => { level = i; const n = [...lv.children].map(b => +b.dataset.n), from = n.slice(0, i).reduce((a, b) => a + b, 0); Q = ALL.slice(from, from + n[i]); at = got = 0; [...lv.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i)); $('lt').textContent = lv.children[i].dataset.t; show(); };

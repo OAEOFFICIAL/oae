@@ -9,7 +9,7 @@ NAME, OLD = 'Inequalities', 'inequalities'
 TITLE = 'Inequalities: notes, number lines, worked examples and 45 questions'
 DESC = desc('Inequalities', 'linear, double and quadratic inequalities, number lines and graphs')
 LEAD = 'An equation says "exactly this". An <b>inequality</b> says "at least", "at most", "more than" or "less than". Real life speaks this language more often.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/progression/">Next: Progression</a>'
+NEXT = '<a href="/learn/mathematics/progression/">Next: Progression</a>'
 HERO = '''<div class="play"><p>Move the number and change the sign. Watch the line.</p><div class="gf"><svg viewBox="0 0 400 74" id="ns" aria-hidden="true"></svg></div><label class="sl" for="nr">Move the number</label><input type="range" id="nr" min="-4" max="4" value="1"><div class="sw" id="nb"><button type="button" data-s="&gt;">&gt;</button><button type="button" data-s="≥">≥</button><button type="button" data-s="&lt;">&lt;</button><button type="button" data-s="≤">≤</button></div><p class="big2" id="nt" aria-live="polite"></p><p class="say" id="nw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.7rem,12.6vw,5.4rem)}.sw button{min-width:54px;font-size:1.3rem}.play .gf{margin-top:8px}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),X=v=>200+v*36,m=v=>String(v).replace('-','\\u2212'),W={'>':'more than','\\u2265':'or more','<':'less than','\\u2264':'or less'};let s='>';

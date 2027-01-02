@@ -5,7 +5,7 @@ NAME, OLD = 'Indices, logarithms and surds', 'indices-logarithms-and-surds'
 TITLE = 'Indices, logarithms and surds: notes, worked examples and 45 questions'
 DESC = 'Indices, standard form, logarithms and surds explained in very simple English for JAMB and WAEC students, with worked examples and 45 Easy, Medium and Hard questions with full solutions.'
 LEAD = 'Three topics, one family. An <b>index</b> is a power. A <b>logarithm</b> finds the power. A <b>surd</b> is a root that refuses to become a neat number.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/sets/">Next: Sets</a>'
+NEXT = '<a href="/learn/mathematics/sets/">Next: Sets</a>'
 HERO = '''<div class="play fold"><p>Fold a sheet of paper in two, again and again. How many layers?</p><div class="ly" id="fl" aria-hidden="true"></div><p class="big2" id="fb" aria-live="polite"></p><p class="say" id="fs"></p><div class="opts"><button type="button" id="fa">Fold it</button><button type="button" class="nx" id="fr">Open it</button></div></div>
 <style>.top h1{font-size:clamp(2.2rem,10.4vw,4.6rem)}.ly{height:132px;display:flex;flex-direction:column-reverse;justify-content:flex-start;align-items:center;border-bottom:4px solid var(--ink);margin-top:14px;overflow:hidden}.ly i{flex:0 0 auto;border:1px solid #b88608;background:var(--gold);border-radius:2px;transition:width .4s,height .4s}.big2{font:800 clamp(1.6rem,7.6vw,2.5rem)/1.3 Archivo,sans-serif;letter-spacing:-.02em;margin-top:14px}.big2 sup{font-size:.6em}.fold .say{min-height:5em}.fold .opts{display:flex;gap:10px}.fold .opts button{min-height:50px;padding:0 20px;border:2px solid var(--g);border-radius:8px;background:var(--g);color:#fff;font-weight:700}.fold .opts .nx{background:#fff;color:var(--deep)}</style>'''
 SCRIPT = '''<script>{

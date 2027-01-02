@@ -6,7 +6,7 @@ NAME, OLD = 'Variation', 'variation'
 TITLE = 'Variation: direct, inverse, joint and partial, with worked examples and 45 questions'
 DESC = desc('Variation', 'direct, inverse, joint and partial variation, and percentage change')
 LEAD = 'When one thing changes, another thing changes with it. More fuel, more money. More workers, fewer days. <b>Variation</b> is the mathematics of that friendship.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/inequalities/">Next: Inequalities</a>'
+NEXT = '<a href="/learn/mathematics/inequalities/">Next: Inequalities</a>'
 HERO = '''<div class="play"><div class="sw"><button type="button" id="v1" aria-pressed="true">Oranges and money</button><button type="button" id="v2" aria-pressed="false">Workers and days</button></div><label class="sl" for="vr" id="vl"></label><input type="range" id="vr" min="1" max="12" value="3"><div class="vb" aria-hidden="true"><i id="b1"></i><i id="b2"></i></div><p class="big2" id="vt" aria-live="polite"></p><p class="say" id="vs"></p></div>''' + SL + '''.vb{display:grid;gap:10px;margin-top:8px}.vb i{display:block;height:34px;border-radius:5px;background:var(--g);transition:width .3s}.vb i+i{background:var(--gold)}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i);let d=true;

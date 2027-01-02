@@ -6,7 +6,7 @@ NAME, OLD = 'Progression', 'progression'
 TITLE = 'Progression (A.P. and G.P.): notes, worked examples and 45 questions'
 DESC = desc('Arithmetic and geometric progression', 'finding any term, the sum of terms and the sum to infinity')
 LEAD = 'A <b>progression</b> is a list of numbers that follows a rule. If you know the rule, you can jump to the 100th number without counting.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/binary-operations/">Next: Binary operations</a>'
+NEXT = '<a href="/learn/mathematics/binary-operations/">Next: Binary operations</a>'
 HERO = '''<div class="play"><div class="sw"><button type="button" id="g1" aria-pressed="true">Add 2 each time</button><button type="button" id="g2" aria-pressed="false">Multiply by 2</button></div><div class="st" id="gb" aria-hidden="true"></div><p class="big2" id="gt" aria-live="polite"></p><p class="say" id="gs"></p><div class="sw"><button type="button" class="go1" id="gn">Next term</button><button type="button" id="gr">Start again</button></div></div>''' + SL + '''.top h1{font-size:clamp(2.7rem,12.6vw,5.4rem)}.st{height:150px;display:flex;align-items:flex-end;gap:6px;border-bottom:3px solid var(--ink);margin-top:16px}.st i{flex:1;background:var(--gold);border-radius:4px 4px 0 0;transition:height .35s}.st i:last-child{background:var(--g)}.play .big2{min-height:2.7em}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i);let ap=true,n=3;

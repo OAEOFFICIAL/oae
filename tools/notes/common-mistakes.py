@@ -4,7 +4,7 @@ NAME, OLD = 'Common mistakes', 'common-errors-and-nigerian-english'
 TITLE = 'Common English mistakes in Nigeria: simple notes and 40 questions'
 DESC = 'The English mistakes that many Nigerians make, explained in very simple English for JAMB and WAEC students. Learn what to say in an exam and why, then answer 40 questions.'
 LEAD = 'We say some things every day, and everybody around us understands. But in an exam, they are <b>marked wrong</b>. Let us find them and repair them.'
-NEXT = '<a href="/quizzes/study-notes/english/prepositions/">Next: Prepositions</a>'
+NEXT = '<a href="/learn/english/prepositions/">Next: Prepositions</a>'
 HERO, SCRIPT = game('Which one is correct in an exam?', [
  ('You want darkness in the room.', ['Off the light.', 'Switch off the light.'], 1, '"Off" is not a verb. You need an action word: <b>switch off</b>.', 'good'),
  ('You are telling people your name.', ['My name is Ada Obi.', 'My names are Ada Obi.'], 0, 'It is one name with two parts. So say <b>my name is</b>.', 'good'),

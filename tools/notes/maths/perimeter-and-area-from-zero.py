@@ -5,7 +5,7 @@ NAME, OLD = 'Perimeter and area from zero', 'perimeter-and-area-from-zero'
 TITLE = 'Perimeter and area from zero: rectangles, triangles and joined shapes, with 45 questions'
 DESC = bdesc('Perimeter and area from the very beginning: walking round a shape, counting squares, rectangles, triangles and joined shapes')
 LEAD = 'You want to put a fence round your garden. You also want to cover the garden with grass. These are two different questions. The fence is the <b>perimeter</b>. The grass is the <b>area</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/pictures-and-simple-charts/">Next: Pictures and simple charts</a>'
+NEXT = '<a href="/learn/mathematics/pictures-and-simple-charts/">Next: Pictures and simple charts</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Build a garden. The gold line is the fence. The green squares are the grass.</p><svg viewBox="0 0 320 230" id="gp" aria-hidden="true"></svg><label class="sl" for="gl">Length</label><input type="range" id="gl" min="1" max="10" value="6"><label class="sl" for="gw">Width</label><input type="range" id="gw" min="1" max="7" value="4"><p class="big2" id="ga" aria-live="polite"></p><p class="say" id="gs"></p></div>''' + SL + '''.top h1{font-size:clamp(2rem,9.2vw,4.4rem)}#gp{width:100%;max-width:400px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{

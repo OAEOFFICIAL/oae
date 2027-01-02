@@ -5,7 +5,7 @@ NAME, OLD = 'Word stress', 'word-stress'
 TITLE = 'Word stress: simple rules, audio and 30 questions'
 DESC = 'English word stress explained in very simple English for JAMB and WAEC students. Learn to count syllables, find the strong part of a word, then answer 30 questions.'
 LEAD = 'In a long word, one part is stronger than the others. That strong part carries the <b>stress</b>.'
-NEXT = '<a href="/quizzes/study-notes/english/rhymes-and-emphatic-stress/">Next: Rhymes and emphatic stress</a>'
+NEXT = '<a href="/learn/english/rhymes-and-emphatic-stress/">Next: Rhymes and emphatic stress</a>'
 def S(t): return ' '.join('%' + w + '|' + w.replace('-', '').lower() + '%' for w in t.split())
 HERO = '''<div class="play st1"><p>Which part is the strongest? Tap it.</p><div class="blocks" id="blocks"></div><p class="say" id="say" aria-live="polite">Say the word aloud first.</p><div class="pick"><button type="button" id="hw">Hear it</button><button type="button" id="nw">Another word</button></div></div>
 <style>.blocks{display:flex;align-items:flex-end;gap:6px;height:150px;margin:10px 0 6px}.blocks button{flex:1;min-width:0;height:74px;border:0;border-radius:10px 10px 4px 4px;background:#d8ead8;font-weight:800;font-size:clamp(1.05rem,5.2vw,2rem);letter-spacing:-.02em;padding:0 2px;transition:height .45s cubic-bezier(.3,1.7,.5,1),background .3s}.blocks .up{height:138px;background:var(--gold)}.blocks .low{height:44px;background:#e6ece6}.blocks .bad{background:#f6c9c4}.st1 .say{min-height:3.2em}</style>'''

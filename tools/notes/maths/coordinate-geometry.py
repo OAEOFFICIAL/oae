@@ -7,7 +7,7 @@ NAME, OLD = 'Coordinate geometry', 'coordinate-geometry'
 TITLE = 'Coordinate geometry: gradient, distance and straight lines, with graphs and 45 questions'
 DESC = desc('Coordinate geometry', 'points, distance, midpoint, gradient, equations of straight lines, and parallel and perpendicular lines')
 LEAD = 'A point has an address, like a house. When you know the addresses, you can find every distance, every middle and every line with <b>simple arithmetic</b>.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/trigonometry/">Next: Trigonometry</a>'
+NEXT = '<a href="/learn/mathematics/trigonometry/">Next: Trigonometry</a>'
 HERO = '''<div class="play"><p>Every straight line is y = mx + c. Change m and c, and watch.</p><svg viewBox="0 0 320 260" id="gs" aria-hidden="true"></svg><label class="sl" for="gm">m, the gradient</label><input type="range" id="gm" min="-3" max="3" step="0.5" value="1"><label class="sl" for="gc">c, where it cuts the y-axis</label><input type="range" id="gc" min="-4" max="4" value="1"><p class="big2" id="gq" aria-live="polite"></p><p class="say" id="gw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.2rem,10.4vw,4.8rem)}#gs{width:100%;max-width:420px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
 const $=i=>document.getElementById(i),X=x=>160+x*24,Y=y=>130-y*24,s=v=>String(v).replace('-','\\u2212');let g='';for(let i=-6;i<=6;i++){g+='<path d="M'+X(i)+' 8V252" stroke="#e0e8e0"/>';if(Math.abs(i)<6)g+='<path d="M8 '+Y(i)+'H312" stroke="#e0e8e0"/>'}g+='<path d="M8 130H312M160 8V252" stroke="#5f6b61" stroke-width="2"/><clipPath id="gk"><rect x="8" y="8" width="304" height="244"/></clipPath>';

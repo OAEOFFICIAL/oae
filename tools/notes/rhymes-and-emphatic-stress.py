@@ -5,7 +5,7 @@ NAME, OLD = 'Rhymes and emphatic stress', 'emphatic-stress rhyme-and-connected-s
 TITLE = 'Rhymes and emphatic stress: simple notes, audio and 30 questions'
 DESC = 'Rhymes and emphatic stress explained in very simple English for JAMB and WAEC students. Hear words that rhyme, learn how to find the right question, then answer 30 questions.'
 LEAD = 'Two short topics. <b>Rhymes</b> are words that end with the same sound. <b>Emphatic stress</b> makes one word in a sentence stronger.'
-NEXT = '<a href="/quizzes/study-notes/english/#intonation">Next: Intonation</a>'
+NEXT = '<a href="/learn/english/#intonation">Next: Intonation</a>'
 HERO = '''<div class="play em1"><p>Tap any word to say it strongly. See how the meaning changes.</p><div class="sentw" id="sentw"></div><p class="say" id="say" aria-live="polite"></p></div>
 <style>.sentw{display:flex;flex-wrap:wrap;align-items:center;gap:8px 6px;min-height:118px;margin:12px 0 4px}.sentw button{border:0;border-bottom:4px solid #b9d4b9;background:none;font-weight:700;font-size:clamp(1.35rem,6.2vw,2.3rem);line-height:1.15;letter-spacing:-.02em;padding:6px 5px;min-height:48px;transition:font-size .3s cubic-bezier(.3,1.7,.5,1),background .25s}.sentw .up{font-size:clamp(1.75rem,8.4vw,3.1rem);background:var(--gold);border-color:var(--ink);border-radius:8px 8px 0 0;font-weight:800}.em1 .say{min-height:4.8em;font-size:1.1rem}</style>'''
 SCRIPT = '''<script>{const $=i=>document.getElementById(i),S=[['My','Did Tunde\\'s sister buy a red car?'],['sister','Did your brother buy a red car?'],['bought','Did your sister sell a red car?'],['a',''],['red','Did your sister buy a blue car?'],['car.','Did your sister buy a red bag?']],B=[],still=matchMedia('(prefers-reduced-motion: reduce)').matches;

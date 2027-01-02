@@ -163,10 +163,10 @@ def body(N):
     for q in N.QUIZ:
         if PS and isinstance(q[5], list): assert q[5] and all(any(x in t for t in PS[q[4]][1]) for x in q[5]), q
     S = SUB; lv = '' if not hasattr(N, 'LEVELS') else '<div class="lv" id="lv" role="group" aria-label="Level">' + ''.join(f'<button type="button" data-n="{len(N.LEVELS[k])}" data-t="{v}"><b>{k}</b><small>{len(N.LEVELS[k])} questions</small></button>' for k, v in LEVELS.items()) + '</div><p class="lt" id="lt"></p>'
-    return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/{S[0]}/">{S[1]} notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
+    return f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/learn/{S[0]}/">{S[1]} notes</a></p><h1>{N.NAME}</h1><p class="lead">{N.LEAD}</p>{N.HERO}</div></div>
 <div class="w">{contents(N.BODY)}</div>
 <div class="quiz" id="test"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions{getattr(N, 'STYLE', ' in the JAMB style')}. They are not past {'passages' if PS else 'questions'}.</p>{lv}{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
-<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}" data-k="{S[2]}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/{S[0]}/">All {S[1]} topics</a><a href="/quizzes/practice/?subject={S[0]}">Practise {S[3]}</a></div></main>
+<div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}" data-k="{S[2]}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/learn/{S[0]}/">All {S[1]} topics</a><a href="/quizzes/practice/?subject={S[0]}">Practise {S[3]}</a></div></main>
 <script type="application/json" id="qdata">{js([(ip(a), [ip(x) for x in b], c, m(d), *r) for a, b, c, d, *r in N.QUIZ])}</script>{f'<script type="application/json" id="pdata">{js([(t, [gaps(x) for x in l]) for t, l in PS])}</script>' if PS else ''}{N.SCRIPT}'''
 SUBJECTS = {'english': ('english', 'English', 'oaeEnglishRead', 'Use of English'), 'mathematics': ('mathematics', 'Mathematics', 'oaeMathsRead', 'Mathematics'), 'biology': ('biology', 'Biology', 'oaeBiologyRead', 'Biology'), 'chemistry': ('chemistry', 'Chemistry', 'oaeChemistryRead', 'Chemistry'), 'physics': ('physics', 'Physics', 'oaePhysicsRead', 'Physics')}
 SUB = SUBJECTS['english']
@@ -175,7 +175,7 @@ def build(name, subject='english'):
     N = importlib.import_module(name)
     if subject == 'english': import hard; hard.add(name, N)
     ids = re.findall(r'\bid="?([\w-]+)', re.sub(r'<script.*?</script>', '', (b := body(N)), flags=re.S)); assert len(ids) == len(set(ids)), ('the same id twice', [x for x in ids if ids.count(x) > 1])
-    r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', b, ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
+    r = N, page(N.TITLE, N.DESC, f'/learn/{subject}/{name}/', b, ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
 if __name__ == '__main__':
     if len(sys.argv) > 2:
         N, h = build(sys.argv[1], 'mathematics' if sys.argv[1] in LIVE_MATHS else next((s for s in SCI if sys.argv[1] in SCI[s]), 'english')); rd = lambda f: open(f, encoding='utf-8').read()
@@ -187,9 +187,9 @@ if __name__ == '__main__':
     else:
         import maths_index; maths_index.make(build, LIVE_MATHS, write)
         import science_index; science_index.make(build, SCI, write)
-        F = 'quizzes/study-notes/english/index.html'; h = open(F, encoding='utf-8').read()
+        F = 'learn/english/index.html'; h = open(F, encoding='utf-8').read()
         for n in LIVE:
-            N, out = build(n); u = f'/quizzes/study-notes/english/{n}/'; write(u[1:] + 'index.html', out); print(n)
+            N, out = build(n); u = f'/learn/english/{n}/'; write(u[1:] + 'index.html', out); print(n)
             # the short notes on the big page become links to the full one
             for old_id in N.OLD.split():
                 a = h.index(f'<article id="{old_id}"'); b = h.index('</article>', a); old = h[a:b]; nav = re.search(r'<nav class="pn".*?</nav>', old, re.S)[0]; h1 = re.search(r'<h1.*?</h1>', old)[0]; where = re.search(r'<p class="where">.*?</p>', old)[0]

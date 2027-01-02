@@ -7,7 +7,7 @@ NAME, OLD = 'Telling the time', 'telling-the-time'
 TITLE = 'Telling the time: clocks, a.m. and p.m., 24-hour time and calendars, with 45 questions'
 DESC = bdesc('Time: reading a clock, past and to, a.m. and p.m., 24-hour time, how long something takes, and the calendar')
 LEAD = 'You can lose money and find it again. But time that is gone will not come back. So let us learn to <b>read</b> it, to <b>count</b> it, and to plan it.'
-NEXT = '<a href="/quizzes/study-notes/mathematics/length-weight-and-capacity/">Next: Length, weight and capacity</a>'
+NEXT = '<a href="/learn/mathematics/length-weight-and-capacity/">Next: Length, weight and capacity</a>'
 STYLE = ' for beginners'
 HERO = '''<div class="play"><p>Move the time. Watch the two hands.</p><svg viewBox="0 0 220 220" id="ck" aria-hidden="true"></svg><label class="sl" for="cm">Time of the day</label><input type="range" id="cm" min="0" max="1435" step="5" value="450"><p class="big2" id="ct" aria-live="polite"></p><p class="say" id="cw"></p></div>''' + SL + '''.top h1{font-size:clamp(2.3rem,10.6vw,5rem)}#ck{width:100%;max-width:250px;display:block;margin:10px auto 0}</style>'''
 SCRIPT = '''<script>{
