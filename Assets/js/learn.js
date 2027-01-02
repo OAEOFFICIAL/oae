@@ -10,7 +10,12 @@
     mathematics: 'M30 176L62 158L112 262L172 40L372 40M220 110L330 230M330 110L220 230',
     biology: 'M60 268C90 236 120 206 150 176C88 120 150 40 352 34C350 220 250 250 150 176C210 140 260 100 306 74',
     chemistry: 'M158 30L242 30M226 30L226 112L324 250Q332 270 308 270L92 270Q68 270 76 250L174 112L174 30M120 190Q160 170 200 190T280 190',
-    physics: orbit()
+    physics: orbit(),
+    government: 'M50 110L200 34L350 110ZM78 110L78 226M128 110L128 226M178 110L178 226M222 110L222 226M272 110L272 226M322 110L322 226M50 226L350 226M34 260L366 260',
+    economics: 'M50 30L50 260L360 260M70 60C120 170 210 220 340 232M70 232C180 220 270 150 326 52',
+    commerce: 'M60 120L84 50L316 50L340 120Q312 150 284 120Q256 150 228 120Q200 150 172 120Q144 150 116 120Q88 150 60 120M76 138L76 262L324 262L324 138M110 262L110 180L170 180L170 262M206 180L292 180L292 226L206 226Z',
+    accounting: 'M40 60L360 60M200 60L200 262M62 96L170 96M62 130L150 130M62 164L170 164M230 96L338 96M230 130L318 130M62 220L170 220M230 220L338 220M62 232L170 232M230 232L338 232',
+    literature: 'M70 46Q200 84 330 46Q344 170 290 222Q200 300 110 222Q56 170 70 46M112 122Q140 98 168 122M232 122Q260 98 288 122M118 176Q200 262 282 176Q200 212 118 176'
   };
   var P = {}, tmp = document.createElementNS('http://www.w3.org/2000/svg', 'path');
   function pts(k) { /* the same number of dots on every drawing; a lifted pen is kept as a gap */
@@ -31,7 +36,7 @@
   draw('english');
   keys.forEach(function (b) { b.onclick = function () { clearTimeout(timer); draw(b.dataset.k); }; });
   /* It goes round once by itself, then waits for you */
-  if (!still) { var turn = ['mathematics', 'biology', 'chemistry', 'physics', 'english'], go = function () { var k = turn.shift(); if (!k) return; draw(k); timer = setTimeout(go, 2300); }; timer = setTimeout(go, 1500); }
+  if (!still) { var turn = ['mathematics', 'biology', 'chemistry', 'physics', 'government', 'economics', 'commerce', 'accounting', 'literature', 'english'], go = function () { var k = turn.shift(); if (!k) return; draw(k); timer = setTimeout(go, 2300); }; timer = setTimeout(go, 1500); }
 
   /* The bars fill and the numbers count when you reach them */
   if (!still && 'IntersectionObserver' in window) {

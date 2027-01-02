@@ -11,7 +11,7 @@ def subject(k):
     facts = [(d['questions'], 'questions')] + ([(len(T), 'topics')] if d['slug'] != 'english' else [(3, 'sections')])
     if d['setBooks']: facts.append((sum(len(l['items']) for s in d['setBooks'] for l in s['lists']), 'set texts'))
     own = d['practice'] != '/quizzes/jamb/'
-    acts = (f'<a class="btn" href="{d["practice"]}">Practise {e(d["name"])}</a>' if own else '') + ('<a href="/learn/english/">Read the notes</a>' if d['slug'] == 'english' else '')
+    acts = (f'<a class="btn" href="{d["practice"]}">Practise {e(d["name"])}</a>' if own else '') + (f'<a href="/learn/{ {"accounts": "accounting"}.get(d["slug"], d["slug"])}/">Read the notes</a>' if d['slug'] in ('english', 'mathematics', 'biology', 'chemistry', 'physics', 'government', 'economics', 'commerce', 'accounts', 'literature') else '')
     b = f'''<main id="main"><div class="hero subj"><div class="wide">{icon(d["icon"], "big")}<p class="crumb"><a href="/jamb/">JAMB</a> / <a href="/jamb/syllabus/">Syllabus</a></p><h1>{e(d["name"])}</h1><p class="lead">What JAMB expects you to know for the {YEAR} UTME. Tick each topic when you have covered it.</p><div class="facts">{"".join(f"<div><b>{a}</b><span>{c}</span></div>" for a, c in facts)}</div>{f'<div class="acts">{acts}</div>' if acts else ''}</div></div>
 <div class="prog"><div class="wide"><output id="count">0 of {len(T)} covered</output><span class="track"><i id="fill"></i></span><button type="button" id="openall">Open all</button></div></div>
 <div class="wide body">'''
