@@ -7,7 +7,7 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
 
   var tidy = function (p) { return p.replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/?$/, '/'); }, here = tidy(location.pathname), best = null;
-  all('.ob-cols li a').forEach(function (a) { var p = tidy(a.pathname); if (here.indexOf(p) === 0 && (!best || p.length > tidy(best.pathname).length)) best = a; });
+  all('.ob-cols li a').forEach(function (a) { if (a.hash) return; var p = tidy(a.pathname); if (here.indexOf(p) === 0 && (!best || p.length > tidy(best.pathname).length)) best = a; });
   if (best) { best.classList.add('here'); if (tidy(best.pathname) === here) best.setAttribute('aria-current', 'page'); var n = all('.ob-cols section').indexOf(best.closest('section')); all('.ob-top a')[n].classList.add('here'); }
 
   try { if (localStorage.getItem('oae_user')) { var me = bar.querySelector('.ob-me'), d = me.querySelector('a'); d.href = '/dashboard.html'; d.textContent = 'My dashboard'; me.lastElementChild.remove(); } } catch (x) {}

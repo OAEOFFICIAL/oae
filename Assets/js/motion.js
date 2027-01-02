@@ -9,7 +9,7 @@
   var TITLES = 'main h2, section h2, .section-block h2, .library-container h2, .school-category-section>h2, .mock-main-container h2, .oae-footer .footer-connect h3';
   /* Cards, rows and pictures rise into place */
   var ITEMS = [
-    '.subs>li', '.steps ol>li', '.pick>li', '.hub>li', '.next li', '.dates>li', '.sec .t', '.facts>div', '.news',                                  /* JAMB, syllabus, admission */
+    '.subs>li', '.lr-ready>li', '.lr-soon>li', '.steps ol>li', '.pick>li', '.hub>li', '.next li', '.dates>li', '.sec .t', '.facts>div', '.news',                                  /* JAMB, syllabus, admission */
     '.ex-subs>li', '.ex-rows>li', '.ex-why>li', '.topics-grid>*', '.topic-card', '.difficulty-card', '.spec-card', '.subject-card', '.instruction-item', /* exam pages */
     '.exam-card', '.dept-card', '.features-section [class*="card"]', '.testimonials-section [class*="card"]', '.faq-section [class*="item"]',
     '.fact-card', '.section-block', '.requirements-list>li', '.cutoff-row', '.details-grid>.detail-item', '.stats-bar>.stat', '.school-card',         /* schools */
