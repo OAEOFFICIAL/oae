@@ -27,7 +27,7 @@ def tex(s):
         c = s[i]
         if c == '\\':
             k = re.match(r'\\([a-zA-Z]+|.)', s[i:])[1]; i += len(k) + 1
-            if k in ('pi', 'theta', 'alpha', 'beta', 'delta', 'mu', 'lambda', 'phi', 'sigma', 'omega', 'rho') and re.match(r' [a-zA-Z]', s[i:]): i += 1
+            if k in ('pi', 'theta', 'alpha', 'beta', 'delta', 'mu', 'lambda', 'phi', 'sigma', 'omega', 'rho', 'eta', 'epsilon', 'tau', 'nu') and re.match(r' [a-zA-Z]', s[i:]): i += 1
             if k == 'frac': a, i = group(i); b, i = group(i); out += f'<span class="fr"><span>{a}</span><span>{b}</span></span>'
             elif k == 'sqrt':
                 n = ''
@@ -49,7 +49,7 @@ def tex(s):
             elif k == 'hat': a, i = group(i); out += f'<b class="ve hv">{plain(a)}</b>'
             elif k == 'bar': a, i = group(i); out += f'<span class="ov">{a}</span>'
             elif k == 'text': j = s.index('}', i); t = s[i + 1:j].replace('\\%', '%'); out += '\u00a0' + t[1:] if t[:1] == ' ' and len(t) < 7 else t; i = j + 1
-            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'omega': 'ω', 'rho': 'ρ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
+            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'gamma': 'γ', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'omega': 'ω', 'rho': 'ρ', 'eta': 'η', 'epsilon': 'ε', 'Omega': 'Ω', 'tau': 'τ', 'nu': 'ν', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
             if k in ('sin', 'cos', 'tan', 'sec', 'cosec', 'cot', 'ln') and s[i:i + 1] == ' ': out += '\u00a0\u2060'; i += 1
         elif c == '(' and '\\frac' in s[i:close(s, i)]:
             j = close(s, i); out += f'<span class="pb">(</span>{tex(s[i + 1:j - 1])}<span class="pb">)</span>'; i = j
