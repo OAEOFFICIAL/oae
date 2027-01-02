@@ -21,8 +21,8 @@ def footer():
 <div class="footer-grid">{cols}<div class="footer-col"><h3>Contact</h3><div class="contact-item">{icon("location-dot")} Lagos, Nigeria</div><a class="contact-item" href="mailto:oaeofficial123@gmail.com">{icon("envelope")} oaeofficial123@gmail.com</a><a class="contact-item" href="tel:+2347051763835">{icon("phone")} +234 705 176 3835</a><a class="contact-item" href="https://wa.me/2347051763835" target="_blank" rel="noopener">{icon("brands/whatsapp")} WhatsApp Available</a></div></div>
 <div class="footer-bottom"><p>Trusted by <strong>15,000+ learners</strong> since 2023.</p><p>© 2023 to 2027 OAE, Oluwatosin Academy of Excellence. All rights reserved.</p><div class="legal-links">{''.join(f'<a href="/legal/{u}.html">{e(n)}</a>' for n, u in LEGAL)}</div></div></footer>'''
 BAR = '<header class="bar"><div class="wide"><a href="/" aria-label="OAE home"><img src="/Assets/img/oae-logo-small.webp" width="99" height="50" alt="OAE home"></a><nav aria-label="Main"><a href="/jamb/">JAMB</a><a class="w" href="/quizzes/post-utme/">Post-UTME</a><a href="/quizzes/study-notes/">Notes</a><a class="w" href="/admission/schools/index.html">Schools</a><a href="/quizzes/">Practice</a></nav></div></header>'
-def page(title, desc, url, body, css=('syllabus',), js=('syllabus',), head='', bar=BAR):
-    links = ''.join(f'\n<link rel="stylesheet" href="/Assets/css/{c}.css">' for c in (*css, 'footer'))
+def page(title, desc, url, body, css=('syllabus',), js=('syllabus',), head='', bar=BAR, motion=True):
+    links = ''.join(f'\n<link rel="stylesheet" href="/Assets/css/{c}.css">' for c in (*css, 'footer', *(['motion'] if motion else [])))
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -41,7 +41,7 @@ def page(title, desc, url, body, css=('syllabus',), js=('syllabus',), head='', b
 {bar}
 {body}
 {footer()}
-{''.join(f'<script src="/Assets/js/{j}.js"></script>' for j in js)}
+{''.join(f'<script src="/Assets/js/{j}.js"></script>' for j in (*js, *(['motion'] if motion else [])))}
 </body>
 </html>
 '''

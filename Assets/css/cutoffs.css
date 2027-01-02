@@ -391,3 +391,6 @@ body {
         padding: 15px 20px;
     }
 }
+
+/* Keep the title clear of the fixed top bar */
+body { padding-top: 70px; }

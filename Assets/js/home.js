@@ -46,12 +46,27 @@
     hits.slice(0, 5).forEach(function (s) { var li = document.createElement('li'), a = document.createElement('a'); a.href = '/admission/schools/' + s[0] + '.html'; a.textContent = s[1]; li.appendChild(a); sl.appendChild(li); });
   }
 
+  /* "Where are you now?" It greets by the time of day, and remembers on this phone the choice and the steps already opened */
+  var hour = new Date().getHours(), who = all('.who button'), ways = all('.way'), K = 'oaeStart', mem = { on: 0, seen: {} };
+  try { var old = JSON.parse(localStorage.getItem(K)); if (old && old.seen && ways[old.on]) mem = old; } catch (x) {}
+  var keep = function () { try { localStorage.setItem(K, JSON.stringify(mem)); } catch (x) {} };
+  $('hi').textContent = hour < 4 || hour > 16 ? 'Good evening.' : hour < 12 ? 'Good morning.' : 'Good afternoon.';
+  function steps() {
+    var seen = mem.seen[mem.on] || [], li = [].slice.call(ways[mem.on].children), next = li.findIndex(function (_, k) { return seen.indexOf(k) < 0; });
+    who.forEach(function (b, k) { b.setAttribute('aria-pressed', k === mem.on); }); ways.forEach(function (w, k) { w.classList.toggle('on', k === mem.on); });
+    li.forEach(function (x, k) { var ok = seen.indexOf(k) > -1; x.classList.toggle('ok', ok); x.classList.toggle('next', k === next); x.querySelector('em').textContent = ok ? 'Opened' : k !== next ? '' : seen.length ? 'Next for you' : 'Start here'; });
+    $('again').textContent = next < 0 ? 'You have opened all four steps. Well done. You can go back to any of them.' : '';
+  }
+  who.forEach(function (b, k) { b.addEventListener('click', function () { mem.on = k; keep(); steps(); }); });
+  ways.forEach(function (w, i) { [].forEach.call(w.children, function (x, k) { x.firstChild.addEventListener('click', function () { var s = mem.seen[i] = mem.seen[i] || []; if (s.indexOf(k) < 0) s.push(k); keep(); }); }); });
+  addEventListener('pageshow', function (x) { if (x.persisted) steps(); }); steps();
+
   /* Things that play when they come into view */
   [].slice.call(document.querySelectorAll('.sec h2,.about h2,.turn h2')).forEach(function (x) { var s = document.createElement('span'); while (x.firstChild) s.appendChild(x.firstChild); x.appendChild(s); x.classList.add('wipe'); });
   all('.exams,.tech,.why,.rows,#plans tbody').forEach(function (g) { [].forEach.call(g.children, function (x, i) { x.classList.add('rise'); x.style.setProperty('--d', i); }); });
   all('.big,.about .say,.links').forEach(function (x) { x.classList.add('rise'); });
   all('.wall li').forEach(function (x, i) { if (x.parentNode.className !== 'wall') return; x.classList.add('wait'); x.style.setProperty('--d', i % 4); });
-  var watch = all('.wipe,.rise,.wall>li,[data-n]');
+  var watch = all('.wipe,.rise,.wall>li,[data-n],.start .w');
   function count(x) {
     var end = +x.dataset.n, tail = 'plain' in x.dataset ? '' : '+', t0;
     if (still) return;

@@ -70,3 +70,25 @@ table{width:100%;border-collapse:collapse}caption{text-align:left;font-weight:70
 .turn{background:var(--ink);color:#fff;padding:60px 0}.turn .w{display:flex;flex-wrap:wrap;gap:26px 50px;justify-content:space-between;align-items:center}.turn h2{font-size:clamp(1.8rem,6.6vw,2.8rem);line-height:1.12;max-width:15em}
 @media(prefers-reduced-motion:reduce){.js .rise,.js .wipe>span,.js .wall>.wait:not(.in){opacity:1;transform:none;clip-path:none}html{scroll-behavior:auto}*,:before,:after{animation:none!important;transition:none!important}}
 .tools{background:var(--tint)}.sec.tools+.sec{padding-top:72px}@media(min-width:760px){.about dd{font-size:clamp(2.3rem,4.4vw,3.6rem)}}
+
+/* Where are you now? */
+ .start h2 #hi{color:var(--ink)}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}.who button{min-height:60px;padding:10px 14px;text-align:left;font:700 1.02rem/1.25 Archivo,sans-serif;color:var(--ink);background:#fff;border:2px solid #b6c2b6;border-radius:8px;cursor:pointer;transition:background .2s,border-color .2s,color .2s,transform .15s}.who button:active{transform:scale(.97)}.who [aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+@media(hover:hover){.who button:hover{border-color:var(--g)}}
+.way{display:grid;margin-top:30px}.js .way:not(.on){display:none}.way li{position:relative}
+.way a{display:grid;grid-template-columns:48px 1fr;gap:16px;padding:0 0 28px;color:var(--ink);text-decoration:none}.way li:last-child a{padding-bottom:0}
+.way li:not(:last-child):before{content:"";position:absolute;left:22px;top:48px;bottom:0;width:4px;background:#c8e8c8;transform-origin:top}
+.no{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#c8e8c8;color:var(--gd);transition:background .2s,color .2s}.no>*{grid-area:1/1}.no b{font-size:1.3rem;font-weight:800}.no svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:0}.no path{stroke-dasharray:1}
+.way strong{display:block;font-size:1.3rem;line-height:1.2;font-weight:800;font-stretch:108%}.way strong+span{display:block;margin-top:3px;color:#3b433b}.way em{display:inline-block;margin-top:7px;font:700 15px/1.2 Archivo,sans-serif;color:var(--g)}.way em:empty{display:none}
+.way .next .no{background:var(--gold);color:var(--ink)}.way .next em{background:var(--gold);color:var(--ink);border-radius:5px;padding:5px 9px}
+.way .ok .no{background:var(--g)}.way .ok .no b{opacity:0}.way .ok .no svg{opacity:1}.way .ok:before{background:var(--g)!important}
+.way a:hover strong{color:var(--g);text-decoration:underline;text-underline-offset:4px}.again{margin-top:22px;font-weight:700}.again:empty{display:none}
+@media(min-width:860px){.who{grid-template-columns:repeat(4,1fr)}.way{grid-template-columns:repeat(4,1fr);margin-top:44px}.way a,.way li:last-child a{grid-template-columns:1fr;padding:0 26px 0 0}.way li:not(:last-child):before{left:48px;right:0;top:22px;bottom:auto;width:auto;height:4px;transform-origin:left}}
+/* The steps play each time a choice is tapped: the number lands, then the line runs to the next one */
+.js .start .w:not(.in) .way *{animation:none!important}.js .start .w:not(.in) .way{opacity:0}
+.js .in .way.on a>span:last-child{animation:stepin .5s cubic-bezier(.2,.8,.3,1) both;animation-delay:calc(.15s + var(--i)*.2s)}.js .in .way.on .no{animation:land .45s cubic-bezier(.2,1.5,.4,1) both;animation-delay:calc(.05s + var(--i)*.2s)}.js .in .way.on .ok path{animation:draw .35s ease-out both;animation-delay:calc(.35s + var(--i)*.2s)}
+.js .in .way.on li:before{animation:growy .3s ease-out both;animation-delay:calc(.2s + var(--i)*.2s)}@media(min-width:860px){.js .in .way.on li:before{animation-name:growx}}
+@keyframes land{from{opacity:0;transform:scale(.3)}}@keyframes stepin{from{opacity:0;transform:translateX(28px)}}
+@media(prefers-reduced-motion:reduce){.js .start .w:not(.in) .way{opacity:1}}
+/* One page fades into the next, the same as the other pages */
+@view-transition{navigation:auto}::view-transition-old(root){animation:pageout .16s ease-in both}::view-transition-new(root){animation:pagein .28s ease-out both}@keyframes pageout{to{opacity:0}}@keyframes pagein{from{opacity:0}}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}

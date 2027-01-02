@@ -376,3 +376,6 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* Keep the title clear of the fixed top bar on laptops too */
+body { padding-top: 70px; }

@@ -948,3 +948,6 @@
   .intro .progress-wrap { width: 100%; max-width: 100%; box-sizing: border-box; }
   .hero-stats { flex-wrap: wrap; justify-content: center; gap: 16px; }
 }
+
+/* Keep the title clear of the fixed top bar */
+body{padding-top:88px}

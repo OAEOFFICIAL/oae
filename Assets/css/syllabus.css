@@ -86,3 +86,6 @@ table{width:100%;border-collapse:collapse}td{padding:11px 0;border-top:1px solid
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,:before,:after{animation:none!important;transition:none!important}}
 @media print{.bar,.prog,.more,footer,.acts,.ck{display:none}}
 .plain .wide{padding-top:34px;padding-bottom:42px}.subs .say{padding:14px 0}.subs.flat li>div{display:grid;grid-template-columns:28px 1fr;gap:16px;align-items:center;padding:16px 0}.subs.flat .ic{width:26px;height:24px;color:var(--g)}.subs.flat b{font:750 1.25rem/1.25 var(--head);display:block}.subs.flat small{font-size:15px;color:var(--mute)}
+
+/* School pages that are still being written: room above and below the title */
+.hero[class="hero"] .wide{padding-top:34px;padding-bottom:42px}

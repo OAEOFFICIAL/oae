@@ -1,0 +1,60 @@
+/* Motion for the whole site. Works with Assets/js/motion.js
+   1 page changes  2 the top of a page  3 things that come in as you scroll  4 steps  5 touch  6 quizzes  7 wayfinding
+   Anyone who has "reduce motion" on sees everything at once, with no movement.
+   :where() keeps these rules weak, so a page's own style always wins. */
+
+/* 1. One page fades into the next */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:mo-out .16s ease-in both}
+::view-transition-new(root){animation:mo-in .28s ease-out both}
+@keyframes mo-out{to{opacity:0}}
+@keyframes mo-in{from{opacity:0}}
+@keyframes mo-up{from{opacity:0;translate:0 26px}}
+@keyframes mo-pop{from{opacity:0;scale:.4;rotate:-14deg}}
+
+/* 2. The top of a page: title, words, then buttons */
+:where(.hero .wide>div:first-child,.top>.w,.ex-top,.quiz-hero-content,.prep-hero,.hero-container,.hero-content,.hero-text,.school-header-content,.cutoffs-hero,.notes-hero,.legal-header>div,.lib-hero,.head,.mock-hero,.xm-page)>:where(*){animation:mo-up .65s cubic-bezier(.2,.8,.3,1) both}
+:where(.hero .wide>div:first-child,.top>.w,.ex-top,.quiz-hero-content,.prep-hero,.hero-container,.hero-content,.hero-text,.school-header-content,.cutoffs-hero,.notes-hero,.legal-header>div,.lib-hero,.head,.mock-hero,.xm-page)>:where(:nth-child(2)){animation-delay:.09s}
+:where(.hero .wide>div:first-child,.top>.w,.ex-top,.quiz-hero-content,.prep-hero,.hero-container,.hero-content,.hero-text,.school-header-content,.cutoffs-hero,.notes-hero,.legal-header>div,.lib-hero,.head,.mock-hero,.xm-page)>:where(:nth-child(3)){animation-delay:.18s}
+:where(.hero .wide>div:first-child,.top>.w,.ex-top,.quiz-hero-content,.prep-hero,.hero-container,.hero-content,.hero-text,.school-header-content,.cutoffs-hero,.notes-hero,.legal-header>div,.lib-hero,.head,.mock-hero,.xm-page)>:where(:nth-child(n+4)){animation-delay:.27s}
+
+/* 3. motion.js hides what is still below the screen, then plays it when it arrives */
+.mo-wait{opacity:0}
+.mo-go :where(.ic,.topic-icon,.decision-icon,.subj-icon,.benefit-icon,.feature-icon,.subject-icon),.fact-card.mo-go>i,.spec-card.mo-go>i,.level-card.mo-go>i{animation:mo-pop .5s cubic-bezier(.2,1.5,.4,1) .2s both}
+/* The older pages had a fade on every paragraph and a moving line on every title. This replaces both. */
+.scroll-reveal{opacity:1!important;transform:none!important}
+.section-header,p.fade-in:not(.animate-text){animation:none!important}
+
+/* 4. A line grows from each step to the next one */
+.steps ol>li{position:relative}
+.steps ol>li:not(:last-child):after{content:"";position:absolute;left:11px;top:76px;bottom:-14px;width:3px;border-radius:2px;background:var(--gold,#ffc62b);scale:1 0;transform-origin:top;transition:scale .8s cubic-bezier(.3,.7,.2,1) .35s}
+.steps ol>li.mo-go:after{scale:1 1!important}
+@media(min-width:800px){.steps ol>li:not(:last-child):after{left:16px;top:96px}}
+
+/* 5. Things you can press answer your finger */
+:where(.btn,.ex-btn,.ex-subs a,.quiz-btn-primary,.quiz-btn-secondary,.hero-btn,.start-btn,.difficulty-btn,.go,.done,.o button,.option-btn,.socials-bar a,.exam-card,.dept-card,a.school-card,a.subject-card,.book-card,.department-card,.topic-card,.mode-option){transition:scale .16s,translate .2s,background-color .2s,border-color .2s,box-shadow .2s}
+:where(.btn,.ex-btn,.ex-subs a,.quiz-btn-primary,.quiz-btn-secondary,.hero-btn,.start-btn,.difficulty-btn,.go,.done,.o button:not(:disabled),.option-btn,.socials-bar a,.exam-card,.dept-card,a.school-card,a.subject-card,.book-card,.department-card,.mode-option):active{scale:.965}
+@media(hover:hover){:where(.exam-card,.dept-card,a.school-card,a.subject-card,.book-card,.department-card,.fact-card,.step-card,.ex-subs a):hover{translate:0 -4px}}
+:where(details[open])>:where(:not(summary)){animation:mo-up .35s cubic-bezier(.2,.8,.3,1)}
+
+/* 6. Questions in the notes: the options come in one by one, a right answer lifts, a wrong one shakes its head */
+.quiz .o button{animation:mo-up .4s cubic-bezier(.2,.8,.3,1) both}
+.quiz .o button:nth-child(2){animation-delay:.06s}.quiz .o button:nth-child(3){animation-delay:.12s}.quiz .o button:nth-child(4){animation-delay:.18s}
+.quiz .o button.ok{animation:mo-yes .45s ease-out}
+.quiz .o button.no{animation:mo-no .4s ease-out}
+@keyframes mo-yes{40%{scale:1.03}}
+@keyframes mo-no{20%,60%{translate:-7px 0}40%,80%{translate:7px 0}}
+
+/* 7. Where you are: a thin gold line on long pages, and a gold mark on the part a link took you to */
+.mo-read{position:fixed;inset:0 0 auto;height:4px;z-index:2000;background:var(--gold,#ffc62b);transform-origin:left;scale:0 1;pointer-events:none}
+.mo-here{background:linear-gradient(#ffe08a,#ffe08a) 0 100%/100% 100% no-repeat;animation:mo-here 1.9s ease-out both;color:#121712!important}
+@keyframes mo-here{0%{background-size:0 100%}28%,62%{background-size:100% 100%}100%{background-size:100% 0}}
+
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  .mo-wait{opacity:1!important}
+  .steps ol>li:after{scale:1 1!important;transition:none!important}
+  :where(main,section,div,footer,details) :where(*){animation:none!important;transition-duration:.01ms!important}
+  .mo-here{animation:none!important;background:none}
+}
+@media print{.mo-wait{opacity:1!important}.mo-read{display:none}}

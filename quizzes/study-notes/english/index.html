@@ -8,6 +8,7 @@
 <meta name="description" content="Free English notes from the alphabet to PhD level: 93 topics in simple English, with examples and quick checks for JAMB, WAEC and university students.">
 <link rel="icon" href="/oae.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/Assets/css/motion.css">
 <style>
 @font-face{font-family:Archivo;src:url(/Assets/fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 .site{background:#fff;border-bottom:1px solid var(--line)}.site .in{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;min-height:60px}.site a{font-weight:600;font-size:15px;text-decoration:none;padding:12px 0}.site a:hover{text-decoration:underline}.site img{height:40px;width:auto;display:block}.site a:first-child{margin-right:auto;padding:6px 0}
@@ -1565,5 +1566,7 @@ $('find').oninput=()=>{if(!$('read').hidden){location.hash='';go()}search();if(s
 document.addEventListener('click',e=>{const b=e.target.closest('.done');if(!b)return;const s=b.dataset.s;read.has(s)?read.delete(s):read.add(s);try{localStorage.oaeEnglishRead=JSON.stringify([...read])}catch{}mark()});
 addEventListener('hashchange',go);mark();go();
 }</script>
-<script id="count-up">(()=>{const a=document.querySelectorAll('.num[data-to]');if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const o=new IntersectionObserver(l=>l.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);const n=e.target,t=+n.dataset.to,s=performance.now();const f=w=>{const p=Math.min(1,Math.max(0,(w-s)/1600));n.textContent=Math.round(t*(1-(1-p)**3)).toLocaleString('en-US')+(p<1?'':'+');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}));a.forEach(n=>o.observe(n))})()</script></body>
+<script id="count-up">(()=>{const a=document.querySelectorAll('.num[data-to]');if(!('IntersectionObserver'in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const o=new IntersectionObserver(l=>l.forEach(e=>{if(!e.isIntersecting)return;o.unobserve(e.target);const n=e.target,t=+n.dataset.to,s=performance.now();const f=w=>{const p=Math.min(1,Math.max(0,(w-s)/1600));n.textContent=Math.round(t*(1-(1-p)**3)).toLocaleString('en-US')+(p<1?'':'+');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}));a.forEach(n=>o.observe(n))})()</script>
+<script src="/Assets/js/motion.js"></script>
+</body>
 </html>
