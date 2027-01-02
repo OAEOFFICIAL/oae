@@ -21,7 +21,7 @@
     '.socials-bar>a', '.mission-container', '.footer-grid>.footer-col'
   ].join(',');
   /* Parts that must never be hidden: menus, exams in progress and pages that do this themselves */
-  var SKIP = 'nav, header.bar, [role="dialog"], .modal-overlay, .mobile-menu, .xm, .reveal, #quizForm, .prep-card, .road, #readerView, #read';
+  var SKIP = 'nav, header.bar, [role="dialog"], .modal-overlay, .mobile-menu, .xm, .reveal, #quizForm, .prep-card, .road, #readerView, #read, .school-item';
 
   var ease = 'cubic-bezier(.2,.8,.3,1)';
   function play(x, n) {
