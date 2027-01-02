@@ -1,15 +1,15 @@
 # 8
 M|45|When did Mrs Bunmi hold the meeting to thank people?|A few days after the trial|On the day of the trial|A year after the trial|Before the trial|She wanted to thank those who stood by her.
-M|45|Which lawyer came to Mrs Bunmi’s thank-you meeting?|Jide Bode|Tony Otche|Mrs Deji|A female judge|He had defended her in court.
+E|45|Which lawyer came to Mrs Bunmi’s thank-you meeting?|Jide Bode|Tony Otche|Mrs Deji|A female judge|He had defended her in court.
 M|45|What did Mrs Bunmi learn about love while she was locked up?|Some people love you only when things are good|Love does not exist|People love you more when you are in trouble|Family is not important|She saw the difference between real love and love with conditions.
 M|45|What did Barrister Jide call Mrs Bunmi at the meeting?|A symbol of hope and honesty|A lucky woman|A strong but difficult client|A strict boss|He said she was “an epitome of hope” and a woman of integrity.
-M|45|Who died after the partners’ celebration at the hotel?|Clara|Zani|Simi|Amaka|She was one of the three partners.
+E|45|Who died after the partners’ celebration at the hotel?|Clara|Zani|Simi|Amaka|She was one of the three partners.
 M|45|How big was the contract that Mrs Bunmi and her partners won?|Worth millions of dollars|Worth a few thousand naira|Worth one car|It had no value|That is why they were celebrating.
 H|45|Why was Mrs Bunmi the chairperson of De-Classic Group?|She had the most shares|She was the oldest|She was the only woman|She was a lawyer|She was the largest shareholder.
-M|45|Who complained about the hotel’s servers on the day Clara died?|Dominic|Clara|Mrs Bunmi|Mr Nagoma|He then said he would go and bring the drinks himself.
-M|45|Who served the drinks at the partners’ celebration?|Mrs Bunmi|Dominic|Zani|Clara|She offered to do it instead of Dominic.
+E|45|Who complained about the hotel’s servers on the day Clara died?|Dominic|Clara|Mrs Bunmi|Mr Nagoma|He then said he would go and bring the drinks himself.
+E|45|Who served the drinks at the partners’ celebration?|Mrs Bunmi|Dominic|Zani|Clara|She offered to do it instead of Dominic.
 M|45|How were the three partners when they left the celebration?|In good health|Very sick|Angry with one another|Drunk|Nobody seemed sick when they parted.
-M|45|Who said he drove Clara to the hospital?|Dominic|Mr Nagoma|Barrister Jide|A hotel worker|He said she had a strange reaction to the drink.
+E|45|Who said he drove Clara to the hospital?|Dominic|Mr Nagoma|Barrister Jide|A hotel worker|He said she had a strange reaction to the drink.
 M|45|What did the doctor say had killed Clara?|Poison|A gunshot|A fall|A heart disease|This was used to accuse Mrs Bunmi.
 M|46|Why did Mrs Bunmi’s team check the hotel’s cameras?|To find proof that she was innocent|To watch the workers|To find a lost car|To see which workers came late to work|They wanted evidence, but they found nothing helpful.
 H|46|How did the search for proof of Mrs Bunmi’s innocence go before Ade came?|It failed|It was quick and easy|It was stopped by the judge|It proved Zani guilty|They had no proof and no witness.
@@ -22,36 +22,36 @@ H|47|Why does Barrister Jide say the death of one person affects many?|That pers
 M|47|Why did Ade say it was his pleasure to help Mrs Bunmi?|His conscience would have hurt him if he kept quiet|Mr Nagoma had promised him a good job in return for it|He wanted to be adopted|Mr Nagoma had paid him|He said the guilt would take years to heal.
 M|47|What did Mrs Bunmi ask Ade at the meeting?|To tell them about himself|To sing for them|To leave the hotel|To serve the drinks|The question brought back painful memories.
 M|47|What happened when Ade began to tell his story at the meeting?|He cried|He laughed|He fell asleep|He became angry|He could not hold back his tears.
-M|47|Who had already told Mrs Bunmi about Ade’s life?|Mr Nagoma|Uncle Deji|Simi|Mr Fredrick|She only wanted to hear it again from Ade.
+E|47|Who had already told Mrs Bunmi about Ade’s life?|Mr Nagoma|Uncle Deji|Simi|Mr Fredrick|She only wanted to hear it again from Ade.
 M|47|What did Barrister Jide call Ade after he heard part of his story?|A rising legend|A lost boy|A poor orphan|A brave soldier|He said the end would be worth the pain.
 M|47|How did Ade answer when Mrs Bunmi asked to adopt him?|He walked to her and hugged her|He ran away|He asked for time|He asked to speak to Uncle Deji|He was so happy that he could only cry.
 H|47|What does Mr Nagoma’s shout of “Yes!” at the adoption show?|He was very happy for Ade|He was angry|He was jealous|He had won some money|He loved Ade like family.
 H|47|What does Ade compare his life to when he starts to tell his story?|An interesting book interrupted by trials|A river without water|A long road that leads back to the village|A dark forest|He often speaks of his life as a book.
 M|48|Whose words came to Ade’s mind when he was adopted?|John Lennon’s|Mahatma Gandhi’s|Steve Jobs’|Pablo Picasso’s|He remembered that everything will be okay in the end.
 M|48|How soon did Ade get his books after the adoption meeting?|Within a week|After one year|After six months|The same night|Mrs Bunmi made a call, and he started classes a week after.
-M|48|Who paid attention to Ade’s return to school first?|Mrs Bunmi|Uncle Deji|Mr Gideon|Jerry|She called somebody to get the books he needed.
+E|48|Who paid attention to Ade’s return to school first?|Mrs Bunmi|Uncle Deji|Mr Gideon|Jerry|She called somebody to get the books he needed.
 M|48|Which special doctor did Ade become?|An eye doctor|A heart doctor|A children’s doctor|A bone doctor|An ophthalmologist treats the eyes.
-M|48|Who supported Ade’s further training after university?|His new mother|His uncle|The government|Mr Fredrick|They had agreed on it together.
+E|48|Who supported Ade’s further training after university?|His new mother|His uncle|The government|Mr Fredrick|They had agreed on it together.
 H|48|What does Ade mean by putting “a full stop” to his struggles?|His hard days had ended|He had stopped writing|He had stopped working|He had failed again|A full stop ends a sentence. His suffering came to an end.
 H|48|Where did Ade study medicine?|In one of the best universities in Nigeria|In a well-known university outside Africa|In Canada|In the United States|The book does not give the name of the school.
 H|48|How was Ade still part of his hospital after it joined a bigger group?|He owned many of its shares|He became its driver|He only visited it|He was its patient|He had a large shareholding in the group.
 H|45|Who gained from making Mrs Bunmi look guilty?|Dominic|Zani’s mother|Mr Nagoma|Barrister Jide|If she went to prison, he would escape blame for the killing.
 # 9
-M|49|Who suggested the visit to the prison?|Mrs Bunmi|Mr Nagoma|Ade|Simi|She suggested it, and the others agreed.
+E|49|Who suggested the visit to the prison?|Mrs Bunmi|Mr Nagoma|Ade|Simi|She suggested it, and the others agreed.
 M|49|What had Ade and his family just completed before the prison visit?|A hospital|A hotel|A school|A factory|They were happy and wanted to share their joy.
 H|49|What does Mrs Bunmi say about giving?|You do not need to have too much before you give|Only the rich should give|You should first become rich, and then begin to give|Give so that people will praise you|She says the heart behind the gift matters most.
 H|49|Why does Mrs Bunmi say “How are you?” can be a gift?|It shows people that they are not forgotten|It makes people tell you all of their secrets|It is a polite greeting only|It makes people laugh|When you say it with love, it gives people hope.
 M|49|Where did Ade’s graduation picture hang?|Above the television stand|In the kitchen|Beside the door of his bedroom|At the hotel gate|Mrs Bunmi took it down and looked at it with love.
 M|49|What did Mrs Bunmi do with the graduation picture?|She rubbed it with her hand|She broke it|She gave it to Ade|She put it in a new golden frame|She held it close and touched it with love.
-M|49|What colour was Mr Nagoma’s hair on the day of the prison trip?|Black and grey|All white|All black|Brown|The book calls it salt-and-pepper hair.
+E|49|What colour was Mr Nagoma’s hair on the day of the prison trip?|Black and grey|All white|All black|Brown|The book calls it salt-and-pepper hair.
 M|49|What did Mrs Bunmi usually ask when she wanted Ade to marry?|When he would make her a grandmother|When he would build a house|When he would leave home|When he would build his own hospital|This time she asked directly when he would marry.
 M|49|Why was it easy for Ade to pretend he did not hear the marriage question?|She could not see his face|The radio was loud|He was asleep|He was outside the car|He sat in front, and she sat behind.
-M|49|Who almost laughed when Ade kept quiet about marriage?|Mr Nagoma|Simi|The orange seller|Officer Duke|His cheeks were full because he was holding back his laughter.
+E|49|Who almost laughed when Ade kept quiet about marriage?|Mr Nagoma|Simi|The orange seller|Officer Duke|His cheeks were full because he was holding back his laughter.
 M|50|What does Mrs Bunmi compare marriage to?|A course that lasts for life|A short journey|A long trip with many friends|A market|A university course lasts four years, but marriage is for life.
 H|50|According to Mrs Bunmi, what can you change in the university but not easily in marriage?|Your course|Your food|Your friends|Your clothes|A student can change a course, but a wrong marriage takes away peace.
 M|50|What can marrying the wrong person destroy, according to Mrs Bunmi?|Peace of mind|Good looks|Strong bones|A university degree|Even a rich person will not be happy.
 H|50|Who sees the value of single life most clearly, according to Mr Nagoma?|People in bad marriages|Children|Young people in school|Students|They wish they could be single again and choose better.
-M|50|Where did Ade hear about the man who “married himself”?|On a podcast|In a book|In church|At school|He had watched a short podcast some months before.
+E|50|Where did Ade hear about the man who “married himself”?|On a podcast|In a book|In church|At school|He had watched a short podcast some months before.
 H|50|What did the man on the podcast want in his future children?|Good habits, such as discipline|Good grades in every subject|Great wealth|Foreign names|He wrote them down and looked for the same habits in a wife.
 H|50|Why did the man on the podcast also check himself?|He wanted to have the habits he was looking for|He was afraid that no woman would agree to marry him|He wanted to be famous|He did not want children|He knew that children copy both parents.
 H|50|What does Mr Nagoma say about an undisciplined man who wants a disciplined wife?|He should be disciplined too|He deserves the best wife|He should not marry|He should pray more|It is not fair to her if he does not change.
@@ -65,10 +65,10 @@ M|51|Where in the supermarket did Ade see the circular sign?|Above the cashier�
 H|51|What did the supermarket sign tell people to do?|Eat healthy food so that they will not need drugs|Buy more medicine|Buy medicine from the same shop where they buy food|Stop eating fruit|It says food should be eaten like medicine.
 H|51|Why did the supermarket sign surprise Ade?|A shop was telling buyers the truth about food|It was written in French|It was the same saying that his father used to love|It was very expensive|Shops usually want people to buy as much as they can.
 M|51|What did Mr Nagoma do before he drank his soft drink?|He let the gas out|He shook it|He warmed it|He added sugar|He did not want it to burn his chest.
-M|51|In which class was Ade when he had a girlfriend?|SS3|SS1|JSS3|SS2|It was close to the end of secondary school.
+E|51|In which class was Ade when he had a girlfriend?|SS3|SS1|JSS3|SS2|It was close to the end of secondary school.
 M|51|How did Mr Nagoma react when he heard that Ade once had a girlfriend?|He laughed and called him a saint|He shouted at him|He stopped the car|He told him never to do it again|He was joking because Ade is usually so good.
 M|52|Where were Ade and his friends when they saw the pretty girl?|On the top corridor of the school|In the canteen|At the zoo|In front of the girl’s classroom|They were looking down and talking about people who passed.
-M|52|How many girls were walking with the pretty girl at Ade’s school?|Three|Two|Five|None|She stood out among them.
+E|52|How many girls were walking with the pretty girl at Ade’s school?|Three|Two|Five|None|She stood out among them.
 M|52|Why did Ade talk to the pretty girl at school?|To show his friends that he was brave|To ask her to join him in the exam class|To ask for directions|To help her with homework|They had laughed and said that he could not do it.
 M|52|What did a friend bring to tease Ade about the girl?|Her contact on a paper|Her picture in a frame|Her school bag|A letter from her|He did not use it, because he did not even have a phone at that time.
 H|52|Why did Ade decide to end the relationship with his school girlfriend early?|Waiting would hurt her more|She asked him to|His father found out|He met another girl|He felt it was better to end it than to hurt her later.
@@ -86,20 +86,20 @@ M|53|How did Ade bring Simi back to the car after she turned away?|He said he wa
 M|53|What happened to Simi’s bowl when she saw Ade?|It fell from her hands|A car hit it|She gave it to him|She sold it|She was so surprised that she dropped it.
 M|54|How did Ade greet Simi when he was sure it was her?|He came out and hugged her|He waved from the car|He gave her money|He asked about her mother|He stepped out quickly to meet her.
 M|54|What did Ade tell Mrs Bunmi and Mr Nagoma about Simi?|She had helped him to grow|She had been unkind to him|She was his wife|She was his student|He told them how much she had done for him.
-M|54|Who invited Simi to join the prison visit?|Mrs Bunmi|Ade|Mr Nagoma|Officer Otche|Simi looked at them, smiled and agreed.
+E|54|Who invited Simi to join the prison visit?|Mrs Bunmi|Ade|Mr Nagoma|Officer Otche|Simi looked at them, smiled and agreed.
 # 10
-M|55|What colour was the prison gate?|Black|White|Green|Blue|It was a large, heavy black gate.
-M|55|What colour were the prison officers’ uniforms?|Black|Brown|Blue|Green|The two officers wore black uniforms.
+E|55|What colour was the prison gate?|Black|White|Green|Blue|It was a large, heavy black gate.
+E|55|What colour were the prison officers’ uniforms?|Black|Brown|Blue|Green|The two officers wore black uniforms.
 M|55|How did the two prison officers differ?|One was dark and the other was fair|One was young and the other was old|One was tall and the other was short|One was kind and the other was rude|They had the same uniform and beards, but not the same skin colour.
 M|55|What did the visitors sign before they entered the prison?|Forms called waivers|A cheque|A birthday card|A book of names only|A waiver is a paper that gives up a right or claim.
 M|55|What machine did the visitors pass through at the prison?|A metal detector|An X-ray machine for bones|A lift|A camera van|It made a sound because of the tins and cans.
-M|55|Which inmate was very tall and had a gentle smile?|Tope|Jimmy|Emeka|Bayo|The book describes him as towering.
-M|55|Which inmate was known for making people laugh?|Emeka|Tope|Jimmy|Bayo|He had a great sense of humour.
-M|55|Which inmate was quiet and artistic?|Jimmy|Bayo|Emeka|Tope|He made the drawing that Mrs Bunmi loved.
+E|55|Which inmate was very tall and had a gentle smile?|Tope|Jimmy|Emeka|Bayo|The book describes him as towering.
+E|55|Which inmate was known for making people laugh?|Emeka|Tope|Jimmy|Bayo|He had a great sense of humour.
+E|55|Which inmate was quiet and artistic?|Jimmy|Bayo|Emeka|Tope|He made the drawing that Mrs Bunmi loved.
 M|55|How did Ade introduce Simi to the men in prison?|As his younger sister|As his cousin’s friend|As his nurse|As a stranger|He said his family was with him.
 M|55|What message did Ade give the men in the first cell?|They were not forgotten|They would be freed that day|They should be ashamed|They should pay money|The family came to give them hope.
 M|55|Where did Mrs Bunmi see Jimmy’s drawing?|On the floor of the cell|On the wall|In a book|In the officer’s hand|She asked to see the paper.
-M|56|Who told the family why Jimmy was in prison?|Officer Duke|Jimmy|Tope|Officer Otche|He said Jimmy had cocaine and planned to sell it.
+E|56|Who told the family why Jimmy was in prison?|Officer Duke|Jimmy|Tope|Officer Otche|He said Jimmy had cocaine and planned to sell it.
 H|56|Why did Jimmy draw “Home Away from Home”?|He had been told that he would leave soon|He wanted to sell it|The officers asked him to|He wanted to give it to Ade’s new mother as a gift|He drew it on the day he remembered that he would be free.
 M|56|What did Emeka and Bayo plan to do after prison?|Start businesses|Become doctors|Study law|Go back to crime|They talked about their new business plans.
 M|56|What did Jimmy want to do for companies after prison?|Make artwork|Drive their cars|Guard their gates|Cook for their staff|He is a gifted artist.
@@ -119,13 +119,13 @@ H|58|Why does Ade tell Jimmy to have the right people around him?|They help to k
 M|59|What did Ade and Jimmy do together before Ade left him?|They prayed|They sang|They ate|They drew a picture|Jimmy was happy after it.
 H|59|Why did Ade walk slowly as he passed the cells?|He was thinking of the talents locked inside|He had hurt his leg|He was looking for somebody who knew his name|He was afraid of the officers|He thought of books, songs and films that might never come out.
 H|59|What did the words of Mahatma Gandhi in the prison speak about?|The value of freedom|The joy of food|The need for money|The love of music|An inmate said them when he heard Ade’s question.
-M|59|Who was kept in the special part of the prison that Ade visited last?|Dangerous prisoners|Women only|Sick children|New officers|Officer Duke called it a wing for high-risk people.
+E|59|Who was kept in the special part of the prison that Ade visited last?|Dangerous prisoners|Women only|Sick children|New officers|Officer Duke called it a wing for high-risk people.
 M|59|What was wrong with the body of the man in the last cell?|His left leg was badly hurt|His right hand was cut off|He was blind|He had a broken neck|Bullets had damaged it.
 M|59|To whom did the man in the last cell speak, before Ade came?|Only his lawyer|Only his mother|Every visitor|Only Officer Otche|Officer Duke told the family this.
 H|59|What made the man in the last cell try to stand up?|He heard Ade’s voice|Officer Duke shouted|He wanted food|The bell rang|He knew the voice of his old friend.
 H|59|How do we know that Jerry had an operation in prison or hospital?|He had stitches on his leg|He said so to Simi|The doctor was there|He was in a hospital bed|The marks showed that bullets had been removed.
 M|60|How did Jerry react when he saw Ade in prison?|He cried|He laughed|He turned away|He asked for money|Tears ran down his face.
-M|60|Whom did Jerry say he had failed?|His generation|His teacher|The judge|His gang|He felt he had wasted what he could have been.
+E|60|Whom did Jerry say he had failed?|His generation|His teacher|The judge|His gang|He felt he had wasted what he could have been.
 H|60|What did Jerry mean by “You told me… you did”?|Ade had warned him before|Ade had lied to him|Ade had called the police|Ade had promised him money|He remembered Ade’s advice to leave crime.
 M|60|What ended the meeting between Ade and Jerry in prison?|The visiting time was over|Jerry fell asleep|A fight began|The lights went off|Officer Duke told them that the time was up.
 M|60|What happened when Jerry tried to hold on to his leg and stand?|He fell to the ground|He walked to Ade|He jumped|He sat on a chair|His leg slipped, and he fell hard.
@@ -134,7 +134,7 @@ M|60|What happened to the last gifts for Jerry?|They scattered on the floor of h
 H|60|What did Jerry’s face show at the end of the prison visit?|He wanted a second chance|He was happy to stay|He wanted revenge|He did not care|Ade could see it in his eyes as they left.
 H|60|How is Jerry’s life a warning to readers?|Quick money from crime can destroy a good future|Friends should never meet again|Friends should never give advice to one another|Prisons are too small|He had talent and good advice, but he chose robbery.
 # 11
-M|61|Who made the mistake that damaged Mrs Deji’s eyes?|A careless doctor|Ade|Dr Eze|Uncle Deji|Her first surgery was not done with care.
+E|61|Who made the mistake that damaged Mrs Deji’s eyes?|A careless doctor|Ade|Dr Eze|Uncle Deji|Her first surgery was not done with care.
 M|61|For about how long had Mrs Deji been blind when Ade came?|Almost a month|One week|Two years|Six months|Simi said it was almost a month since she lost her sight.
 M|61|What was keeping Mrs Deji’s law firm open?|Loans|New customers|Her husband’s money|David’s salary|The firm no longer made enough money.
 M|61|How did Mrs Deji lose her drinks business?|She was cheated|There was a fire|She sold it|The government closed it|The people who managed it deceived her.
@@ -149,30 +149,30 @@ M|62|What did Simi do when she begged Ade to forgive her family?|She knelt and c
 H|62|How did Ade answer Simi when she begged for forgiveness?|He said her parents were his parents|He said he would think about it|He said they must pay|He said he had forgotten her|He had already forgiven them.
 M|62|Where did Ade and the other doctors plan the surgery?|In the doctors’ lounge|In a hotel|In Mrs Deji’s house|In a classroom|He explained the case to them there.
 M|62|What was Dr Eze’s special area?|The eyes|The heart|The teeth|The bones|Like Ade, he was an ophthalmologist.
-M|62|Which doctor wrote notes in his notebook during the planning?|Dr Ahmad|Dr Eze|Dr Amaka|Dr John Kayode|He was in charge of putting the patient to sleep for the surgery.
+E|62|Which doctor wrote notes in his notebook during the planning?|Dr Ahmad|Dr Eze|Dr Amaka|Dr John Kayode|He was in charge of putting the patient to sleep for the surgery.
 M|62|Whose hospital was used for Mrs Deji’s surgery?|Ade’s|Dr Eze’s|A government hospital|Her first doctor’s|She was wheeled into the theatre at his hospital.
 H|62|What made Ade feel hopeful about the surgery?|He had a strong team|He had done it on himself|Mrs Deji was young|The chance was 100%|They were all skilled and cared about the work.
 M|62|Who waited and prayed in a room during the surgery?|Simi and Uncle Deji|David and Simi|Mrs Bunmi and Ade|Jerry and Jimmy|Ade had arranged the room for them.
-M|62|How much longer than planned did Mrs Deji’s surgery take?|One hour|Two hours|Thirty minutes|Four hours|They planned four hours, but it took five.
+E|62|How much longer than planned did Mrs Deji’s surgery take?|One hour|Two hours|Thirty minutes|Four hours|They planned four hours, but it took five.
 M|62|What happened when the nurse called Mrs Deji’s name just after the surgery?|She did not answer|She opened her eyes|She smiled|She asked for water|The sleeping drug was still working.
 H|62|What worried the doctors some hours after the surgery?|She still could not see light|She was bleeding|She could not remember her name|She had no family|Her body was fine, but her eyes did not react to light yet.
 M|63|What were the hospital workers pushing when Simi ran to them?|Her mother’s stretcher|A food trolley|A machine for the next surgery|A box of drugs|They had to stop because Simi held it.
 M|63|What memory made Ade cry as Simi held her mother?|The loss of his own parents|The day at Jerry’s house|The trial|His WAEC result|He did not want Simi to lose a parent too.
 M|63|What did Mrs Deji do when Simi knelt beside the stretcher?|She held Simi and spoke to her|She pushed her away|She asked Dr Eze to take her away|She shouted at Ade|She called Simi’s name.
 M|63|What made Simi jump into Ade’s arms at the hospital?|Her mother called her name|Her father had come|David had returned|She got a gift|She thought it was the first time her mother had spoken.
-M|63|Who recognised Ade in the ward before Mrs Deji did?|Uncle Deji|David|Mr Moses|A nurse|He whispered Ade’s name in surprise.
+E|63|Who recognised Ade in the ward before Mrs Deji did?|Uncle Deji|David|Mr Moses|A nurse|He whispered Ade’s name in surprise.
 M|63|What did Ade do when Uncle Deji came to him in the ward?|He hugged him|He walked away|He shouted at him|He asked for money|He felt the family bond come alive again.
 H|63|How did Uncle Deji know that Ade was part of the surgery?|Simi had told him|Dr Eze had told him|He read it on a list|He saw Ade on television|Ade had asked her to keep it secret, but she told her father.
 M|63|How long did it take Mrs Deji to begin to see clearly?|About a month|One day|One year|Two weeks|Her sight got better little by little.
 M|63|What did Uncle Deji do when he heard that his wife could see?|He ran to her bed|He left the room|He called a lawyer|He fell asleep|He smiled and cried at the same time.
-M|64|Who told Mrs Deji that Ade was her surgeon?|Simi|Dr Eze|Uncle Deji|Mr Nagoma|She said, “Brother Ade was your surgeon.”
+E|64|Who told Mrs Deji that Ade was her surgeon?|Simi|Dr Eze|Uncle Deji|Mr Nagoma|She said, “Brother Ade was your surgeon.”
 M|64|Why could Mrs Deji not cry when she spoke to Ade?|Her eyes were still healing|She was not sorry|She was laughing|She did not want Ade to see it|Her condition stopped her tears, but her voice showed her pain.
 H|64|What did Mrs Deji say when she held Ade’s hand in the ward?|She thought she would never see him again|She wanted Dr Eze to be the one to treat her|She wanted him to leave|She wanted her necklace|Her voice was low and full of regret.
 H|64|Why did Ade thank Mrs Deji for the pain she gave him?|It helped him to grow|It made him rich|It made him famous|It brought him to Jerry|He saw even his suffering as a part of his success.
 H|64|What did Ade call Mrs Deji’s recovery?|A second chance to treat people well|A reward for her kindness|A payment for her food|A sign that money can buy good health|He asked her to be kind to people from then on.
-M|64|Who told Ade that he had just done the greatest thing of all?|Mr Nagoma|Mrs Bunmi|Dr Amaka|Barrister Jide|He said it was greater than his grades.
+E|64|Who told Ade that he had just done the greatest thing of all?|Mr Nagoma|Mrs Bunmi|Dr Amaka|Barrister Jide|He said it was greater than his grades.
 M|64|What did Uncle Deji cry out at the end?|That he wished he had helped|That he had always loved Ade|That he was innocent|That he would travel|He was sorry that he did not defend Ade.
-M|64|Where was Ade when he got the last message of the novel?|In his office|In his car|At the prison|In the theatre|He had left the ward to be alone.
+E|64|Where was Ade when he got the last message of the novel?|In his office|In his car|At the prison|In the theatre|He had left the ward to be alone.
 H|64|What did the last message to Ade say about its sender?|The person had kept to new habits|The person was still in trouble|The person wanted money|The person was angry|The person thanked Ade for changing his life.
 H|64|How does the last message to Ade link with the prison visit?|Ade taught Jimmy to build new habits there|Officer Duke promised Ade that he would write|Officer Duke promised to write|Mr Nagoma left his number there|The words match what Ade taught Jimmy.
 H|61|How has life changed for Mrs Deji’s family since Ade left?|They have fallen from comfort into trouble|They have become richer|They have moved abroad|They have moved abroad and started a new firm|They lost money, health and peace.

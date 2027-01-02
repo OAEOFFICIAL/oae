@@ -5,8 +5,8 @@ M|23|What joke did Simi make about Mr Fredrick before Ade’s visit?|Ade should 
 M|23|What did Margret collect from Ade at Mr Fredrick’s door?|His bowl of drinks|His bag and his small jotter|His phone|His jotter|Mr Fredrick was paying for the drinks.
 M|23|What is Margret’s job in Mr Fredrick’s house?|Maid|Cook at a hotel|Secretary|Teacher|She introduced herself as his maid.
 M|23|What did the photos on Mr Fredrick’s wall show?|His travels and his family|His students|His school days and his teachers|His awards|Some showed him beside a plane, and others showed his family.
-M|23|Where did Mr Fredrick’s wife live?|Abroad|In the same house|In Katsina|In the village|Simi said his family lived abroad.
-M|23|How many children did Mr Fredrick have?|Two|One|Three|Four|The pictures showed him with his wife and two children.
+E|23|Where did Mr Fredrick’s wife live?|Abroad|In the same house|In Katsina|In the village|Simi said his family lived abroad.
+E|23|How many children did Mr Fredrick have?|Two|One|Three|Four|The pictures showed him with his wife and two children.
 H|23|Why was Ade not sure how to greet Mr Fredrick?|They came from different cultures|Mr Fredrick was angry|He had forgotten his name|They had quarrelled some days before|Ade is Yoruba and Mr Fredrick is Igbo, so their greetings differ.
 M|24|How did Mr Fredrick feel about Ade’s Yoruba greeting?|He loved it|He was insulted|He laughed at it|He did not notice it|He said he was impressed by Ade’s respect for culture.
 H|24|What does Mr Fredrick say is making people lose their culture?|Modern ways of living|Poverty|The cost of traditional clothes|Bad schools|He says people take their culture for granted because of modernisation.
@@ -38,7 +38,7 @@ H|27|What lesson does Mr Fredrick teach with drops of water filling a tank?|Smal
 M|27|What did Mr Fredrick take from a book on his shelf to show Ade?|A picture of a hunter|A letter|A photo of his father|A map of the village|It showed a tired man with wounds on his body.
 M|27|In the picture Mr Fredrick showed Ade, what showed that the man was a hunter?|His gun|His cap|His dog|His shoes|The type of gun he held gave Ade the answer.
 M|27|Why were the people in the hunter’s village hungry?|Farmers were afraid to go to their farms|The king had sold all their food to strangers|The king took their food|Thieves stole their crops|A wolf had driven the farmers away.
-M|27|Who asked the hunters to kill the wolf?|The king|The farmers’ wives|The chief priest|The police|He begged the hunters in the village to find a solution.
+E|27|Who asked the hunters to kill the wolf?|The king|The farmers’ wives|The chief priest|The police|He begged the hunters in the village to find a solution.
 M|27|How did the villagers treat the wounded hunters?|They pitied them and gave them food|They drove them away|They laughed at them|They asked them to go back and fight again|They shared their stored farm produce with them.
 M|27|What made some hunters stop fighting the wolf?|They were all wounded|The king stopped paying|The wolf died|They joined another village|Almost all of them had been hurt.
 H|27|What was special about the hunter who finally promised to kill the wolf?|He had healed from earlier wounds|He had never fought before|He was the king’s son|He was the youngest|He still had scars from an earlier fight.
@@ -51,36 +51,36 @@ H|28|What does Mr Fredrick say happens to people who tell their story while they
 H|29|According to Mr Fredrick, when should we tell our story?|After we have overcome the trouble|While we are still crying|Before the trouble starts|As soon as the trouble begins to hurt us|Then the story will inspire people.
 M|29|What was inside the phone that Mr Fredrick gave Ade?|A memory card|A SIM card|Ade’s photos|Money|It was a small Nokia phone with a memory card.
 H|29|Why is the phone from Mr Fredrick very important later in the novel?|Its recording saves Mrs Bunmi|Ade sells it for food|It helps Ade call his uncle|Jerry steals it|In Chapter 7, the recording on it is played in court.
-M|29|On which day of the week was Ade accused of having cocaine?|Monday|Friday|Saturday|Sunday|It happened on a Monday morning.
+E|29|On which day of the week was Ade accused of having cocaine?|Monday|Friday|Saturday|Sunday|It happened on a Monday morning.
 M|29|What were Mr and Mrs Deji getting ready for on the morning of the cocaine accusation?|An event|A trip abroad|A court case|Church|They were dressed up to go out.
 M|29|What did Mrs Deji order Ade and David to do when her jewellery was missing?|Bring out their bags|Call the police|Leave the house|Sweep the room|She wanted to search their bags.
-M|29|Who said the boys did not need to bring out their bags?|Uncle Deji|Simi|David|Mr Fredrick|He told his wife to look for the necklace well.
-M|30|Where was Ade when Mrs Deji shouted about the thing in his bag?|In the kitchen|In his room|At the shop|In the garden|He had gone back to his work in the kitchen.
+E|29|Who said the boys did not need to bring out their bags?|Uncle Deji|Simi|David|Mr Fredrick|He told his wife to look for the necklace well.
+E|30|Where was Ade when Mrs Deji shouted about the thing in his bag?|In the kitchen|In his room|At the shop|In the garden|He had gone back to his work in the kitchen.
 M|30|What did Uncle Deji do with his phone during the cocaine accusation?|He wanted to call the drug agency|He called Mr Fredrick|He wanted to record what Ade was saying|He gave it to David|He said NDLEA people would come at once.
-M|30|Who stopped Uncle Deji from making the call about the cocaine?|Mrs Deji|David|Ade|Simi|She took the phone from him and said Ade should only be sent out.
+E|30|Who stopped Uncle Deji from making the call about the cocaine?|Mrs Deji|David|Ade|Simi|She took the phone from him and said Ade should only be sent out.
 H|30|What reason did Mrs Deji give for sending Ade out at once?|He might spoil her children|He ate too much|He had stopped doing house work|He had stolen money|She said he should leave before he taught them bad things.
 M|30|What did Ade do to beg Mrs Deji?|He knelt and held her feet|He wrote her a letter|He offered her money|He called a neighbour|He had nowhere else to go.
 H|30|Does the novel say who put the cocaine in Ade’s bag?|No, it never says|Yes, it was David|Yes, it was Mrs Deji|Yes, it was Jerry|Be careful here. Readers may suspect somebody, but the book gives no name.
 H|30|What does the accusation scene show about Uncle Deji’s character?|He judges quickly when he is angry|He always listens well before he speaks|He is afraid of Ade|He always trusts Ade|He did not listen to Ade before he decided.
 # 5
 M|31|What does Ade call life at the beginning of the day he is sent out?|The best teacher|A cruel father|A closed door|A long river|He says life teaches what even a wise professor may not.
-M|31|Who was living in Mr Fredrick’s house when Ade went there after he was sent out?|Strangers|Margret|Mr Fredrick’s wife|Simi|A new family had rented the house through an agent.
+E|31|Who was living in Mr Fredrick’s house when Ade went there after he was sent out?|Strangers|Margret|Mr Fredrick’s wife|Simi|A new family had rented the house through an agent.
 M|31|What kind of places did Ade enter to look for work?|Shops, cafes, hotels and restaurants|Banks and hospitals|Schools, churches, farms and markets|Schools and churches|He tried every small business he could reach.
 M|31|What answer did Ade get from most places when he asked for work?|They had no job for him|He should come back with money|He was too young|He should bring his father|Some were kind, but they all said no.
 E|31|What did the sign on the orphanage look like?|Bold and golden|Small and black|Broken and old|Red and white|The name was written in bold, golden letters.
-M|31|Where did Ade rest when he reached the orphanage?|On a bench|Under a tree|In the office|On the floor|He sat on a bench close to the building.
+E|31|Where did Ade rest when he reached the orphanage?|On a bench|Under a tree|In the office|On the floor|He sat on a bench close to the building.
 H|31|What does “my feet carried me forward but my mind lagged behind” mean?|He was walking, but his thoughts were on his trouble|He was walking backwards|He wanted to run, but his legs were too tired to move|He had hurt his legs|His body moved, but his mind was still on what had happened.
 M|32|What does Ade’s father compare a person’s looks and character to?|The outside and inside of a building|The sun and the moon|The front and back pages of a book|A tree and its fruit|The outside can attract you, but the inside is what matters.
-M|32|Where did Ade’s parents meet?|At an orphanage|At a university|At a hospital|At a wedding|His father had gone there to give, and his mother was visiting.
+E|32|Where did Ade’s parents meet?|At an orphanage|At a university|At a hospital|At a wedding|His father had gone there to give, and his mother was visiting.
 M|32|Who were Ade’s mother’s family before she married?|She had none, as she was an orphan|A rich family abroad|Uncle Deji’s family|She had many brothers in the village|She was raised in an orphanage.
 H|32|What did Ade see as “the purpose” when he sat at the orphanage?|The many lives he could help one day|A new house to live in|A good job in the office of the orphanage|Revenge on his uncle|He felt that giving up would fail the people he was meant to save.
 H|32|How did Ade feel when he left the orphanage?|Stronger and more determined|Hopeless|Ready to go back home|Angry with his mother|The place gave him new courage.
-M|33|Where did Ade sit in Jerry’s car?|In the front|In the back|In the boot|On the floor|One of the men opened the front door for him.
+E|33|Where did Ade sit in Jerry’s car?|In the front|In the back|In the boot|On the floor|One of the men opened the front door for him.
 M|33|Why did Ade not see the men in Jerry’s car at first?|The windows were dark|It was midnight|They were hiding on the floor|He was blind in one eye|All the windows were tinted.
 M|33|What did Jerry call the men in his car?|His loyal guys|His brothers|His drivers|His teachers|He told Ade to feel at ease with them.
 M|33|How did Jerry’s house look?|Beautiful and comfortable|Small and dirty|Large but without furniture|Old and broken|Ade liked the walls, sofas and armchairs.
-M|33|What colour were the walls of Jerry’s sitting room?|Cream|Green|Blue|White|The walls were cream-coloured.
-M|33|Who cooked the meal Ade ate in Jerry’s house?|Jerry|Ade|A cook from a hotel|Simi|One of his men called him a good cook.
+E|33|What colour were the walls of Jerry’s sitting room?|Cream|Green|Blue|White|The walls were cream-coloured.
+E|33|Who cooked the meal Ade ate in Jerry’s house?|Jerry|Ade|A cook from a hotel|Simi|One of his men called him a good cook.
 M|33|Before they ate, what was Ade given in Jerry’s house?|A room and a bath|A phone and some money|A phone|New shoes|He kept his bag in the room and had a shower.
 H|33|How does Jerry’s house fool Ade at first?|It feels safe, but criminals live there|It looks poor, but it is rich|It looks empty, but it is full|It looks like a hotel, but it is an office|Ade relaxed there before he learnt the truth.
 M|34|Why did Ade’s phone have no number to give to Jerry?|It had no SIM card|The battery was dead|He had forgotten the number|He did not trust Jerry|It had only a memory card.
@@ -98,10 +98,10 @@ M|35|What was Ade good at in school sports?|Throwing the javelin|Running the lon
 H|35|Why did Jerry talk about Ade’s skill with the javelin?|He thought Ade could aim a gun well|He wanted Ade to teach sports|He wanted to buy a javelin|He was praising school days only|Ade was good at hitting a target.
 M|35|What stopped Ade when he tried to leave Jerry’s house?|Two men blocked the way|The door was locked|Jerry begged him|He forgot his bag|They stood in his path at the entrance.
 M|35|What was placed against the back of Ade’s head in Jerry’s house?|A gun|A hand|A stick|A knife|He felt it and could not move.
-M|35|Who gave the order that Ade should be allowed to go from the robbers’ house?|Jerry|The police|The biggest man|Uncle Deji|He said, “Set him free. Let him go.”
+E|35|Who gave the order that Ade should be allowed to go from the robbers’ house?|Jerry|The police|The biggest man|Uncle Deji|He said, “Set him free. Let him go.”
 H|35|What does Jerry’s order to free Ade show?|He still cared a little for his friend|He was afraid that the police were outside|He wanted to follow him|He was joking all along|He was a criminal, but he did not let his men kill Ade.
 M|35|How did Ade get from Jerry’s house to the hotel?|He ran on foot|Jerry drove him|He took a bus|A stranger carried him|He ran a long way in the dark.
-M|35|How many floors high was the hotel where Ade hid?|Three storeys|Two storeys|One storey|Five storeys|He saw a big building that was three storeys high.
+E|35|How many floors high was the hotel where Ade hid?|Three storeys|Two storeys|One storey|Five storeys|He saw a big building that was three storeys high.
 M|36|What did Ade hide behind at the hotel gate?|A large pillar|A parked car|A big tree|A wall of flowers|He sat behind the pillar that held the gate.
 M|36|What memory stopped Ade from sleeping at the hotel gate?|The gun on his head|The death of his mother|The wolf in the story|The WAEC result|He kept feeling the gun as if it was still there.
 M|36|What did Ade want to record on the night he hid at the hotel gate?|A song|The two men|His story|A prayer|He wanted to sing to calm himself.
@@ -115,7 +115,7 @@ M|37|What did the man at the gate ask to see?|The things in Ade’s bag|A letter
 M|37|What was in Ade’s bag when Mr Nagoma checked it?|Clothes|Drugs|Books|Money|Ade opened the bag and there were only clothes.
 M|37|How did Mr Nagoma change after he heard that Ade was an orphan?|He became gentle|He became angry|He became afraid|He walked away|His voice became soft, and he touched Ade’s shoulder.
 M|37|What did Mr Nagoma give Ade to drink at the hotel?|Water|Tea|Milk|Juice|He brought him a bottle of water.
-M|37|How many cars did Ade see in the hotel garage?|Three|Two|Four|One|The hotel was quiet, but three cars were there.
+E|37|How many cars did Ade see in the hotel garage?|Three|Two|Four|One|The hotel was quiet, but three cars were there.
 H|37|Why does Mr Nagoma say the world is dangerous?|Because of the people in it|Because of wild animals|Because of bad weather|Because of sickness|He says the world is a bad place only because of what people do.
 H|37|Who had already taught Ade the saying about closing our eyes for bad people?|His father|Mr Fredrick|Jerry|Mr Gideon|Ade told Mr Nagoma that his father taught him before he died.
 M|38|What did Mr Nagoma ask Ade to do when they met, after the men greeted each other?|Share his story|Sing a song|Go back home|Cook for him|He wanted to know how Ade came there.
@@ -129,8 +129,8 @@ M|38|What work is John Lennon known for in the novel?|Music|Medicine|Painting|La
 H|39|What does Mrs Bunmi’s advice about taking longer than others mean?|Being slow does not mean you are on the wrong road|You should change your road|People who are slow should look for an easier road|Only quick people succeed|She told Mr Nagoma to be proud of not giving up.
 M|39|What did Ade say he was ready to do while waiting to go back to school?|Any work he could find|Only office work|Only medical work|Nothing at all|He wanted to save money and continue his education.
 M|39|What kind of leader does Mr Nagoma call Mrs Bunmi?|A leader, not a boss|A boss, not a leader|A weak leader|A harsh leader|He says she is kind and brings out the best in people.
-M|39|Where was Mrs Bunmi when Ade first came to her hotel?|In prison|In London|In hospital|In Canada|She was waiting for her trial to continue.
-M|39|How many people were Mrs Bunmi’s partners in the business deal?|Two|One|Three|Five|One died, and the other one accused her.
+H|39|Mr Nagoma says Mrs Bunmi can see “the potential in people”. Which person in the novel proves this best?|Mr Nagoma himself|Dominic|Zani|Uncle Deji|She helped him to grow from a driver into a business owner.
+E|39|How many people were Mrs Bunmi’s partners in the business deal?|Two|One|Three|Five|One died, and the other one accused her.
 M|39|Who came to the hotel gate with food on her head?|A woman who sold akara|Mrs Bunmi|A maid named Margret|Zani|She carried a tray and brought Mr Nagoma’s usual breakfast.
 M|39|What did Mr Nagoma tell the akara seller about the time?|She was late|She was early|She should come back|She should wait|He said she had come quite late that day.
 M|39|How did Ade behave when he was asked what he wanted to eat?|He was shy|He was greedy|He was rude|He refused to eat|He said he was fine with anything.
@@ -141,7 +141,7 @@ H|40|How does Mr Nagoma see his workers?|He does not think he is better than the
 M|40|What question did Mrs Bunmi ask Mr Nagoma about her cars?|If his children would inherit them if he died|If he could buy them|If he could repair them|If his children could drive them well enough|She wanted him to see that he needed something of his own.
 H|40|How did Mr Nagoma first understand “mind your business”?|As a warning not to gossip|As a promise of money|As a joke|As a prayer|Later he saw that she meant a real business.
 H|40|What does Mrs Bunmi say about time spent on regret?|It is wasted time|It is useful time|It makes us rich|It heals us quickly|Mr Nagoma was sad that he learnt late, but she told him not to waste more time.
-M|40|When was Mrs Bunmi’s trial to continue, as Mr Nagoma told Ade at the hotel?|The next week|The next day|The next month|The next year|Mr Nagoma planned to be there.
+E|40|When was Mrs Bunmi’s trial to continue, as Mr Nagoma told Ade at the hotel?|The next week|The next day|The next month|The next year|Mr Nagoma planned to be there.
 M|40|What did Ade ask Mr Nagoma about the trial?|If he could go with him|If he could be a witness|If it would be on television|If Mrs Bunmi was guilty|Mr Nagoma agreed to take him along.
 H|39|What does Ade’s word “manslaughter” tell us about his thinking?|He thought the killing might not be planned|He knew who the killer was|He wanted to be a lawyer|He thought that nobody had really been killed|Manslaughter is killing without planning to kill.
 # 7
@@ -149,14 +149,14 @@ M|41|What was the judge in Mrs Bunmi’s trial?|A woman with a long wig|A young 
 M|41|Where did Ade and Mr Nagoma sit during the trial?|With the supporters, beside each other|At the lawyers’ table|At the back, far from each other|Outside the court|They sat behind the rails with the relatives.
 M|41|Had Ade met Mrs Bunmi before the day of the trial?|No, he had only heard about her|Yes, at the hotel|Yes, she had visited his school|Yes, at his school|He knew her only from what Mr Nagoma had said.
 M|41|What had happened to Mrs Bunmi’s husband?|He had died|He had travelled|He was in prison|He had left her for another woman|She lost her husband twenty years after they married.
-M|41|About how old was Mrs Bunmi at the time of the trial?|In her mid-40s|In her early 30s|In her late 50s|In her 60s|Mr Nagoma told Ade this.
+E|41|About how old was Mrs Bunmi at the time of the trial?|In her mid-40s|In her early 30s|In her late 50s|In her 60s|Mr Nagoma told Ade this.
 M|41|Which two things were beside the judge’s table?|The Nigerian flag and the court seal|The law books and a glass of water|A Bible and a Koran|Two police officers|The judge also had a gavel close to her right hand.
 M|41|What did Mrs Bunmi do while others sat down in court?|She stayed standing|She knelt down|She walked out|She slept|She was the accused person, so she stood throughout.
 M|41|What crime was Mrs Bunmi accused of?|Murder|Theft|Fraud|Drug dealing|She was said to have poisoned her friend.
 H|41|Which name is given to Dominic’s role in the case, as the person who made the report?|Complainant|Defendant|Bailiff|Advocate|The complainant is the person who brings the complaint.
 H|41|What is a “close-ended” question in the trial?|One that needs only yes or no|One that has no answer|One that only the judge can ask|One that is asked in secret|The defence lawyer said such questions are not fair.
 M|42|Why did Mrs Bunmi pay for the drinks at the meeting?|She was happy to host her partners|She wanted to hide the cost of them|The judge ordered it|Dominic forced her|Her lawyer said it was her pleasure.
-M|42|Which worker offered to help Mrs Bunmi serve the drinks?|Zani|Margret|Duke|Mr Nagoma|She is the worker who later came to speak against her.
+E|42|Which worker offered to help Mrs Bunmi serve the drinks?|Zani|Margret|Duke|Mr Nagoma|She is the worker who later came to speak against her.
 M|42|What is Zani’s job at the hotel?|Room service|Manager|Driver|Cook|She served guests in the hotel.
 M|42|How did Mr Nagoma feel when Zani came out to speak in court?|Surprised and disappointed|Happy and proud|Calm, because he expected it|Amused|He shouted “Kai, Zani!”
 H|42|What made Ade look well at Dominic’s face in court?|Dominic turned to look at Mr Nagoma|The judge called his name|Dominic stood up and shouted at Ade|Zani pointed at him|He turned when Mr Nagoma shouted, and Ade knew him.
@@ -167,7 +167,7 @@ M|43|How did Ade describe Dominic to Mr Nagoma?|Tall and huge|Short and thin|Old
 H|43|Where was Mr Nagoma on the night Dominic came to the hotel?|He had gone out|He was asleep in his office|He was in prison|He was with Ade|Zani offered to watch the gate for him that night.
 H|43|Why is it important that Zani was at the gate that night?|It suggests that she was working with Dominic|It shows that she was hardworking|It shows that she was the killer|It proves that she saw Ade sleeping behind the pillar|She had let him in when Mr Nagoma was not there.
 M|43|Why did Ade not know that he had a recording?|He thought he had not turned it on|He had lost the phone|Jerry had taken the phone|He believed the phone had no memory card|He was distracted when Dominic came out.
-M|43|Who searched through the phone for the recording?|Mr Nagoma|Barrister Jide|The bailiff|Zani|He played the voice records one after the other.
+E|43|Who searched through the phone for the recording?|Mr Nagoma|Barrister Jide|The bailiff|Zani|He played the voice records one after the other.
 H|43|What does “calumny” have to do with the recording?|They could be charged with telling lies about Dominic|They could be paid for it|It was the name of the phone|They could be paid a lot of money for the phone record|The sound was not clear, so Mr Nagoma was afraid.
 M|43|Whose side seemed stronger before Ade spoke in court?|Dominic’s|Mrs Bunmi’s|Ade’s|Neither side|It looked as if Mrs Bunmi would lose.
 M|44|What question did the judge ask before giving judgment in Mrs Bunmi’s case?|If any relative or friend had something to say|If Mrs Bunmi was hungry|If the lawyers were tired|If the two lawyers wanted to start the case again|This gave Ade his chance.

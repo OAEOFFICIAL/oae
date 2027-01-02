@@ -1,10 +1,10 @@
 # 0
 E||Who wrote the novel Wounds to Wings?|Samuel Adekoya|Kabir Garba|Chinua Achebe|Khadija Jalli|The name of the writer is on the book cover.
 E||Who tells the story in Wounds to Wings?|Ade|Jerry|Mr Nagoma|Simi|He uses “I”, so the story is told by Ade himself.
-M||From which point of view is Wounds to Wings written?|First person|Second person|Third person|No fixed point of view|Ade tells his own story with words like “I” and “my”.
+E||From which point of view is Wounds to Wings written?|First person|Second person|Third person|No fixed point of view|Ade tells his own story with words like “I” and “my”.
 E||How many chapters are in Wounds to Wings?|Eleven|Ten|Twelve|Nine|It starts with “Reality Check” and ends with “Collision”.
-M||What is the title of the first chapter of Wounds to Wings?|Reality Check|Fragility|The Tides|Gratitude|It tells of a happy trip that becomes an emergency.
-M||What is the title of the last chapter of Wounds to Wings?|Collision|The Verdict|The Written Words|The Cost of Freedom|Ade’s past and present meet in that chapter.
+E||What is the title of the first chapter of Wounds to Wings?|Reality Check|Fragility|The Tides|Gratitude|It tells of a happy trip that becomes an emergency.
+E||What is the title of the last chapter of Wounds to Wings?|Collision|The Verdict|The Written Words|The Cost of Freedom|Ade’s past and present meet in that chapter.
 E||What kind of writing is Wounds to Wings?|Prose|Drama|Poetry|Biography of a president|It is a novel, and a novel is written in prose.
 E||Who is the main character in Wounds to Wings?|Ade|Uncle Deji|Mrs Bunmi|Jerry|The whole story follows his life.
 H||In the title Wounds to Wings, what do “wounds” stand for?|Pain and hard times|Cuts from a wolf|Hospital work|Bad friends only|Ade suffers many painful things before he succeeds.
@@ -21,15 +21,15 @@ M||How did Mrs Bunmi become Ade’s mother?|She adopted him|She married his fath
 M||What is Mr Nagoma’s job with Mrs Bunmi?|Driver|Lawyer|Cook|Doctor|He also has his own businesses.
 M||What is the work of Mr Gideon in the novel?|He teaches graphic design|He manages a shop|He is a lawyer|He is a prison officer|He trained Ade and his classmates.
 M||Who was Mr Moses in the novel?|The manager of Mrs Deji’s shop|A prison officer|The man who trained Ade in design|Jerry’s father|He let Ade take drinks to sell at night.
-M||Who was the lawyer that defended Mrs Bunmi?|Jide Bode|Tony Otche|Mrs Deji|Dominic Otche|He is called Barrister Jide.
-M||Who was the real killer of Clara?|Dominic|Zani|Mrs Bunmi|Jerry|Ade’s recording showed the truth.
+E||Who was the lawyer that defended Mrs Bunmi?|Jide Bode|Tony Otche|Mrs Deji|Dominic Otche|He is called Barrister Jide.
+E||Who was the real killer of Clara?|Dominic|Zani|Mrs Bunmi|Jerry|Ade’s recording showed the truth.
 M||Which three people in the novel have the surname or name Otche?|Dominic, a lawyer and a prison officer|Ade, Simi and David|Jerry, Tope and Jimmy|A doctor, a driver and a school teacher|They are Dominic, Barrister Tony and a prison officer. The book does not say they are related.
-M||Who gave Ade the phone that later saved Mrs Bunmi?|Mr Fredrick|Simi|Jerry|Uncle Deji|It was a small Nokia phone.
-M||Who brought books home for Ade when he was a hawker?|Simi|David|Mr Gideon|Mrs Deji|Mr Fredrick gave her the books for him.
-M||Which character lost her sight because of an eye infection?|Mrs Deji|Mrs Bunmi|Clara|Margret|Her first surgery went wrong, and Ade later operated on her.
+E||Who gave Ade the phone that later saved Mrs Bunmi?|Mr Fredrick|Simi|Jerry|Uncle Deji|It was a small Nokia phone.
+E||Who brought books home for Ade when he was a hawker?|Simi|David|Mr Gideon|Mrs Deji|Mr Fredrick gave her the books for him.
+E||Which character lost her sight because of an eye infection?|Mrs Deji|Mrs Bunmi|Clara|Margret|Her first surgery went wrong, and Ade later operated on her.
 M||Which performer made Ade want to be an eye doctor?|A blind drummer|A blind singer|A deaf dancer|A one-legged painter|He played at a talent hunt.
-M||Which character was addicted to cocaine in prison?|Jimmy|Tope|Emeka|Bayo|Ade taught him how to change a habit.
-M||Which character wanted to be a nurse?|Amaka|Simi|Zani|Margret|She was waiting for admission to study Nursing.
+E||Which character was addicted to cocaine in prison?|Jimmy|Tope|Emeka|Bayo|Ade taught him how to change a habit.
+E||Which character wanted to be a nurse?|Amaka|Simi|Zani|Margret|She was waiting for admission to study Nursing.
 M||Who is Zani in the novel?|A hotel worker who spoke against Mrs Bunmi|Ade’s classmate|Mr Nagoma’s wife|A friend of Simi who sold drinks with her|She came to court to support Dominic’s side.
 M||Which country is the home of most events in Wounds to Wings?|Nigeria|Ghana|Canada|The United Kingdom|Names, places and NDLEA all point to Nigeria.
 M||Which event happens first in Ade’s life?|He passes WAEC|He learns graphic design|He meets Mr Nagoma|He visits the prison|The trip to the zoo was a reward for that result.
@@ -64,17 +64,17 @@ M||Which drug enforcement agency is named in the novel?|NDLEA|EFCC|NAFDAC|FRSC|U
 M||Which examination did Ade pass so well before the trip to the zoo?|WAEC|JAMB|NECO|Post-UTME|The novel speaks of his WAEC result, with eight As and one B.
 M||What did Ade and his mother have in common?|Both were orphans|Both were lawyers|Both were blind|Both lived abroad|His mother was an orphan, and Ade became one when his father died.
 M||How many times was Ade’s life in danger from a gun in the novel?|Once, at Jerry’s house|Twice, at the hotel and in court|Three times|Never|One of Jerry’s men held a gun to his head.
-M||Which character says “Had I known!” in the novel?|Jerry|Ade|Dominic|Jimmy|He says it in prison because he is full of regret.
-M||Which character says “I wish I had helped!”?|Uncle Deji|Jerry|David|Mr Nagoma|He says it in the hospital in the last chapter.
-M||Which character calls Ade “Doctor” long before he becomes one?|His father|Simi|Mr Nagoma|Jerry|It was a loving name that gave him hope.
-M||Which character tells Ade, “Calm down, my dear friend” after showing that he is a robber?|Jerry|Dominic|Mr Nagoma|David|He spoke softly, but Ade was very afraid.
-M||Who says that failure is not the opposite of success?|Ade’s father|Mr Fredrick|Mrs Bunmi|Jerry|He says it while talking to Ade and Jerry.
-M||Who teaches Ade about wounds and scars?|Mr Fredrick|Mr Gideon|Ade’s father|Barrister Jide|He says people should tell their story with their scars.
-M||Who tells the story of Ara and Agbara?|Ade’s father|Mr Fredrick|Mr Nagoma|Mrs Bunmi|He tells it to Ade and Jerry at home.
-M||Who tells the story of the hunter and the wolf?|Mr Fredrick|Ade’s father|Mr Gideon|Barrister Jide|He tells it to Ade in his library.
-M||Who uses the picture of an eagle and chicks?|Barrister Jide|Mr Nagoma|Jerry|Mr Gideon|He uses it at the meeting in Mrs Bunmi’s house.
-M||Who compares marriage with a course that lasts for life?|Mrs Bunmi|Mr Nagoma|Mrs Deji|Simi|She says it on the way to the prison.
-M||Who tells Ade that a laptop is needed so that his learning does not leak away?|Mr Gideon|Mr Moses|Amaka|Mr Fredrick|He compares it to water in a basket.
+E||Which character says “Had I known!” in the novel?|Jerry|Ade|Dominic|Jimmy|He says it in prison because he is full of regret.
+E||Which character says “I wish I had helped!”?|Uncle Deji|Jerry|David|Mr Nagoma|He says it in the hospital in the last chapter.
+E||Which character calls Ade “Doctor” long before he becomes one?|His father|Simi|Mr Nagoma|Jerry|It was a loving name that gave him hope.
+E||Which character tells Ade, “Calm down, my dear friend” after showing that he is a robber?|Jerry|Dominic|Mr Nagoma|David|He spoke softly, but Ade was very afraid.
+E||Who says that failure is not the opposite of success?|Ade’s father|Mr Fredrick|Mrs Bunmi|Jerry|He says it while talking to Ade and Jerry.
+E||Who teaches Ade about wounds and scars?|Mr Fredrick|Mr Gideon|Ade’s father|Barrister Jide|He says people should tell their story with their scars.
+E||Who tells the story of Ara and Agbara?|Ade’s father|Mr Fredrick|Mr Nagoma|Mrs Bunmi|He tells it to Ade and Jerry at home.
+E||Who tells the story of the hunter and the wolf?|Mr Fredrick|Ade’s father|Mr Gideon|Barrister Jide|He tells it to Ade in his library.
+E||Who uses the picture of an eagle and chicks?|Barrister Jide|Mr Nagoma|Jerry|Mr Gideon|He uses it at the meeting in Mrs Bunmi’s house.
+E||Who compares marriage with a course that lasts for life?|Mrs Bunmi|Mr Nagoma|Mrs Deji|Simi|She says it on the way to the prison.
+E||Who tells Ade that a laptop is needed so that his learning does not leak away?|Mr Gideon|Mr Moses|Amaka|Mr Fredrick|He compares it to water in a basket.
 M|4|What does the word “ragged” mean when Ade describes his father’s breathing in the car?|Rough and not regular|Slow and sweet|Loud and happy|Quiet and deep|His breath came in short, rough pulls.
 M|5|What does the word “dire” mean when Ade describes the situation at the hospital?|Very serious|Very funny|Very quiet|Very new|His father’s life was in danger.
 M|5|The word “adjacent”, used for the wall in the waiting room, means|next to|far from|above|behind|Adjacent things are beside each other.

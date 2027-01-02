@@ -3,7 +3,7 @@ E|4|Who was in the car with Ade on the way to the zoo?|His father and Uncle Deji
 E|4|What grade did Ade get in the ninth subject of his WAEC?|B|C|A|D|He had eight As, and the last one was a B.
 E|4|Whose idea was the trip to the zoo?|Ade’s father’s|Uncle Deji’s|Jerry’s|Mrs Deji’s|His father planned it as a reward for the good result.
 M|4|Why did Ade’s father take him to the zoo?|To reward him for a good WAEC result|To celebrate his birthday|To help him meet a doctor|To make peace with Uncle Deji|Ade had kept his promise to do well in WAEC.
-M|4|Who noticed first that Ade’s father was in danger behind the wheel?|Uncle Deji|Ade|A nurse|Jerry|He was sitting beside the driver, so he saw it early and held the steering.
+E|4|Who noticed first that Ade’s father was in danger behind the wheel?|Uncle Deji|Ade|A nurse|Jerry|He was sitting beside the driver, so he saw it early and held the steering.
 E|4|What illness suddenly attacked Ade’s father on the road?|A seizure|A stroke|Malaria|A cough|The book calls it a seizure. It caught everyone by surprise.
 M|4|What did Uncle Deji grab when the seizure started?|The steering|The car door|Ade’s hand|His phone|He took the steering to stop the car from crashing.
 M|4|What did the nurses bring out to carry Ade’s father?|A stretcher|A wheelchair|A hospital bed|A blanket|They rushed out with a stretcher.
@@ -31,11 +31,11 @@ M|7|What had people already given Jerry for the talent hunt?|Money for the form 
 M|7|What did Jerry regret before the talent hunt?|Not preparing early|Buying the form|Telling Ade about it|Missing school|He had spent too much time trying to escape the pressure.
 H|7|What does Ade tell Jerry to do with his regret?|Use the energy to start again|Hide it from his family|Share it with the judges|Keep it as a lesson for others|The energy used for regret can be used to prepare.
 H|7|According to Ade, what does failure after trying tell us?|That there is still something to improve|That we are not good enough|That other people are far better than us|That others cheated us|It does not describe our strength. It shows that there is another step to take.
-M|7|Who came into the house while Ade and Jerry were talking about failure?|Ade’s father|Uncle Deji|Ade’s mother|A neighbour|He came back from work and joined the talk.
+E|7|Who came into the house while Ade and Jerry were talking about failure?|Ade’s father|Uncle Deji|Ade’s mother|A neighbour|He came back from work and joined the talk.
 M|7|How had Ade’s father heard the boys’ talk before he entered?|The door was not fully closed|Jerry had phoned him|He hid behind the window|Ade had recorded it|He said the door was partly closed and their voices came through.
 E|8|What did Ade and Jerry collect from Ade’s father when he came home?|His briefcase|His shoes|His car key|His newspaper|Ade went to him to take his briefcase.
 M|8|About how old was Ade’s father?|In his early fifties|In his late thirties|In his early forties|In his late sixties|His grey hair showed that he was in his early 50s.
-M|8|What colour was the shirt Ade’s father wore home from work?|White|Blue|Black|Brown|It was a white shirt, a little rumpled after the day’s work.
+E|8|What colour was the shirt Ade’s father wore home from work?|White|Blue|Black|Brown|It was a white shirt, a little rumpled after the day’s work.
 M|8|What promise did Ade’s father make after his wife died?|Not to marry again|To leave his job|To move to another town|To build a hospital|He promised not to remarry, so that he could give Ade his time.
 M|8|What does Ade’s father say is our most valuable possession?|Time|Money|Education|Friends|He calls time the most prized asset.
 H|8|What does Ade’s father say about failure and success?|Failure is a part of the road to success|Failure is the end of success|Failure happens only to people who are lazy|Failure is better than success|He says failure is not the opposite of success. It happens on the way.
@@ -52,8 +52,8 @@ E|9|In the story of Ara and Agbara, how many days did the men have for the job?|
 M|9|In the story of Ara and Agbara, what did Agbara trust in?|His strength|His brain|His friends|His money|He said he was strong enough to finish in two days.
 M|9|In the story of Ara and Agbara, what did Ara trust in?|Discipline|Strength|Luck|Speed|He said he was disciplined enough to move one block a day.
 M|9|What objects did Ara and Agbara have to move?|Sand blocks|Bags of rice|Logs of wood|Water tanks|The job was to move ten sand blocks to a far place.
-M|9|How many blocks did Agbara carry at once?|Five|Two|Ten|Three|He planned to move ten blocks in two trips of five.
-M|10|On which day did the consultant come to check the work of Ara and Agbara?|The tenth|The first|The fifth|The ninth|He came on the tenth day, as agreed.
+E|9|How many blocks did Agbara carry at once?|Five|Two|Ten|Three|He planned to move ten blocks in two trips of five.
+E|10|On which day did the consultant come to check the work of Ara and Agbara?|The tenth|The first|The fifth|The ninth|He came on the tenth day, as agreed.
 M|10|What stopped Agbara on his last trip?|His strength failed halfway|The blocks broke|Ara blocked the road|It began to rain|He got tired and had to stop and rest.
 M|10|What happened when Agbara finally arrived with his blocks?|The consultant had gone|He was paid double|Ara shared his money|He was given a new job|He came too late, so there was no reward.
 H|10|In the father’s story, what do the blocks stand for?|Our goals|Our problems|Our friends|Our enemies|One block is the smallest part of a goal.
@@ -72,11 +72,11 @@ M|12|What did Ade do first when he heard that his father was dead?|He became sti
 M|12|What did Uncle Deji do to comfort Ade at the hospital?|He hugged him|He gave him money|He took him to the zoo|He prayed for him aloud|He held Ade tightly, and his own tears fell on Ade’s shoulder.
 H|12|Why did Uncle Deji also need comfort at the hospital?|He had lost his only brother|He had crashed the car|He had no money for the bill|His wife was sick|Ade’s father was his only brother, so he was in pain too.
 H|12|What did Ade learn from the strangers who comforted him at the hospital?|People who have problems can still care for others|Strangers only pretend to care|Hospitals are friendly places|People who cry in public get help more quickly|They had sick relatives too, but they still showed concern.
-M|12|Where was the body of Ade’s father being taken when Ade saw it?|To the morgue|To the theatre|To the car park|To the village|It was covered and being wheeled to the morgue.
+E|12|Where was the body of Ade’s father being taken when Ade saw it?|To the morgue|To the theatre|To the car park|To the village|It was covered and being wheeled to the morgue.
 M|12|How did Ade know the covered body was his father’s?|He recognised its shape|He read a name tag|A nurse told him|The cover fell off|It was covered, but he knew his father’s shape.
-M|13|Where did the family keep the body of Ade’s father that night?|In the mortuary|At home|In a church|At Uncle Deji’s house|It was kept in the mortuary until the burial.
+E|13|Where did the family keep the body of Ade’s father that night?|In the mortuary|At home|In a church|At Uncle Deji’s house|It was kept in the mortuary until the burial.
 M|13|Which people filled Ade’s house on the evening his father died?|Mostly people he did not know|Mostly his classmates|Mostly nurses and doctors|Only Uncle Deji’s family|He knew only a few of his father’s friends.
-M|13|On which day of the week did Ade and his father have the “Doctor” talk?|Saturday|Sunday|Monday|Friday|It was after breakfast on a Saturday morning.
+E|13|On which day of the week did Ade and his father have the “Doctor” talk?|Saturday|Sunday|Monday|Friday|It was after breakfast on a Saturday morning.
 M|13|What did Ade’s father pretend was wrong with him in the “Doctor” play?|His eyes were itching|He had a headache|His leg was broken|He had a fever|He asked his “doctor” for medicine for his itchy eyes.
 E|13|What is the name of Ade’s father?|Mike|Deji|Moses|Fredrick|In their play, Ade calls him “Mr Mike”.
 M|13|In the “Doctor” play, what did Ade give his father on paper?|A false hospital address|A list of drugs|A bill|A drawing of an eye|He wrote down an address that was not real, as a joke.
@@ -85,15 +85,15 @@ M|13|Which subject made Ade love the work of an eye doctor?|The study of light|T
 M|13|What special ability did Ade say he had?|Seeing small details that are missing|Remembering names|Remembering everything that people tell him|Speaking many languages|He could notice small missing details, even in a great work of art.
 M|13|Who organised the talent hunt that Ade attended with his father?|The company where his father worked|Ade’s school|A hospital|The television station near his school|His father was a secretary in that company.
 M|14|What hid the blind drummer’s eyes?|Dark goggles|A cap|A mask|His long hair|Ade could not see his eyes because of the dark goggles.
-M|14|Who spoke to Ade about the drummer after the show?|The drummer’s assistant|The drummer’s mother|The company’s manager|Another drummer|The assistant praised his boss and helped him to shake hands.
+E|14|Who spoke to Ade about the drummer after the show?|The drummer’s assistant|The drummer’s mother|The company’s manager|Another drummer|The assistant praised his boss and helped him to shake hands.
 H|14|What does the drummer do if he has only one style to present, according to his assistant?|He puts all his mind into it|He asks for more drums|He leaves the stage early|He lets his assistant play|He focuses deeply on it, so that the people enjoy it with their whole heart.
 H|14|How did the drummer’s hand find Ade’s hand?|The assistant lifted it to meet Ade’s|He followed Ade’s voice|Ade’s father pushed him|Ade took it without waiting for anyone|The assistant raised his boss’s hand because he could not see.
 M|14|What did Ade do again before he left the blind drummer?|He hugged him|He played his drum|He asked for money|He took a photo with him|He hugged him a second time because he was amazed.
 M|14|What does the blind drummer’s calmness show?|He had accepted his condition and focused on his gift|He did not know he was blind|He was sure that the doctors would give him his sight back|He was tired of drumming|Ade was amazed that he was so calm although he could not see.
 E|14|In what kind of house did Ade and his father live?|A rented house|A family house in the village|A company house|A hotel|His father did not own the house. He paid rent.
-M|14|Where did Ade’s mother grow up?|In an orphanage|In Uncle Deji’s house|Abroad|In a hotel|She was an orphan and had no family for Ade to go to.
+E|14|Where did Ade’s mother grow up?|In an orphanage|In Uncle Deji’s house|Abroad|In a hotel|She was an orphan and had no family for Ade to go to.
 H|14|What is meant by Ade stepping “on another stair” after his father’s death?|Starting a new stage of life|Climbing to his room|Becoming rich|Going to a higher class|It is a picture of moving to another part of his life.
-M|15|How many children did Uncle Deji have?|Two|One|Three|Four|They were David and Simi.
+E|15|How many children did Uncle Deji have?|Two|One|Three|Four|They were David and Simi.
 E|15|About how old was David when Ade moved in?|Fifteen|Eleven|Seventeen|Twenty|The book says David was about fifteen.
 E|15|About how old was Simi when Ade moved in?|Eleven|Nine|Thirteen|Fifteen|The book says she was eleven.
 M|15|Who was older, Ade or David?|Ade, by two years|David, by two years|They were the same age|Ade, by five years|David was about fifteen, and Ade was two years older.
@@ -108,11 +108,11 @@ H|14|What promise did Ade’s father make about his future?|To do his best to se
 E|16|In which language did Mrs Deji welcome Ade to her home?|Yoruba|Igbo|Hausa|English only|She said “Ekabo”, a Yoruba greeting.
 E|16|Who carried Ade’s bag when he arrived at Uncle Deji’s house?|Simi|David|Mrs Deji|A maid|She welcomed him with a smile and took his bag.
 M|16|How did Mrs Deji first treat Ade?|Warmly|Coldly|With fear|With anger|She hugged him and smiled at him on the first day.
-M|16|How much of the last school fees did Uncle Deji pay?|Thirty per cent|Fifty per cent|Seventy per cent|Ten per cent|His wife said this during a quarrel.
+E|16|How much of the last school fees did Uncle Deji pay?|Thirty per cent|Fifty per cent|Seventy per cent|Ten per cent|His wife said this during a quarrel.
 M|16|Why did Mrs Deji have more power than her husband at home?|She earned more money|She was older|She owned the land|She was louder|She had two sources of money: her law work and her drinks business.
 H|16|How did Uncle Deji look when Ade saw the quarrel over school fees?|Embarrassed|Proud|Amused|Relaxed|He looked at Ade quickly, and his face showed shame.
 M|16|About how long did Ade stay at home doing house chores?|One year|Two weeks|Three months|Three years|Months at home turned into one year.
-M|16|Where did Ade want to work as an attendant?|In a supermarket|In a hotel|In a hospital|In a bank|He wrote a letter to a supermarket close to the house.
+E|16|Where did Ade want to work as an attendant?|In a supermarket|In a hotel|In a hospital|In a bank|He wrote a letter to a supermarket close to the house.
 H|16|What did Uncle Deji mean by “This will not happen under my roof”?|He would not allow it while Ade lived with him|He would repair the house before Ade started to work|Ade should work outside the town|Ade should repair the house|“Under my roof” means “in my house”.
 M|16|When did Uncle Deji and his wife call Ade to talk about his future?|After breakfast on a Saturday|After church on a Sunday|On a Friday night|On his birthday|They called him back to the dining room after breakfast.
 M|16|How did Uncle Deji describe Ade during their talk about his future?|Disciplined and hardworking|Gentle but not very serious|Quiet and weak|Clever but rude|He said they had noticed these good things about Ade.
@@ -120,22 +120,22 @@ M|17|What job did Mrs Deji offer Ade before he chose to learn a skill?|Work in h
 M|17|Why did Ade first want to work instead of learning a skill?|He did not want them to pay for his training|He believed that Mrs Deji would pay him better|He wanted to travel|He wanted to leave the house|He did not want to trouble them for money.
 H|17|Why did Ade think he could easily lose an ordinary job?|Many people could do the same job|Employers did not like young people|He was an orphan|He was often sick|Without special knowledge, somebody else could take his place.
 M|17|Why did Ade choose graphic design?|He loved colours and light|It was the cheapest skill|His uncle forced him|Simi was learning it|It matched his interest, and many people needed it.
-M|17|Where did Uncle Deji travel to?|Abroad|Katsina|His village|Lagos|He travelled abroad for a business deal.
+E|17|Where did Uncle Deji travel to?|Abroad|Katsina|His village|Lagos|He travelled abroad for a business deal.
 M|17|How did Mr Gideon treat questions from his students?|He hardly ignored any|He hated them|He charged money for them|He answered only Ade’s|He was open to his students and answered them.
 H|17|What does Ade mean when he says graphic design was all his hand found at that time?|It was the chance he had, so he did it well|He had found a tool on the road|It was a hobby that he did not take seriously|He could not do anything else well|He gave his whole heart to the chance that he had.
 M|18|Why did Amaka learn graphic design?|She loved it and was waiting for admission|She wanted to open a shop|She wanted to work for Mr Gideon all her life|She had failed her exams|She wanted to study Nursing, and was waiting to be admitted.
 M|18|What did Ade and Amaka read together in their free time?|Nursing textbooks|Newspapers|Novels|Law books|Amaka bought Nursing books and brought them to work.
 M|18|What did Ade need in order to practise graphic design well?|A laptop|A camera|A phone|An office|He had learnt different software and needed to practise.
 M|18|How did Mr Gideon warn Ade about having no laptop?|He said it was like pouring water into a basket|He said it was like planting on rock|He said it was like running without shoes|He said it was like singing to the deaf|Water leaks out of a basket, just as knowledge leaves without practice.
-M|18|How many laptop pictures did Mr Gideon show Ade?|Three|Two|Five|One|He moved through three pictures on his phone.
+E|18|How many laptop pictures did Mr Gideon show Ade?|Three|Two|Five|One|He moved through three pictures on his phone.
 M|18|What kind of laptop did Mr Gideon advise Ade to buy?|A used one|A new one|A borrowed one|The most expensive one|He said a used laptop could still be good.
 M|18|Which laptop did Ade decide to buy?|The ₦50,000 one|The ₦30,000 one|The ₦46,000 one|The ₦100,000 one|The cheaper one did not have some things he needed.
 M|18|Why did Ade leave his training for two months?|To earn money for a laptop|To rest from stress|To visit Jerry|To write an examination|He asked for permission so that he could work and save.
-M|19|At what time did Mrs Deji’s shop close each day?|7 p.m.|5 p.m.|9 p.m.|4 p.m.|After this time, Ade sold drinks on the street.
+E|19|At what time did Mrs Deji’s shop close each day?|7 p.m.|5 p.m.|9 p.m.|4 p.m.|After this time, Ade sold drinks on the street.
 M|19|On what condition did Mr Moses give Ade drinks to sell?|Ade should pay him back after selling|Ade should sell them in the shop|Ade should give him half the gain|Ade should sweep the shop|Ade paid for the drinks later and kept the gain.
-M|19|How much had Ade made from his own street business before the two months ended?|₦9,000|₦5,000|₦6,000|₦30,000|He told Mr Gideon that he had made ₦9,000.
-M|19|How much money did Mr Fredrick give Ade for the laptop?|₦5,000|₦6,000|₦9,000|₦10,000|He gave ₦5,000 and also promised to give Ade a design job.
-M|19|How much did Mr Gideon promise to add to Ade’s laptop money?|₦6,000|₦5,000|₦9,000|₦16,000|His gift would make the money complete.
+E|19|How much had Ade made from his own street business before the two months ended?|₦9,000|₦5,000|₦6,000|₦30,000|He told Mr Gideon that he had made ₦9,000.
+E|19|How much money did Mr Fredrick give Ade for the laptop?|₦5,000|₦6,000|₦9,000|₦10,000|He gave ₦5,000 and also promised to give Ade a design job.
+E|19|How much did Mr Gideon promise to add to Ade’s laptop money?|₦6,000|₦5,000|₦9,000|₦16,000|His gift would make the money complete.
 H|19|₦30,000, ₦9,000, ₦5,000 and ₦6,000 add up to what amount?|₦50,000, the price of the laptop|₦46,000, the amount on the receipt|₦39,000, the first total|₦60,000, more than he needed|This is Ade’s pay, his own sales and the two gifts.
 M|19|Why did Mr Fredrick find Ade’s street selling strange?|Ade was selling at night|Ade was selling too cheaply|Ade was selling alone|Ade was selling old drinks|Most people sell such things in the day.
 H|19|Why did Mr Gideon tell Ade not to change his mind about the ₦50,000 laptop?|Doubt would weaken his effort|The cheaper one was sold|He had already paid|Mrs Deji would be angry|He said Ade should let all his thoughts go towards what he had decided.
@@ -144,14 +144,14 @@ M|19|What other person did Ade plan to teach graphic design?|Simi|David|Amaka|Je
 M|19|How did Ade spend the night before his pay day?|Awake with joy|Crying|Selling drinks|Sleeping deeply|He could not sleep because he was thinking of his new laptop.
 M|20|How did David behave towards Ade?|He was rude and proud|He was kind and helpful|He was shy|He was afraid of him|He was never friendly when he came home.
 M|20|What did Ade ask David to lend him?|His phone|His laptop|His money|His shoes|Ade wanted to call Uncle Deji with it.
-M|20|On which day was Ade to collect his pay from Mrs Deji?|Friday|Monday|Saturday|Wednesday|The book calls it “a beautiful Friday”.
-M|20|At what time did Ade and Simi go to Mrs Deji’s office?|4 p.m.|7 p.m.|8 a.m.|12 noon|She had told Ade to come in the afternoon.
-M|20|On which floor was Mrs Deji’s office?|The second floor|The first floor|The ground floor|The third floor|It was on the second floor of a two-storey building.
+E|20|On which day was Ade to collect his pay from Mrs Deji?|Friday|Monday|Saturday|Wednesday|The book calls it “a beautiful Friday”.
+E|20|At what time did Ade and Simi go to Mrs Deji’s office?|4 p.m.|7 p.m.|8 a.m.|12 noon|She had told Ade to come in the afternoon.
+E|20|On which floor was Mrs Deji’s office?|The second floor|The first floor|The ground floor|The third floor|It was on the second floor of a two-storey building.
 M|20|What filled the bookshelf in Mrs Deji’s office?|Law books|Nursing books|Novels|School files|Her work as a lawyer explains this.
 M|20|What is Mrs Deji’s own first name?|Molara|Bunmi|Simi|Clara|The name plate on her desk read “Deji Molara”.
 M|20|What did Mrs Deji ask Ade and Simi to bring from her car?|A paper under the first carton|Three bags of rice|A black bag behind her own seat|A bottle of water|The paper was under the first carton of noodles.
-M|20|How many cartons of noodles were in Mrs Deji’s car?|Three|One|Five|Ten|They saw three cartons and some bags.
-M|20|Who picked up the receipt when it fell?|Simi|Ade|Mrs Deji|The secretary|It fell when Ade lifted the first carton, and Simi picked it up.
+E|20|How many cartons of noodles were in Mrs Deji’s car?|Three|One|Five|Ten|They saw three cartons and some bags.
+E|20|Who picked up the receipt when it fell?|Simi|Ade|Mrs Deji|The secretary|It fell when Ade lifted the first carton, and Simi picked it up.
 M|20|What amount was written on the receipt in Mrs Deji’s car?|₦46,000|₦30,000|₦50,000|₦16,000|Ade was asked to read it out.
 M|21|What had Mrs Deji done with Ade’s pay?|She bought foodstuffs with it|She gave it to David|She saved it for his school|She sent it to her husband|She added some money to it and bought food for the house.
 M|21|How did Simi feel when her mother spent Ade’s pay?|Shocked|Happy|Proud|Bored|She shouted “What? Mummy!” in surprise.

@@ -1,0 +1,237 @@
+# 1
+E|4|What place was the zoo trip replaced with when Ade’s father fell sick?|A hospital|A police station|Uncle Deji’s office|A church|They drove to the nearest hospital.
+E|4|Which relative of Ade helped to save his father on the road?|His uncle|His mother|His cousin|His grandfather|Uncle Deji held the steering and later drove the car.
+E|5|What was on the wall of the hospital waiting room?|A television|A large mirror|A family picture|A wall clock|It was on the wall next to them.
+E|5|What did Jerry say had happened to his pocket when he met Ade?|It was leaking|It was locked|It was too small|It was full of food|That was how he said he lost his money.
+E|5|What was Jerry to Ade in secondary school?|A friend|A teacher|A brother|A neighbour|He was one of the few friends Ade made.
+E|7|What contest did Jerry come to talk to Ade about?|The talent hunt|The football match|The spelling contest|The debate|He was afraid of taking part.
+E|8|What did Ade’s father do to his shirt before he sat down?|He opened two buttons|He changed it|He folded the sleeves|He washed it|He wanted to let in some air.
+E|9|In the father’s story, which man moved one block every day?|Ara|Agbara|The consultant|Jerry|Ara worked a little every day.
+E|9|In the father’s story, which man went to the gym?|Agbara|Ara|The contractor|Ade|He wanted to build his muscles first.
+E|10|In the father’s story, who was paid for the first job?|Ara|Agbara|Both men|Nobody|Ara finished on the tenth day, so he got his reward.
+E|10|How many boys listened to the story of Ara and Agbara at home?|Two|Three|Five|One|They were Ade and Jerry.
+E|10|Who asked Jerry if he was still scared?|Ade|Ade’s father|The judge|A neighbour|He asked it with a smile.
+M|5|Why did Ade not enjoy the television in the hospital?|He was too worried about his father|The sound was not working|He did not like the programme|The nurses had asked him to sleep|The fear in the room was too strong.
+M|7|What did Jerry do with his hand when he felt under pressure?|He ran it through his hair|He hit the table with it|He covered his eyes with it|He waved it at Ade|He sighed and passed his fingers through his hair.
+M|7|Jerry told Ade that he sounded like someone. Who did Ade say he sounded like?|His father|His teacher|His uncle|A poet he had read|Ade laughed and said it was just like his father.
+M|8|Why was Ade’s father not able to spend enough time with his wife?|He was always busy with work|She lived in another town|They had quarrelled|She was always travelling|He spent his youth working hard, and he was sorry about it.
+M|9|According to Picasso’s mother, what would he become if he was a soldier?|A general|A painter|A prisoner|A king|She believed that he would reach the top in anything he did.
+M|9|According to Picasso’s mother, what would he become if he was a monk?|The Pope|A general|A teacher|An artist|She meant that he would be the greatest in his work.
+M|10|What did Jerry say in support of Agbara?|He worked hard, yet he was not paid|He was cleverer than Ara|He should have gone to school|He should have slept more|Jerry felt that the consultant was not fair to him.
+M|10|What did Ade think the consultant should have done for Agbara?|Given him something small|Sent him to prison|Given him Ara’s money|Taken him to the gym|Ade felt that he should at least get a little payment.
+M|10|Why were Ade and Jerry surprised when the father said the story was not over?|They thought it had already ended|They had heard it before|They wanted to go and sleep|They did not like the story|They could not think of any other ending.
+M|4|What promise had Ade kept before the zoo trip?|To do well in his examination|To help his father at work|To stop seeing Jerry|To visit his uncle every week|His good result made his father proud.
+H|4|Ade says his father’s seizure “caught us off guard”. What does this mean?|They were not expecting it|They were guarding the car|They had seen it many times|They had planned for it|To be caught off guard is to be surprised.
+H|4|In the car, Ade asks himself, “Where do I start from?” What does this show?|He was confused and did not know what to do|He did not know the road to the zoo|He did not know which relative he should call first|He was trying to start the car|He was in shock and could not think well.
+H|5|Ade says his uncle’s face was “a study in fear”. What does he mean?|Fear was very clear on his face|His uncle was reading a book on fear|His uncle had learnt not to be afraid|His uncle was pretending to be afraid|Anyone who looked at him could see how afraid he was.
+H|5|Ade says everybody in the waiting room had “their own burden”. What is this burden?|Worry about a sick person|A heavy bag to carry|A large hospital bill|Work they had left at home|They were all waiting for news of their sick relatives.
+H|6|Ade says some public people cannot “walk their talk”. What does this mean?|They do not do what they say|They cannot walk for a long time|They talk while they are walking|They speak too quickly in public|They say good things in public but do bad things in secret.
+H|6|Ade says posterity will not forgive greedy people. What is “posterity”?|People who will live after us|People who are very poor|People who work in court|People who lived before us|He means our children and the generations after them.
+H|6|In Ade’s example, why does one athlete miss the medal?|He eats too much and cannot run well|He is not given any food to eat|He arrives late for the race|He helps another runner to win|He thinks of the food, not of his ability to run.
+H|6|What does Ade’s talk with Jerry about money tell us before the robbery in Chapter 5?|Jerry already loved money too much|Jerry was already a rich man|Jerry had already joined a gang|Jerry already hated Ade for his money|It is an early sign of the road he later takes.
+H|7|Ade calls pressure “a privilege”. Why?|It shows that people believe in you|It helps you to sleep better|It comes only to rich people|It makes other people fear you|People expect much from you because they trust your ability.
+H|7|Ade says we sometimes stop people from believing in us. Why do we do this, according to him?|We do not believe in ourselves|We do not like those people|We want to work alone|We want them to pay us more|We want to run away from the pressure.
+H|8|What is the danger of comparing your success only with your friends, according to Ade’s father?|Their failure may make you feel successful|They may become angry and leave you|You may have to pay their bills|They may copy all your work|If they fail, you may think you have done well when you have not.
+H|8|Ade’s father says failure “questions our determination”. What does he mean?|Failure tests how serious we are|Failure asks us for more money|Failure proves that we are weak|Failure comes only from bad planning|We show our seriousness when we get up and try again.
+H|9|Why does Ade’s father say small goals should not be ignored?|Simple daily steps lead to big results|Small goals bring quick money|Big goals are always a waste of time|Nobody notices people with big goals|He says no goal should be left because it looks too simple.
+H|9|Which saying best fits Agbara’s plan in the father’s story?|Procrastination is the thief of time|Birds of a feather flock together|Honesty is the best policy|A bird in the hand is worth two in the bush|He left the work until the ninth day.
+H|9|Which saying best fits Ara’s way of working?|Slow and steady wins the race|Look before you leap|Too many cooks spoil the broth|Out of sight, out of mind|He moved one block a day until he finished.
+H|10|Ade’s father says Agbara reached his goal “when it was no longer needed”. What is the lesson?|Doing the right thing late can be useless|Nobody needs strong people any longer|Goals change from one person to another|We should never work with a consultant|He arrived with the blocks, but the time had passed.
+H|10|What quality does Ara show when he leaves the second job for Agbara?|Kindness|Pride|Laziness|Fear|He wanted Agbara to earn something too.
+H|11|The second job paid more but had fewer blocks. What does this teach?|Prepared people may get better chances later|Heavy work never brings good money|We should refuse the first job we get|Contractors are kinder than consultants|Ara was ready when the better chance came.
+H|10|After the father’s talk, Jerry says he can “take the world”. Why is this sad when we finish the novel?|He later wastes his life in crime|He never took part in any contest|He forgot the story the next day|He died before he grew up|He had hope and good advice, but he ended up in prison.
+H|9|Which pair is correct in the story of Ara and Agbara?|Ara: discipline; Agbara: strength|Ara: strength; Agbara: discipline|Ara: money; Agbara: kindness|Ara: speed; Agbara: patience|One depended on daily effort, and the other on his power.
+# 2
+E|12|Who hugged Ade when his father died?|Uncle Deji|A nurse|Jerry|Simi|He held Ade tightly.
+E|12|What did Ade see being pushed past him in the hospital?|His father’s body|A food trolley|His uncle’s bag|An empty bed|It was covered and on its way to the morgue.
+E|12|Whom did Uncle Deji want to call from the hospital?|His wife|His son|The police|His doctor|Ade begged him not to call her yet.
+E|13|How many men came back home after the hospital?|Two|Three|One|Four|They were Ade and Uncle Deji.
+E|13|Who called Ade “Doctor” at home?|His father|His uncle|His teacher|His mother|He used the name to call Ade’s attention.
+E|13|What meal had just ended when Ade’s father called his “doctor”?|Breakfast|Lunch|Dinner|A party meal|He was still cleaning his mouth.
+E|14|What could the drummer not do?|See|Hear|Walk|Speak|He was blind.
+E|14|What did the drummer use to cover his eyes?|Dark glasses|A white cloth|His hands|A hat|They hid his eyes from Ade.
+E|14|What did Ade’s father own besides his job?|A car|A hospital|A farm|A company|He had a car but lived in a rented house.
+E|15|Who is the first child of Uncle Deji?|David|Simi|Ade|Jerry|He was older than Simi.
+E|15|Who is the daughter of Uncle Deji?|Simi|Amaka|Zani|Margret|She was a kind girl.
+E|15|In whose house did Ade live after his father died?|Uncle Deji’s|Jerry’s|Mr Fredrick’s|Mr Gideon’s|His father’s friends and his uncle agreed on it.
+M|12|Why did Ade not cry out when he saw his father’s body?|He tried, but no sound came|He did not want people to look|He did not know who it was|A nurse had covered his mouth|He wanted to scream and run, but his body did not obey him.
+M|12|What did other people in the hospital do after Ade lost his father?|They told him their own stories|They asked him to leave|They gave him some money|They took him to his house|They wanted to comfort him and his uncle.
+M|13|Who had already told visitors about the death when they came to Ade’s house?|The book does not say|Ade told them by phone|Uncle Deji told them on the road|The hospital sent them letters|Ade wondered how the news had travelled so fast.
+M|13|How did Ade’s father end the “Doctor” play about the licence?|He and Ade laughed|He became angry|He went back to sleep|He paid Ade some money|They both enjoyed their little drama.
+M|14|After the show, what did Ade beg his father to do?|To go and talk to the drummer|To buy him a drum|To take him home quickly|To give the drummer money|He said that the talk was worth it.
+M|14|Who whispered to Ade that the drummer was blind?|His father|The assistant|The drummer|Uncle Deji|The assistant had only said, “He can’t see that.”
+M|14|When did Ade learn how the drummer lost his sight?|Later on|On the stage|Before the show|While they shook hands|He found out after that day that it was an eye illness.
+M|14|Who decided that Ade should live with Uncle Deji?|Uncle Deji and some friends of Ade’s father|His teachers and some classmates from school|A judge and a lawyer in the town|Ade’s teachers and classmates|They held a short meeting when the visitors were leaving.
+M|15|What did Ade believe about his dream in spite of his fears?|He would reach it|It was only for rich boys|He should choose another|It had died with his father|He only did not know how hard it would be.
+H|12|Ade did not want his uncle to make the call because “then everything becomes true”. What was he doing?|Refusing to accept the death|Trying to save his uncle’s money|Hiding a secret from his aunt|Waiting for the doctor’s letter|He was not ready to believe that his father was dead.
+H|12|What does “the mortality of life” mean in Chapter 2?|The fact that all living things die|The fact that life is full of joy|The cost of staying in hospital|The rules that help us to live well|Ade thinks of it when he sees his father’s body.
+H|12|Ade says the father he “looked up to” was gone. What does “looked up to” mean?|Respected and admired|Searched for everywhere|Was shorter than|Was afraid of|He saw his father as a great example.
+H|12|Why does the writer make Uncle Deji walk slowly when he brings the news?|To show that the news is bad|To show that he has hurt his leg|To show that he is an old man|To show that the floor is wet|His slow steps prepare us for the death.
+H|13|Ade says death makes us leave everything that took our mind from “the care of our soul”. What is he thinking about?|What is really important in life|How to stay healthy for many years|Who will take his father’s car|How to become a religious leader|Death makes him see that many things we chase do not last.
+H|13|Ade’s father says the title “Doctor” comes after years of learning. What is he teaching Ade?|Success needs preparation|Titles are not useful at all|Doctors do not earn much money|Ade should choose a shorter course|You must first learn how to help people.
+H|13|What is sad about the “Doctor” memory when Ade remembers it?|His father will never see him become a doctor|He had refused to play with his father|His father did not want him to be a doctor|He could not remember the full story|He thinks of it on the day his father dies.
+H|14|Ade tells the drummer that the best dancers know when to leave the stage. What is he praising?|Knowing the right time to stop|Dancing better than other people|Leaving a show before it starts|Making the crowd wait outside|The drummer knew when to stop without being told.
+H|14|Why is the blind drummer important to the whole novel?|He gives Ade a reason to treat eyes|He becomes Ade’s teacher later|He takes care of Ade after the death|He gives evidence at the trial|His story makes Ade’s dream stronger.
+H|14|What do Ade’s father’s words about selling his car show?|His love for his son’s education|His hatred for driving|His need for a better car|His fear of losing his job|He was ready to walk so that Ade could learn.
+H|15|The book says help did not come within 30 minutes. How is this like the drummer’s story?|Both show the danger of delay|Both happened at a talent hunt|Both men were drummers|Both men were saved in the end|One lost his life, and the other lost his sight.
+H|15|Ade says his father’s death made “the cost” of his dream higher. What is this cost?|The pain and hard work he must go through|The price of medical books in Nigeria|The money his father owed people|The rent of his uncle’s house|He had to suffer more than he had planned for.
+H|15|What does the medical report at the end of Chapter 2 add to the story?|It explains the cause of the death|It tells us who killed Ade’s father|It shows Ade’s result in Biology|It gives the name of the hospital|It says that he could not get enough oxygen.
+H|12|“Thousands of questions rose in me” is an exaggeration. What is this device called?|Hyperbole|Simile|Irony|Euphemism|He did not count the questions. He means that they were very many.
+H|13|Which two people or groups made Ade feel alone on the evening his father died?|His dead father and visitors he did not know|His uncle and his best friend Jerry|His teachers and his classmates|His father’s boss and the workers in his company|The house was full, but most faces were strange to him.
+# 3
+E|16|Who was away at university when Ade came to live with his uncle?|David|Simi|Amaka|Mr Gideon|He had just been given admission.
+E|16|What is Uncle Deji’s work?|Business|Teaching|Farming|Driving|He was a businessman who travelled a lot.
+E|16|Who cooked for Ade on his first day in his uncle’s house?|Mrs Deji|Simi|A maid|David|Simi prepared his room.
+E|17|How many people were in Mr Gideon’s team, with Ade among them?|Seven|Three|Ten|Twelve|Ade says it was a team of seven.
+E|18|What is the name of the girl Ade met at the training?|Amaka|Simi|Margret|Clara|She loved design but wanted to be a nurse.
+E|18|What machine did Ade want to buy for his design work?|A laptop|A printer|A camera|A television|He could not practise without it.
+E|18|For how many months did Ade agree to work for Mrs Deji?|Two|Three|Six|Nine|She was to pay him at the end.
+E|19|What did Ade sell on the street at night?|Drinks|Bread|Oranges|Phones|He took them from Mrs Deji’s shop.
+E|19|Who is the kind man that Ade met while he sold drinks?|Mr Fredrick|Mr Nagoma|Mr Mike|Mr Dominic|He supported Ade’s plan to buy a laptop.
+E|20|Who went with Ade to Mrs Deji’s office?|Simi|David|Amaka|Mr Moses|They went to collect his pay.
+E|20|What food was in the cartons in Mrs Deji’s car?|Noodles|Biscuits|Milk|Fish|There were three cartons.
+E|22|When did Simi give Ade the letter?|At night|In the morning|At lunch time|After church|Everybody else was asleep.
+E|22|What was the letter from Mr Fredrick?|An invitation|A warning|A bill|A school report|He wanted Ade to visit him the next day.
+M|16|Why did Uncle Deji not want Ade to see him after the quarrel with his wife?|He was ashamed|He was sick|He was dressing up|He was hiding a gift|His wife had said that he paid only a small part of the fees.
+M|16|What did Uncle Deji do with Ade’s letter to the supermarket?|He put it in his pocket|He posted it|He burnt it|He gave it to his wife|He squeezed it into his jeans.
+M|17|Who was at home when Ade gave his answer about learning a skill?|Uncle Deji|Mrs Deji|Simi|David|Mrs Deji had gone out.
+M|17|What did Uncle Deji say when he heard Ade’s reasons for choosing a skill?|That it was smart of him|That he was too proud|That he should think again|That it would cost too much|He was impressed by Ade’s answer.
+M|18|Whose laptop did Ade sometimes practise with?|Amaka’s|Simi’s|Mr Gideon’s|David’s|He did not have his own.
+M|18|What did Amaka say about working as a graphic designer?|It was not her real career plan|It was the best job in the world|She would leave Nursing for it|She would open a shop with Ade|Her real love was Nursing.
+M|19|Why could Ade not sleep on the last night of his two months of work?|He was too happy|He was too hungry|He was afraid of thieves|He was angry with David|He was thinking of his new laptop.
+M|20|How did Mrs Deji’s secretary treat Ade and Simi?|She let them go in|She sent them away|She asked them to pay|She made them wait for hours|She knew Simi and pointed at the door.
+M|20|What joke did Simi make about the noodles in her mother’s car?|Her mother should buy a hundred more|Her mother should eat them all alone|Her mother should sell them at the shop|Her mother should give them to David|They all laughed at it before the bad news came.
+M|21|What had Uncle Deji written in a text that Mrs Deji once showed Ade?|She should be patient and care for him|She should send him out of the house|She should give him all his money|She should take him back to school|His business trip was not going well, and he needed her help.
+H|16|Mrs Deji “bossed everyone around”. What does this mean?|She told everybody what to do|She paid everybody’s salary|She made everybody laugh|She took everybody to her office|She acted like the master of the house.
+H|16|Ade calls his first evening in his uncle’s house “away from my harsh reality”. What was the harsh reality?|His father was dead|The house was too small|He did not like the food|Mrs Deji had been rude|The warm welcome helped him to forget for a short time.
+H|17|Ade says with a skill he can earn “without limitation”. What does he mean?|His income can keep growing|He can work without any rules|He will never need to work again|He can take money from anybody|A skilled person can always find more work.
+H|17|What does Ade’s choice of a skill instead of a quick job show?|He thinks about the future|He is afraid of hard work|He does not need any money|He does what his uncle wants|He chose what would help him for a long time.
+H|18|Ade says his story was “like a play with a faulty script”. What does he mean?|His life was not going as it should|He was acting in a school play|His uncle had written a bad letter|He had forgotten what to say|A bad script spoils a play, just as bad events spoilt his plans.
+H|18|A Yoruba saying compares character to smoke. Why is this a good picture?|Both will come out in the end|Both can keep us warm at night|Both are white in colour|Both can be bought and sold|You cannot hide smoke, and you cannot hide your real character.
+H|18|Mr Gideon says we do not jump from the first step to the last step of a ladder. What is he teaching?|Growth should be gradual|Ladders can be dangerous|Design work needs strong legs|People should stay where they are|He was advising Ade to start with what he could pay for.
+H|19|Mr Moses agrees to give Ade drinks if he will not disappoint him. What does he want?|To be sure that Ade will pay back|To see Ade find another job|To make Ade bring more customers|To have Ade work without pay|He was giving Ade drinks before payment.
+H|19|Mr Fredrick offers to use Ade’s design work even if it is not perfect. What does this show?|He wants to help Ade to learn|He does not know good design|He has no other designer in town|He wants to pay Ade very little|He gave him a chance to practise.
+H|20|David’s “Your Dad? Our Dad? Or My Dad?” is meant to|hurt Ade|help Ade to choose his words|make Uncle Deji laugh|teach Ade good English|He was telling Ade that he did not belong to the family.
+H|20|What is the effect of the laughter in Mrs Deji’s office before she talks about the receipt?|It makes the bad news more painful|It shows that Ade does not need money|It proves that the receipt is false|It makes the chapter a comedy|Ade was happy, and then his hope was broken at once.
+H|21|Mrs Deji tells Ade that the foodstuffs “are yours”. Why is this unfair?|He worked for a laptop, not for food|He did not like noodles at all|He had already bought some food|He was not living in her house|She spent his money without asking him.
+H|21|Ade says Mrs Deji knows the laws but her heart “broke them”. What does he mean?|A lawyer was treating him unjustly|She had been sent to prison before|She had lost a case in court|She had forgotten all she studied|She should protect people’s rights, but she took his.
+H|21|Ade was “controlled by the colour of the street lights”. What does this describe?|Selling drinks between cars at traffic lights|Painting lights for his design work|Sleeping when the street became dark|Buying drinks only when the light is green|Hawkers run to the cars when the light is red.
+H|21|Why did Uncle Deji do little to help Ade against his wife?|His business was failing and she was in charge|He had moved out of the house for good|He had told his wife to send Ade to another school|He had promised her money for a car|She was paying for the family while his own deal took his money.
+H|22|What does Simi’s joke “I thought you knew my job by now” tell us?|She enjoys helping Ade in secret|She works in Mr Fredrick’s office|She wants Ade to pay her|She is tired of helping him|She had been telling Mr Fredrick about Ade.
+H|22|Why is the end of Chapter 3 a turning point for Ade?|A new helper comes into his life|He finally gets his new laptop|Mrs Deji says sorry to him|He gets admission to study medicine|Mr Fredrick’s invitation brings back his hope.
+# 4
+E|23|What did Ade want to write in during his visit to Mr Fredrick?|A jotter|A newspaper|A laptop|A wall chart|He wanted to write down the lessons.
+E|23|Where was Mr Fredrick when Ade came to his house?|In the library|In the kitchen|In the garden|At his school|Ade waited for him in the sitting room.
+E|24|What did Ade see all over Mr Fredrick’s table?|Books|Plates|Clothes|Tools|Mr Fredrick loves to read.
+E|25|In the nurse example, which patient had a headache?|The one who could wait|The one who was bleeding|The nurse herself|The doctor’s son|The bleeding patient had to be treated first.
+E|26|What do we call goals that are specific, measurable, achievable, relevant and time-bound?|SMART goals|GREAT goals|QUICK goals|SAFE goals|Ade and Mr Fredrick talked about the word.
+E|27|What work did the man in Mr Fredrick’s picture do?|Hunting|Farming|Fishing|Teaching|His gun and wounds showed this.
+E|27|Who ruled the village in the story of the wolf?|A king|A chief judge|A soldier|A queen|He asked the hunters for help.
+E|28|Who killed the wolf in Mr Fredrick’s story?|The brave hunter|The king|The farmers|The villagers|He won on his second attempt.
+E|28|How did the villagers feel when the wolf was dead?|Happy|Angry|Afraid|Jealous|Peace came back, and they celebrated.
+E|29|What gift helped Ade after his visit to Mr Fredrick?|A phone|A laptop|A bicycle|A watch|It was a small Nokia phone.
+E|29|Who was at home on holiday on the day of the cocaine accusation?|David|Mr Gideon|Jerry|Margret|He was in the house when the bags were searched.
+E|30|What colour was the powder in Ade’s bag?|White|Brown|Yellow|Green|Some of it fell on the floor.
+M|23|How long did Ade wait before Mr Fredrick came out?|About 25 minutes|Two hours|Five minutes|One hour|The library door opened after about 25 minutes.
+M|23|What did Mr Fredrick’s photos at the airport suggest?|He had travelled by air|He worked as a pilot|He sold aeroplanes|He was afraid of flying|He stood beside the stairs of a plane.
+M|24|What did Mr Fredrick do after Ade fell at his door?|He helped him up and hugged him|He asked him to go back home|He laughed and walked away|He called the maid to clean the floor|He was pleased by what he saw as a greeting.
+M|24|What surprised Ade about the time on Mr Fredrick’s note?|It matched the time of their meeting|It was written in red ink|It had passed by two hours|It was the same time written in Simi’s book|Mr Fredrick had let him in at the exact time on the plan.
+M|26|Why did Ade and Mr Fredrick laugh when Ade read the sticky note aloud?|It had a time to talk to his wife|It had a drawing of a wolf|It was written in a strange language|It had Ade’s name spelt wrongly|The next hour was for his wife, who lived abroad.
+M|26|Why did Ade not read well at night, as he told Mr Fredrick?|He was too tired from work|He had no books to read|He did not like reading|David put off the light|He fell asleep with the book open.
+M|27|How much time was left when Mr Fredrick brought out the hunter’s picture?|About 30 minutes|About two hours|Five minutes|No time at all|He had planned the time for the meeting.
+M|29|What did Ade stop doing that made life with Mrs Deji easier?|Blaming her|Eating with her|Selling her drinks|Talking to Simi|He put his mind on what he could control.
+M|30|What was Uncle Deji doing when the powder was found in Ade’s bag?|Sitting at the dining table|Sleeping in his room|Washing the car|Travelling abroad|He jumped up when he heard the word “cocaine”.
+H|23|Ade took a jotter instead of his money bag to Mr Fredrick’s house. What does this show?|He came to learn|He did not trust Mr Fredrick|He wanted to sell books|He had lost his money|He was ready to write every good thing he heard.
+H|24|Mr Fredrick says we replace our culture with those of people who “find pride and value” in theirs. What is he criticising?|We do not respect our own culture enough|We do not travel to enough countries|We sell our clothes to foreigners|We speak too many languages at home|Others are proud of their culture, but we throw ours away.
+H|25|Mr Fredrick paid for his sticky notes, so he used them well. What general truth does this show?|We care more about what costs us something|Cheap things are better than costly ones|Writing on the wall is against the law|Children should not spend their own money|He did not want to waste his hard-earned money.
+H|26|Mr Fredrick says motivation “only gets you started”. What keeps you going, in his view?|Discipline|Money|Friends|Luck|Motivation is a feeling that goes away. Discipline continues the work.
+H|26|Ade wanted to read but hoped that Mrs Deji would change first. What was wrong with this plan?|It depended on another person|It needed too much money|It would take only one day|It was not his real dream|Mr Fredrick taught him to act on what he could control.
+H|26|What do the books that Simi brought home prove about Mr Fredrick?|He was helping Ade before they met properly|He wanted to sell his old books quickly|He did not like to keep books at home|He was paid to teach Ade every week|He had been sending them through Simi.
+H|27|Mr Fredrick says a minute that is used well is better than hours. Better than which hours?|Hours that are wasted|Hours of deep sleep|Hours spent at school|Hours of hard work|How we use time matters more than how much we have.
+H|27|Why was Mr Fredrick’s father’s worst day not the day he was sick or sad?|He believed that not learning was worse|He was never sick or sad in his life|He wanted his son to be a doctor|He did not remember those days|Even in bad times he could learn something.
+H|28|In the hunter’s story, “my reasons are bigger than the reality” means|his purpose was stronger than the danger|the wolf was smaller than he thought|he was telling lies to the king|he had many excuses for failing|He thought more about the people than about his pain.
+H|28|Why did the hunter not want to be pitied?|He wanted people to remember his victory|He did not like the food they gave him|He was richer than all the villagers|He was afraid of the king’s anger|Hunters who failed got only pity.
+H|28|How is Ade like the brave hunter in Mr Fredrick’s story?|He suffers, heals and then helps many people|He kills an animal that troubles his town|He serves a king in his father’s village|He leaves his village and never comes back|Ade’s pain later becomes a blessing to others.
+H|29|Mr Fredrick says, “In your hands, you have that power and time to create your story.” What is he telling Ade?|He is responsible for his own future|He should write a book about his uncle|He has too much free time at home|He should learn to work with his hands|Ade can decide what he will do with his life.
+H|29|The writer says the phone would be “a breakthrough” later. What is this an example of?|Foreshadowing|Flashback|Simile|Personification|It gives us a hint about the trial.
+H|29|Ade’s good days come just before the cocaine is found. What does the writer want us to feel?|Shock at the sudden change|Joy that he is leaving|Boredom with the story|Anger at Mr Fredrick|Things were improving, so the trouble hurts more.
+H|30|David named the powder quickly. Why should a reader be careful here?|It is a clue but not a proof|It proves that David is guilty|It shows that David is a doctor|It means that Ade sold it to him|The book never says who put it there.
+H|30|Mrs Deji stops the call to NDLEA. How can we explain this in two ways?|She pitied Ade, or she feared an investigation|She loved Ade, or she wanted to adopt him|She was asleep, or she did not hear|She had no phone, or the line was bad|The book gives her reason as pity, but a careful reader may doubt it.
+H|30|Ade felt worst when he looked at Uncle Deji. Why?|He was Ade’s only family, but he did not listen|He had put his hand on Ade to beat him|He had once promised to buy Ade a new house|He owed Ade the money for the laptop|Ade had nobody else to speak for him.
+# 5
+E|31|Who was Ade’s best teacher, in his own words, when he was sent out?|Life|Jerry|His father|Mr Gideon|Life taught him hard lessons.
+E|31|What was Ade looking for when he entered shops and hotels?|A job|His friend|A lost bag|A phone|He wanted to begin again.
+E|31|What kind of home did Ade sit in front of?|An orphanage|A school hostel|A hospital|A prison|It was the Pathfinder Orphanage.
+E|32|Who told Ade the story of how his parents met?|His father|His uncle|Mrs Deji|His mother|His father once told him the full story.
+E|32|Who gave Ade’s father a card at the orphanage?|Ade’s mother|An old guard|A nurse|Uncle Deji|She wanted him to visit more often.
+E|33|Who drove the car that took Ade to Jerry’s house?|Jerry|One of the guards|Ade|Dominic|Ade sat in front beside him.
+E|34|What did Jerry want Ade to become?|A robber|A farmer|A cook|A lawyer|He asked Ade to work with his gang.
+E|34|What kind of phone did Ade have?|A button phone|A touch-screen phone|A table phone|A new iPhone|He was shy to say it.
+E|35|What did Ade do after Jerry’s men let him go?|He ran away|He slept there|He called his uncle|He joined the gang|He ran until he came to a hotel.
+E|36|What time of day did Dominic come out of the hotel?|At night|In the morning|At noon|In the evening rush hour|Ade was hiding in the dark.
+E|36|How did Dominic leave the hotel?|In a car|On foot|On a motorcycle|In a bus|A car came to pick him up.
+M|31|What were Mr Nagoma and Mrs Bunmi to Ade on the day he was sent out?|People he had not met|Old friends of his father|His former teachers|His neighbours|He met them only after that day.
+M|32|What did Ade’s mother want his father to do for the orphanage?|Visit it more often|Work there as a guard|Build a new house for it|Take all the children home|She gave him a card and encouraged him.
+M|32|Why did Ade doubt that his parents had met at that exact orphanage?|He thought it could be another branch|The building was too ugly|The guard told him so|His father had never been there|He wondered if it was one of many homes with the same name.
+M|32|Until what time did Ade plan to walk when he left the orphanage?|Until he was tired or the sun set|Until he found his uncle’s house|Until he met Mr Fredrick again|Until the next morning|He had no place to go.
+M|32|How long had Ade and Jerry not seen each other before they met on the road?|Since the death of Ade’s father|Since the day before|Since primary school|Since Ade learnt graphic design|They had lost touch after his father died.
+M|33|What made Ade begin to trust Jerry in the car?|His kind eyes and their old friendship|The fine clothes that Jerry was wearing|The gun he was carrying|The address he wrote for him|He remembered the good times they had together.
+M|34|What was Mrs Deji’s missing item called when Ade told Jerry his story?|A bracelet|A necklace|A ring|A watch|It was called a necklace in Chapter 4. The book does not explain the change.
+M|34|What did Jerry’s men do when he compared a gun to a cutlass?|They laughed|They became quiet|They left the room|They shouted at him|They found his words funny.
+M|35|What did Jerry put on Ade’s shoulder to win him over?|His arm|A new jacket|A gun|A bag of money|Ade threw the arm off.
+M|36|Who did the two men at the hotel gate call “fools”?|The people they had tricked|The hotel guards|The people who owned the orphanage|The police officers|They laughed at the people who believed them.
+H|31|Ade “refused to let out” his tears on the street. What does this show?|He was trying to be strong|He was not really hurt|He wanted people to laugh|He had an eye problem|He wanted to cry, but he held it back.
+H|31|“His decision was final.” Whose decision is Ade talking about?|Uncle Deji’s|Mr Fredrick’s|Jerry’s|David’s|His uncle had decided that he must leave.
+H|31|Some people refused Ade a job with words they had “said to a hundred others”. What does this mean?|They were not really thinking about him|They had a hundred workers already|They would call him after a hundred days|They had written the words in a book|They said it without much care because many people ask for work.
+H|32|Ade’s father says the inside of a building shows if it is “worth buying”. What is he saying about people?|Judge them by their character|Choose only those who are rich|Never marry a beautiful person|Do not enter a stranger’s house|Beauty attracts us, but character tells us a person’s worth.
+H|32|Ade says he would not blame anybody for his trouble. What does he do instead?|He learns from what happened|He plans to punish his aunt|He prays for his uncle to fail|He decides to forget his dream|He wanted to take every lesson from his pain.
+H|32|What joins “the process” and “the purpose” in Ade’s thinking at the orphanage?|Determination|Money|Friendship|Luck|He says determination is the bridge between his suffering and his future.
+H|32|Why does Ade think it would be a “waste” if his children suffer as he did?|His pain should make life better for them|His children will not have a good school|He did not want to have any children|He had wasted his father’s money|He wanted his struggle to end with him.
+H|33|Jerry was “hiding his smile” when he heard Ade’s story. What does this warn us about?|He was not a true friend at that moment|He had just heard a funny story|He was happy to see Ade alive|He did not want to show his teeth|He showed pity on his face, but it was not real.
+H|34|Jerry calls himself and Ade “one family”. Why does he say so?|He sees both of them as criminals|He wants to marry Ade’s cousin|They have the same surname|They were born on the same day|He puts a cocaine dealer and a robber together.
+H|34|Ade asks, “Is this you, Jerry?” What does this question show?|He cannot believe how his friend has changed|He does not remember his friend’s face|He thinks he is in the wrong house|He wants Jerry to show his ID card|He knew Jerry as a boy from a good home.
+H|34|What does Ade’s “I have no interest in your job” show, when he had no home and no money?|He would not do wrong to escape poverty|He was waiting for a better paid crime|He did not know what a robber does|He had a secret plan to call the police|He needed help badly, yet he said no.
+H|35|Jerry says Ade is “already being called” a criminal. What weak argument is this?|Since people think it, he should do it|Since he is poor, he should beg|Since he is clever, he should teach|Since he is young, he should play|A false name is not a reason to become that thing.
+H|35|In Jerry’s house, Ade feels that his life is at the mercy of a “cold soul”. Who is the cold soul?|The man with the gun|Uncle Deji|The ghost of his father|The driver outside|One of Jerry’s men stood behind him.
+H|35|Ade describes Jerry’s “Let him go” as a lifeline. What does this mean?|The words saved his life|The words were written on a line|Jerry threw him a rope|Jerry gave him a phone line|A lifeline is something that saves a person in danger.
+H|36|What is ironic about Ade choosing the hotel gate as a safe place?|He is close to a killer|It is his uncle’s hotel|The police are waiting there|The gate is made of gold|He ran from robbers and then heard a murderer talking.
+H|36|Dominic says he “perfected” his part. What does this suggest about the killing?|It was carefully planned|It was an accident|It was done in anger|It was done by the driver|Each person had a part to play.
+H|36|Why does the writer let Ade fall asleep without checking his phone?|To keep the recording as a surprise for us|To show that he did not know how to use a phone|To show that the phone was already spoilt|To let Jerry find the phone first|We find out about the recording only at the trial.
+H|35|Which lesson does Ade’s escape from Jerry’s house teach?|Say no to evil even when you are in need|Always travel with a strong friend|Never eat in another person’s house|Do not walk on the road in the evening|He had nothing, but he refused easy money from crime.
+# 6
+E|37|Who found Ade sleeping at the hotel gate?|Mr Nagoma|Mrs Bunmi|Dominic|Zani|He came to him in the morning.
+E|37|What was the condition of Mr Nagoma’s shoes?|Old|New|Missing|Golden|They were almost worn out.
+E|37|What did Mr Nagoma tell Ade to wash?|His face|The cars|The plates|His clothes|There was a small tap beside the office.
+E|37|What did Mr Nagoma bring out for Ade to sit on?|A bench|A mat|A car seat|A box|He also gave him a bottle of water.
+E|38|What did Ade and Mr Nagoma do when they said their names?|They shook hands|They quarrelled|They ran|They danced|They were happy to meet each other.
+E|39|What food did the woman bring to the hotel in the morning?|Akara|Yam|Moi moi|Rice|Mr Nagoma ate it with bread.
+E|39|What did Mr Nagoma do when somebody knocked during his talk with Ade?|He opened the gate|He hid himself|He called the police|He shouted at Ade|It was the woman who sold akara.
+E|39|What animals did Mr Nagoma keep for business?|Chickens|Goats|Cows|Fish|He had about 1,500 of them.
+E|40|What did Mr Nagoma do to show that he loved Ade’s greeting?|He hugged him|He laughed at him|He paid him|He slept|He said we should value our culture.
+E|40|Whom did Mr Nagoma drive?|Mrs Bunmi|Ade|Dominic|Barrister Jide|She was the owner of the hotel.
+E|40|What did Ade want to attend with Mr Nagoma?|A trial|A wedding|A burial|A party|It was Mrs Bunmi’s court case.
+M|37|How did Mr Nagoma know that Ade had been there all night?|He saw him in deep sleep|Zani had told him|Ade left him a note|He had let him in himself|He said Ade slept deeply through the night.
+M|37|How did Ade answer when he was first asked who he was?|He spoke with fear and stopped|He shouted his full name|He gave a false name|He showed his ID card|He did not know what the man wanted to hear.
+M|37|Where was Mr Nagoma’s office in the hotel?|Beside the gate|On the top floor|Behind the kitchen|In the garage|It was joined to the fence, close to the gate.
+M|38|What made Ade and Mr Nagoma laugh when they met?|The meaning of his name|A joke about the police|A story about Jerry|The size of the torch|Mr Nagoma told him that his name means “tenth child”.
+M|38|What brought tears to Ade’s eyes as he told Mr Nagoma his story?|How his uncle sent him out|How he passed WAEC|How he met Amaka|How he learnt design|It was a very painful memory.
+M|39|Why did Mr Nagoma say they could not see the hotel manager?|The manager was away|The manager was in court|The manager did not like strangers|The manager was asleep|So Mr Nagoma took care of Ade himself.
+M|39|How did the akara seller apologise for coming late?|She brought what Mr Nagoma liked|She gave him free bread|She promised to come earlier|She asked Ade to forgive her|She said she had brought his favourite to make up for it.
+M|40|Why was the hotel quiet when Ade arrived?|The trial was causing trouble for it|It was closed for repairs|The guests had moved to another town|The guests were all asleep|There were threats, and things were hard for the hotel.
+M|40|What changed Mr Nagoma’s way of thinking about life?|Mrs Bunmi’s guidance|A book by John Lennon|His father’s money|A course in the university|He said she changed his mindset.
+H|37|Mr Nagoma’s “relief” on hearing that Ade was an orphan tells us that|he had feared that Ade was a criminal|he was happy that Ade’s parents died|he was looking for a child to adopt|he wanted Ade to pay for the night|He first questioned him closely because he was a stranger.
+H|37|Ade drank like a man who had crossed a desert. What does this simile show?|How thirsty and tired he was|How far the hotel was from home|How much he disliked the water|How hot the water in the bottle was|He had run a long way the night before.
+H|38|Mr Nagoma wants people to heal and do good “for goodness’ sake”. What kind of good deed is this?|One done without looking for a reward|One done only for family members|One done so that people will talk|One done in order to go to heaven quickly|We should do good because it is right.
+H|38|“We didn’t meet by coincidence.” What does Mr Nagoma believe?|Their meeting had a purpose|Their meeting was a mistake|They had met in the past|They would never meet again|He feels that God or fate brought them together.
+H|38|How does Mr Nagoma’s belief about their meeting come true later in the novel?|Ade saves the woman he works for|Ade takes over his poultry|Ade becomes the hotel manager|Ade marries his daughter|Ade’s recording sets Mrs Bunmi free.
+H|38|“Pain builds us” is closest in meaning to which other lesson in the novel?|Mr Fredrick’s teaching on scars|Jerry’s talk about fruit trees|David’s question about his dad|Dominic’s talk in the car|Both say that suffering can make us stronger.
+H|38|Ade thinks it is strange that a gateman is so welcoming. What does this show about Ade at that time?|He also judged by position|He hated all gatemen|He had never seen a gate|He wanted the man’s job|He had fixed ideas about what gatemen are like.
+H|39|Mr Nagoma calls history makers people who “pay the price”. What does paying the price mean here?|Accepting hardship to reach a goal|Buying things at a high cost|Giving money to people in power|Paying a fine in court|They suffer so that people after them will not.
+H|39|Mr Nagoma praises Ade for not making excuses. What excuse could Ade have made?|That his parents were dead|That he had too much money|That he did not like hospitals|That his hotel was too far|Many people in his place would give up their dream.
+H|39|Mr Nagoma says Mrs Bunmi is “a leader, not a boss”. What is the difference?|A leader inspires, but a boss only gives orders|A leader is rich, but a boss is poor|A leader is a woman, but a boss is a man|A leader works alone, but a boss has workers|She helps people to become better.
+H|39|What does Mr Nagoma’s voice becoming low when he speaks of the manager suggest?|The matter is sad and serious|He is hiding from the akara seller|He has lost his voice|He is about to sleep|He goes on to talk about the trouble at the hotel.
+H|40|Mr Nagoma says, “I know she’s got to get out of that place.” What does he believe about Mrs Bunmi?|She is innocent|She will run away|She is very sick|She has paid the judge|He says her soul does not belong in prison.
+H|40|Why does the writer make Mr Nagoma eat and laugh while he talks about his wealth?|To show that he is humble and natural|To show that he tells lies|To show that he wants Ade to pay him|To show that he is not hungry|He does not act like a proud rich man.
+H|40|Mrs Bunmi says she can give his children cars, but they will not “inherit” them from him. What does she want him to have?|Something of his own to leave behind|A new car for each of his children|A better house close to the hotel|More time to drive her around|This pushed him to start his own business.
+H|40|What is the best evidence that Mr Nagoma took Mrs Bunmi’s advice?|His poultry and water factory|His worn-out shoes|His job at the gate|The old torch in his right hand|He built businesses of his own.
+H|38|Which pair is correct for the names in Chapter 6?|Nagoma: tenth child; Maikasua: market day|Nagoma: market day; Maikasua: tenth child|Nagoma: first child; Maikasua: Friday|Nagoma: farmer; Maikasua: driver|Nagoma is his own name, and Maikasua is his father’s name.
