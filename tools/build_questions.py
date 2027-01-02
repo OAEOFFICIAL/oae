@@ -347,7 +347,15 @@ def from_files():
         index['papers'].append({'exam': exam, 'subject': sid, 'year': y, 'file': name, 'count': len(qs), 'theory': len(th)})
     return index
 
+CHECKED = set()
 def finish(index):
+    # Some small subjects have 10 basic questions with one 'year' each, 2019 down to 2010. Nobody has checked them against real papers,
+    # so the year is left off until somebody does. Nothing changes in the Google Sheet. Add a subject to CHECKED when its years are confirmed.
+    for sid, s in index['subjects'].items():
+        if s['count'] == 10 and len(s['years']) == 10 and sid not in CHECKED:
+            path = f'{OUT}/{sid}.json'; data = json.load(open(path, encoding='utf-8'))
+            for c in data['questions']: c.pop('year', None)
+            s['years'] = []; write(path, data)
     # The ScoreForge app uses 'v' to know which subjects changed
     for sid, s in index['subjects'].items(): s['v'] = hashlib.md5(open(f'{OUT}/{sid}.json', 'rb').read()).hexdigest()[:10]
     banks = {sid: json.load(open(f'{OUT}/{sid}.json', encoding='utf-8'))['questions'] for sid in index['subjects']}

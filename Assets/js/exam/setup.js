@@ -16,6 +16,8 @@
   // OAE's own practice questions, from the study notes. They are kept apart from the past questions.
   const ours = index.oae || {}, num = n => n.toLocaleString('en');
   const KINDS = { past: 'Past questions', oae: 'OAE practice questions', both: 'Both together' };
+  // Without a confirmed exam year we do not call a question a past question
+  const pastName = id => subs[id].years.length ? KINDS.past : 'Other practice questions';
   const size = (id, kind) => (kind === 'oae' ? 0 : kind === 'past' ? subs[id].past : subs[id].count) + (kind === 'past' || !ours[id] ? 0 : ours[id].count);
   const opt = (v, t, on) => `<option value="${v}"${on ? ' selected' : ''}>${t}</option>`;
 
@@ -59,14 +61,14 @@
   function fillKind(first) {
     const id = v('subject'), has = !!ours[id], ask = first && P.get('kind');
     const pick = has && KINDS[ask] ? ask : first && (P.get('topic') || P.get('year')) ? 'past' : !has || (id !== 'english' && subs[id].past >= 40) ? 'past' : 'both';
-    f.elements.kind.innerHTML = Object.entries(KINDS).filter(([k]) => has || k === 'past').map(([k, t]) => opt(k, `${t} (${num(size(id, k))})`, k === pick)).join('');
+    f.elements.kind.innerHTML = Object.entries(KINDS).filter(([k]) => has || k === 'past').map(([k, t]) => opt(k, `${k === 'past' ? pastName(id) : t} (${num(size(id, k))})`, k === pick)).join('');
     app.querySelector('.kinds').hidden = !has; app.querySelector('.kinds').style.display = has ? 'block' : 'none';
   }
   function fillTopic(first) {
     const id = v('subject'), kind = v('kind'), s = { ...subs[id], count: size(id, kind) }, keep = first ? { topic: P.get('topic'), year: P.get('year') } : {};
     const line = ([t, n]) => opt(C.esc(t), `${C.esc(t)} (${n})`, t === keep.topic), group = (t, rows) => rows.length ? `<optgroup label="${t}">${rows.map(line).join('')}</optgroup>` : '';
     const mine = kind !== 'past' && ours[id] ? ours[id].topics : [], past = kind === 'oae' ? [] : Object.entries(s.topics);
-    f.elements.topic.innerHTML = opt('', 'All topics') + (mine.length ? group('Past questions', past) + group('OAE practice questions', mine.filter(t => !t[2])) + group('OAE practice: the basics', mine.filter(t => t[2])) : past.map(line).join(''));
+    f.elements.topic.innerHTML = opt('', 'All topics') + (mine.length ? group(pastName(id), past) + group('OAE practice questions', mine.filter(t => !t[2])) + group('OAE practice: the basics', mine.filter(t => t[2])) : past.map(line).join(''));
     f.elements.year.disabled = kind === 'oae';
     f.elements.year.innerHTML = opt('', 'All years') + (kind === 'oae' ? [] : s.years).map(y => opt(y, y, String(y) === keep.year)).join('');
     const full = v('subject') === 'english' ? 60 : 40;
