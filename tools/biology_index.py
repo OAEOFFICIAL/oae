@@ -1,0 +1,27 @@
+"""The Biology notes home page: every topic, and the ones that are ready.
+To open a topic, write its page name beside it: ('The cell', 'the-cell')."""
+import os, maths_index
+# (id, stage, who it is for, [(group, [topic or (topic, page name)])])
+STAGES = [
+ ('start', 'Starting Biology', 'For primary and junior secondary pupils, or for anybody who wants to start again from zero.', [('', ['Living and non-living things', 'Parts of a plant', 'The human body', 'The five senses', 'Food and staying healthy', 'Animals and where they live', 'Air, water and soil', 'Common sicknesses and hygiene', 'Growing up', 'The microscope and how scientists work'])]),
+ ('jamb', 'JAMB, WAEC and NECO', 'The five parts of the 2027 JAMB syllabus, and the WAEC and NECO topics that go with them.', [
+  ('Part A: Cells and the variety of organisms', ['Living things and levels of organisation', 'The cell', 'Movement in and out of cells', 'Monera, Protista and Fungi', 'The plant kingdom', 'Invertebrate animals', 'Vertebrate animals', 'Adaptation and behaviour']),
+  ('Part B: Form and functions', ['Inside a flowering plant', 'Photosynthesis and plant minerals', 'Food, food tests and balanced diet', 'Teeth and digestion', 'Transport in plants', 'Blood and the heart', 'Respiration and breathing', 'Excretion and the kidney', 'Skeleton, joints and movement', 'Plant growth and movement', 'Asexual reproduction', 'Flowers and pollination', 'Fruits, seeds and germination', 'Human reproduction', 'Nerves and reflexes', 'The sense organs', 'Hormones and homeostasis']),
+  ('Part C: Ecology', ['Ecosystems and ecological factors', 'Relationships, food chains and energy', 'Carbon, water and nitrogen cycles', 'Habitats and Nigerian biomes', 'Population and succession', 'Soil', 'Diseases and public health', 'Pollution and conservation']),
+  ('Part D: Heredity and variations', ['Cell division', 'Variation and blood groups', 'Heredity', 'DNA and biotechnology']),
+  ('Part E: Evolution', ['Theories of evolution', 'Evidence of evolution'])]),
+ ('university', 'University: 100 and 200 level', 'For Biology, Microbiology, Biochemistry, Medicine, Nursing, Pharmacy and Agriculture.', [
+  ('100 level', ['The chemistry of life', 'Cell structure in depth', 'Genetics from Mendel to DNA', 'Plant form and diversity', 'Animal form and diversity', 'Ecology and evolution']),
+  ('200 level', ['Proteins and enzymes', 'Cell respiration in depth', 'Molecular biology', 'Microbiology', 'General physiology', 'Seedless plants', 'Invertebrate zoology', 'Vertebrate zoology', 'Biological techniques'])]),
+ ('degree', 'University: 300 and 400 level', 'For students who are completing a degree in the life sciences.', [('', ['Advanced genetics', 'Developmental biology', 'Immunology', 'Parasitology', 'Entomology', 'Plant physiology', 'Animal physiology', 'Plant taxonomy', 'Population and community ecology', 'Evolutionary biology', 'Biotechnology and genetic engineering', 'Biostatistics', 'Bioinformatics', 'Conservation biology'])]),
+ ('phd', 'Masters and PhD', 'The big fields where biologists do research today.', [('', ['Genomics', 'Structural biology', 'Virology', 'Cancer biology', 'Neurobiology', 'Stem cells and regeneration', 'Epidemiology', 'Population genetics', 'Systems and computational biology', 'Synthetic biology', 'Plant breeding and food security', 'Climate change and biodiversity'])])]
+def slug(t): return t.lower().replace(',', '').replace(' ', '-')
+# a topic opens by itself when its file is in tools/notes/biology
+STAGES = [(i, n, w, [(g, [(t, slug(t)) if os.path.exists(f'tools/notes/biology/{slug(t)}.py') else t for t in l]) for g, l in G]) for i, n, w, G in STAGES]
+TXT = {'sub': 'biology', 'name': 'Biology', 'log': 'biology', 'ex': 'theory answers',
+ 'lead': 'The science of everything that lives, from one small cell to a whole forest. {n} topics are ready, and we are writing the others step by step. Each note has drawings, theory answers and questions in three steps: <b>Easy, Medium and Hard</b>.',
+ 'how': '<p>The school topics follow the JAMB syllabus, and the WAEC syllabus for Nigeria. The university topics follow the kind of courses that Nigerian universities teach in the life sciences.</p><p>Biology is still growing. Scientists find thousands of new species every year, and nobody knows the full number. So the last step of this ladder shows you the big fields of research, and behind each one there is a whole life of work.</p>',
+ 'use': '<li><div><b class="q">Read a little, every day.</b>Biology has many names. Ten new words a day are better than a hundred in one night.</div></li><li><div><b class="q">Draw it.</b>Close the page, and draw the diagram with its labels. Then open it and compare. WAEC and NECO give marks for drawings.</div></li><li><div><b class="q">Ask "why?"</b>Each part has a shape because of its work. If you know the reason, you will not forget the name.</div></li><li><div><b class="q">Climb the three levels.</b>Finish Easy before Medium, and Medium before Hard.</div></li><li><div><b class="q">Look around you.</b>The lizard on the wall and the mango tree outside are your laboratory.</div></li>',
+ 'title': 'Biology notes for JAMB, WAEC, NECO and university, with Easy, Medium and Hard questions',
+ 'desc': 'Free Biology notes in very simple English for JAMB, WAEC and NECO, with labelled drawings, theory answers and questions in three levels.'}
+def make(build, live, write): maths_index.make(build, live, write, STAGES, TXT)

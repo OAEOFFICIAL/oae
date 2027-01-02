@@ -5,9 +5,10 @@ In the text, {words} are the subject (green), [words] are the verb (yellow) and 
 import base64, importlib, json, re, sys
 _here = sys.path.pop(0); import fractions, statistics; sys.path.insert(0, _here)  # Python's own fractions, not tools/fractions.py
 from shell import page, write, e
-sys.path[:0] = ['tools/notes', 'tools/notes/maths']
+sys.path[:0] = ['tools/notes', 'tools/notes/maths', 'tools/notes/biology']
 LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants', 'angles-polygons-and-circles', 'mensuration', 'loci', 'coordinate-geometry', 'trigonometry', 'counting-and-place-value', 'the-four-operations', 'factors-multiples-and-primes', 'differentiation', 'uses-of-differentiation', 'integration', 'charts-and-tables', 'mean-median-and-mode', 'range-variance-and-standard-deviation', 'permutation-and-combination', 'probability', 'fractions-from-zero', 'decimals-from-zero', 'money-and-change', 'telling-the-time', 'length-weight-and-capacity', 'shapes-and-symmetry', 'perimeter-and-area-from-zero', 'pictures-and-simple-charts', 'word-problems', 'directed-numbers', 'estimating-and-rounding', 'ratio-rate-and-percentage-from-zero', 'simple-interest-discount-and-bills', 'algebra-from-zero', 'simple-equations', 'word-problems-that-become-equations', 'graphs-of-straight-lines', 'angles-and-plane-shapes', 'construction-with-ruler-and-compasses', 'solid-shapes', 'pythagoras-from-zero', 'base-two', 'collecting-data', 'chance', 'logic-and-truth-tables', 'functions', 'rational-functions-and-partial-fractions', 'the-binomial-theorem', 'sequences-series-and-recurrence', 'linear-transformations', 'compound-and-multiple-angles', 'trigonometric-equations', 'circles-and-parabolas', 'more-differentiation', 'more-integration', 'correlation', 'binomial-and-poisson-distributions', 'vectors', 'forces-and-friction', 'motion-momentum-and-projectiles']
 LIVE_MATHS = [x for x in LIVE_MATHS if __import__('os').path.exists(f'tools/notes/maths/{x}.py')]
+LIVE_BIO = sorted(x[:-3] for x in __import__('os').listdir('tools/notes/biology') if x.endswith('.py') and x != 'biokit.py')
 LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation', 'nouns-pronouns-and-articles', 'adjectives-adverbs-and-conjunctions', 'verbs-and-voice', 'clauses-and-sentences', 'figures-of-speech', 'essay-writing', 'letters-and-speeches', 'summary-writing', 'word-building', 'common-mistakes', 'intonation', 'reading-from-zero', 'first-sentences', 'jamb-english-guide']
 MATH = False  # True while a mathematics page is being built
 SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞', 'int': '<span class="ig">∫</span>', 'sum': 'Σ', 'sigma': 'σ', 'delta': 'δ', 'mu': 'μ', 'lambda': 'λ', 'phi': 'φ', 'and': '∧', 'or': '∨', 'then': '⇒', 'iff': '⇔', 'circ': '∘', 'ln': 'ln', 'sec': 'sec', 'cosec': 'cosec', 'cot': 'cot', 'R': 'ℝ', 'Z': 'ℤ'}
@@ -162,17 +163,17 @@ def body(N):
 <div class="quiz" id="test"><div class="w"><h2>Now test yourself</h2><p>OAE wrote these {f'{len(PS)} passages and ' if PS else ''}{len(N.QUIZ)} questions{getattr(N, 'STYLE', ' in the JAMB style')}. They are not past {'passages' if PS else 'questions'}.</p>{lv}{'<div class="read"><div class="pass" id="ps" tabindex="-1"></div>' if PS else ''}<div id="q"><p class="n" id="qn"></p><h3 id="qt" tabindex="-1"></h3><div class="o" id="qo"></div><p class="why" id="qy" aria-live="polite"></p><button class="go" id="next" type="button" hidden>Next question</button></div>{'</div>' if PS else ''}</div></div>
 <div class="w end"><button type="button" class="done" id="done" data-s="{N.OLD}" data-k="{S[2]}">Mark as read</button>{getattr(N, "NEXT", "")}<a href="/quizzes/study-notes/{S[0]}/">All {S[1]} topics</a><a href="/quizzes/practice/?subject={S[0]}">Practise {S[3]}</a></div></main>
 <script type="application/json" id="qdata">{js([(ip(a), [ip(x) for x in b], c, m(d), *r) for a, b, c, d, *r in N.QUIZ])}</script>{f'<script type="application/json" id="pdata">{js([(t, [gaps(x) for x in l]) for t, l in PS])}</script>' if PS else ''}{N.SCRIPT}'''
-SUBJECTS = {'english': ('english', 'English', 'oaeEnglishRead', 'Use of English'), 'mathematics': ('mathematics', 'Mathematics', 'oaeMathsRead', 'Mathematics')}
+SUBJECTS = {'english': ('english', 'English', 'oaeEnglishRead', 'Use of English'), 'mathematics': ('mathematics', 'Mathematics', 'oaeMathsRead', 'Mathematics'), 'biology': ('biology', 'Biology', 'oaeBiologyRead', 'Biology')}
 SUB = SUBJECTS['english']
 def build(name, subject='english'):
-    global SUB, MATH; SUB = SUBJECTS[subject]; MATH = subject == 'mathematics'
+    global SUB, MATH; SUB = SUBJECTS[subject]; MATH = subject != 'english'
     N = importlib.import_module(name)
     if subject == 'english': import hard; hard.add(name, N)
     ids = re.findall(r'\bid="?([\w-]+)', re.sub(r'<script.*?</script>', '', (b := body(N)), flags=re.S)); assert len(ids) == len(set(ids)), ('the same id twice', [x for x in ids if ids.count(x) > 1])
     r = N, page(N.TITLE, N.DESC, f'/quizzes/study-notes/{subject}/{name}/', b, ['note'], ['note']); MATH = False; SUB = SUBJECTS['english']; return r
 if __name__ == '__main__':
     if len(sys.argv) > 2:
-        N, h = build(sys.argv[1], 'mathematics' if sys.argv[1] in LIVE_MATHS else 'english'); rd = lambda f: open(f, encoding='utf-8').read()
+        N, h = build(sys.argv[1], 'mathematics' if sys.argv[1] in LIVE_MATHS else 'biology' if sys.argv[1] in LIVE_BIO else 'english'); rd = lambda f: open(f, encoding='utf-8').read()
         font = 'data:font/woff2;base64,' + base64.b64encode(open('Assets/fonts/archivo-latin.woff2', 'rb').read()).decode()
         h = re.sub(r'<header class="bar">.*?</header>|<footer.*?</footer>|<link [^>]*>|<a class="skip".*?</a>|<p class="from">.*?</p>', '', h, flags=re.S)
         h = re.sub(r'<a href="/quizzes[^>]*>.*?</a>', '', h)
@@ -180,6 +181,7 @@ if __name__ == '__main__':
         write(sys.argv[2], h)
     else:
         import maths_index; maths_index.make(build, LIVE_MATHS, write)
+        import biology_index; biology_index.make(build, LIVE_BIO, write)
         F = 'quizzes/study-notes/english/index.html'; h = open(F, encoding='utf-8').read()
         for n in LIVE:
             N, out = build(n); u = f'/quizzes/study-notes/english/{n}/'; write(u[1:] + 'index.html', out); print(n)

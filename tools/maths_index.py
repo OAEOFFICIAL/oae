@@ -25,7 +25,14 @@ STAGES = [
   ('Analysis', ['Advanced measure theory', 'Operator theory', 'Banach and Hilbert spaces', 'Harmonic analysis', 'Distributions and Sobolev spaces', 'Fixed point theory', 'Several complex variables', 'Dynamical systems and ergodic theory']),
   ('Geometry and topology', ['Algebraic topology', 'Differential topology', 'Riemannian geometry', 'Lie groups and Lie algebras', 'Algebraic geometry']),
   ('Applied and computational', ['Theory of partial differential equations', 'Numerical methods for differential equations', 'Control and optimal transport', 'Measure-theoretic probability', 'Stochastic calculus and finance', 'Mathematical biology', 'Coding theory and cryptography', 'Mathematics of machine learning'])])]
-def make(build, live, write):
+TXT = {'sub': 'mathematics', 'name': 'Mathematics', 'log': 'maths', 'ex': 'worked examples',
+ 'lead': 'A ladder from counting 1, 2, 3 up to PhD level. {n} topics are ready, and we are writing the others step by step. Each note has worked examples and questions in three steps: <b>Easy, Medium and Hard</b>.',
+ 'how': '''<p>The school topics follow the Nigerian curriculum and the JAMB and WAEC syllabuses. The university topics follow the courses that Nigerian universities teach.</p><p>And is this all the mathematics in the world? No. The list that mathematicians use for research has <b>63 main fields</b> and more than <b>6 000</b> smaller ones, and it is still growing. So the last step of this ladder shows you the big doors. Behind each door, there is a whole life of work.</p>''',
+ 'use': '''<li><div><b class="q">Read with a pen.</b>Mathematics enters through the hand. Write every example on paper.</div></li><li><div><b class="q">Cover the answer.</b>Try each example before you read the steps.</div></li><li><div><b class="q">Climb the three levels.</b>Finish Easy before Medium, and Medium before Hard.</div></li><li><div><b class="q">Keep a mistake book.</b>Write down every question you missed, and do it again after three days.</div></li>''',
+ 'title': 'Mathematics notes from beginner to PhD level, with Easy, Medium and Hard questions',
+ 'desc': 'Free Mathematics notes in very simple English, from counting to JAMB, WAEC and university level. Worked examples, drawings and questions in three levels.'}
+def make(build, live, write, STAGES=STAGES, X=TXT):
+    SUB = X['sub']
     n = tot = q = 0; h = nav = ''; seen = set()
     for id, name, who, groups in STAGES:
         g = ''; k = r = 0
@@ -35,21 +42,21 @@ def make(build, live, write):
                 k += 1; title, slug = x if isinstance(x, tuple) else (x, '')
                 if slug:
                     assert slug in live, slug; seen.add(slug)
-                    N, out = build(slug, 'mathematics'); write(f'quizzes/study-notes/mathematics/{slug}/index.html', out); print('maths', slug); c = sum(len(v) for v in N.LEVELS.values()); q += c; r += 1
-                    g += f'<li><a href="/quizzes/study-notes/mathematics/{slug}/"><b>{k}</b><span>{title}<small>{N.EX} worked examples and {c} questions</small></span></a></li>'
+                    N, out = build(slug, SUB); write(f'quizzes/study-notes/{SUB}/{slug}/index.html', out); print(X['log'], slug); c = sum(len(v) for v in N.LEVELS.values()); q += c; r += 1
+                    g += f'<li><a href="/quizzes/study-notes/{SUB}/{slug}/"><b>{k}</b><span>{title}<small>{N.EX} {X['ex']} and {c} questions</small></span></a></li>'
                 else: g += f'<li class="wait"><b>{k}</b><span>{title}</span></li>'
             g += '</ul>'
         tot += k; n += r; s = f'{r} of {k} ready' if r else f'{k} topics, coming'
         nav += f'<a href="#{id}"><b>{name}</b><small>{s}</small></a>'
         h += f'<section id="{id}"><details{" open" if r else ""}><summary><h2>{name}</h2><small>{s}</small></summary><p>{who}</p>{g}</details></section>'
     assert seen == set(live), set(live) - seen
-    body = f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/">Study notes</a></p><h1>Mathematics</h1><p class="lead">A ladder from counting 1, 2, 3 up to PhD level. {n} topics are ready, and we are writing the others step by step. Each note has worked examples and questions in three steps: <b>Easy, Medium and Hard</b>.</p></div></div>
-<div class="w"><section><h2>Where are you now?</h2><nav class="lad" aria-label="Stages">{nav}</nav></section>{h}<section><h2>How we chose these topics</h2><p>The school topics follow the Nigerian curriculum and the JAMB and WAEC syllabuses. The university topics follow the courses that Nigerian universities teach.</p><p>And is this all the mathematics in the world? No. The list that mathematicians use for research has <b>63 main fields</b> and more than <b>6 000</b> smaller ones, and it is still growing. So the last step of this ladder shows you the big doors. Behind each door, there is a whole life of work.</p></section>
-<section><h2>How to use these notes</h2><ol class="steps"><li><div><b class="q">Read with a pen.</b>Mathematics enters through the hand. Write every example on paper.</div></li><li><div><b class="q">Cover the answer.</b>Try each example before you read the steps.</div></li><li><div><b class="q">Climb the three levels.</b>Finish Easy before Medium, and Medium before Hard.</div></li><li><div><b class="q">Keep a mistake book.</b>Write down every question you missed, and do it again after three days.</div></li></ol></section></div>
-<div class="w end"><a href="/jamb/syllabus/mathematics/">See the full syllabus</a><a href="/quizzes/practice/?subject=mathematics">Practise Mathematics</a></div></main>
+    body = f'''<main id="main"><div class="top"><div class="w"><p class="from"><a href="/quizzes/study-notes/">Study notes</a></p><h1>{X['name']}</h1><p class="lead">{X['lead'].replace('{n}', str(n))}</p></div></div>
+<div class="w"><section><h2>Where are you now?</h2><nav class="lad" aria-label="Stages">{nav}</nav></section>{h}<section><h2>How we chose these topics</h2>{X['how']}</section>
+<section><h2>How to use these notes</h2><ol class="steps">{X['use']}</ol></section></div>
+<div class="w end"><a href="/jamb/syllabus/{SUB}/">See the full syllabus</a><a href="/quizzes/practice/?subject={SUB}">Practise {X['name']}</a></div></main>
 <script>{{const o=()=>{{const s=document.getElementById(location.hash.slice(1)),d=s&&s.querySelector('details');if(d){{d.open=true;s.scrollIntoView()}}}};addEventListener('hashchange',o);o()}}</script>
 <style>.top h1{{font-size:clamp(2.4rem,11.6vw,5.4rem)}}.lad{{display:grid;gap:8px;margin:18px 0 34px}}.lad a{{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:space-between;align-items:center;padding:14px 16px;border-radius:10px;background:var(--soft);color:var(--ink);text-decoration:none;border-left:6px solid var(--g)}}.lad b{{font-size:1.1rem}}.lad small{{font-size:15px;color:var(--mute)}}.lad a:hover{{background:#dfefdf}}@media(min-width:720px){{.lad a:nth-child(2){{margin-left:20px}}.lad a:nth-child(3){{margin-left:40px}}.lad a:nth-child(4){{margin-left:60px}}.lad a:nth-child(5){{margin-left:80px}}.lad a:nth-child(6){{margin-left:100px}}.lad a:nth-child(7){{margin-left:120px}}}}
 section[id]{{scroll-margin-top:84px;border-top:1px solid var(--line);padding-top:10px}}section[id] summary{{cursor:pointer;list-style:none;padding:14px 40px 14px 0;position:relative}}section[id] summary::-webkit-details-marker{{display:none}}section[id] summary::after{{content:"";position:absolute;right:8px;top:50%;width:11px;height:11px;border:solid var(--g);border-width:0 3px 3px 0;transform:translateY(-70%) rotate(45deg)}}section[id] details[open] summary::after{{transform:translateY(-20%) rotate(225deg)}}section[id] summary h2{{margin:0}}section[id] summary small{{font-size:16px;color:var(--mute)}}section[id] h3{{margin:26px 0 8px;font-size:1.15rem}}
 .tp{{list-style:none;margin:10px 0 0;padding:0}}.tp li{{border-top:1px solid var(--line)}}.tp a,.tp .wait{{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;padding:14px 0;color:var(--ink);text-decoration:none}}.tp li.wait{{padding:9px 0}}.tp b{{font:800 1.6rem/1 Archivo;color:var(--g)}}.tp span{{font-weight:700;font-size:1.1rem;line-height:1.3}}.tp a span{{text-decoration:underline;text-decoration-color:#9cc79c;text-underline-offset:4px}}.tp small{{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:2px}}.tp .wait b{{font-size:1.15rem}}.tp .wait b,.tp .wait span{{color:#5f6b61;font-weight:500}}.tp a:hover span{{color:var(--g)}}</style>'''
-    write('quizzes/study-notes/mathematics/index.html', page('Mathematics notes from beginner to PhD level, with Easy, Medium and Hard questions', 'Free Mathematics notes in very simple English, from counting to JAMB, WAEC and university level. Worked examples, drawings and questions in three levels.', '/quizzes/study-notes/mathematics/', body, ['note'], []))
-    print('maths index', n, 'of', tot, 'topics,', q, 'questions')
+    write(f'quizzes/study-notes/{SUB}/index.html', page(X['title'], X['desc'], f'/quizzes/study-notes/{SUB}/', body, ['note'], []))
+    print(X['log'], 'index', n, 'of', tot, 'topics,', q, 'questions')
