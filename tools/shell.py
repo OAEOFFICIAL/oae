@@ -32,17 +32,27 @@ def bar():
     return f'''<header class="oae-bar"><link rel="stylesheet" href="/Assets/css/site-nav.css"><div class="ob-in"><a class="ob-home" href="/" aria-label="OAE home"><img src="/Assets/img/oae-logo-small.webp" width="99" height="50" alt="OAE home"></a><nav class="ob-top" aria-label="Main">{"".join(f'<a href="{u}">{e(n)}</a>' for n, u, _ in STAGES)}</nav>
 <details class="ob-menu"><summary><span class="ob-x" aria-hidden="true"></span>Menu</summary><div class="ob-panel"><div class="ob-find"><input type="search" placeholder="Search OAE, or type a school" aria-label="Search OAE" autocomplete="off"><ul class="ob-hits" aria-live="polite"></ul></div><div class="ob-cols">{"".join(f'<section><h2><a href="{u}">{e(n)}</a></h2><ul>{"".join(item(*x) for x in l)}</ul></section>' for n, u, l in STAGES)}</div><p class="ob-me"><a href="/signup/">Join OAE</a><a href="/login/">Log in</a></p></div></details></div><script src="/Assets/js/site-nav.js" defer></script></header>'''
 BAR = bar()
+SHARE = f'{SITE}/Assets/img/oae-share.jpg'
+def preview(title, desc, url, has=''):
+    """The tags that make a link look right on WhatsApp, Telegram, Facebook and X. Anything already in `has` is left alone."""
+    q = lambda t: html.escape(html.unescape(t), quote=True)
+    own = 'property="og:image"' in has
+    tags = [('property', 'og:title', q(title)), ('property', 'og:description', q(desc)), ('property', 'og:type', 'website'), ('property', 'og:url', url), ('property', 'og:site_name', 'OAE')]
+    if not own: tags += [('property', 'og:image', SHARE), ('property', 'og:image:width', '1200'), ('property', 'og:image:height', '630'), ('property', 'og:image:alt', 'OAE. Learn. Grow. Succeed.')]
+    tags += [('name', 'twitter:card', 'summary_large_image')]
+    return ''.join(f'\n<meta {k}="{n}" content="{v}">' for k, n, v in tags if f'"{n}"' not in has)
 def page(title, desc, url, body, css=('syllabus',), js=('syllabus',), head='', bar=BAR, motion=True):
     links = ''.join(f'\n<link rel="stylesheet" href="/Assets/css/{c}.css">' for c in (*css, 'footer', *(['motion'] if motion else [])))
+    full = title if title.startswith('OAE: ') else f'{title} | OAE'; address = SITE + re.sub(r'index[.]html$', '', url)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} | OAE</title>
+<title>{e(full)}</title>
 <meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#008000">
-<link rel="canonical" href="{SITE}{re.sub(r"index[.]html$", "", url)}">
+<link rel="canonical" href="{address}">{preview(full, desc, address, head)}
 <link rel="icon" href="/oae.png">{head}
 <link rel="preload" href="/Assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>{links}
 <script>document.documentElement.className='js'</script>

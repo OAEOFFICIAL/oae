@@ -17,10 +17,11 @@ jobs:
       - run: pip install --quiet pillow
       - run: python3 tools/sync_sheet.py
       - run: python3 tools/build_questions.py
+      - run: python3 tools/build_meta.py counts
       - run: node tools/test_exam.mjs
       - name: Publish only when something changed
         run: |
-          git add quizzes/bank tools/question-report.md
+          git add quizzes/bank quizzes/jamb tools/question-report.md
           if [ -d quizzes/data/sheet ]; then git add quizzes/data/sheet; fi
           if [ -d Assets/img/questions ]; then git add Assets/img/questions; fi
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
