@@ -912,6 +912,17 @@
     "C": "+5",
     "D": "+7"
    }
+  },
+  {
+   "tab": "Physics",
+   "id": "PHY-JAMB-014",
+   "why": "The answer, 250 cm³, was not in the options",
+   "was": {
+    "D": "200 cm³"
+   },
+   "set": {
+    "D": "250 cm³"
+   }
   }
  ]
 }
