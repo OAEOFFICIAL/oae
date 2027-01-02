@@ -61,6 +61,14 @@ def collect(known):
                 box['seen'].add(key)
                 level = 'easy' if n < sizes[0] else 'medium' if n < sizes[0] + sizes[1] else 'hard'
                 box['questions'].append({'id': code, 'q': q, 'o': o, 'a': a, 'e': why, 'topic': title, 'level': level, 'n': slug, 'oae': True, **({'part': 'grammar'} if subject == 'english' else {}), **({'note': 'Choose the option that best explains the sentence.'} if slug == 'sentence-interpretation' and '?' not in q else {}), **({'basic': True} if where.get(slug) in BASIC else {})})
+    # Questions written straight for practice, for subjects that have no notes yet: quizzes/data/oae/geography.json
+    for path in sorted(glob.glob('quizzes/data/oae/*.json')):
+        subject = os.path.basename(path)[:-5]; box = out.setdefault(subject, {'questions': [], 'notes': {}, 'seen': set()})
+        for x in json.load(open(path, encoding='utf-8')):
+            q, o = x['question'], x['options']; code = f'OAE-{hashlib.md5((subject + q + "|".join(o)).encode()).hexdigest()[:8]}'; key = (plain(q).lower(), tuple(sorted(plain(y).lower() for y in o)))
+            reason = 'found by reading' if code in LEAVE_OUT else 'already in the bank' if key in box['seen'] or key[0] in known.get(subject, ()) else None
+            if reason: left.append((subject, 'written', code, reason, plain(q))); continue
+            box['seen'].add(key); box['questions'].append({'id': code, 'q': q, 'o': o, 'a': x['answer'], 'e': x['explanation'], 'topic': x['topic'], 'level': x['level'], 'oae': True})
     return out, left
 
 def build(out_dir, names, banks, write, check):
