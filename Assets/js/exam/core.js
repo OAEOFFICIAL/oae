@@ -161,6 +161,21 @@
     return { id: bank.subject, name: bank.name, items: items.map(q => shuffleOptions(q, rng)), passages, notes: bank.notes || {}, note };
   }
 
+  /* ---------- past questions, OAE's own questions, or both ---------- */
+  // kind: '' (the bank as it is), 'past', 'oae' or 'both'. The topics marked basic are only used when a student chooses them.
+  function withOurs(bank, mine, kind, want, rng, used) {
+    if (!kind) return { bank, want };
+    if (kind === 'past') return { bank: { ...bank, questions: bank.questions.filter(q => !q.oae) }, want: { ...want, pattern: '' } };
+    const own = mine ? mine.questions.filter(q => want.topic || !q.basic) : [], notes = { ...bank.notes, ...(mine || {}).notes };
+    if (kind === 'oae') return { bank: { ...bank, notes, questions: own }, want: { ...want, pattern: '', year: '' } };
+    if (want.pattern === 'jamb' && !want.level && bank.subject === 'english') return { bank, want };
+    if (want.topic || want.year) return { bank: { ...bank, notes, questions: bank.questions.concat(own) }, want };
+    // A mixed test is half past questions and half ours, as far as we have them
+    const fits = q => !want.level || q.level === want.level, past = bank.questions.filter(q => !q.oae && fits(q)).length;
+    const take = want.n - Math.min(Math.floor(want.n / 2), past);
+    return { bank: { ...bank, notes, questions: bank.questions.filter(q => !q.oae) }, want: { ...want, first: acrossTopics(own.filter(fits), take, used, rng) } };
+  }
+
   /* ---------- marking ---------- */
   // answers: { questionId: optionIndex }. Every subject is marked over 100, whatever its number of questions.
   function mark(subjects, answers) {
@@ -220,7 +235,7 @@
     return h ? `${h}:${two(m)}:${two(s % 60)}` : `${two(m)}:${two(s % 60)}`;
   };
 
-  const api = { JAMB, JAMB_ENGLISH, GROUPS, LEXIS, subjectId, load, seen, remember, shuffle, setSubject, mark, notesFor, key, saveHistory, schoolPlan, clock };
+  const api = { JAMB, JAMB_ENGLISH, GROUPS, LEXIS, subjectId, load, seen, remember, shuffle, setSubject, withOurs, mark, notesFor, key, saveHistory, schoolPlan, clock };
   root.OAEExam = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

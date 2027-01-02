@@ -13,6 +13,10 @@
   const subs = index.subjects, ids = Object.keys(subs).filter(id => id !== 'general-paper'), others = ids.filter(id => id !== 'english');
   // Opens by itself once 10 novel questions are in the bank
   const novelCount = subs.english.topics['Reading text'] || 0, novelOpen = novelCount >= 10;
+  // OAE's own practice questions, from the study notes. They are kept apart from the past questions.
+  const ours = index.oae || {}, num = n => n.toLocaleString('en');
+  const KINDS = { past: 'Past questions', oae: 'OAE practice questions', both: 'Both together' };
+  const size = (id, kind) => (kind === 'oae' ? 0 : kind === 'past' ? subs[id].past : subs[id].count) + (kind === 'past' || !ours[id] ? 0 : ours[id].count);
   const opt = (v, t, on) => `<option value="${v}"${on ? ' selected' : ''}>${t}</option>`;
 
   // What the address asks for
@@ -35,7 +39,8 @@
       <div data-for="mock" class="xm-form" style="margin:0"><label><span class="lab">What do you want to study?</span><select name="preset">${Object.entries(GROUP_NAMES).map(([k, v]) => opt(k, v, k === preset)).join('')}</select></label>
         <div><span class="lab">Your subjects</span><div class="xm-pickers"><select disabled aria-label="Subject 1">${opt('english', 'Use of English')}</select>${[0, 1, 2].map(i => `<select name="s${i}" aria-label="Subject ${i + 2}"></select>`).join('')}</div>
         <p class="xm-lead">Check the JAMB brochure for the exact subjects your course needs.</p></div></div>
-      <div data-for="subject study"><label><span class="lab">Subject</span><select name="subject">${ids.map(id => opt(id, `${subs[id].name} (${subs[id].count} questions)`, id === subject)).join('')}</select></label></div>
+      <div data-for="subject study"><label><span class="lab">Subject</span><select name="subject">${ids.map(id => opt(id, `${subs[id].name} (${num(size(id, 'both'))} questions)`, id === subject)).join('')}</select></label>
+        <label class="kinds" style="display:block;margin-top:14px"><span class="lab">Which questions?</span><select name="kind"></select></label></div>
       <div data-for="study" class="xm-pickers"><label><span class="lab">Topic</span><select name="topic"></select></label><label><span class="lab">Year</span><select name="year"></select></label></div>
       <div data-for="subject study" class="xm-pickers"><label><span class="lab">Number of questions</span><select name="n"></select></label><label data-for="subject"><span class="lab">Level</span><select name="level">${opt('', 'Mixed')}${['easy', 'medium', 'hard'].map(l => opt(l, l[0].toUpperCase() + l.slice(1), l === level)).join('')}</select></label></div>
       <div data-for="novel" class="xm-pickers"><label><span class="lab">Number of questions</span><select name="nn">${[10, 20, 40, 60].map(k => opt(k, k === 10 ? '10 (like JAMB)' : k, k === 20)).join('')}</select></label>
@@ -51,10 +56,19 @@
   function fillFour() {
     four.forEach((id, i) => { f.elements['s' + i].innerHTML = others.map(o => opt(o, subs[o].name, o === id)).join(''); });
   }
+  function fillKind(first) {
+    const id = v('subject'), has = !!ours[id], ask = first && P.get('kind');
+    const pick = has && KINDS[ask] ? ask : first && (P.get('topic') || P.get('year')) ? 'past' : !has || (id !== 'english' && subs[id].past >= 40) ? 'past' : 'both';
+    f.elements.kind.innerHTML = Object.entries(KINDS).filter(([k]) => has || k === 'past').map(([k, t]) => opt(k, `${t} (${num(size(id, k))})`, k === pick)).join('');
+    app.querySelector('.kinds').hidden = !has; app.querySelector('.kinds').style.display = has ? 'block' : 'none';
+  }
   function fillTopic(first) {
-    const s = subs[v('subject')], keep = first ? { topic: P.get('topic'), year: P.get('year') } : {};
-    f.elements.topic.innerHTML = opt('', 'All topics') + Object.entries(s.topics).map(([t, n]) => opt(C.esc(t), `${C.esc(t)} (${n})`, t === keep.topic)).join('');
-    f.elements.year.innerHTML = opt('', 'All years') + s.years.map(y => opt(y, y, String(y) === keep.year)).join('');
+    const id = v('subject'), kind = v('kind'), s = { ...subs[id], count: size(id, kind) }, keep = first ? { topic: P.get('topic'), year: P.get('year') } : {};
+    const line = ([t, n]) => opt(C.esc(t), `${C.esc(t)} (${n})`, t === keep.topic), group = (t, rows) => rows.length ? `<optgroup label="${t}">${rows.map(line).join('')}</optgroup>` : '';
+    const mine = kind !== 'past' && ours[id] ? ours[id].topics : [], past = kind === 'oae' ? [] : Object.entries(s.topics);
+    f.elements.topic.innerHTML = opt('', 'All topics') + (mine.length ? group('Past questions', past) + group('OAE practice questions', mine.filter(t => !t[2])) + group('OAE practice: the basics', mine.filter(t => t[2])) : past.map(line).join(''));
+    f.elements.year.disabled = kind === 'oae';
+    f.elements.year.innerHTML = opt('', 'All years') + (kind === 'oae' ? [] : s.years).map(y => opt(y, y, String(y) === keep.year)).join('');
     const full = v('subject') === 'english' ? 60 : 40;
     f.elements.n.innerHTML = [10, 20, 40, 60].filter(n => n < full && n < s.count).concat(Math.min(full, s.count)).map((n, i, a) => opt(n, n === full ? `${n} (like JAMB)` : n, i === a.length - 1)).join('')
       + (s.count < full ? `<option disabled>${full} (opens when we have ${full} questions)</option>` : '');
@@ -62,18 +76,19 @@
   function describe() {
     const w = f.elements.way.value;
     app.querySelectorAll('[data-for]').forEach(n => { n.hidden = !n.dataset.for.split(' ').includes(w); });
-    const novel = novelOpen, eng = w === 'mock' || (w === 'subject' && v('subject') === 'english' && +v('n') === 60 && !v('level'));
+    const novel = novelOpen, eng = w === 'mock' || (w === 'subject' && v('subject') === 'english' && +v('n') === 60 && !v('level') && v('kind') === 'both');
     const plan = X.JAMB_ENGLISH.reduce((o, s) => { const k = s.label.split(':')[0]; let n = s.n; if (!novel) { if (s.part === 'novel') return o; if (s.part === 'comprehension' || s.part === 'grammar') n += 5; } o[k] = (o[k] || 0) + n; return o; }, {});
-    const small = (w === 'mock' ? [0, 1, 2].map(i => v('s' + i)) : w === 'novel' ? [] : [v('subject')]).filter(id => id !== 'english' && subs[id].count < 40);
-    about.innerHTML = (eng ? `<details class="xm-say"><summary>How your 60 English questions are shared</summary><ul class="xm-plan">${Object.entries(plan).map(([k, n]) => `<li><span>${k}</span><b>${n}</b></li>`).join('')}</ul>${novel ? '' : `<p class="xm-lead">JAMB also asks 10 questions from the ${index.novel.exam} novel, ${index.novel.title} by ${index.novel.author}. We don't have those yet, so you get extra comprehension and grammar questions in their place.</p>`}</details>` : '')
+    const small = (w === 'mock' ? [0, 1, 2].map(i => v('s' + i)) : w === 'novel' ? [] : [v('subject')]).filter(id => id !== 'english' && (w === 'mock' ? subs[id].count : size(id, 'both')) < 40), one = w === 'subject' || w === 'study';
+    about.innerHTML = (one && v('kind') !== 'past' && ours[v('subject')] ? '<p class="xm-say">OAE practice questions come from our study notes. We wrote them in the style of JAMB and WAEC. They are not past questions, and each one is labelled.</p>' : '') + (eng ? `<details class="xm-say"><summary>How your 60 English questions are shared</summary><ul class="xm-plan">${Object.entries(plan).map(([k, n]) => `<li><span>${k}</span><b>${n}</b></li>`).join('')}</ul>${novel ? '' : `<p class="xm-lead">JAMB also asks 10 questions from the ${index.novel.exam} novel, ${index.novel.title} by ${index.novel.author}. We don't have those yet, so you get extra comprehension and grammar questions in their place.</p>`}</details>` : '')
       + small.map(id => `<p class="xm-say">${subs[id].name} has only ${subs[id].count} questions for now. More are coming.</p>`).join('');
   }
   if (P.get('mode') === 'novel' && novelOpen) f.elements.way.value = 'novel';
-  fillFour(); fillTopic(true); describe();
+  fillFour(); fillKind(true); fillTopic(true); describe();
   f.addEventListener('change', e => {
     if (e.target.name === 'preset' && e.target.value !== 'own') { four = X.GROUPS[e.target.value].slice(1); fillFour(); }
     if (/^s\d$/.test(e.target.name)) { f.elements.preset.value = 'own'; }
-    if (e.target.name === 'subject') fillTopic();
+    if (e.target.name === 'subject') fillKind();
+    if (e.target.name === 'subject' || e.target.name === 'kind') fillTopic();
     describe();
   });
 
@@ -88,7 +103,9 @@
       const used = X.seen(), n = +v('n');
       const want = id => w === 'mock' ? { n: id === 'english' ? 60 : 40, pattern: 'jamb', level: group && level && id !== 'english' ? level : '' }
         : w === 'novel' ? { n: Math.min(+v('nn'), novelCount), topic: 'Reading text', level: v('nl'), chapter: v('nc') } : w === 'study' ? { n, topic: v('topic'), year: v('year') } : { n, level: v('level'), pattern: n === 60 ? 'jamb' : '' };
-      const set = (await Promise.all(list.map(id => X.load(id)))).map((b, i) => X.setSubject(b, want(list[i]), Math.random, used));
+      const kind = w === 'subject' || w === 'study' ? v('kind') : '', id = list[0];
+      const mine = (kind === 'oae' || kind === 'both') && ours[id] ? await X.load('oae/' + id) : null;
+      const set = (await Promise.all(list.map(id => X.load(id)))).map((b, i) => { const r = X.withOurs(b, mine, kind, want(list[i]), Math.random, used); return X.setSubject(r.bank, r.want, Math.random, used); });
       if (!set[0].items.length) throw new Error('empty');
       const total = set.reduce((t, s) => t + s.items.length, 0);
       C.start({ title: w === 'mock' ? 'JAMB mock exam' : w === 'novel' ? `JAMB novel: ${index.novel.title}` : `${set[0].name} ${w === 'study' ? 'study' : 'test'}`, mode: w === 'mock' ? 'exam' : w === 'study' ? 'study' : 'quiz', minutes: w === 'mock' ? X.JAMB.minutes : Math.max(5, Math.ceil(total * 2 / 3)), subjects: set, again: location.pathname + location.search });

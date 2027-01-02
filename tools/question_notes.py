@@ -67,7 +67,7 @@ def finished(sid):
     out = dict(ELSEWHERE.get(sid, {}))
     for f in sorted(glob.glob(f'learn/{sid}/*/index.html')):
         h1 = re.search(r'<h1[^>]*>(.*?)</h1>', open(f, encoding='utf-8').read(), re.S)
-        if h1: out[f.split('/')[3]] = {'t': html.unescape(re.sub(r'<[^>]+>', '', h1[1])).strip(), 'u': '/' + f[:-len('index.html')]}
+        if h1: out[f.split('/')[-2]] = {'t': html.unescape(re.sub(r'<[^>]+>', '', h1[1])).strip(), 'u': '/' + f[:-len('index.html')]}
     return out
 
 def match(sid, questions):

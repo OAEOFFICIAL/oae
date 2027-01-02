@@ -49,4 +49,19 @@ for (const sc of schools) for (const f of ['science', 'arts', 'commercial']) {
     assert.equal(s.items.length, n, `${sc} ${f} ${id} ${s.items.length}/${n}`); assert.equal(new Set(s.items.map(q => q.q + q.o.slice().sort())).size, n, `${sc} ${id} repeat`);
   }
 }
+// OAE's own questions: kept apart, always labelled, and never hidden among past questions
+for (const [id, s] of Object.entries(index.oae)) {
+  const past = bank(id), own = bank('oae/' + id), run = (kind, want) => { const r = X.withOurs(past, kind === 'past' ? null : own, kind, want, Math.random, {}); return X.setSubject(r.bank, r.want, Math.random, {}).items; };
+  assert.equal(own.questions.length, s.count); assert(own.questions.every(q => q.oae && !q.year && own.notes[q.n]), id);
+  const all = new Map(past.questions.concat(own.questions).map(q => [q.id, q])); assert.equal(all.size, past.questions.length + own.questions.length, id + ' ids');
+  for (let i = 0; i < 40; i++) {
+    for (const level of ['', 'easy', 'medium', 'hard']) {
+      const a = run('oae', { n: 40, level }), b = run('both', { n: 40, level }), ids = x => new Set(x.map(q => q.id)).size;
+      assert.equal(a.length, 40); assert(a.every(q => q.oae && !q.basic && (!level || q.level === level))); assert.equal(b.length, 40, id + level); assert.equal(ids(b), 40); assert(b.some(q => q.oae));
+      a.concat(b).forEach(q => { const o = all.get(q.id); assert.equal(q.o[q.a], o.o[o.a]); });
+    }
+    assert(run('past', { n: 40 }).every(q => !q.oae));
+  }
+  for (const [topic, n] of s.topics) { const r = run('oae', { n: 100, topic }); assert.equal(r.length, n, topic); }
+}
 console.log('All exam tests passed.', schools.length, 'schools,', Object.keys(index.subjects).length, 'subjects');

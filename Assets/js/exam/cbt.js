@@ -27,6 +27,9 @@
     return `<a class="xm-report" href="mailto:oaeofficial123@gmail.com?subject=${encodeURIComponent('Question to check: ' + q.id)}&body=${encodeURIComponent(`Subject: ${subject}\nQuestion: ${plain}\n\nWhat is wrong with it?\n`)}">Report a mistake</a>`;
   }
 
+  /* Students must always know which questions are ours and which are past questions */
+  const source = q => q.oae ? '<span class="xm-ours">OAE practice question</span>' : q.year ? `<span>${q.year} past question</span>` : '';
+
   /* One finished question with its answer: used in review and in the past-question page */
   function answered(q, given, opt) {
     return `<div class="xm-opts">${q.o.map((o, i) => {
@@ -77,7 +80,7 @@
     }
     function draw(top) {
       const q = item(), k = id(), given = S.answers[k], n = S.at[S.sub], box = $('.xm-q', root), reveal = study && given !== undefined;
-      box.innerHTML = `<div class="xm-meta"><b>Question ${n + 1} of ${sub().items.length}</b><span>${esc(q.section || (study ? q.topic : '') || '')}</span>${study && q.year ? `<span>${q.year}</span>` : ''}</div>
+      box.innerHTML = `<div class="xm-meta"><b>Question ${n + 1} of ${sub().items.length}</b><span>${esc(q.section || (study ? q.topic : '') || '')}</span>${source(q)}</div>
         ${q.note ? `<p class="xm-note">${q.note}</p>` : ''}<p class="xm-stem" id="xm-stem">${q.q}</p>${q.img ? `<img class="xm-img" src="${esc(q.img)}" alt="Diagram for this question">` : ''}
         ${reveal ? answered(q, given, sub().name) : `<div class="xm-opts" role="radiogroup" aria-labelledby="xm-stem">${q.o.map((o, i) => `<button type="button" role="radio" aria-checked="${i === given}" class="xm-opt${i === given ? ' pick' : ''}"><i>${L[i]}</i><span>${o}</span></button>`).join('')}</div>`}`;
       if (!reveal) box.querySelectorAll('.xm-opt').forEach((b, i) => { b.onclick = () => choose(i); });
@@ -183,7 +186,7 @@
       bar.innerHTML = (exam.subjects.length > 1 ? exam.subjects.map((x, i) => `<button type="button" data-s="${i}" aria-pressed="${i === only}">${esc(x.name)}</button>`).join('') : '') + Object.entries(kinds).map(([k, v]) => `<button type="button" data-k="${k}" aria-pressed="${k === show}">${v} (${s.items.filter(q => k === 'all' || st(q) === k).length})</button>`).join('');
       bar.querySelectorAll('button').forEach(b => { b.onclick = () => { if (b.dataset.k) show = b.dataset.k; else only = +b.dataset.s; drawList(); }; });
       const rows = s.items.map((q, i) => [q, i]).filter(([q]) => show === 'all' || st(q) === show);
-      list.innerHTML = rows.length ? rows.map(([q, i]) => { const p = q.passage && s.passages[q.passage]; return `<article class="xm-item"><div class="xm-meta"><b>Question ${i + 1}</b><span>${esc(q.section || q.topic || '')}</span></div>${p ? `<details><summary>Show the passage</summary><p>${p.text}</p></details>` : ''}${q.note ? `<p class="xm-note">${q.note}</p>` : ''}<p class="xm-stem">${q.q}</p>${q.img ? `<img class="xm-img" src="${esc(q.img)}" alt="Diagram for this question">` : ''}${answered(q, answers[X.key(s, q)], s.name)}</article>`; }).join('') : '<p class="xm-lead">Nothing here.</p>';
+      list.innerHTML = rows.length ? rows.map(([q, i]) => { const p = q.passage && s.passages[q.passage]; return `<article class="xm-item"><div class="xm-meta"><b>Question ${i + 1}</b><span>${esc(q.section || q.topic || '')}</span>${source(q)}</div>${p ? `<details><summary>Show the passage</summary><p>${p.text}</p></details>` : ''}${q.note ? `<p class="xm-note">${q.note}</p>` : ''}<p class="xm-stem">${q.q}</p>${q.img ? `<img class="xm-img" src="${esc(q.img)}" alt="Diagram for this question">` : ''}${answered(q, answers[X.key(s, q)], s.name)}</article>`; }).join('') : '<p class="xm-lead">Nothing here.</p>';
       maths(list);
     }
     drawList(); $('.print', root).onclick = () => { show = 'all'; drawList(); window.print(); };

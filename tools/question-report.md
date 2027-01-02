@@ -1,3 +1,157 @@
 # Questions left out of the website
 
 Made by `tools/build_questions.py`. Fix a question in `quizzes/data/` and run it again to bring it back.
+
+## An OAE question that cannot stand alone (151)
+
+- accounting `OAE-d7f16265 (accounting-concepts-and-conventions)`: An audit finds: the firm has lost money for six years, its loans fall due next month, and 
+- accounting `OAE-7364a40f (bookkeeping-and-accounting)`: And the profit so far is
+- accounting `OAE-8aff3622 (bookkeeping-and-accounting)`: His profit was ₦42 000, but his cash grew by only ₦2 000. The difference of ₦40 000 is
+- accounting `OAE-4ffbee8a (bookkeeping-and-accounting)`: If in the last question the profit had been one quarter of the cost , the net profit would
+- accounting `OAE-a7375374 (the-accounting-equation)`: Goodwill is
+- accounting `OAE-ac4e8e72 (the-accounting-equation)`: In the same business, current liabilities are ₦60 000. Working capital is
+- accounting `OAE-73be4893 (the-accounting-equation)`: And if, instead, it buys a fixed asset for ₦10 000 cash, the working capital is
+- accounting `OAE-6addb02a (the-trial-balance)`: A new machine was debited to Repairs. This is an error of
+- biology `OAE-74734e7b (adaptation-and-behaviour)`: In the same place, the air becomes clean and the trunks become pale. After many years, we 
+- biology `OAE-182a01e4 (carbon-water-and-nitrogen-cycles)`: Nitrosomonas changes
+- biology `OAE-bdd060fa (cell-division)`: In the same species (2n = 20), how many chromosomes are at each pole at the end of anaphas
+- biology `OAE-d29ecb83 (diseases-and-public-health)`: WHO means
+- biology `OAE-b2fca302 (flowers-and-pollination)`: It rained heavily every day when the maize was in flower. The cobs had many gaps. Why?
+- biology `OAE-fb59196e (food-food-tests-and-balanced-diet)`: Maize is short of the amino acid lysine, and beans have plenty of it. Beans are short of m
+- biology `OAE-9b9a9c82 (heredity)`: She marries a man who is AS. What is the chance that their first child is SS?
+- biology `OAE-1278686c (inside-a-flowering-plant)`: Herbs such as waterleaf stand up mainly because of
+- biology `OAE-24f231d7 (inside-a-flowering-plant)`: Ginger is
+- biology `OAE-0c759a5c (invertebrate-animals)`: And if an earthworm stays in the hot sun, it dies. This is mainly because
+- biology `OAE-d73fec52 (living-things-and-levels-of-organisation)`: In the same experiment, the flask with boiled seeds did not become warm. Why did the scien
+- biology `OAE-afe87b13 (movement-in-and-out-of-cells)`: From the same table, what is the percentage change in length in the 0% solution?
+- biology `OAE-87fa64ad (photosynthesis-and-plant-minerals)`: Plants respire
+- biology `OAE-f60ad841 (photosynthesis-and-plant-minerals)`: And at 5 a.m. the next day, the dry mass of such a leaf is smaller again. Why?
+- biology `OAE-ca15444b (plant-growth-and-movement)`: Shoots are
+- biology `OAE-3d7e08c1 (pollution-and-conservation)`: In the same river, the number of bacteria would be highest near
+- biology `OAE-4e8e0319 (respiration-and-breathing)`: In that jar, the drop moves 24 mm in 4 minutes, in a tube with a cross-section of 2 mm². H
+- biology `OAE-87f39bfa (soil)`: In that experiment, the water-holding capacity of Z, as a percentage of the water poured, 
+- biology `OAE-252f94af (teeth-and-digestion)`: Pepsin digests
+- biology `OAE-5253ddea (teeth-and-digestion)`: And before breakfast, after a night without food, which one has more glucose: the hepatic 
+- biology `OAE-966b58a8 (variation-and-blood-groups)`: In the same town, how many people can give to an AB negative patient?
+- chemistry `OAE-6ebb88ae (acids-bases-and-salts)`: Alkalis feel
+- chemistry `OAE-644472bc (air)`: Rust is
+- chemistry `OAE-112cc66c (alkanes-and-petroleum)`: And since it gives only one monobromo compound, its structure is
+- chemistry `OAE-49fdb233 (alkanols-alkanals-and-alkanones)`: Ethanol is
+- chemistry `OAE-55b4afd3 (alkanols-alkanals-and-alkanones)`: And after hydrolysis of CH 3 CH(OH)CN with acid, one gets
+- chemistry `OAE-de1934be (alkenes-alkynes-and-benzene)`: Ethyne has
+- chemistry `OAE-ad14e122 (electrolysis-and-cells)`: Rusting needs
+- chemistry `OAE-972371b1 (electrolysis-and-cells)`: And what is the concentration of the new H + in that solution?
+- chemistry `OAE-7eb60356 (kinetic-theory-and-gas-laws)`: Evaporation happens
+- chemistry `OAE-37990267 (kinetic-theory-and-gas-laws)`: For the same mass of a gas, two P–V curves are drawn, at temperatures T 1 and T 2 . The cu
+- chemistry `OAE-f761e19c (ph-titration-and-hydrolysis)`: And if the burette was rinsed only with water, before he filled it with a standard acid, t
+- chemistry `OAE-a710903c (sulphur-and-its-compounds)`: SO 2 turns acidified dichromate paper from orange to
+- chemistry `OAE-02245da4 (sulphur-and-its-compounds)`: SO 3 is dissolved in concentrated H 2 SO 4 to form
+- chemistry `OAE-4be3be73 (tests-for-ions-and-gases)`: SO 2 and H 2 S can be told apart with
+- chemistry `OAE-859a3416 (tests-for-ions-and-gases)`: And which one shows that both others are in the filtrate? The filtrate is
+- chemistry `OAE-d4ed12a6 (the-periodic-table)`: Hydrogen is hard to place in the table. Which fact makes it similar to the halogens ?
+- chemistry `OAE-b5e3b044 (water)`: And how much slaked lime is needed to soften the same water exactly? [ Ca(OH) 2 = 74]
+- commerce `OAE-72813f54 (commerce-and-its-functions)`: In the paper clip story, no new goods were produced, yet satisfaction grew. This shows tha
+- commerce `OAE-2c495dd3 (occupation)`: In the same group, the share in commercial occupations is
+- commerce `OAE-14b43aba (occupation)`: A new machine takes over the work of 50 weavers. At the same time, 15 repair and design jo
+- commerce `OAE-3678e03f (occupation)`: Someone says: "My son should be a doctor, for I have decided it." Judged by this lesson, t
+- commerce `OAE-932ae2e2 (production-and-its-factors)`: Banking is
+- commerce `OAE-3860fd18 (production-and-its-factors)`: The same farm: the average output is highest with
+- commerce `OAE-d0e444c8 (production-and-its-factors)`: Thwaites' toaster cost £1 187.54 and the shop's about £4. The difference is best explained
+- commerce `OAE-ad8aa24b (retail-trade)`: For the same goods, the margin on the selling price is
+- commerce `OAE-8d7e318e (wholesale-trade)`: In the case of Omu Okwei, credit to small traders was risky, but helped her business, beca
+- commerce `OAE-959cd9ef (wholesale-trade)`: And if they had been in the hands of a factor?
+- economics `OAE-6e42026e (demand)`: With the same two buyers at P = 18, the market demand is
+- economics `OAE-3df314eb (demand)`: In this function, income rises to ₦8 000. At the same price, Q
+- economics `OAE-8068e21a (demand)`: And what would show in the function that the good is inferior ?
+- economics `OAE-4fa0bc89 (economic-systems)`: After the change in Xiaogang, the land still belonged to the collective. So the harvest sh
+- economics `OAE-bb632166 (economic-systems)`: And if the plan had been set by the number of nails?
+- economics `OAE-6cbdf0f3 (equilibrium-price)`: In the same market, the equilibrium quantity is
+- economics `OAE-c7644a94 (equilibrium-price)`: In the same market, at P = 12 there is
+- economics `OAE-12df0b18 (equilibrium-price)`: In that market, sellers keep for each unit, after tax,
+- economics `OAE-0d460c61 (equilibrium-price)`: So of the tax of ₦5, the buyers carry
+- economics `OAE-8e2b70da (equilibrium-price)`: And the tax brings the state
+- economics `OAE-e6da4353 (equilibrium-price)`: If the organiser charges only ₦30 for these tickets, the number of disappointed buyers is
+- economics `OAE-f5b28d3d (scarcity-choice-and-opportunity-cost)`: So if they work together and want the least waste, Bisi should
+- economics `OAE-2a341560 (supply)`: In the same function, supply starts above the price of
+- economics `OAE-d1df61b3 (supply)`: A new tax on cement factories will
+- economics `OAE-3a999322 (supply)`: Five such firms leave. At P = 12 the market supply falls from 100 to
+- economics `OAE-dafa9173 (the-production-possibility-curve)`: With that farmer, 10 bags of beans leave room for
+- economics `OAE-2ae48834 (the-production-possibility-curve)`: For the same table, a country has 2 guns and 75 food. It could get, at no cost,
+- economics `OAE-0404f049 (the-production-possibility-curve)`: On the same curve, going from x = 6 to x = 8 costs, for each tonne of x,
+- economics `OAE-87fa1cb9 (the-production-possibility-curve)`: And the point x = 50, y = 22 is
+- economics `OAE-30d046fd (the-production-possibility-curve)`: In that workshop, two workers fall ill. The new greatest output with 24 chairs is
+- english `OAE-417ec923 (clauses-and-sentences)`: "We saw a very large snake ." The function of the part in bold is
+- english `OAE-d933890c (nouns-pronouns-and-articles)`: We saw two ___ on the runway.
+- government `OAE-a8364f80 (forms-of-government)`: In Aristotle's table, the good rule by many was called
+- government `OAE-a0a1f68a (forms-of-government)`: On 23 February 1981, the king's speech counted so much because the officers
+- government `OAE-35fff6aa (the-executive)`: The story of Cincinnatus is told above all to praise
+- literature `OAE-33103cc3 (prose-and-its-types)`: And which one is mainly argumentative?
+- mathematics `OAE-27f5eda6 (algebra-from-zero)`: From the last idea: a two-digit number minus the same number with its digits exchanged is 
+- mathematics `OAE-2a4be0fc (base-two)`: From the last question, what is the heaviest load that you can balance with the five weigh
+- further-mathematics `OAE-1196d9c8 (compound-and-multiple-angles)`: In the same quadrant, 180° cos ⁠ A = − 7 25 . Find cos ⁠ A 2 .
+- further-mathematics `OAE-d58a6f49 (correlation)`: With the same data, find the slope of the line of best fit.
+- mathematics `OAE-d94a23d1 (decimals-from-zero)`: √0.09 =
+- mathematics `OAE-12e43843 (differentiation)`: In this question, x is in degrees . What is the derivative of sin ⁠ x ° ?
+- mathematics `OAE-e1b9a659 (directed-numbers)`: |−9| =
+- mathematics `OAE-fac03e39 (factors-multiples-and-primes)`: √64 =
+- mathematics `OAE-302e3995 (factors-multiples-and-primes)`: The third multiple of 8 is
+- mathematics `OAE-534ee56e (factors-multiples-and-primes)`: √576 =
+- further-mathematics `OAE-8a98aacc (forces-and-friction)`: With the same square and forces, find the size of the resultant.
+- further-mathematics `OAE-212fa66d (functions)`: With the same f and g, f ( x ) = 3 x and g ( x ) = x + 1 , find gf (2) .
+- mathematics `OAE-fdfa62b5 (graphs-of-straight-lines)`: From the last question, after how many hours will the candle finish?
+- further-mathematics `OAE-4f82a8ca (motion-momentum-and-projectiles)`: For the same masses, find the tension in the rope.
+- further-mathematics `OAE-092dc2dd (motion-momentum-and-projectiles)`: In the same collision, how much kinetic energy is lost?
+- further-mathematics `OAE-79e38425 (motion-momentum-and-projectiles)`: For the same ball, find the greatest height.
+- mathematics `OAE-0c534a45 (number-bases)`: It is 9 o'clock. What will a 12-hour clock show after 7 hours?
+- mathematics `OAE-2c0b4029 (pictures-and-simple-charts)`: A table shows 54 people in four towns: 14, a number, two times that number, and 10. What i
+- mathematics `OAE-e5ba2eaf (pythagoras-from-zero)`: √169 =
+- further-mathematics `OAE-f2e325a8 (sequences-series-and-recurrence)`: For the same series, 1 + ( x − 2) + ( x − 2)⁠ 2 + … = 4 . Find x.
+- mathematics `OAE-ba34e107 (solid-shapes)`: It rains, and 2 cm of water falls on a flat roof of 15 m by 8 m. All the water enters a ta
+- mathematics `OAE-610849a1 (telling-the-time)`: It is 9:15 a.m. What will the time be after 30 minutes?
+- mathematics `OAE-87f6419d (telling-the-time)`: It is 10:00 a.m. now. What was the time 1 000 hours ago?
+- mathematics `OAE-aeca46dc (the-four-operations)`: It takes 12 minutes to cut a log into 4 pieces. How long will it take to cut the same log 
+- further-mathematics `OAE-e512b40d (trigonometric-equations)`: With the same water, 10 + 3 sin(30 t ) , a ship needs at least 11.5 m. For how long can it
+- mathematics `OAE-81d9402e (word-problems-that-become-equations)`: A third of a number is 5 more than a quarter of it. Find the number.
+- physics `OAE-d7ba25ad (capacitors)`: And the time until it has fallen to 3.0 V is about
+- physics `OAE-ad10872e (change-of-state)`: And on both sides of the flat part, the line of the solid is steeper than that of the liqu
+- physics `OAE-d52a95e7 (change-of-state)`: In the same freezer stand a cup of pure water and a cup of salt water. While each of them 
+- physics `OAE-5031acf2 (elasticity)`: Stress is
+- physics `OAE-59e38195 (elasticity)`: Strain has
+- physics `OAE-f03fe8af (elasticity)`: For the same load and material, the extension of a wire is directly proportional to its
+- physics `OAE-e2d6ebec (electric-cells)`: And the current is then
+- physics `OAE-2dc0d2a1 (electrical-energy-and-power)`: And both in series :
+- physics `OAE-94ab152b (electromagnetic-induction)`: And if the primary takes 4 A (no losses), the secondary gives
+- physics `OAE-5ff18fdd (electrostatics)`: And the ratio of their speeds, proton to alpha, is
+- physics `OAE-ec3e5edf (force-on-a-conductor)`: And if it makes 30° with the field:
+- physics `OAE-7190d3c1 (force-on-a-conductor)`: Its spring gives 4.0 × 10⁻⁴ N m for each degree. At full scale of 60°, the current is
+- physics `OAE-3c5c7161 (force-on-a-conductor)`: And the force per metre on one of the outer wires is
+- physics `OAE-b4c6d4b0 (friction-and-viscosity)`: It is easier to pull a garden roller than to push it because pulling
+- physics `OAE-5486c8ac (friction-and-viscosity)`: And the coefficient of friction in the last question is (cos 30° = 0.866)
+- physics `OAE-96a68123 (light-and-shadows)`: And the length of his shadow grows at
+- physics `OAE-b579c793 (light-and-shadows)`: For the same camera and an object point at 40 cm, the spot is
+- physics `OAE-c7690b12 (liquids-at-rest)`: Density is
+- physics `OAE-9d6af800 (liquids-at-rest)`: It is easier to swim in the sea than in a river because sea water is
+- physics `OAE-9b99eee2 (magnets-and-magnetic-fields)`: Paramagnetic is
+- physics `OAE-1b543b72 (musical-sound)`: The third harmonic of a closed pipe is equal to the second harmonic of an open one. The ra
+- physics `OAE-a1d38a53 (musical-sound)`: And if you pour water into the bottle while you blow, the pitch
+- physics `OAE-500a8365 (optical-instruments-and-the-eye)`: And its length in normal adjustment is
+- physics `OAE-805cc003 (pressure)`: Pressure is
+- physics `OAE-6dc22ce7 (pressure)`: And if the tube in the last question is pushed deeper, so that the space with the trapped 
+- physics `OAE-b3b87894 (radioactivity-and-nuclear-energy)`: And the ratio of their activities at that time is
+- physics `OAE-fd2bac7a (reflection-and-mirrors)`: The magnification in the last question is
+- physics `OAE-542200be (reflection-and-mirrors)`: And for an image twice as large that is upright , the object must be at
+- physics `OAE-5e1e2f21 (simple-alternating-circuits)`: And the power factor is
+- physics `OAE-704fec0d (simple-alternating-circuits)`: In the circuit of the last question, ω is raised until there is resonance. ω is then
+- physics `OAE-54951ed6 (simple-machines)`: And the efficiency in the second case of the last question is
+- physics `OAE-6c7f2692 (simple-machines)`: And what is the greatest efficiency that this machine can ever reach, with a very large lo
+- physics `OAE-5cd59a6f (sound-and-echoes)`: And how long after the shot does the third echo come (from both cliffs, one after the othe
+- physics `OAE-7ebb4023 (temperature-and-thermometers)`: And at which reading is the thermometer of the last question correct ?
+- physics `OAE-b5e55c8c (the-atom-and-quantum-ideas)`: X-rays are
+- physics `OAE-62928c8c (the-atom-and-quantum-ideas)`: And if they have the same wavelength , the ratio of the kinetic energies, electron to prot
+- physics `OAE-21a568ab (the-atom-and-quantum-ideas)`: And if the zinc has a positive charge, the ultraviolet light
+- physics `OAE-9e4dd149 (vapours-and-humidity)`: And the dew point of this air
+- physics `OAE-1ed70656 (vapours-and-humidity)`: And if the barometer tube is now pushed 2 cm deeper into the mercury, so that the space fo
+- physics `OAE-3ebe1960 (waves)`: Sound is
+- physics `OAE-66aa0094 (waves)`: And its wavelength is
+- physics `OAE-eb8fe382 (work-energy-and-power)`: Power is
+- physics `OAE-87c0f05c (work-energy-and-power)`: And if each plank takes the same energy from that bullet (v → v/2 in the first plank), how

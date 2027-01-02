@@ -10,7 +10,7 @@ When quizzes/data/sheet/MAIN exists, every question comes from the OAE Questions
 (tools/sync_sheet.py copies it to quizzes/data/sheet/questions.json).
 Stops with an error if any question in the finished bank is broken.
 """
-import fractions as drawn, question_notes, hashlib, collections, difflib, glob, json, os, re, shutil, sys
+import fractions as drawn, oae_questions, question_notes, hashlib, collections, difflib, glob, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC, OUT = os.path.join(ROOT, 'quizzes/data'), os.path.join(ROOT, 'quizzes/bank')
@@ -247,6 +247,7 @@ def sheet_question(q, sid, passages):
     if code:
         if code not in passages: return leave(sid, raw, f'there is no passage with the code {code}')
         c['passage'] = code
+    if re.match(r'UL-unilag-eng-|ORAL-|CLZ-', c['id']): c['oae'] = True    # OAE wrote these. They are not past questions
     if q.get('department'): c['tag'] = q['department'].lower()
     if sid == 'english':
         part = 'novel' if q['exam'] == 'JAMB novel' else PART_OF.get(str(q.get('topic') or '').lower()) or ('comprehension' if code else 'grammar')
@@ -293,7 +294,7 @@ def from_sheet(tabs):
     return index
 
 def subject_index(name, qs, th):
-    return {'name': name, 'count': len(qs), 'theory': len(th), 'levels': dict(collections.Counter(c['level'] for c in qs)),
+    return {'name': name, 'count': len(qs), 'past': sum(not c.get('oae') for c in qs), 'theory': len(th), 'levels': dict(collections.Counter(c['level'] for c in qs)),
             'topics': dict(collections.Counter(c['topic'] for c in qs if c.get('topic')).most_common()), 'years': sorted({c['year'] for c in qs if c.get('year')}, reverse=True)}
 
 def write(path, data):
@@ -349,6 +350,10 @@ def from_files():
 def finish(index):
     # The ScoreForge app uses 'v' to know which subjects changed
     for sid, s in index['subjects'].items(): s['v'] = hashlib.md5(open(f'{OUT}/{sid}.json', 'rb').read()).hexdigest()[:10]
+    banks = {sid: json.load(open(f'{OUT}/{sid}.json', encoding='utf-8'))['questions'] for sid in index['subjects']}
+    index['oae'], left = oae_questions.build(OUT, NAMES, banks, write, check)
+    for sid, page, code, why, t in left:
+        if why != 'already in the bank': report.append((sid, f'{code} ({page})', 'an OAE question that cannot stand alone', t[:90]))
     write(f'{OUT}/index.json', index)
     by = collections.defaultdict(list)
     for r in report: by['Repeats' if r[2].startswith('repeat') else r[2][0].upper() + r[2][1:]].append(r)
@@ -359,6 +364,7 @@ def finish(index):
             for s, i, w, t in rows: f.write(f'- {s} `{i}`: {t}' + (f' ({w})' if why == 'Repeats' else '') + '\n')
     total = sum(s['count'] for s in index['subjects'].values())
     print(f'{total} questions in {len(NAMES)} subjects;', {k: v['count'] for k, v in index['subjects'].items()})
+    print(sum(s['count'] for s in index['oae'].values()), 'OAE practice questions;', {k: v['count'] for k, v in index['oae'].items()})
     print('schools', index['schools']); print('left out', {k: len(v) for k, v in by.items()})
 
 if __name__ == '__main__': main()
