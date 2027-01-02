@@ -1,0 +1,1019 @@
+# Schools added to the directory. One per line: name | state | year founded | owner (F federal, S state, P private, blank if not stated)
+# Sources: NUC list (universities, 2026), NBTE directory 25th edition 2025 (polytechnics, agriculture, health, specialised, innovation), NCCE list (education), NMCN list December 2025 (nursing)
+## university
+Minaret University, Ikirun, Osun State|Osun|2025|P
+University of Fortune, Igbotako, Ondo State|Ondo|2025|P
+Cosmopolitan University Abuja|FCT Abuja|2023|P
+PeaceLand University, Enugu State|Enugu|2023|P
+Dominion University Ibadan, Oyo State|Oyo|2019|P
+Atiba University Oyo|Oyo|2017|P
+Legacy University, Okija Anambra State|Anambra|2016|P
+Summit University, Offa|Kwara|2015|P
+Renaissance University, Enugu|Enugu|2005|P
+Lead City University, Ibadan|Oyo|2005|P
+University of Agriculture and Environmental Sciences, Umuagwo, Imo State|Imo|2019|S
+Federal University of Allied Health Sciences, Enugu|Enugu|2024|F
+Federal University of Education, Kontagora|Niger|2023|F
+University of Maritime Studies, Oron|Akwa Ibom|2024|F
+Federal University of Health Science and Technology, Tsafe|Zamfara|2025|F
+Federal University of Agriculture and Technology, Okeho|Oyo|2025|F
+Federal University of Agriculture and Technology, Obio-Akpa|Akwa Ibom|2025|F
+Federal University of Science and Technology, Epe|Lagos|2025|F
+Federal University of Science and Technology, Kabo|Kano|2025|F
+Jigawa State University of Medical and Allied Health Sciences, Majia|Jigawa|2026|S
+Taraba State University of Tropical Agriculture, Science, Technology and Climate Action, Gembu|Taraba|2026|S
+Kwara State University of Education, Ilorin|Kwara|2024|S
+University of Aeronautics and Aerospace Engineering, Ezza|Ebonyi|2025|S
+University of Innovation, Science and Technology, Omuma|Imo|2025|S
+Lighthouse University, Evbuobanosa|Edo|2024|P
+African University of Economics, Abuja|FCT Abuja|2024|P
+Millennium Crest University, Ikare-Akoko|Ondo|2026|P
+Abdulfattah Durojaiye University, Abeokuta|Ogun|2026|P
+Euston University, Abakaliki|Ebonyi|2026|P
+Adeche Momoh University, Igarra|Edo|2026|P
+Sani Bello University, Kontagora|Niger|2026|P
+Godday Erewa University, Sapele|Delta|2026|P
+Owolabi University, Oke-Ila Orangun|Osun|2026|P
+Regnum Medical University, Anthony|Lagos|2026|P
+City University, Abuja|FCT Abuja|2026|P
+Transatlantic University of Medicine and Health Sciences, Umuchukwu|Anambra|2026|P
+Maria Assumpta University, Owerri|Imo|2026|P
+High Flyers University, Ikere-Ekiti|Ekiti|2026|P
+Ummah University of Nigeria, Abuja|FCT Abuja|2026|P
+Pearl University, Calabar|Cross River|2026|P
+Omega University, Kaduna|Kaduna|2026|P
+## polytechnic
+Wolex Polytechnic, Iwo|Osun|2014|P
+Tower Polytechnic, Ibadan|Oyo|2010|P
+Oduduwa Polytechnic, Idimu|Lagos|2021|P
+Iwo City Polytechnic, Iwo|Osun|2021|P
+Grundtvig Polytechnic, Oba|Anambra|2018|P
+Grace Polytechnic, Surulere|Lagos|1962|P
+Gloryland Polytechnic, Ankpa|Kogi|2022|P
+Global Polytechnic, Benin|Edo|2016|P
+Ashi Polytechnic, Anyin|Benue|2018|P
+Ajayi Polytechnic, Ara-Ekiti|Ekiti|2017|P
+The Polytechnic, Iresi|Osun|2014|P
+Ogun State Polytechnic, Ipokia|Ogun||S
+Katsina Institute of Technology and Management, Katsina|Katsina|2023|S
+Delta State Polytechnic, Ogwashi-Uku|Delta|2002|S
+Federal Polytechnic, Monguno|Borno|2021|F
+Nigerian Institute of Transport Technology, Zaria|Kaduna|1986|F
+Akperan Orshi Polytechnic, Yandev|Benue|2023|S
+Akawe Torkula Polytechnic, Makurdi|Benue||S
+Brainfill Polytechnic, Ikot Ekpene|Akwa Ibom|2022|P
+Calvary Polytechnic, Owa-Oyibu|Delta|2015|P
+Citi Polytechnic, Abuja|FCT Abuja|2018|P
+Daboss Polytechnic, Idominasi|Osun|2023|P
+Edward Olaseni Polytechnic, Ajowa-Akoko|Ondo|2025|P
+El-Thomp Polytechnic, Utu Abak|Akwa Ibom|2024|P
+Enville Polytechnic, Ikeja|Lagos|2019|P
+Foundation Polytechnic, Ikot Idem|Akwa Ibom|2022|P
+Gestric Polytechnic, Uyo|Akwa Ibom|2025|P
+Heritage Polytechnic, Eket|Akwa Ibom|2010|P
+Hope Polytechnic, Uyo|Akwa Ibom|2022|P
+Ibom Metropolitan Polytechnic, Oruk Anam|Akwa Ibom|2021|P
+Iheachukwu Madubuike Institute of Technology, Isuochi|Abia|2021|P
+Intercontinental College of Technology, Makurdi|Benue|2024|P
+Lens Polytechnic, Offa|Kwara|2016|P
+Loam Polytechnic, Ikono|Akwa Ibom|2023|P
+Mekaria Institute of Technology and Administration, Obosi|Anambra|2025|P
+Montgomery Polytechnic, Ikere|Ekiti|2025|P
+NOGAK Polytechnic, Ikom|Cross River|2012|P
+Odaji Agbo Polytechnic, Ayeko-Yala|Cross River|2024|P
+Our Saviour Institute of Science, Agriculture and Technology, Enugu|Enugu|1989|P
+Redeemers College of Technology and Management, Mowe|Ogun|2018|P
+Renaissance Modern Polytechnic|Anambra|2024|P
+SAF Polytechnic, Iseyin|Oyo|2018|P
+Southern Atlantic Polytechnic, Uyo|Akwa Ibom|2020|P
+Stars Polytechnic, Ota|Ogun|2020|P
+Sure Foundation Polytechnic, Ikot Akai|Akwa Ibom|2016|P
+The Polytechnic, Ile-Ife|Osun|1994|P
+The Polytechnic, Ojoku|Kwara|2022|P
+Thomas Mac Getric Polytechnic, Ogoja|Cross River|2025|P
+Trinity Polytechnic, Uyo|Akwa Ibom|2016|P
+Ultra Excellence Polytechnic, Uyo|Akwa Ibom|2022|P
+Unique College of Management and Technology, Badagry|Lagos|2024|P
+United Polytechnic, Jos|Plateau|2022|P
+Uyo City Polytechnic, Uyo|Akwa Ibom|2014|P
+Vinyard Polytechnic, Karu|Nasarawa|2024|P
+Yenagoa Polytechnic, Yenagoa|Bayelsa|2024|P
+## education
+Arolu Federal College of Education, Ilemona|Kwara||F
+Federal College of Education, Gwoza|Borno||F
+Federal College of Education (Special), Oyo|Oyo||F
+Federal College of Education (Technical), Isu|Ebonyi||F
+Federal College of Education (Technical), Umunze|Anambra||F
+Federal College of Education (Technical), Potiskum|Yobe||F
+Federal College of Education (Technical), Yauri|Kebbi||F
+Federal College of Education (Technical), Bichi|Kano||F
+Federal College of Education (Technical), Gombe|Gombe||F
+Federal College of Education (Technical), Gusau|Zamfara||F
+Federal College of Education (Technical), Omoku|Rivers||F
+Federal College of Education (Technical), Keana|Nasarawa||F
+Federal College of Education, Bauchi|Bauchi||F
+Federal College of Education, Edo|Edo||F
+Federal College of Education, Ilawe-Ekiti|Ekiti||F
+Federal College of Education, Ofeme-Ohuhu|Abia||F
+Federal College of Education, Osun|Osun||F
+Federal College of Education, Sokoto|Sokoto||F
+Federal College of Education, Abeokuta|Ogun||F
+Federal College of Education, Eha-Amufu|Enugu||F
+Federal College of Education, Ididep|Akwa Ibom||F
+Federal College of Education, Katsina|Katsina||F
+Federal College of Education, Odugbo|Benue||F
+Federal College of Education, Okene|Kogi||F
+Federal College of Education, Yola|Adamawa||F
+Nigerian Army College of Education, Ilorin|Kwara||F
+National Institute for Nigerian Languages, Aba|Abia||F
+National Teachers' Institute, Kaduna|Kaduna||F
+A.D. Rufa'i College of Education, Legal and General Studies, Misau|Bauchi|2021|S
+Adamu Augie College of Education, Argungu|Kebbi||S
+Adamu Tafawa Balewa College of Education, Kangere|Bauchi||S
+Akwa Ibom State College of Education, Afaha Nsit|Akwa Ibom||S
+Aminu Saleh College of Education, Azare|Bauchi||S
+Benjamin Uwajumogu State College of Education, Ihitte-Uboma|Imo||S
+College of Education (Technical), Dass|Bauchi||S
+College of Education, Akwanga|Nasarawa||S
+College of Education and Legal Studies, Nguru|Yobe||S
+College of Education, Ilorin|Kwara||S
+College of Education, Oju|Benue||S
+College of Education, Oro|Kwara||S
+College of Education, Arochukwu|Abia||S
+College of Education, Billiri|Gombe||S
+College of Education, Gindiri|Plateau||S
+College of Education, Hong|Adamawa||S
+College of Education, Ikere-Ekiti|Ekiti||S
+College of Education, Ila-Orangun|Osun||S
+College of Education, Katsina-Ala|Benue||S
+College of Education, Waka-Biu|Borno||S
+College of Education, Warri|Delta||S
+College of Education, Zing|Taraba||S
+Cross River State College of Education, Akamkpa|Cross River||S
+Delta State College of Education, Mosogar|Delta||S
+Edo State College of Education, Igueben|Edo||S
+Enugu State College of Education (Technical), Enugu|Enugu||S
+FCT College of Education, Zuba|FCT Abuja||S
+Gombe State College of Education, Nafada|Gombe||S
+Isa Kaita College of Education, Dutsin-Ma|Katsina||S
+Isaac Jasper Boro College of Education, Sagbama|Bayelsa||S
+Jigawa State College of Education and Legal Studies, Ringim|Jigawa||S
+Jigawa State College of Education, Gumel|Jigawa||S
+Kano State College of Education and Preliminary Studies|Kano||S
+Kashim Ibrahim College of Education, Maiduguri|Borno||S
+Kogi State College of Education, Ankpa|Kogi||S
+Kogi State College of Education, Kabba|Kogi||S
+Kwara State College of Education (Technical), Lafiagi|Kwara||S
+Niger State College of Education, Minna|Niger||S
+Nwafor Orizu College of Education, Nsugbe|Anambra||S
+Oyo State College of Education, Lanlate|Oyo||S
+Shehu Shagari College of Education, Sokoto|Sokoto||S
+Sikiru Adetona College of Education, Science and Technology, Omu-Ajose|Ogun||S
+Umar Ibn Ibrahim El-Kanemi College of Education, Science and Technology, Bama|Borno||S
+Umar Suleiman College of Education, Gashua|Yobe||S
+Yusuf Bala Usman College of Education and Legal Studies, Daura|Katsina|2025|S
+Yusuf Maitama Sule College of Education and Legal Studies, Ghari|Kano||S
+Zamfara State College of Education, Maru|Zamfara||S
+Aminu Kano College of Islamic and Legal Studies|Kano|2025|S
+Muhammad Goni College of Legal, Islamic and Educational Studies, Maiduguri|Borno||S
+Bauchi Institute for Arabic and Islamic Studies|Bauchi||
+Institute of Ecumenical Education (Thinkers Corner), Enugu|Enugu||P
+Zaria Institute of Information Technology|Kaduna||
+Abdullahi Maikano College of Education, Wase|Plateau||P
+Abubakar Garba Zagada College of Education, Bajoga|Gombe||P
+Adamu Garkuwa College of Education, Toro|Bauchi||P
+Adesina College of Education, Share|Kwara||P
+Adigrace College of Education, Byepyi|Taraba||P
+African Thinkers Community of Inquiry College of Education, Enugu|Enugu||P
+Ahlus-Suffah College of Education|Kaduna||P
+Ajetunmobi College of Education, Ira|Kwara||P
+Al-Hikma College of Education, Ankpa|Kogi||P
+Al-Fajr College of Education, Kano|Kano||P
+Al-Ibadan College of Education|Oyo||P
+Al-Iman College of Education|Plateau||P
+Al-Madinah College of Education, Osogbo|Osun||P
+Al-Mustafa College of Education, Kano|Kano||P
+Al-Ummah College of Education|Osun||P
+Ameenuddeen College of Education|Kano||P
+Ameer Shehu Idris College of Advanced Studies, Zaria|Kaduna||P
+Aminu Kano College of Education|Kano||P
+Angel Crown College of Education|FCT Abuja||P
+Annur College of Education, Kano|Kano||P
+Ansar-Ud-Deen College of Education, Isolo|Lagos||P
+Apa College of Education, Aido|Benue||P
+Archbishop Alexander Ibezim College of Education|Anambra||P
+Assanusiya College of Education, Odeomu|Osun||P
+Awori District College of Education|Ogun||P
+Bayo Tijani College of Education, Lagos|Lagos||P
+Best Legacy College of Education, Ogbomoso|Oyo||P
+Bethel College of Education, Ijare|Ondo||P
+Biga College of Education|Sokoto||P
+Bogoro College of Education|Bauchi||P
+Bright College of Education, Kachia|Kaduna||P
+Calvin Foundation College of Education|Benue||P
+Christian Chukwuma Onoh College of Education|Enugu||P
+Christian College of Education, Gombe|Gombe||P
+City College of Education, Mararaba|Nasarawa||P
+Climax College of Education, Bauchi|Bauchi||P
+Coastline College of Education|Ondo||P
+Cokwills College of Education|Lagos||P
+College of Education and Entrepreneurship Studies, Lessel|Benue||P
+College of Education, Kura|Kano||P
+College of Education, Darazo|Bauchi||P
+College of Education, Dutsen Tanshi|Bauchi||P
+College of Education, Moro, Ife North|Osun||P
+Community College of Education, Kano|Kano||P
+Corner Stone College of Education, Ikeja|Lagos||P
+Corona College of Education, Lekki|Lagos||P
+Covenant College of Education|Abia||P
+Crescent Pearls Technical College of Education, Abuja|FCT Abuja||P
+Crestfield College of Education|Osun||P
+Dala College of Education, Kano|Kano||P
+Danyaya College of Education, Ningi|Bauchi||P
+Dee-Perfect Class College of Education, Ifon-Osun|Osun||P
+Delar College of Education, Ibadan|Oyo||P
+Diamond College of Education, Aba|Abia||P
+Doviana College of Education, Gboko|Benue||P
+Eagle Mountain College of Education, Aboh Mbaise|Imo||P
+Ebenezer College of Education, Amangwu|Ebonyi||P
+ECWA College of Education, Igbaja|Kwara||P
+ECWA College of Education, Bayara|Bauchi||P
+ECWA College of Education, Jos|Plateau||P
+Edexcel College of Education|Benue||P
+Elder Oyama Memorial College of Education, Ofat|Cross River||P
+Elibest College of Education|Ondo||P
+Elizabeth Memorial College of Education, Nsukka|Enugu||P
+Emamor College of Education|Rivers||P
+Emirate College of Education|Bauchi||P
+Emmanuel Ebije Ikwue College of Education|Benue||P
+Festmed College of Education|Ondo||P
+First De-Wise College of Education, Ilorin|Kwara||P
+Folrac Fortified College of Education|Ondo||P
+Gand-Plus College of Education|Kwara||P
+Gboko College of Education|Benue||P
+Global College of Education, Bukuru|Plateau||P
+Good Shepherd College of Education|Ogun||P
+Grace City College of Education|Kwara||P
+Grace College of Education|Osun||P
+Hamzainab College of Education, Osogbo|Osun||P
+Havard Wilson College of Education, Aba|Abia||P
+Hill College of Education, Gwanje, Akwanga|Nasarawa||P
+His Grace College of Education, Ilorin|Kwara||P
+Hope and Anchor College of Education|Niger||P
+Ife College of Education, Abejukolo, Omala|Kogi||P
+Ikeduru College of Education|Imo||P
+Imam Hamzat College of Education, Ilorin|Kwara||P
+Imam Saidu College of Education, Funtua|Katsina||P
+Innovative College of Education, Karu|Nasarawa||P
+International College of Education, Langtang|Plateau||P
+Islamic College of Education, Potiskum|Yobe||P
+JIBWIS College of Education, Nasarawa State|Nasarawa||P
+JIBWIS College of Education, Gombe|Gombe||P
+JIBWIS College of Education, Jos|Plateau||P
+JIBWIS College of Education, Gumau|Bauchi||P
+JIBWIS College of Education, Jama'are|Bauchi||P
+JIBWIS College of Education, Jega|Kebbi||P
+JIBWIS College of Education, Zuru|Kebbi||P
+Job College of Education, Ila-Orangun|Osun||P
+Jornato College of Education|Benue||P
+Kazaure College of Education|Jigawa||P
+Kogi East College of Education|Kogi||P
+Kwaine College of Education, Gombe|Gombe||P
+Kwararafa College of Education, Otukpo|Benue||P
+Lakeview College of Education, Jalingo|Taraba||P
+Lasting Glory College of Education, Erunmu, Egbeda|Oyo||P
+Lessel College of Education, Gboko|Benue||P
+Lifegate College of Education, Asa|Kwara||P
+Maryam Idris Umar College of Education|Kano||P
+MCF College of Education, Agbarha-Otor|Delta||P
+Meadow Hall College of Education|Lagos||P
+Metro College of Education, Adogi, Lafia|Nasarawa||P
+Moje College of Education, Erin-Ile|Kwara||P
+Muftau Olanihun College of Education, Ibadan|Oyo||P
+Muhyideen College of Education, Ilorin|Kwara||P
+Murtadha College of Education, Olodo|Oyo||P
+Mus'ab Bn Umair College of Education, Bajoga|Gombe||P
+Nana Aishat Memorial College of Education|Kwara||P
+Nosakhare College of Education, Benin City|Edo||P
+Olekamba College of Education|Ondo||P
+Omaga Aejigbo College of Education, Ajiolo-Ojiaji|Kogi||P
+ONIT College of Education, Abagana|Anambra||P
+Osan-Ekiti College of Education|Ekiti||P
+Osi College of Education|Kwara||P
+Osisa Technical College of Education, Enugu|Enugu||P
+Oswald Waller College of Education, Shendam|Plateau||P
+Owu College of Education|Ogun||P
+Pan Africa Entrepreneurship and Vocational College of Education|Lagos||P
+Pan African College of Education, Offa|Kwara||P
+Peace College of Education, Ankpa|Kogi||P
+Peaceland College of Education, Enugu|Enugu||P
+Peacock College of Education, Jalingo|Taraba||P
+Peter Oyeleye Fasua College of Education|Ondo||P
+Petriot College of Education|Oyo||P
+Piaget College of Education|Ogun||P
+Pineville College of Education|Oyo||P
+Premier College of Education|Osun||P
+Pristine College of Education|Imo||P
+Providence International College of Education, Ibadan|Oyo||P
+Raphat College of Education|Osun||P
+Royal City College of Education, Iyesi-Ota|Ogun||P
+Royal College of Education, Ikeja|Lagos||P
+Royal College of Education, Ogun State|Ogun||P
+S. Light College of Education, Kano|Kano||P
+Sam Ale College of Education|FCT Abuja||P
+Sarkin Yama Community College of Education|Bauchi||P
+Sharifat College of Education and Islamic Legal Studies, Ilorin|Kwara|2025|P
+Sinai College of Education and Entrepreneurship Studies, Gboko|Benue||P
+St. Augustine College of Education, Akoka|Lagos||P
+St. Francis of Assisi College of Education, Zaria|Kaduna||P
+St. Paul's College of Education, Nnewi|Anambra||P
+Steady Flow College of Education, Ikom|Cross River||P
+Talent Finders College of Education, Ilala|Kwara||P
+Tamic College of Education, Lagos|Lagos||P
+TCNN College of Education, Bukuru|Plateau||P
+The College of Education, Iseyin|Oyo||P
+The College of Education, Nsukka|Enugu||P
+The Heritage College of Education|Ondo||P
+Tijjani Ibrahim College of Education|Kano||P
+Tony G Erewa College of Education|Delta||P
+Top Sprout College of Education, Ilorin|Kwara||P
+Top-Most College of Education, Ipaja-Agbado|Lagos||P
+Turath College of Education, Kano|Kano||P
+Uli College of Education, Uli|Anambra||P
+Umar Bun Khatab College of Education, Tudun Nupawa|Kaduna||P
+Unity College of Education, Aukpa Adoka|Benue||P
+Upland College of Education, Science and Technology|Ondo||P
+Victory Belt College of Education, Iyale|Kogi||P
+Waterside College of Education|Ogun||P
+Yewa Central College of Education, Ayetoro|Ogun||P
+## agriculture
+Audu Bako College of Agriculture, Danbatta|Kano|2002|S
+Bauchi State College of Agriculture, Bauchi|Bauchi|2013|S
+College of Agriculture and Animal Science, Bakura|Zamfara|1999|S
+College of Agriculture and Animal Science, Mando (ABU)|Kaduna|1959|F
+College of Agriculture, Kabba (ABU)|Kogi|1964|F
+College of Agriculture, Zuru|Kebbi|1976|S
+Edo State College of Agriculture and Natural Resources, Iguoriakhi|Edo|2024|S
+Federal College of Agricultural Produce Technology, Kano|Kano|2008|F
+Federal College of Agriculture, Akure|Ondo|1957|F
+Federal College of Agriculture, Moor Plantation, Ibadan|Oyo|1921|F
+Federal College of Agriculture, Ishiagu|Ebonyi|1955|F
+Federal College of Animal Health and Production Technology, Ibadan|Oyo|1964|F
+Federal College of Animal Health and Production Technology, Vom|Plateau|1941|F
+Federal College of Fisheries and Marine Technology, Victoria Island|Lagos|1969|F
+Federal College of Forestry, Jericho Hill, Ibadan|Oyo|1939|F
+Federal College of Forestry, Jos|Plateau|1958|F
+Federal College of Forestry Mechanisation, Afaka|Kaduna|1976|F
+Federal College of Forest Resources Management, Fugar|Edo|2021|F
+Federal College of Forest Resources Management, Ishiagu|Ebonyi|2021|F
+Federal College of Forest Resources Management, Maiduguri|Borno|2021|F
+Federal College of Freshwater Fisheries Technology, Baga|Borno|1978|F
+Federal College of Freshwater Fisheries Technology, New Bussa|Niger|1978|F
+Federal College of Horticultural Technology, Dadin Kowa|Gombe|2002|F
+Federal College of Land Resources Technology, Kuru|Plateau|1987|F
+Federal College of Land Resources Technology, Owerri|Imo|1981|F
+Federal College of Veterinary and Medical Laboratory Technology, Vom|Plateau|2021|F
+Federal College of Wildlife Management, New Bussa|Niger|1978|F
+Mohamet Lawan College of Agriculture, Maiduguri|Borno|1977|S
+Niger State College of Agriculture, Mokwa|Niger|1979|S
+Plateau State College of Agriculture, Garkawa|Plateau|1998|S
+Samaru College of Agriculture, Zaria (ABU)|Kaduna|1921|F
+Usteem College of Agriculture, Osogbo|Osun|2022|P
+## health
+Abia State College of Health Sciences and Management Technology, Aba|Abia|1976|S
+Abobo Confluence College of Health Technology, Okehi|Kogi|2024|P
+Academy of Medical Health and Education, Uwokwu, Oju|Benue|2025|P
+Adamawa State College of Health Science and Technology, Michika|Adamawa|2024|S
+Adeshina College of Health Sciences and Technology, Share|Kwara|2025|P
+Adewale Ibrahim College of Health Sciences and Technology, Ilorin|Kwara|2024|P
+Adonis American College of Health Technology|Osun|2025|P
+Alhassan Ibrahim Dawanau College of Health Sciences and Technology, Kano|Kano|2025|P
+Al-Ma'arif College of Health Sciences and Technology, Potiskum|Yobe|2022|P
+Aminu Dabo College of Health Sciences and Technology, Kano|Kano|2017|P
+Anambra State College of Health Technology, Obosi|Anambra|1991|S
+Assam College of Health Sciences and Technology, Kaduna|Kaduna|2024|P
+Awgu College of Medical Science and Health Technology|Enugu|2025|P
+Babalola Academy College of Health Technology, Oloru|Kwara|2022|P
+Bartholomew College of Health Technology, Shao|Kwara|2018|P
+Bayelsa State College of Health Technology, Otuogidi|Bayelsa|2019|S
+Beijing College of Health Science and Technology, Kaduna|Kaduna|2024|P
+Benue State College of Health Sciences and Technology, Agasha|Benue|2025|S
+Bethsaida College of Health Technology, Ogbomoso|Oyo|2024|P
+Bichi Academy College of Health Sciences and Technology, Bichi|Kano|2025|P
+Bill and Melinda Gates College of Health Sciences and Technology, Ningi|Bauchi|2019|S
+Blessed Martins International Institute of Sciences and Technology, Ohatekwu Amagu, Ikwo|Ebonyi|2024|P
+Centenary College of Health Science and Technology, Emohua|Rivers|2022|P
+College of Health Information Management, Federal Teaching Hospital, Gombe|Gombe|2023|F
+College of Health Sciences and Technology, Idah|Kogi|2019|S
+College of Health Technology, Ejigbo|Osun|2024|P
+College of Health Technology, Ezzangbo|Ebonyi|2022|P
+College of Health Technology, Zawan|Plateau|1977|S
+Crestfield College of Health Sciences and Management Technology, Erin-Osun|Osun|2023|P
+Cross River State College of Health Technology, Calabar|Cross River|1977|S
+Crown College of Health Sciences and Technology, Minna|Niger|2024|P
+Dagamas College of Health Sciences and Technology, Zaria|Kaduna|2022|P
+Delta State College of Health Technology, Ofuoma, Ughelli|Delta|1993|S
+Delight College of Health Sciences and Technology, Minna|Niger|2025|P
+De-Potter College of Health Technology, Oru-Ijebu|Ogun|2022|P
+Dee-Perfect Class College of Health Sciences and Technology, Ifon-Osun|Osun|2025|P
+Edo State College of Health Sciences and Technology, Benin|Edo|2025|S
+Ekiti State College of Health Sciences and Technology, Ijero-Ekiti|Ekiti|2017|S
+Elite International College of Health Science and Technology, Zaria|Kaduna|2024|P
+Emirates College of Health Sciences and Technology, Kabuga|Kano|2017|P
+Eucharistic Heart College of Health Technology, Orba, Nsukka|Enugu|2022|P
+Excellent College of Sciences and Health Technology, Gboko|Benue|2024|P
+Fabotas College of Health Science and Technology, Ado-Ekiti|Ekiti|2022|P
+Famsas College of Health Sciences and Technology, Keffi|Nasarawa|2025|P
+Federal College of Medical Laboratory Technology, Jos|Plateau|2024|F
+Federal College of Orthopaedic Technology, Igbobi|Lagos|1996|F
+Foreign Links College of Health and Management Sciences, Moro|Osun|2020|P
+Garu Islamic College of Health Sciences and Technology, Bauchi|Bauchi|2024|P
+G-City College of Health Sciences and Technology, Gwaram|Jigawa|2025|P
+Galtima Mai-Kyari College of Health Sciences and Technology, Nguru|Yobe|2025|S
+Gial College of Health Technology and Environmental Sciences, Katsina|Katsina|2024|P
+Gombe State College of Health Science and Technology, Kaltungo|Gombe|2014|S
+Grandplus College of Health Sciences and Technology, Ilorin|Kwara|2025|P
+Grace College of Health Science and Technology, Osogbo|Osun|2025|P
+Idris Mika'il College of Health Sciences and Technology, Rikochi|Kaduna|2024|P
+Ikirun College of Health Sciences and Technology, Ikirun|Osun|2025|P
+Imo State College of Health and Management Sciences, Amaigbo|Imo|2013|S
+Institute of Health Sciences and Technology, UBTH, Benin City|Edo|2004|F
+Institute of Health Technology, Benue State University Teaching Hospital, Makurdi|Benue|2025|S
+International Christian College of Health Sciences, Owerri|Imo|2024|P
+Iseyin College of Health Sciences and Technology, Ibadan|Oyo|2025|P
+Islamic Medical Foundation College of Health Technology, Tudun Wada|Kaduna|2024|P
+Jigawa State College of Health Science and Technology, Jahun|Jigawa|2023|S
+Kano State College of Health Sciences and Technology, Bebeji|Kano|2024|S
+Kano State College of Health Sciences and Technology, BUK Road|Kano|1932|S
+Kano State College of Health Sciences and Technology, Sani Marshall Road|Kano|1987|S
+Katsina State College of Health Sciences, Kankiya|Katsina|2021|S
+Katsina State College of Health Sciences, Daura|Katsina|2021|S
+Kwara State College of Health Technology, Offa|Kwara|1976|S
+Lagos State College of Health Technology, Yaba|Lagos|2016|S
+Lasbery College of Health Technology, Ogidi|Anambra|2024|P
+LASUTH Institute of Allied Health Sciences and Management, Ikeja|Lagos|2023|S
+Madonna College of Health Technology, Olokoro, Umuahia|Abia|2025|P
+Malikiya College of Health and Social Sciences, Bauchi|Bauchi|2020|P
+Maryam Khuddam College of Health Sciences and Technology, Kazaure|Jigawa|2024|P
+Millennium College of Health Technology, Akure|Ondo|2018|P
+Muslim Community College of Health Sciences and Technology, Funtua|Katsina|2024|P
+Nasarawa State College of Health Science and Technology, Keffi|Nasarawa|2019|S
+Nazareth College of Health Science and Technology, Makurdi|Benue|2021|P
+New Gate College of Health Technology, Minna|Niger|2016|P
+NKST College of Health Technology, Mkar, Gboko|Benue|1960|P
+Nigerian Army School of Medical Sciences, Ojo|Lagos|2021|F
+Nigerian Navy College of Health Sciences, Offa|Kwara|2018|F
+Ogun State College of Health Technology, Ilese-Ijebu|Ogun|1976|S
+Ondo College of Health Sciences and Technology, Ondo|Ondo|2022|P
+Osun State College of Health Technology, Ilesa|Osun|2017|S
+Oyo State College of Health Sciences and Technology, Eleyele, Ibadan|Oyo|2017|S
+Parliament College of Health Sciences and Technology, Yauri|Kebbi|2023|P
+Peaceland College of Health Sciences and Technology, Enugu|Enugu|2022|P
+Penfield College of Health Sciences and Technology, Kaduna|Kaduna|2024|P
+Pogil College of Health Technology, Oke-Eri, Ijebu-Ode|Ogun|2014|P
+Rhema Ijoko College of Health Technology and Management Sciences, Sango Ota|Ogun|2024|P
+Rivers State College of Health Technology, Port Harcourt|Rivers|2001|S
+School of Biomedical Engineering Technology, ABUTH, Shika-Zaria|Kaduna|2021|F
+School of Biomedical Engineering Technology, LUTH, Idi-Araba|Lagos|2017|F
+School of Biomedical Engineering Technology, UMTH, Maiduguri|Borno|1990|F
+School of Health Information Management, ABUTH, Zaria|Kaduna|1968|F
+School of Health Information Management, AKTH, Kano|Kano|1992|F
+School of Health Information Management, ATBUTH, Bauchi|Bauchi|2021|F
+School of Health Information Management, JUTH, Jos|Plateau|2025|F
+School of Health Information Management, National Ear Care Centre, Kaduna|Kaduna|2025|F
+School of Health Information Management, NAUTH, Nnewi|Anambra|2012|F
+School of Health Information Management, OAUTH, Ile-Ife|Osun|1982|F
+School of Health Information Management, UCTH, Calabar|Cross River|1993|F
+School of Health Information Management, UCH, Ibadan|Oyo|1976|F
+School of Health Information Management, UDUTH, Sokoto|Sokoto|1992|F
+School of Health Information Management, UITH, Ilorin|Kwara|1996|F
+School of Health Information Management, DELSUTH, Oghara|Delta|2025|S
+School of Health Information Management, UMTH, Maiduguri|Borno|1990|F
+School of Health Information Management, UPTH, Port Harcourt|Rivers|2016|F
+School of Health Information Management, LUTH, Idi-Araba|Lagos|2005|F
+School of Health Information Management, UUTH, Uyo|Akwa Ibom|2005|F
+School of Health Technology, Akure|Ondo|1962|S
+School of Laundry and Dry Cleaning Technology, AKTH, Kano|Kano|2021|F
+School of Occupational Therapy, Federal Neuropsychiatric Hospital, Oshodi|Lagos|2025|F
+School of Orthopaedic Cast Technology, National Orthopaedic Hospital, Enugu|Enugu|1973|F
+School of Orthopaedic Cast Technology, National Orthopaedic Hospital, Dala|Kano|2018|F
+School of Orthopaedic Cast Technology, UITH, Ilorin|Kwara|2017|F
+School of Social Development, UPTH, Port Harcourt|Rivers|2021|F
+Seventh-day Adventist College of Health Sciences and Technology, Ile-Ife|Osun|2024|P
+Shehu Idris College of Health Sciences and Technology, Makarfi|Kaduna|1954|S
+South-Western Nigeria College of Health Technology, Sagamu|Ogun|2024|P
+Taraba State College of Health Sciences and Technology, Takum|Taraba|2023|S
+Umaru Dangaladima College of Health Technology, Kaduna|Kaduna|2024|P
+Vision College of Medical Sciences and Health Technology, Mbaise|Imo|2025|P
+Zamaki College of Health Sciences and Technology, Yola|Adamawa|2025|P
+Zamfara State College of Health Sciences and Technology, Tsafe|Zamfara|2022|S
+## nursing
+College of Nursing Sciences, Umuahia|Abia||
+College of Nursing Sciences, Amachara|Abia||
+Abia State University Teaching Hospital School of Nursing, Aba|Abia||S
+School of Post Basic Midwifery, Abiriba|Abia||
+School of Psychiatric Nursing, Aba|Abia||
+Archbishop Charles Heerey Memorial College of Nursing Science, Ogbor Hill, Aba|Abia||
+College of Nursing Sciences, Obohia-Ndoki|Abia||
+St. Anthony College of Nursing Sciences, Aba|Abia||
+Janet Frank College of Nursing|Abia||
+Adamawa State College of Nursing Science|Adamawa||S
+College of Nursing Sciences, Modibbo Adama University Teaching Hospital, Yola|Adamawa||F
+College of Nursing Science, Uyo|Akwa Ibom||
+College of Nursing, Anua, Uyo|Akwa Ibom||
+College of Nursing, Eket|Akwa Ibom||
+College of Nursing, Ikot Ekpene|Akwa Ibom||
+College of Nursing, Ituk Mbang|Akwa Ibom||
+School of Nursing, Etinan|Akwa Ibom||
+College of Nursing, Iquita-Oron|Akwa Ibom||
+School of Post Basic Midwifery, Urua Akpan|Akwa Ibom||
+Maurid College of Nursing Sciences, Uyo|Akwa Ibom||
+Sure Foundation College of Nursing Sciences, Ikot Akai|Akwa Ibom||
+College of Nursing Sciences, Ihiala|Anambra||
+College of Nursing Sciences, Iyi-Enu|Anambra||
+College of Nursing Sciences, Nnamdi Azikiwe University Teaching Hospital, Nnewi|Anambra||F
+School of Nursing, COOUTH, Nkpor|Anambra||S
+College of Nursing Sciences, Adazi-Nnukwu|Anambra||
+College of Nursing Sciences, Diocesan Hospital, Amichi|Anambra||
+College of Nursing, St. Charles Borromeo Hospital, Onitsha|Anambra||
+Millennium College of Nursing Sciences, Awka|Anambra||
+College of Nursing Sciences, Alor|Anambra||
+Margaret College of Nursing Sciences, Amichi|Anambra||
+Apex College of Nursing Sciences, Igbo-Ukwu|Anambra||
+Aliko Dangote College of Nursing Sciences, Bauchi|Bauchi||
+College of Nursing Sciences, ATBUTH, Bauchi|Bauchi||F
+Adamu Adamu College of Nursing Sciences, Azare|Bauchi||
+Sa'adu Zungur College of Nursing Sciences, Dass|Bauchi||
+Al-Huda College of Nursing, Bauchi|Bauchi||
+Mama Yelwa College of Nursing Sciences, Misau|Bauchi||
+College of Nursing Sciences, Tombia|Bayelsa||
+School of Nursing and Midwifery, Makurdi|Benue||
+Makurdi College of Nursing Sciences|Benue||
+NKST College of Nursing Sciences, Mkar|Benue||
+Benue State College of Nursing Sciences, Makurdi|Benue||S
+Borno State College of Nursing Sciences, Maiduguri|Borno||S
+University of Maiduguri Teaching Hospital Nursing School|Borno||F
+School of Post Basic Psychiatric Nursing, Maiduguri|Borno||F
+Zenith College of Nursing Sciences, Maiduguri|Borno||
+Mustapha Umar College of Nursing Sciences, Biu|Borno||
+College of Nursing Sciences, Monguno|Borno||
+College of Nursing Sciences, Gwoza|Borno||
+School of Nursing, UCTH, Calabar|Cross River||F
+School of Post Basic Otorhinolaryngology Nursing, UCTH, Calabar|Cross River||F
+Cross River State College of Nursing Sciences|Cross River||S
+College of Nursing Sciences, Itigidi|Cross River||
+College of Nursing Sciences, St. Margaret's Hospital, Calabar|Cross River||
+College of Nursing Sciences, Obudu|Cross River||
+College of Nursing Sciences, Calabar|Cross River||
+School of Psychiatric Nursing, Federal Neuropsychiatric Hospital, Calabar|Cross River||F
+College of Nursing, Agbor|Delta||
+College of Nursing, Asaba|Delta||
+College of Nursing, Sapele|Delta||
+College of Nursing Sciences, Eku|Delta||
+College of Nursing Sciences, Warri|Delta||
+Mary Martha College of Nursing Sciences, Oleh|Delta||
+Anchor College of Nursing Sciences, Asaba|Delta||
+Soarstar College of Nursing Sciences, Abah-Unor|Delta||
+Lily College of Nursing Sciences, Warri|Delta||
+St. Francis College of Nursing Sciences, Asaba|Delta||
+Royal Mira College of Nursing, Agbor|Delta||
+St. Pio College of Nursing, Asaba|Delta||
+College of Nursing Sciences, AEFUTHA, Abakaliki|Ebonyi||F
+College of Nursing Sciences, Mater Misericordiae Hospital, Afikpo|Ebonyi||
+College of Nursing Sciences, Uburu|Ebonyi||
+College of Nursing Sciences, National Obstetric Fistula Centre, Abakaliki|Ebonyi||F
+Royal College of Nursing Sciences|Ebonyi||
+Blessed Martins College of Nursing Sciences|Ebonyi||
+Eastern Oak College of Nursing Sciences|Ebonyi||
+Edo State College of Nursing Sciences, Benin|Edo||S
+College of Nursing Sciences, UBTH, Benin City|Edo||F
+College of Nursing Sciences, Igbinedion University Teaching Hospital, Okada|Edo||P
+St. Philomena's College of Nursing Sciences, Benin City|Edo||
+College of Nursing Sciences, St. Camillus Hospital, Uromi|Edo||
+School of Basic Midwifery, Zuma Memorial Hospital, Irrua|Edo||
+Irrua Specialist Teaching Hospital Nursing School|Edo||F
+School of Psychiatric Nursing, Federal Neuropsychiatric Hospital, Benin City|Edo||F
+Sancta Maria College of Nursing Sciences, Auchi|Edo||
+Kezia College of Nursing Sciences|Edo||
+St. Mathew College of Nursing Sciences, Iruah|Edo||
+Ekiti State University Teaching Hospital Nursing School, Ado-Ekiti|Ekiti||S
+Federal Teaching Hospital Nursing School, Ido-Ekiti|Ekiti||F
+College of Nursing Sciences, Bishop Shanahan Hospital, Nsukka|Enugu||
+ESUT Teaching Hospital Nursing School, Enugu|Enugu||S
+Enugu State College of Nursing Sciences, Awgu and Parklane|Enugu||S
+University of Nigeria Teaching Hospital Nursing School, Enugu|Enugu||F
+School of Basic Midwifery, Awgu|Enugu||
+College of Nursing Sciences, National Orthopaedic Hospital, Enugu|Enugu||F
+School of Post Basic Dental Nursing, Enugu|Enugu||
+Central Washington College of Nursing Sciences, Enugu|Enugu||
+Gold-Vida College of Nursing Sciences, Enugu|Enugu||
+Ezzy College of Nursing Sciences|Enugu||
+La-Vera College of Nursing Sciences, Enugu|Enugu||
+School of Psychiatric Nursing, Federal Neuropsychiatric Hospital, Enugu|Enugu||F
+Peaceland College of Nursing Sciences, Enugu|Enugu||
+FCT College of Nursing Sciences, Gwagwalada|FCT Abuja||S
+University of Abuja Teaching Hospital Nursing School|FCT Abuja||F
+National Hospital Nursing School, Abuja|FCT Abuja||F
+Unity College of Nursing Sciences, Bwari|FCT Abuja||
+Yagongwo College of Nursing Sciences, Kuje|FCT Abuja||
+Horizon College of Nursing Sciences|FCT Abuja||
+Sahad College of Nursing Sciences, Abuja|FCT Abuja||
+Oasis College of Nursing Sciences, Kuje|FCT Abuja||
+College of Nursing Sciences, Jahi|FCT Abuja||
+College of Nursing Sciences, Gombe|Gombe||
+College of Nursing Sciences, Federal Teaching Hospital, Gombe|Gombe||F
+Adamu Fura College of Nursing Sciences, Gombe|Gombe||
+Jewel College of Nursing Sciences, Gombe|Gombe||
+College of Nursing, St. Mary's Joint Hospital, Amaigbo|Imo||
+College of Nursing Sciences, Emekuku|Imo||
+College of Nursing Sciences, Joint Hospital, Mbano|Imo||
+School of Nursing, Owerri|Imo||
+College of Nursing Sciences, Our Lady of Mercy Hospital, Umulogho, Obowo|Imo||
+Imo State College of Nursing Sciences, Orlu|Imo||S
+Ezeala College of Nursing, Umuseke Okwudor, Njaba|Imo||
+Merit College of Nursing Sciences, Orlu|Imo||
+School of Basic Midwifery, Aboh Mbaise|Imo||
+School of Post Basic Midwifery, Awo-Omamma|Imo||
+Princess College of Nursing Sciences, Mgbirichi|Imo||
+International Christian College of Nursing Sciences, Owerri|Imo||
+St. Joseph College of Nursing Sciences, Mbaise|Imo||
+Kings College of Nursing Sciences, Owerri|Imo||
+School of Nursing and Midwifery, Birnin Kudu|Jigawa||
+College of Nursing Sciences, Hadejia|Jigawa||
+Iqra College of Nursing Sciences, Dutse|Jigawa||
+College of Nursing Sciences, Babura|Jigawa||
+College of Nursing Sciences, Kazaure|Jigawa||
+Ameenatu College of Nursing Sciences|Jigawa||
+Belba College of Nursing Sciences|Jigawa||
+Kaduna State College of Nursing Sciences (Kafanchan, Pambeguwa and Tudun Wada)|Kaduna||S
+College of Nursing Sciences, St. Gerard's Catholic Hospital, Kakuri|Kaduna||
+College of Nursing Sciences, St. Luke's Anglican Hospital, Wusasa, Zaria|Kaduna||
+College of Nursing Sciences, St. Louis Hospital, Zonkwa|Kaduna||
+College of Nursing Sciences, ABUTH, Zaria|Kaduna||F
+School of Post Basic Otorhinolaryngology Nursing, National Ear Care Centre, Kaduna|Kaduna||F
+School of Post Basic Ophthalmic Nursing, National Eye Centre, Kaduna|Kaduna||F
+School of Psychiatric Nursing, Federal Neuropsychiatric Hospital, Barnawa|Kaduna||F
+Nigerian Air Force College of Nursing Sciences, Kaduna|Kaduna||F
+Al-Madinah College of Nursing Sciences, Zaria|Kaduna||
+Muhammad Bn El-Barau College of Nursing Sciences, Zaria|Kaduna||
+Nana Fatima Umar College of Nursing Sciences|Kaduna||
+Dankoli Abdulrashid College of Nursing, Kaduna|Kaduna||
+College of Nursing Sciences, Kano (Madobi, Danbatta, Gezawa and Gwarzo)|Kano||
+Nafisatu College of Nursing Sciences, Madobi|Kano||
+National Orthopaedic Hospital Nursing School, Dala|Kano||F
+Aminu Kano Teaching Hospital Nursing School|Kano||F
+Dansharif College of Nursing Sciences, Kano|Kano||
+Umar Ringim School of Post Basic Anaesthetic Nursing, Kano|Kano||
+Aminu Dabo College of Nursing Sciences, Kano|Kano||
+Emirate College of Nursing Sciences, Kano|Kano||
+Hamdala College of Nursing Science, Kano|Kano||
+Sudawa College of Nursing Sciences, Kano|Kano||
+Flagship College of Nursing Sciences, Kano|Kano||
+Iman College of Nursing Sciences, Kano|Kano||
+College of Nursing Sciences, Katsina and Malumfashi|Katsina||
+Cherish College of Nursing Sciences, Batsari|Katsina||
+North West College of Nursing Science, Katsina|Katsina||
+EssEMM College of Nursing Sciences, Katsina|Katsina||
+Bawo College of Nursing Sciences, Daura|Katsina||
+Umar Farouq Bilingual College of Nursing Sciences, Daura|Katsina||
+College of Nursing Sciences, Birnin Kebbi|Kebbi||
+Sajo College of Nursing Sciences, Birnin Kebbi|Kebbi||
+Malami Bunza College of Nursing Sciences, Birnin Kebbi|Kebbi||
+Manga College of Nursing Sciences, Zuru|Kebbi||
+College of Nursing, Obangede|Kogi||
+ECWA School of Nursing and Midwifery, Egbe|Kogi||
+College of Nursing (United Evangelical Church Mission), Ochadamu|Kogi||
+Grimard College of Nursing Sciences, Anyigba|Kogi||
+Nana College of Nursing Sciences, Anyigba|Kogi||
+College of Nursing Sciences, Okunland|Kogi||
+College of Nursing Sciences, Ilorin|Kwara||
+College of Nursing Sciences, Oke-Ode|Kwara||
+University of Ilorin Teaching Hospital Nursing School|Kwara||F
+Heart Savers College of Nursing Sciences, Ilorin|Kwara||
+Lagos State College of Nursing and Midwifery, Igando|Lagos||S
+School of Post Basic Anaesthetic Nursing, Badagry|Lagos||
+Nigerian Army College of Nursing, Yaba|Lagos||F
+College of Nursing Sciences, LUTH, Idi-Araba|Lagos||F
+College of Nursing Sciences, National Orthopaedic Hospital, Igbobi|Lagos||F
+School of Psychiatric Nursing, Federal Neuropsychiatric Hospital, Yaba|Lagos||F
+Unique College of Nursing Sciences|Lagos||
+College of Nursing Sciences, Lafia|Nasarawa||
+Niger State College of Nursing Sciences, Minna (Bida and Kontagora)|Niger||S
+Dako College of Nursing and Midwifery, Suleja|Niger||
+Standard College of Nursing, Minna|Niger||
+Galaxy College of Nursing, Minna|Niger||
+School of Nursing, Abeokuta|Ogun||
+School of Nursing, Ijebu-Ode|Ogun||
+School of Nursing, Ilaro|Ogun||
+Oba Ademola II School of Basic Midwifery, Abeokuta|Ogun||
+School of Basic Midwifery, Ijebu-Ode|Ogun||
+School of Psychiatric Nursing, Aro, Abeokuta|Ogun||F
+Sacred Heart Hospital College of Nursing Sciences, Lantoro|Ogun||
+JAFAD School of Nursing, Oru-Ijebu|Ogun||
+Chep College of Nursing Sciences, Ota|Ogun||
+College of Nursing Sciences, Akure|Ondo||
+Peacock College of Nursing Sciences, Akure|Ondo||
+Achievers College of Nursing Sciences, Owo|Ondo||
+College of Nursing Sciences, OAUTHC, Ile-Ife|Osun||F
+College of Nursing Sciences, Osogbo|Osun||
+School of Nursing, Seventh-day Adventist Hospital, Ile-Ife|Osun||
+Mercy College of Nursing, Ido-Osun|Osun||
+Premier College of Nursing Sciences, Ejigbo|Osun||
+College of Nursing, Baptist Medical Centre, Saki|Oyo||
+School of Nursing, Bowen University Teaching Hospital, Ogbomoso|Oyo||P
+Oyo State College of Nursing Sciences (Ibadan, Oyo and Kishi)|Oyo||S
+College of Nursing Sciences, MH Saki|Oyo||
+Catholic Archdiocese of Ibadan College of Nursing Sciences, Oluyoro|Oyo||
+University College Hospital Nursing School, Ibadan|Oyo||F
+College of Nursing Sciences, LAUTECH, Ogbomoso|Oyo||S
+Jos University Teaching Hospital Nursing School|Plateau||F
+Plateau State College of Nursing Sciences (Vom and Jos)|Plateau||S
+College of Nursing Sciences, Our Lady of Apostles Hospital, Jos|Plateau||
+Hill College of Nursing Science, Jos|Plateau||
+Jibape Memorial College of Nursing Sciences, Jengre|Plateau||
+Adventist College of Nursing Sciences, Jengre|Plateau||
+Rivers State College of Nursing Sciences, Port Harcourt|Rivers||S
+College of Nursing Sciences, UPTH, Port Harcourt|Rivers||F
+Yitzhak College of Nursing Sciences, Port Harcourt|Rivers||
+Gateway College of Nursing Sciences, Port Harcourt|Rivers||
+St. Anna College of Nursing, Port Harcourt|Rivers||
+College of Nursing Science, Sokoto|Sokoto||
+College of Nursing Sciences, Tambuwal|Sokoto||
+Usmanu Danfodiyo University Teaching Hospital Nursing School, Sokoto|Sokoto||F
+School of Psychiatric Nursing, Federal Neuropsychiatric Hospital, Kware|Sokoto||F
+Fatima College of Nursing Sciences, Sifawa|Sokoto||
+Gamji College of Nursing Sciences, Kware|Sokoto||
+College of Nursing Sciences, Jalingo|Taraba||
+Ideal College of Nursing Sciences, Jalingo|Taraba||
+A.B. Na'ibi College of Nursing Sciences, Lau|Taraba||
+Dr. Shehu Sule College of Nursing Sciences, Damaturu|Yobe||
+College of Nursing Sciences, Federal Medical Centre, Nguru|Yobe||F
+Al-Ma'arif College of Nursing Sciences, Potiskum|Yobe||
+School of Nursing and Midwifery, Gusau|Zamfara||
+Umar Bin Khaddabi College of Nursing Sciences, Kaura Namoda|Zamfara||
+Ummul-Khair College of Nursing Sciences|Zamfara||
+Ba'illa College of Nursing Sciences, Kaura Namoda|Zamfara||
+## specialised
+Abuja School of Pensions and Retirement Planning, Abuja|FCT Abuja|2018|P
+Adecom College of Business and Management Studies, Ibadan|Oyo|2019|P
+Adeyemi College of Technology, Ondo|Ondo|2025|F
+All Nations Institute of Marine and Technology, Oghara-Otefe|Delta|2021|P
+Arabic and Islamic Training Centre (Markaz), Agege|Lagos|2025|P
+Arosurge College of Survey and Geoinformatics, Osogbo|Osun|2025|P
+Atlas Institute of Management and Technology, Eluama Uzuakoli|Abia|2023|P
+Bala Abdullahi College of Administration, Funtua|Katsina|2022|S
+Calvary Foundation Institute of Technology, Enugu|Enugu|2025|P
+Centre for Advanced Library and Information Management, Enugu|Enugu|2021|F
+Centre for Technology Training and Innovation, Gwarimpa|FCT Abuja|2025|P
+Charkin Maritime Academy, Port Harcourt|Rivers|2021|P
+College of Business and Management Studies, Konduga|Borno|1981|S
+College of Arabic and Islamic Legal Studies, Ilorin|Kwara|2020|S
+College of Banking and Finance, Ibadan|Oyo||
+College of Vocational Science and Technology, Damaturu|Yobe|2025|P
+Commonwealth College of Technology, Gboko|Benue|2021|P
+Complete Computers College of Management and Technology, Benin City|Edo|2025|P
+Dalewares Institute of Technology, Surulere|Lagos|2025|P
+Delta Central College of Business and Management Studies, Ughelli|Delta|2024|P
+Eastwing Aviation Institute, Emene|Enugu|2024|P
+Ed-John Institute of Management and Technology, Ikorodu|Lagos|2021|P
+Efon Alaaye College of Management Technology, Efon-Alaaye|Ekiti|2024|P
+Elerinmosa Institute of Technology, Erin-Osun|Osun|2025|P
+Fati Lami Abubakar Institute of Legal and Administrative Studies, Minna|Niger|2023|S
+Federal Cooperative College, Kaduna|Kaduna|1976|F
+Federal Cooperative College, Ibadan|Oyo|1943|F
+Federal Cooperative College, Oji River|Enugu|1976|F
+Federal School of Social Works, Emene|Enugu|1983|F
+Federal School of Statistics, Ibadan|Oyo|2007|F
+Federal School of Statistics, Manchok|Kaduna|2007|F
+Federal School of Surveying, Oyo|Oyo|1908|F
+Federal Training Centre, Calabar|Cross River|1982|F
+Federal Training Centre, Enugu|Enugu|1977|F
+Federal Training Centre, Ikoyi|Lagos|1957|F
+Federal Training Centre, Ilorin|Kwara|1976|F
+Federal Training Centre, Kaduna|Kaduna|1959|F
+Federal Training Centre, Maiduguri|Borno|1978|F
+Global Maritime Academy, Ughelli South|Delta|2022|P
+Harvarde College of Science, Business and Management Studies, Abeokuta|Ogun|2021|P
+Highland College of Technology, Ibadan|Oyo|2025|P
+Ifo College of Management and Technology, Ifo|Ogun|2025|P
+Impact School of Broadcasting and Communication, Ibadan|Oyo|2024|P
+Institute of Administration, ABU, Zaria|Kaduna|2018|F
+Institute of Maritime and Safety, Alimosho|Lagos|2025|P
+Institute of Transport and Management Technology, Agbo Malu|Lagos|2025|P
+International Institute of Hospitality and Tourism, Yenagoa|Bayelsa|2021|S
+Jigawa State College of Remedial and Advanced Studies, Babura|Jigawa|2023|S
+Jigawa State Institute of Information Technology, Kazaure|Jigawa|2000|S
+Joemarine Institute of Nautical Studies and Research, Effurun|Delta|2022|P
+Kaduna Business School, Kaduna|Kaduna|2025|P
+Ken-Idehen College|Rivers|2025|P
+Khemsafe College of Management, Science and Technology, Kaduna|Kaduna|2024|P
+Lagos State Cooperative College, Agege|Lagos|2021|S
+LAPO Institute for Microfinance and Management Studies, Benin City|Edo|2020|P
+Leadtech School of Management and Technology, Abuja|FCT Abuja|2024|P
+Lufem College of Technology, Oko-Oba, Agege|Lagos||P
+Mario Institute of Hospitality Management and Entrepreneurship Education, Uhunowerre, Nsukka|Enugu|2025|P
+Mastermind Catering and Culinary Institute, Gwarimpa|FCT Abuja|2025|P
+Master Builder Institute of Media Studies, Warri|Delta|2024|P
+Metallurgical Training Institute, Onitsha|Anambra|1983|F
+Michael Imoudu National Institute for Labour Studies, Ilorin|Kwara|1986|F
+Muhammadu Buhari Meteorological Institute of Science and Technology, Katsina|Katsina|2021|F
+MUSON School of Music, Onikan|Lagos|2022|P
+Mustibrah College of Information Technology and Management Studies, Kano|Kano|2024|P
+National Institute for Cultural Orientation, Lagos|Lagos|2022|F
+National Institute for Hospitality and Tourism, Bagauda|Kano|2023|F
+National Institute for Legislative and Democratic Studies, Abuja|FCT Abuja|2017|F
+National Institute for Sports, Surulere|Lagos|2022|F
+National Meteorological Institute of Science and Technology, Oshodi|Lagos|2024|F
+National Water Resources Institute, Mando|Kaduna|1979|F
+Nigerian Army School of Signals, Apapa|Lagos|1948|F
+Nigerian Institute of Journalism, Ikeja|Lagos|1971|P
+Nigerian Institute of Leather and Science Technology, Samaru, Zaria|Kaduna|1964|F
+Nigerian Institute of Mining and Geosciences, Jos|Plateau|2021|F
+Nigerian Navy College of Accounts and Finance, Owerrinta|Abia|1993|F
+Nigerian Navy Engineering College, Sapele|Delta|1982|F
+Nigerian Navy Logistics College, Dawakin Tofa|Kano|2024|F
+Nubian American Advanced College, Lekki|Lagos|2024|P
+OAK Business School of Management and Technology, Ogba|Lagos|2021|P
+Olawoyin Awosika School of Innovative Studies (OASIS), Isheri North|Lagos|2025|P
+Osun College of Management Sciences, Ipetu-Ijesha|Osun|2024|P
+Pencil Film and Television Institute (PEFTI), Lagos|Lagos|2025|P
+Pemgo College of Business and Management Studies, Karu|Nasarawa|2022|P
+Peace Institute of Management and Technology, Abak|Akwa Ibom|2025|P
+Quest for Knowledge International School, Mararaba|Nasarawa|2024|P
+Sani Yar'adua College of Environmental Studies, Katsina|Katsina|2023|P
+Savannah Institute of Technology, Abakaliki|Ebonyi|2017|P
+Soteria Business School, Oke-Ado, Ibadan|Oyo|2025|P
+SQI College of ICT, Ogbomoso|Oyo|2025|P
+Stars Maritime Academy, Ado-Odo/Ota|Ogun|2025|P
+State College of Basic and Remedial Studies, Sokoto|Sokoto|2025|S
+Wavecrest College of Catering and Hospitality Management, Surulere|Lagos|1973|P
+Zamfara College of Arts and Science, Gusau|Zamfara|2000|S
+## innovation
+AfriHub ICT Institute, Abuja|FCT Abuja||
+Adhama Innovation Enterprise Institute, Bompai|Kano||
+Al-Muhibba Institute of ICT and Entrepreneurship, Kubwa|FCT Abuja||
+Ambassador College, Festac|Lagos||
+Ambassador College of Management and Technology, Rumuokwurushi, Port Harcourt|Rivers||
+Aquatech Institute of Fisheries Management, Ibadan|Oyo||
+Arewa Paralegal Innovation Enterprise, Kaduna|Kaduna||
+Armed Forces Electrical and Mechanical Engineering Mechatronic School, Asokoro|FCT Abuja||F
+Asteven Energy Institute, Asese|Ogun||
+Bauchi Oil and Gas Academy, Alkaleri|Bauchi||
+Benson Idahosa School of Basic and Applied Studies, Benin City|Edo||
+Best Global Business and Financial School, Kaduna|Kaduna||
+Bonny Vocational Centre, Bonny Island|Rivers||
+Buckingham Academy of Management and Technology, Ogidi|Anambra||
+Calvary College of Technology, Ijoko|Ogun||
+Central Institute of Business and Technology, Egba, Benin City|Edo||
+Centre for Creative Arts Education, Port Harcourt|Rivers||
+Certified Institute of Shipping of Nigeria, Badagry Expressway|Lagos||
+Cherish Enterprise Institute, Batsari|Katsina||
+CIFMAN Institute of Technology, Sabo, Yaba|Lagos||
+City Gate Institute of Innovation and Technology, Ibadan|Oyo||
+City Institute of Management and Technology, Mararaba|Nasarawa||
+Clara School of Media and Performing Arts, Yenagoa|Bayelsa||
+Comprehensive Institute of Management and Technology, Byazhin, Kubwa|FCT Abuja||
+Conarina Maritime Academy, Oria, Abraka|Delta||
+Dagama College of Applied Science, Sabon Gari, Zaria|Kaduna||
+Damson Institute of Management and Technology, Jikwoyi|FCT Abuja||
+Del-York Creative Academy, Ikoyi|Lagos||
+Dialogue Computer Institute, Kaduna|Kaduna||
+Dialogue Computer Institute, Katsina|Katsina||
+Digital Bridge Institute, Kano|Kano||
+Digital Bridge Institute, Lagos|Lagos||
+Distinct Institute of Management Technology, Osogbo|Osun||
+DOF Institute of Catering and Hospitality, Ikeja|Lagos||
+Dots ICT Institute of Technology, Abeokuta|Ogun||
+ECWA Information and Computer Science Institute, Jos|Plateau||
+Eko College of Management and Technology, Ikotun|Lagos||
+El-Academy, Gaduwa|FCT Abuja||
+Emdee Shipping and Maritime College, Apapa|Lagos||
+Environmental Sustainability Thinking and Action Centre, Enugu|Enugu||
+Exhale Salon and Beauty Institute, Unguwan Rimi|Kaduna||
+Fame School of Music, Lagos|Lagos||
+FCFM Afaka Entrepreneurship Centre, Kaduna|Kaduna||
+Filaps Media Training Institute, Kano|Kano||
+Film and Broadcast Academy, Ozoro|Delta||
+First Irish Business School, Egbeda-Idimu|Lagos||
+Firstmark Innovation School of Technology, Ado-Ekiti|Ekiti||
+Flyingdove Institute of Information Technology, Abuja|FCT Abuja||
+Foundation College of Technology, Ikot Idem, Ikot Ekpene|Akwa Ibom||
+Foundation for Energy Health International College of Science and Technology, Mgbowo|Enugu||
+Gateway Industrial and Petrogas Institute, Oni|Ogun||
+Global Institute of Commerce and Technology, Gwarinpa|FCT Abuja||
+Gloryland Institute of Management, Ankpa|Kogi||
+Graig Philips College of Technology, Maryland|Lagos||
+Grajos College of Mass Communication and Management Technology, Ijaiye-Ojokoro|Lagos||
+Hajia Sa'adatu and Umul-Khairi Foundation, Kano|Kano||
+Hajj Institute of Nigeria, Abuja|FCT Abuja||
+Halogen School of Security Management and Technology, Ikeja|Lagos||
+Hanzy Beauty International Institute, Kaduna|Kaduna||
+Homik Oil and Gas Facility Engineering School, Ozuoba, Port Harcourt|Rivers||
+Honourable Justice L.O. Aremu's Academy for Basic Studies, Ibadan|Oyo||
+Hotel and Tourism Business School, Ikeja|Lagos||
+Ibom Institute of Management and Technology, Ikot Ekpene|Akwa Ibom||
+ICCN Institute of Finance and Investment Management, Nkwerre|Imo||
+ICCN Institute of Security Technology and Management, Orlu|Imo||
+Ife Business School, Ile-Ife|Osun||
+Ilesha City College of Technology, Ilesa|Osun||
+Iman College of Business Technology, Sharada|Kano||
+IMFI ICT Academy, Uyo|Akwa Ibom||
+Imperial College of Advanced Studies, Zoo Road, Kano|Kano||
+Industrial Training Fund Model Skills Training Centre, Maitama|FCT Abuja||F
+Innovation Institute of Information Technology, Akure|Ondo||
+Innovation Institute of Technology, Kaduna|Kaduna||
+Innovation and Vocational Enterprise Institute, Kano State Polytechnic|Kano||S
+Institute of Administration and Construction Engineering, Awgu|Enugu||
+Institute of Banking and Finance, Ibadan|Oyo||
+Institute of Corporate Security and Intelligence Studies, Kano|Kano||
+Institute of Information and Computer Technology, Awgu|Enugu||
+International Professional College of Administration, Science and Technology, Masaka|Nasarawa||
+International Vocational, Technical and Entrepreneurship College, Ajase-Ipo|Kwara||S
+Ipetu-Ijesha College of Technology, Ipetu-Ijesha|Osun||
+Izisco Obos Institute of Marine Studies and Technology, Warri|Delta||
+JKN Training Centre, Oshodi|Lagos||
+Kazaure Innovative Institute, Kazaure|Jigawa||
+Kings and Queens Beauty Institute, Wuse|FCT Abuja||
+Kunoch Education and Training College, Owerri|Imo||
+Ladela Educational Institute, Wuse|FCT Abuja||
+Lagos Aviation and Maritime Business Academy, Iyana-Ipaja|Lagos||
+Lagos City Computer College, Ikeja|Lagos||
+Landmark Academy of Hospitality Management, Port Harcourt|Rivers||
+Laser Petroleum Geosciences Centre, Port Harcourt|Rivers||
+Laurel School of Mines, Ogudu|Lagos||
+Lens School of Management and Technology, Offa|Kwara||
+Lincoln College of Science, Management and Technology, Abuja|FCT Abuja||
+Linet Paul Innovative Institute, Yenagoa|Bayelsa||
+Living Spring College of Innovation Technology, Osogbo|Osun||
+Lobi School of Management and Technology, Makurdi|Benue||
+Lufodo Academy of Performing Arts, Ikoyi|Lagos||
+Magic Brush Film School, Port Harcourt|Rivers||
+Marvel Institute of Management and Technology, Kuchikau|Nasarawa||
+Maurid Institute of Management and Technology, Mbiaso|Akwa Ibom||
+Maurid Institute of Management and Technology, Oron|Akwa Ibom||
+Mbara Ozioma College of Technology, Ehime Mbano|Imo||
+Merchant Seaman Academy, Ikot Adautor Essien, Udim|Akwa Ibom||
+Minna Institute of Technology and Innovation, Minna|Niger||
+My Project Institute of Security and Strategic Studies, Zuba|FCT Abuja||
+NAOWA Institute of Management and Technology, Asokoro|FCT Abuja||
+Nation Builders College of Technology, Asaba|Delta||
+National Centre for Women Development, Abuja|FCT Abuja||F
+National Film Institute, Jos|Plateau||F
+Nigeria College of Natural Medicine Technology, Victoria Island|Lagos||F
+Nigeria-Korea Friendship Institute of Vocational and Advanced Technology, Lokoja|Kogi||F
+NIIT, Ikeja|Lagos||P
+NIIT, Ajah|Lagos||P
+NIIT, Benin City|Edo||P
+NIIT, Festac|Lagos||P
+NIIT, Garki|FCT Abuja||P
+NIIT, Gbagada|Lagos||P
+NIIT, Ikorodu|Lagos||P
+NIIT, Offa|Kwara||P
+NIIT, Ota|Ogun||P
+NIIT, Surulere|Lagos||P
+NIIT, Uyo|Akwa Ibom||P
+NIIT, Warri|Delta||P
+Northbridge College of Science and Technology, Kano|Kano||
+Nspire Educational Services, Abuja|FCT Abuja||
+NTA Television College, Rayfield, Jos|Plateau||F
+Offercentre Institute of Agriculture, Oluponna, Iwo|Osun||
+Oluaka Institute of Technology, Obinze, Owerri|Imo||
+ONIT Institute of Technology, Abagana|Anambra||
+Oseni Elamah ICT Institute, Auchi|Edo||
+Owu College of Management Technology, Itele-Ota|Ogun||
+Pan-African Institute of Paralegal Studies, Gwarimpa|FCT Abuja||
+Peter Akinola Youth Centre for Industrial Training, Abeokuta|Ogun||
+Peugeot Automobile Nigeria (PAN) Learning Centre, Kakuri|Kaduna||
+Prime Innovation Institute of Technology, Ajah|Lagos||
+Raindrops College of Management and Technology, Amannachi, Orsu|Imo||
+Risk Control Academy, Lagos|Lagos||
+Rocana Institute of Technology, Enugu|Enugu||
+Rolof Computer Academy, Warri|Delta||
+Royal Arts Academy, Surulere|Lagos||
+Sagamu Business and Arts Institute, Sagamu|Ogun||
+School of Banking Honours, Ikeja|Lagos||
+Sentona Institute of Management and Technology, New Nyanya|Nasarawa||
+Smart Image Film and Theatre Institute, Ibadan|Oyo||
+South Eastern College of Computer Engineering and Information Technology, Owerri|Imo||
+Southern Nigeria Institute of Innovative Technology, Ifewara|Osun||
+St. Augustine Innovation Enterprise Institution, Ikeja|Lagos||
+St. Rita Innovative Institute, Onitsha|Anambra||
+St. Winifred Innovative Institute, Sango, Ibadan|Oyo||
+Tashiba Institute of Information Technology, Gyallesu, Zaria|Kaduna||
+The Broadcast Arts Institute, Ikorodu|Lagos||
+Timeon Kairos Educational and Vocational Institute, Akowonjo|Lagos||
+Topearl Catering Institute, Port Harcourt|Rivers||
+Tower Innovative College, Dugbe, Ibadan|Oyo||
+Trizas Institute for Innovation Education, Enugu|Enugu||
+UA College of Science and Technology, Isuofia|Anambra||
+Umuebe Farm College, Abakaliki|Ebonyi||
+United Cement Community Development Training Institute, Mfamosing|Cross River||
+Unival Institute of Technology, Benin City|Edo||
+Utagba-Uno Vocational Enterprise Institute, Utagba-Uno|Delta||
+VTC Bwari, Agency for Mass Education|FCT Abuja||
+VTC Kwali, Agency for Mass Education|FCT Abuja||
+Yahaya Hamza Institute of Advanced Studies, Kaduna|Kaduna||
+Yefmadec Institute of Science and Technology, Mosogar|Delta||
+Yenagoa Enterprise School, Yenagoa|Bayelsa||
+YMCA Vocational Training Centre, Kaduna|Kaduna||
+Zibeh Institute of Technology, Jos|Plateau||

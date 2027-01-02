@@ -1,0 +1,4542 @@
+[
+{
+"id": "atbu",
+"name": "Abubakar Tafawa Balewa University, Bauchi",
+"state": "Bauchi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "ATBU",
+"key": "abubakar-tafawa-balewa-university-bauchi"
+},
+{
+"id": "adeyemi",
+"name": "Adeyemi Federal University of Education, Ondo",
+"state": "Ondo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "AFUED",
+"key": "adeyemi"
+},
+{
+"id": "adun",
+"name": "Admiralty University, Ibusa, Delta State",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "ADUN",
+"key": "admiralty-university-ibusa-delta-state"
+},
+{
+"id": "aaau",
+"name": "African Aviation and Aerospace University, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "AAAU",
+"key": "african-aviation-and-aerospace-university-abuja"
+},
+{
+"id": "abu",
+"name": "Ahmadu Bello University, Zaria",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "ABU",
+"key": "ahmadu-bello-university-zaria"
+},
+{
+"id": "afit",
+"name": "Air Force Institute of Technology, Kaduna",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "AFIT",
+"key": "afit"
+},
+{
+"id": "funai",
+"name": "Alex Ekwueme Federal University, Ndufu-Alike, Ebonyi State",
+"state": "Ebonyi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUNAI",
+"key": "alex-ekwueme-federal-university-ndufu-alike-ebonyi-state"
+},
+{
+"id": "alvanikoku",
+"name": "Alvan Ikoku Federal University of Education, Owerri, Imo State",
+"state": "Imo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "AIFCE",
+"key": "alvanikoku"
+},
+{
+"id": "buk",
+"name": "Bayero University, Kano",
+"state": "Kano",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "BUK",
+"key": "bayero-university-kano"
+},
+{
+"id": "dnufums",
+"name": "David Nweze Umahi Federal University of Medical Sciences, Uburu, Ebonyi State",
+"state": "Ebonyi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "DNUFUMS",
+"key": "david-nweze-umahi-federal-university-of-medical-sciences-uburu-ebonyi-state"
+},
+{
+"id": "fubk",
+"name": "Federal University, Birnin Kebbi, Kebbi State",
+"state": "Kebbi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUBK",
+"key": "federal-university-birnin-kebbi-kebbi-state"
+},
+{
+"id": "fud",
+"name": "Federal University, Dutse, Jigawa State",
+"state": "Jigawa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUD",
+"key": "federal-university-dutse-jigawa-state"
+},
+{
+"id": "fudma",
+"name": "Federal University, Dutsin-Ma, Katsina State",
+"state": "Katsina",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUDMA",
+"key": "federal-university-dutsin-ma-katsina-state"
+},
+{
+"id": "fugashua",
+"name": "Federal University, Gashua, Yobe State",
+"state": "Yobe",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUGASHUA",
+"key": "federal-university-gashua-yobe-state"
+},
+{
+"id": "fugus",
+"name": "Federal University, Gusau, Zamfara State",
+"state": "Zamfara",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUGUS",
+"key": "federal-university-gusau-zamfara-state"
+},
+{
+"id": "fukashere",
+"name": "Federal University, Kashere, Gombe State",
+"state": "Gombe",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUKASHERE",
+"key": "federal-university-kashere-gombe-state"
+},
+{
+"id": "fulafia",
+"name": "Federal University, Lafia, Nasarawa State",
+"state": "Nasarawa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FULAFIA",
+"key": "federal-university-lafia-nasarawa-state"
+},
+{
+"id": "fulokoja",
+"name": "Federal University, Lokoja, Kogi State",
+"state": "Kogi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FULOKOJA",
+"key": "federal-university-lokoja-kogi-state"
+},
+{
+"id": "fuotuoke",
+"name": "Federal University, Otuoke, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUOTUOKE",
+"key": "federal-university-otuoke-bayelsa-state"
+},
+{
+"id": "fuoye",
+"name": "Federal University, Oye-Ekiti, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUOYE",
+"key": "federal-university-oye-ekiti-ekiti-state"
+},
+{
+"id": "fuwukari",
+"name": "Federal University, Wukari, Taraba State",
+"state": "Taraba",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUWUKARI",
+"key": "federal-university-wukari-taraba-state"
+},
+{
+"id": "funaab",
+"name": "Federal University of Agriculture, Abeokuta, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUNAAB",
+"key": "funaab"
+},
+{
+"id": "fuabb",
+"name": "Federal University of Agriculture, Bassam-Biri, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUABB",
+"key": "federal-university-of-agriculture-bassam-biri-bayelsa-state"
+},
+{
+"id": "fuam",
+"name": "Joseph Sarwuan Tarka University, Makurdi, Benue State",
+"state": "Benue",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUAM",
+"key": "fuam"
+},
+{
+"id": "fuamubi",
+"name": "Federal University of Agriculture, Mubi, Adamawa State",
+"state": "Adamawa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUAMUBI",
+"key": "federal-university-of-agriculture-mubi-adamawa-state"
+},
+{
+"id": "fuaz",
+"name": "Federal University of Agriculture, Zuru, Kebbi State",
+"state": "Kebbi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUAZ",
+"key": "federal-university-of-agriculture-zuru-kebbi-state"
+},
+{
+"id": "fuadsi",
+"name": "Federal University of Agriculture and Development Studies, Iragbiji, Osun State",
+"state": "Osun",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUADSI",
+"key": "federal-university-of-agriculture-and-development-studies-iragbiji-osun-state"
+},
+{
+"id": "fuask",
+"name": "Federal University of Applied Sciences, Kachia, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUASK",
+"key": "federal-university-of-applied-sciences-kachia-kaduna-state"
+},
+{
+"id": "fuek",
+"name": "Federal University of Education, Kano, Kano State",
+"state": "Kano",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUEK",
+"key": "fuek"
+},
+{
+"id": "fuez",
+"name": "Federal University of Education, Zaria, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUEZ",
+"key": "fuez"
+},
+{
+"id": "fueto",
+"name": "Federal University of Environment and Technology, Ogoni, Rivers State",
+"state": "Rivers",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUETO",
+"key": "federal-university-of-environment-and-technology-ogoni-rivers-state"
+},
+{
+"id": "fuhsa",
+"name": "Federal University of Health Sciences, Azare, Bauchi State",
+"state": "Bauchi",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHSA",
+"key": "federal-university-of-health-sciences-azare-bauchi-state"
+},
+{
+"id": "fuhsi",
+"name": "Federal University of Health Sciences, Ila Orangun, Osun State",
+"state": "Osun",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHSI",
+"key": "federal-university-of-health-sciences-ila-orangun-osun-state"
+},
+{
+"id": "fuhsk",
+"name": "Federal University of Health Sciences, Katsina, Katsina State",
+"state": "Katsina",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHSK",
+"key": "federal-university-of-health-sciences-katsina-katsina-state"
+},
+{
+"id": "fuhskw",
+"name": "Federal University of Health Sciences, Kwale, Delta State",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHSKW",
+"key": "federal-university-of-health-sciences-kwale-delta-state"
+},
+{
+"id": "fuhso",
+"name": "Federal University of Health Sciences, Otukpo, Benue State",
+"state": "Benue",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHSO",
+"key": "federal-university-of-health-sciences-otukpo-benue-state"
+},
+{
+"id": "fuhto",
+"name": "Federal University of Health Technology, Otukpo, Benue State",
+"state": "Benue",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHTO",
+"key": "federal-university-of-health-technology-otukpo-benue-state"
+},
+{
+"id": "fummsa",
+"name": "Federal University of Medicine and Medical Sciences, Abeokuta, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUMMSA",
+"key": "federal-university-of-medicine-and-medical-sciences-abeokuta-ogun-state"
+},
+{
+"id": "fupre",
+"name": "Federal University of Petroleum Resources, Effurun, Delta State",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUPRE",
+"key": "federal-university-of-petroleum-resources-effurun-delta-state"
+},
+{
+"id": "futa",
+"name": "Federal University of Technology, Akure, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTA",
+"key": "federal-university-of-technology-akure-ondo-state"
+},
+{
+"id": "futb",
+"name": "Federal University of Technology, Babura, Jigawa State",
+"state": "Jigawa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTB",
+"key": "federal-university-of-technology-babura-jigawa-state"
+},
+{
+"id": "futia",
+"name": "Federal University of Technology, Ikot Abasi, Akwa Ibom State",
+"state": "Akwa Ibom",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTIA",
+"key": "federal-university-of-technology-ikot-abasi-akwa-ibom-state"
+},
+{
+"id": "futminna",
+"name": "Federal University of Technology, Minna, Niger State",
+"state": "Niger",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTMINNA",
+"key": "federal-university-of-technology-minna-niger-state"
+},
+{
+"id": "futo",
+"name": "Federal University of Technology, Owerri, Imo State",
+"state": "Imo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTO",
+"key": "federal-university-of-technology-owerri-imo-state"
+},
+{
+"id": "futes",
+"name": "Federal University of Technology and Environmental Sciences, Iyin Ekiti, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTES",
+"key": "federal-university-of-technology-and-environmental-sciences-iyin-ekiti-ekiti-state"
+},
+{
+"id": "futd",
+"name": "Federal University of Transportation, Daura, Katsina State",
+"state": "Katsina",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTD",
+"key": "federal-university-of-transportation-daura-katsina-state"
+},
+{
+"id": "mouau",
+"name": "Michael Okpara University of Agriculture, Umudike, Abia State",
+"state": "Abia",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "MOUAU",
+"key": "michael-okpara-university-of-agriculture-umudike-abia-state"
+},
+{
+"id": "mautech",
+"name": "Modibbo Adama University of Technology, Yola, Adamawa State",
+"state": "Adamawa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "MAUTECH",
+"key": "modibbo-adama-university-of-technology-yola-adamawa-state"
+},
+{
+"id": "noun",
+"name": "National Open University of Nigeria, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "NOUN",
+"key": "national-open-university-of-nigeria-lagos"
+},
+{
+"id": "nust",
+"name": "National University of Science and Technology, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "NUST",
+"key": "national-university-of-science-and-technology-abuja"
+},
+{
+"id": "naub",
+"name": "Nigerian Army University, Biu, Borno State",
+"state": "Borno",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "NAUB",
+"key": "nigerian-army-university-biu-borno-state"
+},
+{
+"id": "nda",
+"name": "Nigerian Defence Academy, Kaduna",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "NDA",
+"key": "nda"
+},
+{
+"id": "nmu",
+"name": "Nigerian Maritime University, Okerenkoko, Delta State",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "NMU",
+"key": "nigerian-maritime-university-okerenkoko-delta-state"
+},
+{
+"id": "polac",
+"name": "Nigerian Police Academy, Wudil, Kano State",
+"state": "Kano",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "POLAC",
+"key": "polac"
+},
+{
+"id": "unizik",
+"name": "Nnamdi Azikiwe University, Awka, Anambra State",
+"state": "Anambra",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIZIK",
+"key": "nnamdi-azikiwe-university-awka-anambra-state"
+},
+{
+"id": "oau",
+"name": "Obafemi Awolowo University, Ile-Ife, Osun State",
+"state": "Osun",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "OAU",
+"key": "obafemi-awolowo-university-ile-ife-osun-state"
+},
+{
+"id": "uniabuja",
+"name": "University of Abuja, Gwagwalada, FCT",
+"state": "FCT Abuja",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIABUJA",
+"key": "university-of-abuja-gwagwalada-fct"
+},
+{
+"id": "uniben",
+"name": "University of Benin, Benin City, Edo State",
+"state": "Edo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIBEN",
+"key": "university-of-benin-benin-city-edo-state"
+},
+{
+"id": "unical",
+"name": "University of Calabar, Calabar, Cross River State",
+"state": "Cross River",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNICAL",
+"key": "university-of-calabar-calabar-cross-river-state"
+},
+{
+"id": "ui",
+"name": "University of Ibadan, Ibadan, Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UI",
+"key": "university-of-ibadan-ibadan-oyo-state"
+},
+{
+"id": "unilorin",
+"name": "University of Ilorin, Ilorin, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNILORIN",
+"key": "university-of-ilorin-ilorin-kwara-state"
+},
+{
+"id": "unijos",
+"name": "University of Jos, Jos, Plateau State",
+"state": "Plateau",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIJOS",
+"key": "university-of-jos-jos-plateau-state"
+},
+{
+"id": "unilag",
+"name": "University of Lagos, Akoka, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNILAG",
+"key": "university-of-lagos-akoka-lagos-state"
+},
+{
+"id": "unimaid",
+"name": "University of Maiduguri, Maiduguri, Borno State",
+"state": "Borno",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIMAID",
+"key": "university-of-maiduguri-maiduguri-borno-state"
+},
+{
+"id": "unn",
+"name": "University of Nigeria, Nsukka, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNN",
+"key": "university-of-nigeria-nsukka-enugu-state"
+},
+{
+"id": "uniport",
+"name": "University of Port Harcourt, Port Harcourt, Rivers State",
+"state": "Rivers",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIPORT",
+"key": "university-of-port-harcourt-port-harcourt-rivers-state"
+},
+{
+"id": "uniuyo",
+"name": "University of Uyo, Uyo, Akwa Ibom State",
+"state": "Akwa Ibom",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UNIUYO",
+"key": "university-of-uyo-uyo-akwa-ibom-state"
+},
+{
+"id": "udusok",
+"name": "Usmanu Danfodiyo University, Sokoto, Sokoto State",
+"state": "Sokoto",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UDUSOK",
+"key": "usmanu-danfodiyo-university-sokoto-sokoto-state"
+},
+{
+"id": "fuato",
+"name": "Federal University of Agriculture and Technology, Opolo, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUATO",
+"key": "federal-university-of-agriculture-and-technology-opolo-bayelsa-state"
+},
+{
+"id": "fuep",
+"name": "Federal University of Education, Pankshin, Plateau State",
+"state": "Plateau",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUEP",
+"key": "fuep"
+},
+{
+"id": "fuhsb",
+"name": "Federal University of Health Sciences, Bida, Niger State",
+"state": "Niger",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUHSB",
+"key": "federal-university-of-health-sciences-bida-niger-state"
+},
+{
+"id": "futim",
+"name": "Federal University of Technology, Ilara-Mokin, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTIM",
+"key": "federal-university-of-technology-ilara-mokin-ondo-state"
+},
+{
+"id": "futu",
+"name": "Federal University of Technology, Umuahia, Abia State",
+"state": "Abia",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "FUTU",
+"key": "federal-university-of-technology-umuahia-abia-state"
+},
+{
+"id": "uaes",
+"name": "University of Agriculture and Environmental Sciences, Owo, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "UAES",
+"key": "university-of-agriculture-and-environmental-sciences-owo-ondo-state"
+},
+{
+"id": "absu",
+"name": "Abia State University, Uturu",
+"state": "Abia",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "ABSU",
+"key": "abia-state-university-uturu"
+},
+{
+"id": "aku",
+"name": "Abdulkadir Kure University, Minna, Niger State",
+"state": "Niger",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "AKU",
+"key": "abdulkadir-kure-university-minna-niger-state"
+},
+{
+"id": "adsu",
+"name": "Adamawa State University, Mubi",
+"state": "Adamawa",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "ADSU",
+"key": "adamawa-state-university-mubi"
+},
+{
+"id": "aaua",
+"name": "Adekunle Ajasin University, Akungba, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "AAUA",
+"key": "adekunle-ajasin-university-akungba-ondo-state"
+},
+{
+"id": "aksu",
+"name": "Akwa Ibom State University, Ikot Akpaden",
+"state": "Akwa Ibom",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "AKSU",
+"key": "akwa-ibom-state-university-ikot-akpaden"
+},
+{
+"id": "adustech",
+"name": "Aliko Dangote University of Science and Technology, Wudil, Kano State",
+"state": "Kano",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "ADUSTECH",
+"key": "aliko-dangote-university-of-science-and-technology-wudil-kano-state"
+},
+{
+"id": "aau",
+"name": "Ambrose Alli University, Ekpoma, Edo State",
+"state": "Edo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "AAU",
+"key": "ambrose-alli-university-ekpoma-edo-state"
+},
+{
+"id": "bouesti",
+"name": "Bamidele Olumilua University of Science and Technology, Ikere, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "BOUESTI",
+"key": "bamidele-olumilua-university-of-science-and-technology-ikere-ekiti-state"
+},
+{
+"id": "basug",
+"name": "Bauchi State University, Gadau",
+"state": "Bauchi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "BASUG",
+"key": "bauchi-state-university-gadau"
+},
+{
+"id": "bmu",
+"name": "Bayelsa Medical University, Yenagoa",
+"state": "Bayelsa",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "BMU",
+"key": "bayelsa-medical-university-yenagoa"
+},
+{
+"id": "bsu",
+"name": "Rev. Fr. Moses Orshio Adasu University (formerly Benue State University), Makurdi",
+"state": "Benue",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "BSU",
+"key": "benue-state-university-makurdi"
+},
+{
+"id": "bsuast",
+"name": "Benue State University of Agriculture, Science and Technology, Ihugh",
+"state": "Benue",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "BSUAST",
+"key": "benue-state-university-of-agriculture-science-and-technology-ihugh"
+},
+{
+"id": "bosu",
+"name": "Kashim Ibrahim University (formerly Borno State University), Maiduguri",
+"state": "Borno",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "BOSU",
+"key": "borno-state-university-maiduguri"
+},
+{
+"id": "coou",
+"name": "Chukwuemeka Odumegwu Ojukwu University, Uli, Anambra State",
+"state": "Anambra",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "COOU",
+"key": "chukwuemeka-odumegwu-ojukwu-university-uli-anambra-state"
+},
+{
+"id": "custech",
+"name": "Confluence University of Science and Technology, Osara, Kogi State",
+"state": "Kogi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "CUSTECH",
+"key": "confluence-university-of-science-and-technology-osara-kogi-state"
+},
+{
+"id": "delsu",
+"name": "Delta State University, Abraka",
+"state": "Delta",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "DELSU",
+"key": "delta-state-university-abraka"
+},
+{
+"id": "dsust",
+"name": "Delta State University of Science and Technology, Ozoro",
+"state": "Delta",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "DSUST",
+"key": "delta-state-university-of-science-and-technology-ozoro"
+},
+{
+"id": "dou",
+"name": "Dennis Osadebe University, Asaba, Delta State",
+"state": "Delta",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "DOU",
+"key": "dennis-osadebe-university-asaba-delta-state"
+},
+{
+"id": "ebsu",
+"name": "Ebonyi State University, Abakaliki",
+"state": "Ebonyi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "EBSU",
+"key": "ebonyi-state-university-abakaliki"
+},
+{
+"id": "esuist",
+"name": "Ebonyi State University of ICT, Science and Technology, Oferekpe",
+"state": "Ebonyi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "ESUIST",
+"key": "ebonyi-state-university-of-ict-science-and-technology-oferekpe"
+},
+{
+"id": "edsu",
+"name": "Edo State University, Uzairue",
+"state": "Edo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "EDSU",
+"key": "edo-state-university-uzairue"
+},
+{
+"id": "eksu",
+"name": "Ekiti State University, Ado-Ekiti",
+"state": "Ekiti",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "EKSU",
+"key": "ekiti-state-university-ado-ekiti"
+},
+{
+"id": "eacoed",
+"name": "Emmanuel Alayande University of Education, Oyo",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "EACOED",
+"key": "eacoed"
+},
+{
+"id": "esut",
+"name": "Enugu State University of Science and Technology, Enugu",
+"state": "Enugu",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "ESUT",
+"key": "enugu-state-university-of-science-and-technology-enugu"
+},
+{
+"id": "tech-u",
+"name": "First Technical University, Ibadan, Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "TECH-U",
+"key": "first-technical-university-ibadan-oyo-state"
+},
+{
+"id": "gsu",
+"name": "Gombe State University, Gombe",
+"state": "Gombe",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "GSU",
+"key": "gombe-state-university-gombe"
+},
+{
+"id": "gsust",
+"name": "Gombe State University of Science and Technology, Kumo",
+"state": "Gombe",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "GSUST",
+"key": "gombe-state-university-of-science-and-technology-kumo"
+},
+{
+"id": "ibbu",
+"name": "Ibrahim Badamasi Babangida University, Lapai, Niger State",
+"state": "Niger",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "IBBU",
+"key": "ibrahim-badamasi-babangida-university-lapai-niger-state"
+},
+{
+"id": "iaue",
+"name": "Ignatius Ajuru University of Education, Rumuolumeni, Rivers State",
+"state": "Rivers",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "IAUE",
+"key": "ignatius-ajuru-university-of-education-rumuolumeni-rivers-state"
+},
+{
+"id": "imsu",
+"name": "Imo State University, Owerri",
+"state": "Imo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "IMSU",
+"key": "imo-state-university-owerri"
+},
+{
+"id": "kasu",
+"name": "Kaduna State University, Kaduna",
+"state": "Kaduna",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "KASU",
+"key": "kaduna-state-university-kaduna"
+},
+{
+"id": "ksusta",
+"name": "Kebbi State University of Science and Technology, Aliero",
+"state": "Kebbi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "KSUSTA",
+"key": "kebbi-state-university-of-science-and-technology-aliero"
+},
+{
+"id": "komu",
+"name": "Kingsley Ozumba Mbadiwe University, Ogboko, Imo State",
+"state": "Imo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "KOMU",
+"key": "kingsley-ozumba-mbadiwe-university-ogboko-imo-state"
+},
+{
+"id": "ksuk",
+"name": "Kogi State University, Kabba",
+"state": "Kogi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "KSUK",
+"key": "kogi-state-university-kabba"
+},
+{
+"id": "kwasu",
+"name": "Kwara State University, Malete",
+"state": "Kwara",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "KWASU",
+"key": "kwara-state-university-malete"
+},
+{
+"id": "lautech",
+"name": "Ladoke Akintola University of Technology, Ogbomoso, Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "LAUTECH",
+"key": "ladoke-akintola-university-of-technology-ogbomoso-oyo-state"
+},
+{
+"id": "lasu",
+"name": "Lagos State University, Ojo",
+"state": "Lagos",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "LASU",
+"key": "lagos-state-university-ojo"
+},
+{
+"id": "lasued",
+"name": "Lagos State University of Education, Ijanikin",
+"state": "Lagos",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "LASUED",
+"key": "lagos-state-university-of-education-ijanikin"
+},
+{
+"id": "lasustech",
+"name": "Lagos State University of Science and Technology, Ikorodu",
+"state": "Lagos",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "LASUSTECH",
+"key": "lagos-state-university-of-science-and-technology-ikorodu"
+},
+{
+"id": "maustech",
+"name": "Moshood Abiola University of Science and Technology, Abeokuta, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "MAUSTECH",
+"key": "moshood-abiola-university-of-science-and-technology-abeokuta-ogun-state"
+},
+{
+"id": "nsuk",
+"name": "Nasarawa State University, Keffi",
+"state": "Nasarawa",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "NSUK",
+"key": "nasarawa-state-university-keffi"
+},
+{
+"id": "ndu",
+"name": "Niger Delta University, Wilberforce Island, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "NDU",
+"key": "niger-delta-university-wilberforce-island-bayelsa-state"
+},
+{
+"id": "oou",
+"name": "Olabisi Onabanjo University, Ago-Iwoye, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "OOU",
+"key": "olabisi-onabanjo-university-ago-iwoye-ogun-state"
+},
+{
+"id": "oaustech",
+"name": "Olusegun Agagu University of Science and Technology, Okitipupa, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "OAUSTECH",
+"key": "olusegun-agagu-university-of-science-and-technology-okitipupa-ondo-state"
+},
+{
+"id": "uniosun",
+"name": "Osun State University, Osogbo",
+"state": "Osun",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UNIOSUN",
+"key": "osun-state-university-osogbo"
+},
+{
+"id": "plasu",
+"name": "Plateau State University, Bokkos",
+"state": "Plateau",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "PLASU",
+"key": "plateau-state-university-bokkos"
+},
+{
+"id": "paau",
+"name": "Prince Abubakar Audu University, Anyigba, Kogi State",
+"state": "Kogi",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "PAAU",
+"key": "prince-abubakar-audu-university-anyigba-kogi-state"
+},
+{
+"id": "rsu",
+"name": "Rivers State University, Port Harcourt",
+"state": "Rivers",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "RSU",
+"key": "rivers-state-university-port-harcourt"
+},
+{
+"id": "srcoe",
+"name": "Sa'adatu Rimi University of Education, Kano",
+"state": "Kano",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "SRCOE",
+"key": "sa-adatu-rimi-university-of-education-kano"
+},
+{
+"id": "ssues",
+"name": "Shehu Shagari University of Education, Sokoto",
+"state": "Sokoto",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "SSUES",
+"key": "shehu-shagari-university-of-education-sokoto"
+},
+{
+"id": "ssu",
+"name": "Sokoto State University, Sokoto",
+"state": "Sokoto",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "SSU",
+"key": "sokoto-state-university-sokoto"
+},
+{
+"id": "sumas",
+"name": "State University of Medical and Applied Sciences, Igbo-Eno, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "SUMAS",
+"key": "state-university-of-medical-and-applied-sciences-igbo-eno-enugu-state"
+},
+{
+"id": "slu",
+"name": "Sule Lamido University, Kafin Hausa, Jigawa State",
+"state": "Jigawa",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "SLU",
+"key": "sule-lamido-university-kafin-hausa-jigawa-state"
+},
+{
+"id": "tasued",
+"name": "Tai Solarin Federal University of Education, Ijagun, Ijebu-Ode, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "F",
+"kind": "university",
+"abbr": "TASUED",
+"key": "tai-solarin-university-of-education-ijebu-ode-ogun-state"
+},
+{
+"id": "tasu",
+"name": "Taraba State University, Jalingo",
+"state": "Taraba",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "TASU",
+"key": "taraba-state-university-jalingo"
+},
+{
+"id": "umyu",
+"name": "Umaru Musa Yar'adua University, Katsina",
+"state": "Katsina",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UMYU",
+"key": "umaru-musa-yar-adua-university-katsina"
+},
+{
+"id": "uat",
+"name": "University of Africa, Toru-Orua, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UAT",
+"key": "university-of-africa-toru-orua-bayelsa-state"
+},
+{
+"id": "unicross",
+"name": "University of Cross River State, Calabar",
+"state": "Cross River",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UNICROSS",
+"key": "crutech"
+},
+{
+"id": "unidel",
+"name": "University of Delta, Agbor",
+"state": "Delta",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UNIDEL",
+"key": "university-of-delta-agbor"
+},
+{
+"id": "unilesa",
+"name": "University of Ilesa, Osun State",
+"state": "Osun",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UNILESA",
+"key": "university-of-ilesa-osun-state"
+},
+{
+"id": "unimed-ondo",
+"name": "University of Medical Sciences, Ondo City, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "UNIMED",
+"key": "unimed"
+},
+{
+"id": "ysu",
+"name": "Yobe State University, Damaturu",
+"state": "Yobe",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "YSU",
+"key": "yobe-state-university-damaturu"
+},
+{
+"id": "yumsuk",
+"name": "Yusuf Maitama Sule University, Kano",
+"state": "Kano",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "YUMSUK",
+"key": "yusuf-maitama-sule-university-kano"
+},
+{
+"id": "zamsu",
+"name": "Zamfara State University, Talata Mafara",
+"state": "Zamfara",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "ZAMSU",
+"key": "zamfara-state-university-talata-mafara"
+},
+{
+"id": "aauaca",
+"name": "Abdulsalam Abubakar University of Agriculture and Climate Action, Mokwa, Niger State",
+"state": "Niger",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "AAUACA",
+"key": "abdulsalam-abubakar-university-of-agriculture-and-climate-action-mokwa-niger-state"
+},
+{
+"id": "cruee",
+"name": "Cross River University of Education and Entrepreneurship, Akamkpa",
+"state": "Cross River",
+"year": "",
+"own": "S",
+"kind": "university",
+"abbr": "CRUEE",
+"key": "cross-river-university-of-education-and-entrepreneurship-akamkpa"
+},
+{
+"id": "aifuae",
+"name": "Akanu Ibiam Federal Polytechnic, Unwana-Afikpo, Ebonyi State",
+"state": "Ebonyi",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "AIFUAE",
+"key": "akanu-ibiam-federal-polytechnic-unwana-afikpo-ebonyi-state"
+},
+{
+"id": "aae",
+"name": "Auchi Polytechnic, Auchi, Edo State",
+"state": "Edo",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "AAE",
+"key": "auchi-polytechnic-auchi-edo-state"
+},
+{
+"id": "fdtee",
+"name": "Federal College of Dental Technology and Therapy, Enugu, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "F",
+"kind": "health",
+"abbr": "FDTEE",
+"key": "federal-college-of-dental-technology-and-therapy-enugu-enugu-state"
+},
+{
+"id": "faee",
+"name": "Federal Polytechnic, Ado-Ekiti, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FAEE",
+"key": "federal-polytechnic-ado-ekiti-ekiti-state"
+},
+{
+"id": "fao",
+"name": "Federal Polytechnic, Ayede, Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FAO",
+"key": "federal-polytechnic-ayede-oyo-state"
+},
+{
+"id": "fbt",
+"name": "Federal Polytechnic, Bali, Taraba State",
+"state": "Taraba",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FBT",
+"key": "federal-polytechnic-bali-taraba-state"
+},
+{
+"id": "fbb",
+"name": "Federal Polytechnic, Bauchi, Bauchi State",
+"state": "Bauchi",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FBB",
+"key": "federal-polytechnic-bauchi-bauchi-state"
+},
+{
+"id": "fbn",
+"name": "Federal Polytechnic, Bida, Niger State",
+"state": "Niger",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FBN",
+"key": "federal-polytechnic-bida-niger-state"
+},
+{
+"id": "fdy",
+"name": "Federal Polytechnic, Damaturu, Yobe State",
+"state": "Yobe",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FDY",
+"key": "federal-polytechnic-damaturu-yobe-state"
+},
+{
+"id": "fdk",
+"name": "Federal Polytechnic, Daura, Katsina State",
+"state": "Katsina",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FDK",
+"key": "federal-polytechnic-daura-katsina-state"
+},
+{
+"id": "feo",
+"name": "Federal Polytechnic, Ede, Osun State",
+"state": "Osun",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FEO",
+"key": "federal-polytechnic-ede-osun-state"
+},
+{
+"id": "feb",
+"name": "Federal Polytechnic, Ekowe, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FEB",
+"key": "federal-polytechnic-ekowe-bayelsa-state"
+},
+{
+"id": "fik",
+"name": "Federal Polytechnic, Idah, Kogi State",
+"state": "Kogi",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FIK",
+"key": "federal-polytechnic-idah-kogi-state"
+},
+{
+"id": "fio",
+"name": "Federal Polytechnic, Ilaro, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FIO",
+"key": "federal-polytechnic-ilaro-ogun-state"
+},
+{
+"id": "fioo",
+"name": "Federal Polytechnic, Ile-Oluji, Ondo State",
+"state": "Ondo",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FIOO",
+"key": "federal-polytechnic-ile-oluji-ondo-state"
+},
+{
+"id": "fkg",
+"name": "Federal Polytechnic, Kaltungo, Gombe State",
+"state": "Gombe",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FKG",
+"key": "federal-polytechnic-kaltungo-gombe-state"
+},
+{
+"id": "fknz",
+"name": "Federal Polytechnic, Kaura Namoda, Zamfara State",
+"state": "Zamfara",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FKNZ",
+"key": "federal-polytechnic-kaura-namoda-zamfara-state"
+},
+{
+"id": "fma",
+"name": "Federal Polytechnic, Mubi, Adamawa State",
+"state": "Adamawa",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FMA",
+"key": "federal-polytechnic-mubi-adamawa-state"
+},
+{
+"id": "fnn",
+"name": "Federal Polytechnic, Nasarawa, Nasarawa State",
+"state": "Nasarawa",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FNN",
+"key": "federal-polytechnic-nasarawa-nasarawa-state"
+},
+{
+"id": "fni",
+"name": "Federal Polytechnic, Nekede, Imo State",
+"state": "Imo",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FNI",
+"key": "federal-polytechnic-nekede-imo-state"
+},
+{
+"id": "fok",
+"name": "Federal Polytechnic, Offa, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FOK",
+"key": "federal-polytechnic-offa-kwara-state"
+},
+{
+"id": "foa",
+"name": "Federal Polytechnic, Oko, Anambra State",
+"state": "Anambra",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FOA",
+"key": "federal-polytechnic-oko-anambra-state"
+},
+{
+"id": "fod",
+"name": "Federal Polytechnic, Orogun, Delta State",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FOD",
+"key": "federal-polytechnic-orogun-delta-state"
+},
+{
+"id": "fsp",
+"name": "Federal Polytechnic, Shendam, Plateau State",
+"state": "Plateau",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FSP",
+"key": "federal-polytechnic-shendam-plateau-state"
+},
+{
+"id": "fuai",
+"name": "Federal Polytechnic, Ukana, Akwa Ibom State",
+"state": "Akwa Ibom",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FUAI",
+"key": "federal-polytechnic-ukana-akwa-ibom-state"
+},
+{
+"id": "fucr",
+"name": "Federal Polytechnic, Ugep, Cross River State",
+"state": "Cross River",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FUCR",
+"key": "federal-polytechnic-ugep-cross-river-state-note-this-might-be-a-state-or-new-institution-verify"
+},
+{
+"id": "fwb",
+"name": "Federal Polytechnic, Wannune, Benue State",
+"state": "Benue",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FWB",
+"key": "federal-polytechnic-wannune-benue-state"
+},
+{
+"id": "fogbr",
+"name": "Federal Polytechnic of Oil and Gas, Bonny, Rivers State",
+"state": "Rivers",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FOGBR",
+"key": "federal-polytechnic-of-oil-and-gas-bonny-rivers-state"
+},
+{
+"id": "hafkj",
+"name": "Hussaini Adamu Federal Polytechnic, Kazaure, Jigawa State",
+"state": "Jigawa",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "HAFKJ",
+"key": "hafkj"
+},
+{
+"id": "kkk",
+"name": "Kaduna Polytechnic, Kaduna, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "KKK",
+"key": "kaduna-polytechnic-kaduna-kaduna-state"
+},
+{
+"id": "ncue",
+"name": "National Institute of Construction Technology (NICT), Uromi, Edo State",
+"state": "Edo",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "NCUE",
+"key": "national-institute-of-construction-technology-nict-uromi-edo-state"
+},
+{
+"id": "naemb",
+"name": "Nigerian Army College of Environmental Science and Technology (NACEST), Makurdi, Benue State",
+"state": "Benue",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "NAEMB",
+"key": "nigerian-army-college-of-environmental-science-and-technology-nacest-makurdi-benue-state"
+},
+{
+"id": "nasfaal",
+"name": "Nigerian Army School of Finance and Administration (NASFA), Apapa, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "F",
+"kind": "specialised",
+"abbr": "NASFAAL",
+"key": "nigerian-army-school-of-finance-and-administration-nasfa-apapa-lagos-state"
+},
+{
+"id": "nazk",
+"name": "Nigerian College of Aviation Technology (NCAT), Zaria, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "NAZK",
+"key": "nigerian-college-of-aviation-technology-ncat-zaria-kaduna-state"
+},
+{
+"id": "pted",
+"name": "Petroleum Training Institute (PTI), Effurun, Delta State",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "PTED",
+"key": "petroleum-training-institute-pti-effurun-delta-state"
+},
+{
+"id": "wufbkk",
+"name": "Waziri Umaru Federal Polytechnic, Birnin Kebbi, Kebbi State",
+"state": "Kebbi",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "WUFBKK",
+"key": "waziri-umaru-federal-polytechnic-birnin-kebbi-kebbi-state"
+},
+{
+"id": "yyl",
+"name": "Yaba College of Technology (YABATECH), Yaba, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "YYL",
+"key": "yaba-college-of-technology-yabatech-yaba-lagos-state"
+},
+{
+"id": "fkk",
+"name": "Federal Polytechnic, Kabo, Kano State",
+"state": "Kano",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FKK",
+"key": "federal-polytechnic-kabo-kano-state"
+},
+{
+"id": "foe",
+"name": "Federal Polytechnic, Ohodo, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FOE",
+"key": "federal-polytechnic-ohodo-enugu-state-note-might-also-be-referred-to-as-federal-polytechnic-enugu"
+},
+{
+"id": "fgk",
+"name": "Federal Polytechnic, Gwandu, Kebbi State",
+"state": "Kebbi",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FGK",
+"key": "federal-polytechnic-gwandu-kebbi-state"
+},
+{
+"id": "fnsp",
+"name": "Federal Polytechnic, N'yak Shendam, Plateau State",
+"state": "Plateau",
+"year": "",
+"own": "F",
+"kind": "polytechnic",
+"abbr": "FNSP",
+"key": "federal-polytechnic-n-yak-shendam-plateau-state"
+},
+{
+"id": "aa",
+"name": "Abia State Polytechnic, Aba",
+"state": "Abia",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AA",
+"key": "abia-state-polytechnic-aba"
+},
+{
+"id": "ay",
+"name": "Adamawa State Polytechnic, Yola",
+"state": "Adamawa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AY",
+"key": "adamawa-state-polytechnic-yola"
+},
+{
+"id": "aiio",
+"name": "Akwa Ibom State Polytechnic, Ikot Osurua",
+"state": "Akwa Ibom",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AIIO",
+"key": "akwa-ibom-state-polytechnic-ikot-osurua"
+},
+{
+"id": "aksc",
+"name": "Akwa Ibom State College of Arts & Science, Nung Ukim",
+"state": "Akwa Ibom",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AI&NU",
+"key": "akwa-ibom-state-college-of-arts-science-nung-ukim"
+},
+{
+"id": "am",
+"name": "Anambra State Polytechnic, Mgbakwu",
+"state": "Anambra",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AM",
+"key": "anambra-state-polytechnic-mgbakwu"
+},
+{
+"id": "agtm",
+"name": "Abdu Gusau Polytechnic, Talata Mafara",
+"state": "Zamfara",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AGTM",
+"key": "abdu-gusau-polytechnic-talata-mafara"
+},
+{
+"id": "atab",
+"name": "Abubakar Tatari Ali Polytechnic, Bauchi",
+"state": "Bauchi",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "ATAB",
+"key": "abubakar-tatari-ali-polytechnic-bauchi"
+},
+{
+"id": "aaii",
+"name": "Abraham Adesanya Polytechnic, Ijebu-Igbo",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AAII",
+"key": "abraham-adesanya-polytechnic-ijebu-igbo"
+},
+{
+"id": "aoe",
+"name": "Adeseun Ogundoyin Polytechnic, Eruwa",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AOE",
+"key": "adeseun-ogundoyin-polytechnic-eruwa"
+},
+{
+"id": "ba",
+"name": "Bayelsa State Polytechnic, Aleibiri",
+"state": "Bayelsa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "BA",
+"key": "bayelsa-state-polytechnic-aleibiri"
+},
+{
+"id": "bu",
+"name": "Benue State Polytechnic, Ugbokolo",
+"state": "Benue",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "BU",
+"key": "benue-state-polytechnic-ugbokolo"
+},
+{
+"id": "buh",
+"name": "Binyamin Usman Polytechnic, Hadejia",
+"state": "Jigawa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "BUH",
+"key": "binyamin-usman-polytechnic-hadejia"
+},
+{
+"id": "ap",
+"name": "College of Administration, Management and Technology, Potiskum",
+"state": "Yobe",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "AP",
+"key": "college-of-administration-management-and-technology-potiskum"
+},
+{
+"id": "gujb",
+"name": "College of Agriculture, Science and Technology, Gujba",
+"state": "Yobe",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "GUJB",
+"key": "college-of-agriculture-science-and-technology-gujba"
+},
+{
+"id": "lafi",
+"name": "College of Agriculture, Science and Technology, Lafia",
+"state": "Nasarawa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "LAFI",
+"key": "college-of-agriculture-science-and-technology-lafia"
+},
+{
+"id": "cru",
+"name": "Cross River Institute of Technology and Management, Ugep",
+"state": "Cross River",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "CRU",
+"key": "cross-river-institute-of-technology-and-management-ugep"
+},
+{
+"id": "daiie",
+"name": "D.S. Adegbenro ICT Polytechnic, Itori-Ewekoro",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "DAIIE",
+"key": "d-s-adegbenro-ict-polytechnic-itori-ewekoro"
+},
+{
+"id": "dmb",
+"name": "Delta State Maritime Polytechnic, Burutu",
+"state": "Delta",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "DMB",
+"key": "delta-state-maritime-polytechnic-burutu"
+},
+{
+"id": "doo",
+"name": "Delta State Polytechnic, Otefe-Oghara",
+"state": "Delta",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "DOO",
+"key": "delta-state-polytechnic-otefe-oghara"
+},
+{
+"id": "eu",
+"name": "Edo State Polytechnic, Usen",
+"state": "Edo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "EU",
+"key": "edo-state-polytechnic-usen"
+},
+{
+"id": "eie",
+"name": "Ekiti State College of Agriculture and Technology, Isan-Ekiti",
+"state": "Ekiti",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "EIE",
+"key": "ekiti-state-college-of-agriculture-and-technology-isan-ekiti"
+},
+{
+"id": "ei",
+"name": "Enugu State Polytechnic, Iwollo",
+"state": "Enugu",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "EI",
+"key": "enugu-state-polytechnic-iwollo"
+},
+{
+"id": "gs",
+"name": "Gateway Polytechnic, Saapade",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "GS",
+"key": "gateway-polytechnic-saapade"
+},
+{
+"id": "gb",
+"name": "Gombe State Polytechnic, Bajoga",
+"state": "Gombe",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "GB",
+"key": "gombe-state-polytechnic-bajoga"
+},
+{
+"id": "hukk",
+"name": "Hassan Usman Katsina Polytechnic, Katsina",
+"state": "Katsina",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "HUKK",
+"key": "hassan-usman-katsina-polytechnic-katsina"
+},
+{
+"id": "io",
+"name": "Imo State Polytechnic, Omuma",
+"state": "Imo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "IO",
+"key": "imo-state-polytechnic-omuma"
+},
+{
+"id": "enug",
+"name": "Institute of Management and Technology, Enugu",
+"state": "Enugu",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "ENUG",
+"key": "institute-of-management-and-technology-enugu"
+},
+{
+"id": "imal",
+"name": "Isa Mustapha Agwai Polytechnic, Lafia",
+"state": "Nasarawa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "IMAL",
+"key": "isa-mustapha-agwai-polytechnic-lafia"
+},
+{
+"id": "jd",
+"name": "Jigawa State Polytechnic, Dutse",
+"state": "Jigawa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "JD",
+"key": "jigawa-state-polytechnic-dutse"
+},
+{
+"id": "kk",
+"name": "Kano State Polytechnic, Kano",
+"state": "Kano",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "KK",
+"key": "kano-state-polytechnic-kano"
+},
+{
+"id": "kbswb",
+"name": "Kenule Beeson Saro-Wiwa Polytechnic, Bori",
+"state": "Rivers",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "KBSWB",
+"key": "kenule-beeson-saro-wiwa-polytechnic-bori"
+},
+{
+"id": "kl",
+"name": "Kogi State Polytechnic, Lokoja",
+"state": "Kogi",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "KL",
+"key": "kogi-state-polytechnic-lokoja"
+},
+{
+"id": "ki",
+"name": "Kwara State Polytechnic, Ilorin",
+"state": "Kwara",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "KI",
+"key": "kwara-state-polytechnic-ilorin"
+},
+{
+"id": "miag",
+"name": "Mai-Idris Alooma Polytechnic, Geidam",
+"state": "Yobe",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "MIAG",
+"key": "mai-idris-alooma-polytechnic-geidam"
+},
+{
+"id": "maa",
+"name": "Moshood Abiola Polytechnic, Abeokuta",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "MAA",
+"key": "moshood-abiola-polytechnic-abeokuta"
+},
+{
+"id": "nl",
+"name": "Nasarawa State College of Agriculture, Science and Technology, Lafia",
+"state": "Nasarawa",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "NL",
+"key": "nasarawa-state-college-of-agriculture-science-and-technology-lafia"
+},
+{
+"id": "nz",
+"name": "Niger State Polytechnic, Zungeru",
+"state": "Niger",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "NZ",
+"key": "niger-state-polytechnic-zungeru"
+},
+{
+"id": "nbz",
+"name": "Nuhu Bamalli Polytechnic, Zaria",
+"state": "Kaduna",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "NBZ",
+"key": "nuhu-bamalli-polytechnic-zaria"
+},
+{
+"id": "oi",
+"name": "Ogun State Institute of Technology, Igbesa",
+"state": "Ogun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "OI",
+"key": "ogun-state-institute-of-technology-igbesa"
+},
+{
+"id": "oeo",
+"name": "Osun State College of Technology, Esa-Oke",
+"state": "Osun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "OEO",
+"key": "osun-state-college-of-technology-esa-oke"
+},
+{
+"id": "osunpoly",
+"name": "Osun State Polytechnic, Iree",
+"state": "Osun",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "OI",
+"key": "osun-state-polytechnic-iree"
+},
+{
+"id": "oio",
+"name": "Oyo State College of Agriculture and Technology, Igbo-Ora",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "OIO",
+"key": "oyo-state-college-of-agriculture-and-technology-igbo-ora"
+},
+{
+"id": "pbl",
+"name": "Plateau State Polytechnic, Barkin-Ladi",
+"state": "Plateau",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "PBL",
+"key": "plateau-state-polytechnic-barkin-ladi"
+},
+{
+"id": "phph",
+"name": "Port-Harcourt Polytechnic, Port-Harcourt",
+"state": "Rivers",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "PHPH",
+"key": "port-harcourt-polytechnic-port-harcourt"
+},
+{
+"id": "rm",
+"name": "Ramat Polytechnic, Maiduguri",
+"state": "Borno",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "RM",
+"key": "ramat-polytechnic-maiduguri"
+},
+{
+"id": "rgo",
+"name": "Rufus Giwa Polytechnic, Owo",
+"state": "Ondo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "RGO",
+"key": "rufus-giwa-polytechnic-owo"
+},
+{
+"id": "ts",
+"name": "Taraba State Polytechnic, Suntai",
+"state": "Taraba",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "TS",
+"key": "taraba-state-polytechnic-suntai"
+},
+{
+"id": "toos",
+"name": "The Oke-Ogun Polytechnic, Saki",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "TOOS",
+"key": "the-oke-ogun-polytechnic-saki"
+},
+{
+"id": "ti",
+"name": "The Polytechnic, Ibadan",
+"state": "Oyo",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "TI",
+"key": "the-polytechnic-ibadan"
+},
+{
+"id": "uass",
+"name": "Umaru Ali Shinkafi Polytechnic, Sokoto",
+"state": "Sokoto",
+"year": "",
+"own": "S",
+"kind": "polytechnic",
+"abbr": "UASS",
+"key": "umaru-ali-shinkafi-polytechnic-sokoto"
+},
+{
+"id": "ahk",
+"name": "Al-Hikma Polytechnic, Karu",
+"state": "Nasarawa",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "AHK",
+"key": "al-hikma-polytechnic-karu"
+},
+{
+"id": "acso",
+"name": "Allover Central Polytechnic, Sango-Ota",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "ACSO",
+"key": "allover-central-polytechnic-sango-ota"
+},
+{
+"id": "aw",
+"name": "American Polytechnic, Wasimi",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "AW",
+"key": "american-polytechnic-wasimi"
+},
+{
+"id": "bk",
+"name": "Bellarks Polytechnic, Kwale",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "BK",
+"key": "bellarks-polytechnic-kwale"
+},
+{
+"id": "bsa",
+"name": "Best Solution Polytechnic, Akure",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "BSA",
+"key": "best-solution-polytechnic-akure"
+},
+{
+"id": "bi",
+"name": "Bolmor Polytechnic, Ibadan",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "BI",
+"key": "bolmor-polytechnic-ibadan"
+},
+{
+"id": "bta",
+"name": "British Transatlantic Polytechnic, Akure",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "BTA",
+"key": "british-transatlantic-polytechnic-akure"
+},
+{
+"id": "cb",
+"name": "Coastal Polytechnic, Badagry",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "CB",
+"key": "coastal-polytechnic-badagry"
+},
+{
+"id": "ca",
+"name": "Covenant Polytechnic, Aba",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "CA",
+"key": "covenant-polytechnic-aba"
+},
+{
+"id": "cae",
+"name": "Crown Polytechnic, Ado-Ekiti",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "CAE",
+"key": "crown-polytechnic-ado-ekiti"
+},
+{
+"id": "de",
+"name": "Distinct Polytechnic, Ekosin",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "DE",
+"key": "distinct-polytechnic-ekosin"
+},
+{
+"id": "db",
+"name": "Dorben Polytechnic, Bwari",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "DB",
+"key": "dorben-polytechnic-bwari"
+},
+{
+"id": "eph",
+"name": "Eastern Polytechnic, Port Harcourt",
+"state": "Rivers",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "EPH",
+"key": "eastern-polytechnic-port-harcourt"
+},
+{
+"id": "ecue",
+"name": "The Ekiti City Polytechnic, Omuo-Ekiti",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "ECUE",
+"key": "ekiti-city-polytechnic-umuooke-ekiti"
+},
+{
+"id": "fg",
+"name": "Fidei Polytechnic, Gboko",
+"state": "Benue",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "FG",
+"key": "fidei-polytechnic-gboko"
+},
+{
+"id": "fi",
+"name": "Foresight Polytechnic, Ikorodu",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "FI",
+"key": "foresight-polytechnic-ikorodu"
+},
+{
+"id": "gg",
+"name": "Gboko Polytechnic, Gboko",
+"state": "Benue",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "GG",
+"key": "gboko-polytechnic-gboko"
+},
+{
+"id": "ga",
+"name": "Global Polytechnic, Akure",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "GA",
+"key": "global-polytechnic-akure"
+},
+{
+"id": "go",
+"name": "Graceland Polytechnic, Offa",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "GO",
+"key": "graceland-polytechnic-offa"
+},
+{
+"id": "hpg",
+"name": "Harry Pass Polytechnic, Gboko",
+"state": "Benue",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "HPG",
+"key": "harry-pass-polytechnic-gboko"
+},
+{
+"id": "hi",
+"name": "Harvard Polytechnic, Ilorin",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "HI",
+"key": "harvard-polytechnic-ilorin"
+},
+{
+"id": "ici",
+"name": "Ibadan City Polytechnic, Ibadan",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "ICI",
+"key": "ibadan-city-polytechnic-ibadan"
+},
+{
+"id": "icuo",
+"name": "I-Con Universal Polytechnic, Osogbo",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "ICUO",
+"key": "i-con-universal-polytechnic-osogbo"
+},
+{
+"id": "ii",
+"name": "Igbajo Polytechnic, Igbajo",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "II",
+"key": "igbajo-polytechnic-igbajo"
+},
+{
+"id": "il",
+"name": "Inspire Polytechnic, Lagos",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "IL",
+"key": "inspire-polytechnic-lagos"
+},
+{
+"id": "iij",
+"name": "Interlink Polytechnic, Ijebu-Jesa",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "IIJ",
+"key": "interlink-polytechnic-ijebu-jesa"
+},
+{
+"id": "kcl",
+"name": "Kalac Crystal Polytechnic, Lekki",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "KCL",
+"key": "kalac-crystal-polytechnic-lekki"
+},
+{
+"id": "ku",
+"name": "Kings Polytechnic, Ubiaja",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "KU",
+"key": "kings-polytechnic-ubiaja"
+},
+{
+"id": "lci",
+"name": "Lagos City Polytechnic, Ikeja",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "LCI",
+"key": "lagos-city-polytechnic-ikeja"
+},
+{
+"id": "la",
+"name": "Landmark Polytechnic, Ayetoro",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "LA",
+"key": "landmark-polytechnic-ayetoro"
+},
+{
+"id": "le",
+"name": "Lighthouse Polytechnic, Evbuobanosa",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "LE",
+"key": "lighthouse-polytechnic-evbuobanosa"
+},
+{
+"id": "me",
+"name": "Marist Polytechnic, Emene",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "ME",
+"key": "marist-polytechnic-emene"
+},
+{
+"id": "mde",
+"name": "Mater Dei Polytechnic, Egwuoba",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "MDE",
+"key": "mater-dei-polytechnic-egwuoba"
+},
+{
+"id": "na",
+"name": "NACABS Polytechnic, Akwanga",
+"state": "Nasarawa",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "NA",
+"key": "nacabs-polytechnic-akwanga"
+},
+{
+"id": "nba",
+"name": "Nation Builders Polytechnic, Asaba",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "NBA",
+"key": "nation-builders-polytechnic-asaba"
+},
+{
+"id": "ni",
+"name": "Newland Polytechnic, Ilorin",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "NI",
+"key": "newland-polytechnic-ilorin"
+},
+{
+"id": "nk",
+"name": "Novelty Polytechnic, Kishi",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "NK",
+"key": "novelty-polytechnic-kishi"
+},
+{
+"id": "pe",
+"name": "Paramount Polytechnic, Ejigbo",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "PE",
+"key": "paramount-polytechnic-ejigbo"
+},
+{
+"id": "pjba",
+"name": "Prime Polytechnic, Jida Bassa, Ajaokuta",
+"state": "Kogi",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "PJBA",
+"key": "prime-polytechnic-jida-bassa-ajaokuta"
+},
+{
+"id": "re",
+"name": "Ronik Polytechnic, Ejigbo",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "RE",
+"key": "ronik-polytechnic-ejigbo"
+},
+{
+"id": "rhi",
+"name": "Royal Institute of Health Technology, Ifo",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "RHI",
+"key": "royal-institute-of-health-technology-ifo"
+},
+{
+"id": "sbc",
+"name": "Shaka Polytechnic, Benin City",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "SBC",
+"key": "shaka-polytechnic-benin-city"
+},
+{
+"id": "sc",
+"name": "Sparrow Polytechnic, Calabar",
+"state": "Cross River",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "SC",
+"key": "sparrow-polytechnic-calabar"
+},
+{
+"id": "so",
+"name": "Speedway Polytechnic, Osoba",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "SO",
+"key": "speedway-polytechnic-osoba"
+},
+{
+"id": "smks",
+"name": "St. Mary Polytechnic, Kwamba, Suleja",
+"state": "Niger",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "SMKS",
+"key": "st-mary-polytechnic-kwamba-suleja"
+},
+{
+"id": "se",
+"name": "Sungold Polytechnic, Ede",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "SE",
+"key": "sungold-polytechnic-ede"
+},
+{
+"id": "tie",
+"name": "Teedek Polytechnic, Ilogbo-Ekiti",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TIE",
+"key": "teedek-polytechnic-ilogbo-ekiti"
+},
+{
+"id": "tga",
+"name": "Temple Gate Polytechnic, Aba",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TGA",
+"key": "temple-gate-polytechnic-aba"
+},
+{
+"id": "ta",
+"name": "The Polytechnic, Adoka",
+"state": "Benue",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TA",
+"key": "the-polytechnic-adoka"
+},
+{
+"id": "tao",
+"name": "The Polytechnic, Aran-Orin",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TAO",
+"key": "the-polytechnic-aran-orin"
+},
+{
+"id": "tio",
+"name": "The Polytechnic, Igbo-Owu",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TIO",
+"key": "the-polytechnic-igbo-owu"
+},
+{
+"id": "toe",
+"name": "The Polytechnic, Omuo-Ekiti",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TOE",
+"key": "the-polytechnic-omuo-ekiti"
+},
+{
+"id": "twa",
+"name": "The West African Polytechnic, Iseyin",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TWA",
+"key": "the-west-african-polytechnic"
+},
+{
+"id": "tkl",
+"name": "Timeon Kairos Polytechnic, Lagos",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "TKL",
+"key": "timeon-kairos-polytechnic-lagos"
+},
+{
+"id": "uuo",
+"name": "Uma Ukpai Polytechnic, Ohafia",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "UUO",
+"key": "uma-ukpai-polytechnic-ohafia"
+},
+{
+"id": "vvo",
+"name": "Valley View Polytechnic, Ohafia",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "VVO",
+"key": "valley-view-polytechnic-ohafia"
+},
+{
+"id": "vii",
+"name": "Villanova Polytechnic, Imesi-Ile",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "VII",
+"key": "villanova-polytechnic-imesi-ile"
+},
+{
+"id": "wi",
+"name": "Westland Polytechnic, Ilobu",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "polytechnic",
+"abbr": "WI",
+"key": "westland-polytechnic-ilobu"
+},
+{
+"id": "fcetakoka",
+"name": "Federal College of Education (Technical), Akoka",
+"state": "Lagos",
+"year": "",
+"own": "F",
+"kind": "education",
+"abbr": "FCETAKOKA",
+"key": "fce-technical-akoka"
+},
+{
+"id": "kscoe",
+"name": "Kaduna State College of Education, Gidan Waya, Kafanchan",
+"state": "Kaduna",
+"year": "",
+"own": "S",
+"kind": "education",
+"abbr": "KSCOE",
+"key": "kaduna-state-coe"
+},
+{
+"id": "eaebonyi",
+"name": "Ebonyi State College of Education (Technical), Ikwo",
+"state": "Ebonyi",
+"year": "",
+"own": "S",
+"kind": "education",
+"abbr": "EBSCOE",
+"key": "ebonyi-state-coe"
+},
+{
+"id": "fceasaba",
+"name": "Federal College of Education (Technical), Asaba",
+"state": "Delta",
+"year": "",
+"own": "F",
+"kind": "education",
+"abbr": "FCEASABA",
+"key": "fce-asaba"
+},
+{
+"id": "fceobudu",
+"name": "Federal College of Education, Obudu",
+"state": "Cross River",
+"year": "",
+"own": "F",
+"kind": "education",
+"abbr": "FCEOBUDU",
+"key": "fce-obudu"
+},
+{
+"id": "ao",
+"name": "Achievers University, Owo",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AO",
+"key": "achievers-university-owo"
+},
+{
+"id": "ae",
+"name": "Adeleke University, Ede",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AE",
+"key": "adeleke-university-ede"
+},
+{
+"id": "abuad",
+"name": "Afe Babalola University, Ado-Ekiti, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ABAE-E",
+"key": "afe-babalola-university-ado-ekiti-ekiti-state"
+},
+{
+"id": "aust",
+"name": "African University of Science & Technology, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "A&A",
+"key": "african-university-of-science-technology-abuja"
+},
+{
+"id": "aci",
+"name": "Ajayi Crowther University, Ibadan",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ACI",
+"key": "ajayi-crowther-university-ibadan"
+},
+{
+"id": "ahi",
+"name": "Al-Hikmah University, Ilorin",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AHI",
+"key": "al-hikmah-university-ilorin"
+},
+{
+"id": "aqk",
+"name": "Al-Qalam University, Katsina",
+"state": "Katsina",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AQK",
+"key": "al-qalam-university-katsina"
+},
+{
+"id": "any",
+"name": "American University of Nigeria, Yola",
+"state": "Adamawa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ANY",
+"key": "american-university-of-nigeria-yola"
+},
+{
+"id": "augu",
+"name": "Augustine University",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AUGU",
+"key": "augustine-university"
+},
+{
+"id": "bir",
+"name": "Babcock University, Ilishan-Remo",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BIR",
+"key": "babcock-university-ilishan-remo"
+},
+{
+"id": "baze",
+"name": "Baze University",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BAZE",
+"key": "baze-university"
+},
+{
+"id": "bo",
+"name": "Bells University of Technology, Otta",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BO",
+"key": "bells-university-of-technology-otta"
+},
+{
+"id": "bibc",
+"name": "Benson Idahosa University, Benin City",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BIBC",
+"key": "benson-idahosa-university-benin-city"
+},
+{
+"id": "bnk",
+"name": "Bingham University, New Karu",
+"state": "Nasarawa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BNK",
+"key": "bingham-university-new-karu"
+},
+{
+"id": "bowen",
+"name": "Bowen University, Iwo",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BI",
+"key": "bowen-university-iwo"
+},
+{
+"id": "cl",
+"name": "Caleb University, Lagos",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CL",
+"key": "caleb-university-lagos"
+},
+{
+"id": "ce",
+"name": "Caritas University, Enugu",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CE",
+"key": "caritas-university-enugu"
+},
+{
+"id": "chri",
+"name": "Chrisland University",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CHRI",
+"key": "chrisland-university"
+},
+{
+"id": "co",
+"name": "Covenant University Ota",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CO",
+"key": "covenant-university-ota"
+},
+{
+"id": "ci",
+"name": "Crawford University Igbesa",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CI",
+"key": "crawford-university-igbesa"
+},
+{
+"id": "cres",
+"name": "Crescent University",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CRES",
+"key": "crescent-university"
+},
+{
+"id": "eck",
+"name": "Edwin Clark University, Kaigbodo",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ECK",
+"key": "edwin-clark-university-kaigbodo"
+},
+{
+"id": "eim",
+"name": "Elizade University, Ilara-Mokin",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EIM",
+"key": "elizade-university-ilara-mokin"
+},
+{
+"id": "ea",
+"name": "Evangel University, Akaeze",
+"state": "Ebonyi",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EA",
+"key": "evangel-university-akaeze"
+},
+{
+"id": "fuo",
+"name": "Fountain University, Osogbo",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "FUO",
+"key": "fountain-unveristy-oshogbo"
+},
+{
+"id": "godfreyokoye",
+"name": "Godfrey Okoye University, Ugwuomu-Nike, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "GOUN-E",
+"key": "godfrey-okoye-university-ugwuomu-nike-enugu-state"
+},
+{
+"id": "gu",
+"name": "Gregory University, Uturu",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "GU",
+"key": "gregory-university-uturu"
+},
+{
+"id": "hiio",
+"name": "Hallmark University, Ijebu-Itele, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "HIIO",
+"key": "hallmark-university-ijebi-itele-ogun"
+},
+{
+"id": "hu",
+"name": "Hezekiah University, Umudi",
+"state": "Imo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "HU",
+"key": "hezekiah-university-umudi"
+},
+{
+"id": "iuo",
+"name": "Igbinedion University Okada",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "IO",
+"key": "igbinedion-university-okada"
+},
+{
+"id": "jabia",
+"name": "Joseph Ayo Babalola University, Ikeji-Arakeji",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "JABIA",
+"key": "joseph-ayo-babalola-university-ikeji-arakeji"
+},
+{
+"id": "koo",
+"name": "Kings University, Ode Omu",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KOO",
+"key": "kings-university-ode-omu"
+},
+{
+"id": "kw",
+"name": "Kwararafa University, Wukari",
+"state": "Taraba",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KW",
+"key": "kwararafa-university-wukari"
+},
+{
+"id": "loa",
+"name": "Landmark University, Omu-Aran",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "LOA",
+"key": "landmark-university-omu-aran"
+},
+{
+"id": "mo",
+"name": "Madonna University, Okija",
+"state": "Anambra",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MO",
+"key": "madonna-university-okija"
+},
+{
+"id": "mssa",
+"name": "Mcpherson University, Seriki Sotayo, Ajebo",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MSSA",
+"key": "mcpherson-university-seriki-sotayo-ajebo"
+},
+{
+"id": "michaelcecilia",
+"name": "Michael and Cecilia Ibru University",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "M&CI",
+"key": "micheal-cecilia-ibru-university"
+},
+{
+"id": "mt",
+"name": "Mountain Top University",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MT",
+"key": "mountain-top-university"
+},
+{
+"id": "nna",
+"name": "Nile University of Nigeria, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NNA",
+"key": "nile-university-of-nigeria-abuja"
+},
+{
+"id": "no",
+"name": "Novena University, Ogume",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NO",
+"key": "novena-university-ogume"
+},
+{
+"id": "oon",
+"name": "Obong University, Obong Ntak",
+"state": "Akwa Ibom",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "OON",
+"key": "obong-university-obong-ntak"
+},
+{
+"id": "oduduwa",
+"name": "Oduduwa University, Ipetumodu, Osun State",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "OI-O",
+"key": "oduduwa-university-ipetumodu-osun-state"
+},
+{
+"id": "pal",
+"name": "Pan-Atlantic University, Lagos",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PAL",
+"key": "pan-atlantic-university-lagos"
+},
+{
+"id": "pauluni",
+"name": "Paul University, Awka, Anambra State",
+"state": "Anambra",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PA-A",
+"key": "paul-university-awka-anambra-state"
+},
+{
+"id": "run",
+"name": "Redeemer's University, Ede",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "RE",
+"key": "redeemer-s-university-ede"
+},
+{
+"id": "rhema",
+"name": "Rhema University, Obeama-Asa, Rivers State",
+"state": "Rivers",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ROA-R",
+"key": "rhema-university-obeama-asa-rivers-state"
+},
+{
+"id": "rieai",
+"name": "Ritman University, Ikot Ekpene, Akwa Ibom",
+"state": "Akwa Ibom",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "RIEAI",
+"key": "ritman-university-ikot-ekpene-akwa-ibom"
+},
+{
+"id": "sl",
+"name": "Salem University, Lokoja",
+"state": "Kogi",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SL",
+"key": "salem-university-lokoja"
+},
+{
+"id": "sao",
+"name": "Glorious Vision University (formerly Samuel Adegboyega University), Ogwa",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SAO",
+"key": "samuel-adegboyega-university-ogwa"
+},
+{
+"id": "soo",
+"name": "Southwestern University, Oku Owa",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SOO",
+"key": "southwestern-university-oku-owa"
+},
+{
+"id": "tu",
+"name": "Tansian University, Umunya",
+"state": "Anambra",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TU",
+"key": "tansian-university-umunya"
+},
+{
+"id": "mm",
+"name": "University of Mkar, Mkar",
+"state": "Benue",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MM",
+"key": "university-of-mkar-mkar"
+},
+{
+"id": "va",
+"name": "Veritas University, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "VA",
+"key": "veritas-university-abuja"
+},
+{
+"id": "wellspring",
+"name": "Wellspring University, Evbuobanosa, Edo State",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "WE-E",
+"key": "wellspring-university-evbuobanosa-edo-state"
+},
+{
+"id": "wo",
+"name": "Wesley University Ondo",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "WO",
+"key": "wesley-university-ondo"
+},
+{
+"id": "wdod",
+"name": "Western Delta University, Oghara Delta State",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "WDOD",
+"key": "western-delta-university-oghara-delta-state"
+},
+{
+"id": "cm",
+"name": "Christopher University Mowe",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CM",
+"key": "christopher-university-mowe"
+},
+{
+"id": "kdio",
+"name": "Kola Daisi University Ibadan, Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KDIO",
+"key": "kola-daisi-university-ibadan-oyo-state"
+},
+{
+"id": "aal",
+"name": "Anchor University Ayobo Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AAL",
+"key": "anchor-university-ayobo-lagos-state"
+},
+{
+"id": "dio",
+"name": "Dominican University Ibadan Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "DIO",
+"key": "dominican-university-ibadan-oyo-state"
+},
+{
+"id": "ajacr",
+"name": "Arthur Javis University Akpoyubo Cross river State",
+"state": "Cross River",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AJACR",
+"key": "arthur-javis-university-akpoyubo-cross-river-state"
+},
+{
+"id": "chek",
+"name": "Ojaja University (formerly Crown Hill University), Eiyenkorin, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CHEK",
+"key": "crown-hill-university-eiyenkorin-kwara-state"
+},
+{
+"id": "cce",
+"name": "Coal City University Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CCE",
+"key": "coal-city-university-enugu-state"
+},
+{
+"id": "coa",
+"name": "Clifford University Owerrinta Abia State",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "COA",
+"key": "clifford-university-owerrinta-abia-state"
+},
+{
+"id": "sna",
+"name": "Spiritan University, Nneochi Abia State",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SNA",
+"key": "spiritan-university-nneochi-abia-state"
+},
+{
+"id": "pco",
+"name": "Precious Cornerstone University, Oyo",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PCO",
+"key": "precious-cornerstone-university-oyo"
+},
+{
+"id": "psp",
+"name": "PAMO University of Medical Sciences, Portharcourt",
+"state": "Rivers",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PSP",
+"key": "pamo-university-of-medical-sciences-portharcourt"
+},
+{
+"id": "ehsil",
+"name": "Eko University of Medical and Health Sciences Ijanikin, Lagos",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EHSIL",
+"key": "eko-university-of-medical-and-health-sciences-ijanikin-lagos"
+},
+{
+"id": "sk",
+"name": "Skyline University, Kano",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SK",
+"key": "skyline-university-kano"
+},
+{
+"id": "gk",
+"name": "Greenfield University, Kaduna",
+"state": "Kaduna",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "GK",
+"key": "greenfield-university-kaduna"
+},
+{
+"id": "to",
+"name": "Trinity University Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TO",
+"key": "trinity-university-ogun-state"
+},
+{
+"id": "wio",
+"name": "Westland University Iwo, Osun State",
+"state": "Osun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "WIO",
+"key": "westland-university-iwo-osun-state"
+},
+{
+"id": "tmai",
+"name": "Topfaith University, Mkpatak, Akwa Ibom State",
+"state": "Akwa Ibom",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TMAI",
+"key": "topfaith-university-mkpatak-akwa-ibom-state"
+},
+{
+"id": "taoik",
+"name": "Thomas Adewumi University, Oko-Irese, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TAOIK",
+"key": "thomas-adewumi-university-oko-irese-kwara-state"
+},
+{
+"id": "mmi",
+"name": "Maranathan University, Mgbidi, Imo State",
+"state": "Imo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MMI",
+"key": "maranathan-university-mgbidi-imo-state"
+},
+{
+"id": "ampn",
+"name": "Ave Maria University, Piyanko, Nasarawa State",
+"state": "Nasarawa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AMPN",
+"key": "ave-maria-university-piyanko-nasarawa-state"
+},
+{
+"id": "aisk",
+"name": "Al-Istiqama University, Sumaila, Kano State",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AISK",
+"key": "al-istiqama-university-sumaila-kano-state"
+},
+{
+"id": "mie",
+"name": "Mudiame University, Irrua, Edo State",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MIE",
+"key": "mudiame-university-irrua-edo-state"
+},
+{
+"id": "hnicr",
+"name": "Havilla University, Nde-Ikom, Cross River State",
+"state": "Cross River",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "HNICR",
+"key": "havilla-university-nde-ikom-cross-river-state"
+},
+{
+"id": "cnni",
+"name": "Claretian University of Nigeria, Nekede, Imo State",
+"state": "Imo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CNNI",
+"key": "claretian-university-of-nigeria-nekede-imo-state"
+},
+{
+"id": "nkk",
+"name": "NOK University, Kachia, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NKK",
+"key": "nok-university-kachia-kaduna-state"
+},
+{
+"id": "kkvp",
+"name": "Karl-Kumm University, Vom, Plateau State",
+"state": "Plateau",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KKVP",
+"key": "karl-kumm-university-vom-plateau-state"
+},
+{
+"id": "jhll",
+"name": "James Hope University, Lagos, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "JHLL",
+"key": "james-hope-university-lagos-lagos-state"
+},
+{
+"id": "maank",
+"name": "Maryam Abacha American University of Nigeria, Kano State",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MAANK",
+"key": "maryam-abacha-american-university-of-nigeria-kano-state"
+},
+{
+"id": "cck",
+"name": "Capital City University, Kano State",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CCK",
+"key": "capital-city-university-kano-state"
+},
+{
+"id": "apk",
+"name": "Ahman Pategi University, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "APK",
+"key": "ahman-pategi-university-kwara-state"
+},
+{
+"id": "ok",
+"name": "University of Offa, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "OK",
+"key": "university-of-offa-kwara-state"
+},
+{
+"id": "mimn",
+"name": "Mewar International University, Masaka, Nasarawa State",
+"state": "Nasarawa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MIMN",
+"key": "mewar-international-university-masaka-nasarawa-state"
+},
+{
+"id": "ebn",
+"name": "Edusoko University, Bida, Niger State",
+"state": "Niger",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EBN",
+"key": "edusoko-university-bida-niger-state"
+},
+{
+"id": "pka",
+"name": "Philomath University, Kuje, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PKA",
+"key": "philomath-university-kuje-abuja"
+},
+{
+"id": "kmj",
+"name": "Khadija University, Majia, Jigawa State",
+"state": "Jigawa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KMJ",
+"key": "khadija-university-majia-jigawa-state"
+},
+{
+"id": "akp",
+"name": "Anan University, Kwall, Plateau State",
+"state": "Plateau",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AKP",
+"key": "anan-university-kwall-plateau-state"
+},
+{
+"id": "prg",
+"name": "PEN Resource University, Gombe",
+"state": "Gombe",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PRG",
+"key": "pen-resource-university-gombe"
+},
+{
+"id": "aamb",
+"name": "Al-Ansar University, Maiduguri, Borno",
+"state": "Borno",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AAMB",
+"key": "al-ansar-university-maiduguri-borno"
+},
+{
+"id": "mlud",
+"name": "Margaret Lawrence University, Umunede, Delta State",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MLUD",
+"key": "margaret-lawrence-university-umunede-delta-state"
+},
+{
+"id": "kirk",
+"name": "Khalifa Isiyaku Rabiu University, Kano",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KIRK",
+"key": "khalifa-isiyaku-rabiu-university-kano"
+},
+{
+"id": "siud",
+"name": "Sports University, Idumuje, Ugboko, Delta State",
+"state": "Delta",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SIUD",
+"key": "sports-university-idumuje-ugboko-delta-state"
+},
+{
+"id": "bak",
+"name": "Baba Ahmed University, Kano State",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BAK",
+"key": "baba-ahmed-university-kano-state"
+},
+{
+"id": "sss",
+"name": "Saisa University of Medical Sciences and Technology, Sokoto State",
+"state": "Sokoto",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SSS",
+"key": "saisa-university-of-medical-sciences-and-technology-sokoto-state"
+},
+{
+"id": "nbaa",
+"name": "Nigerian British University, Asa, Abia State",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NBAA",
+"key": "nigerian-british-university-asa-abia-state"
+},
+{
+"id": "paoa",
+"name": "Peter University, Achina-Onneh Anambra State",
+"state": "Anambra",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PAOA",
+"key": "peter-university-achina-onneh-anambra-state"
+},
+{
+"id": "nmns",
+"name": "Newgate University, Minna, Niger State",
+"state": "Niger",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NMNS",
+"key": "newgate-university-minna-niger-state"
+},
+{
+"id": "endf",
+"name": "European University of Nigeria, Duboyi, FCT",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ENDF",
+"key": "european-university-of-nigeria-duboyi-fct"
+},
+{
+"id": "ns",
+"name": "NorthWest University Sokoto State",
+"state": "Sokoto",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NS",
+"key": "northwest-university-sokoto-state"
+},
+{
+"id": "rk",
+"name": "Rayhaan University, Kebbi",
+"state": "Kebbi",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "RK",
+"key": "rayhaan-university-kebbi"
+},
+{
+"id": "mkk",
+"name": "Muhammad Kamalud University Kwara",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MKK",
+"key": "muhammad-kamalud-university-kwara"
+},
+{
+"id": "smo",
+"name": "Sam Maris University, Ondo",
+"state": "Ondo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SMO",
+"key": "sam-maris-university-ondo"
+},
+{
+"id": "aaio",
+"name": "Aletheia University, Ago-Iwoye Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AAIO",
+"key": "aletheia-university-ago-iwoye-ogun-state"
+},
+{
+"id": "lmua",
+"name": "Lux Mundi University Umuahia, Abia State",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "LMUA",
+"key": "lux-mundi-university-umuahia-abia-state"
+},
+{
+"id": "mee",
+"name": "Maduka University, Ekwegbe, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MEE",
+"key": "maduka-university-ekwegbe-enugu-state"
+},
+{
+"id": "aaa",
+"name": "Amadeus University, Amizi, Abia State",
+"state": "Abia",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AAA",
+"key": "amadeus-university-amizi-abia-state"
+},
+{
+"id": "vio",
+"name": "Vision University, Ikogbo, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "VIO",
+"key": "vision-university-ikogbo-ogun-state"
+},
+{
+"id": "ak",
+"name": "Azman University, Kano State",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AK",
+"key": "azman-university-kano-state"
+},
+{
+"id": "hgz",
+"name": "Huda University, Gusau, Zamafara State",
+"state": "Zamfara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "HGZ",
+"key": "huda-university-gusau-zamafara-state"
+},
+{
+"id": "fbik",
+"name": "Franco British International University, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "FBIK",
+"key": "franco-british-international-university-kaduna-state"
+},
+{
+"id": "cna",
+"name": "Canadian University of Nigeria, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "CNA",
+"key": "canadian-university-of-nigeria-abuja"
+},
+{
+"id": "giios",
+"name": "Gerar University of Medical Science Imope Ijebu, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "GIIOS",
+"key": "gerar-university-of-medical-science-imope-ijebu-ogun-state"
+},
+{
+"id": "bcocr",
+"name": "British Canadian University, Obufu Cross River State",
+"state": "Cross River",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BCOCR",
+"key": "british-canadian-university-obufu-cross-river-state"
+},
+{
+"id": "htosb",
+"name": "Hensard University, Toru-Orua, Sagbama, Bayelsa State",
+"state": "Bayelsa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "HTOSB",
+"key": "hensard-university-toru-orua-sagbama-bayelsa-state"
+},
+{
+"id": "aka",
+"name": "Amaj University, Kwali, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AKA",
+"key": "amaj-university-kwali-abuja"
+},
+{
+"id": "pan",
+"name": "Phoenix University, Agwada, Nasarawa State",
+"state": "Nasarawa",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PAN",
+"key": "phoenix-university-agwada-nasarawa-state"
+},
+{
+"id": "wir",
+"name": "Wigwe University, Isiokpo Rivers State",
+"state": "Rivers",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "WIR",
+"key": "wigwe-university-isiokpo-rivers-state"
+},
+{
+"id": "hoe",
+"name": "Hillside University of Science and Technology, Okemisi, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "HOE",
+"key": "hillside-university-of-science-and-technology-okemisi-ekiti-state"
+},
+{
+"id": "onuas",
+"name": "University on the Niger, Umunya, Anambra state",
+"state": "Anambra",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ONUAS",
+"key": "university-on-the-niger-umunya-anambra-state"
+},
+{
+"id": "eyk",
+"name": "Elrazi Medical University Yargaya University, Kano State",
+"state": "Kano",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EYK",
+"key": "elrazi-medical-university-yargaya-university-kano-state"
+},
+{
+"id": "viee",
+"name": "Venite University, Iloro-Ekiti, Ekiti State",
+"state": "Ekiti",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "VIEE",
+"key": "venite-university-iloro-ekiti-ekiti-state"
+},
+{
+"id": "soa",
+"name": "Shanahan University Onitsha, Anambra State",
+"state": "Anambra",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SOA",
+"key": "shanahan-university-onitsha-anambra-state"
+},
+{
+"id": "tdccr",
+"name": "The Duke Medical University, Calabar, Cross River State",
+"state": "Cross River",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TDCCR",
+"key": "the-duke-medical-university-calabar-cross-river-state"
+},
+{
+"id": "mio",
+"name": "Mercy Medical University, Iwo, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MIO",
+"key": "mercy-medical-university-iwo-ogun-state"
+},
+{
+"id": "moaf",
+"name": "Miva Open University, Abuja FCT",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MOAF",
+"key": "miva-open-university-abuja-fct"
+},
+{
+"id": "ioss",
+"name": "Iconic Open University, Sokoto State",
+"state": "Sokoto",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "IOSS",
+"key": "iconic-open-university-sokoto-state"
+},
+{
+"id": "wmoio",
+"name": "West Midlands Open University, Ibadan, Oyo State",
+"state": "Oyo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "WMOIO",
+"key": "west-midlands-open-university-ibadan-oyo-state"
+},
+{
+"id": "amoa",
+"name": "Al-Muhibbah Open University, Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AMOA",
+"key": "al-muhibbah-open-university-abuja"
+},
+{
+"id": "eamn",
+"name": "El-Amin University, Minna, Niger State",
+"state": "Niger",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EAMN",
+"key": "el-amin-university-minna-niger-state"
+},
+{
+"id": "pesk",
+"name": "College of Petroleum and Energy Studies, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PESK",
+"key": "college-of-petroleum-and-energy-studies-kaduna-state"
+},
+{
+"id": "jgs",
+"name": "Jewel University, Gombe state",
+"state": "Gombe",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "JGS",
+"key": "jewel-university-gombe-state"
+},
+{
+"id": "pkfa",
+"name": "Prime University, Kuje, FCT Abuja",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "PKFA",
+"key": "prime-university-kuje-fct-abuja"
+},
+{
+"id": "nmal",
+"name": "Nigerian University of Technology and Management, Apapa, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NMAL",
+"key": "nigerian-university-of-technology-and-management-apapa-lagos-state"
+},
+{
+"id": "abak",
+"name": "Al-Bayan University, Ankpa, Kogi State",
+"state": "Kogi",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "ABAK",
+"key": "al-bayan-university-ankpa-kogi-state"
+},
+{
+"id": "ncao",
+"name": "New City University, Aiyetoro, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "NCAO",
+"key": "new-city-university-aiyetoro-ogun-state"
+},
+{
+"id": "lik",
+"name": "Lens University, Ilemona, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "LIK",
+"key": "lens-university-ilemona-kwara-state"
+},
+{
+"id": "keme",
+"name": "Kevin Ezeh University, Mgbowo, Enugu State",
+"state": "Enugu",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "KEME",
+"key": "kevin-ezeh-university-mgbowo-enugu-state"
+},
+{
+"id": "sauai",
+"name": "Southern Atlantic University, Uyo, Akwa Ibom State",
+"state": "Akwa Ibom",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "SAUAI",
+"key": "southern-atlantic-university-uyo-akwa-ibom-state"
+},
+{
+"id": "aatgk",
+"name": "Abdulrasaq Abubakar Toyin University, Ganmo, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AATGK",
+"key": "abdulrasaq-abubakar-toyin-university-ganmo-kwara-state"
+},
+{
+"id": "mioo",
+"name": "Monarch University, Iyesi Ota, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "MIOO",
+"key": "monarch-university-iyesi-ota-ogun-state"
+},
+{
+"id": "ticbce",
+"name": "Tonnie Iredia University of Communication, Benin City, Edo State",
+"state": "Edo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TICBCE",
+"key": "tonnie-iredia-university-of-communication-benin-city-edo-state"
+},
+{
+"id": "ibaml",
+"name": "Isaac Balami University of Aeronautics and Management, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "IBAML",
+"key": "isaac-balami-university-of-aeronautics-and-management-lagos-state"
+},
+{
+"id": "ekf",
+"name": "Eranova University, Kuje, FCT",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "EKF",
+"key": "eranova-university-kuje-fct"
+},
+{
+"id": "tk",
+"name": "Tazkiyah University, Kaduna State",
+"state": "Kaduna",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "TK",
+"key": "tazkiyah-university-kaduna-state"
+},
+{
+"id": "laf",
+"name": "Leadership University, Abuja, FCT",
+"state": "FCT Abuja",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "LAF",
+"key": "leadership-university-abuja-fct"
+},
+{
+"id": "jbik",
+"name": "Jimoh Babalola University, Ilorin, Kwara State",
+"state": "Kwara",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "JBIK",
+"key": "jimoh-babalola-university-ilorin-kwara-state"
+},
+{
+"id": "bmi",
+"name": "Bridget University, Mbaise, Imo State",
+"state": "Imo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "BMI",
+"key": "bridget-university-mbaise-imo-state"
+},
+{
+"id": "gjt",
+"name": "Greenland University, Jalingo, Taraba State",
+"state": "Taraba",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "GJT",
+"key": "greenland-university-jalingo-taraba-state"
+},
+{
+"id": "jsn",
+"name": "JEFAP University, Suleja, Niger State",
+"state": "Niger",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "JSN",
+"key": "jefap-university-suleja-niger-state"
+},
+{
+"id": "avai",
+"name": "Azione Verde University, Amaigbo, Imo State",
+"state": "Imo",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AVAI",
+"key": "azione-verde-university-amaigbo-imo-state"
+},
+{
+"id": "uool",
+"name": "Unique Open University, Ojo, Lagos State",
+"state": "Lagos",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "UOOL",
+"key": "unique-open-university-ojo-lagos-state"
+},
+{
+"id": "aoao",
+"name": "American Open University, Abeokuta, Ogun State",
+"state": "Ogun",
+"year": "",
+"own": "P",
+"kind": "university",
+"abbr": "AOAO",
+"key": "american-open-university-abeokuta-ogun-state"
+},
+{
+"id": "mma",
+"name": "Maritime Academy of Nigeria",
+"state": "Akwa Ibom",
+"year": "",
+"own": "F",
+"kind": "specialised",
+"abbr": "MMA",
+"key": "maritime-academy-of-nigeria"
+},
+{
+"id": "fireacademy",
+"name": "Nigeria Fire Service Academy",
+"state": "FCT Abuja",
+"year": "",
+"own": "F",
+"kind": "specialised",
+"abbr": "NFCA",
+"key": "nigeria-fire-service-academy"
+},
+{
+"id": "prisonacademy",
+"name": "Prison/Correctional Services Academy",
+"state": "FCT Abuja",
+"year": "",
+"own": "F",
+"kind": "specialised",
+"abbr": "PCS",
+"key": "prison-correctional-services-academy"
+}
+]
