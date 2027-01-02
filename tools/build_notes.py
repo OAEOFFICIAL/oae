@@ -6,11 +6,11 @@ import base64, importlib, json, re, sys
 _here = sys.path.pop(0); import fractions, statistics; sys.path.insert(0, _here)  # Python's own fractions, not tools/fractions.py
 from shell import page, write, e
 sys.path[:0] = ['tools/notes', 'tools/notes/maths']
-LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants', 'angles-polygons-and-circles', 'mensuration', 'loci', 'coordinate-geometry', 'trigonometry', 'counting-and-place-value', 'the-four-operations', 'factors-multiples-and-primes', 'differentiation', 'uses-of-differentiation', 'integration', 'charts-and-tables', 'mean-median-and-mode', 'range-variance-and-standard-deviation', 'permutation-and-combination', 'probability', 'fractions-from-zero', 'decimals-from-zero', 'money-and-change', 'telling-the-time', 'length-weight-and-capacity', 'shapes-and-symmetry', 'perimeter-and-area-from-zero', 'pictures-and-simple-charts', 'word-problems', 'directed-numbers', 'estimating-and-rounding', 'ratio-rate-and-percentage-from-zero', 'simple-interest-discount-and-bills', 'algebra-from-zero', 'simple-equations', 'word-problems-that-become-equations', 'graphs-of-straight-lines', 'angles-and-plane-shapes', 'construction-with-ruler-and-compasses', 'solid-shapes', 'pythagoras-from-zero', 'base-two', 'collecting-data', 'chance']
+LIVE_MATHS = ['number-bases', 'fractions-and-percentages', 'indices-logarithms-and-surds', 'sets', 'polynomials', 'variation', 'inequalities', 'progression', 'binary-operations', 'matrices-and-determinants', 'angles-polygons-and-circles', 'mensuration', 'loci', 'coordinate-geometry', 'trigonometry', 'counting-and-place-value', 'the-four-operations', 'factors-multiples-and-primes', 'differentiation', 'uses-of-differentiation', 'integration', 'charts-and-tables', 'mean-median-and-mode', 'range-variance-and-standard-deviation', 'permutation-and-combination', 'probability', 'fractions-from-zero', 'decimals-from-zero', 'money-and-change', 'telling-the-time', 'length-weight-and-capacity', 'shapes-and-symmetry', 'perimeter-and-area-from-zero', 'pictures-and-simple-charts', 'word-problems', 'directed-numbers', 'estimating-and-rounding', 'ratio-rate-and-percentage-from-zero', 'simple-interest-discount-and-bills', 'algebra-from-zero', 'simple-equations', 'word-problems-that-become-equations', 'graphs-of-straight-lines', 'angles-and-plane-shapes', 'construction-with-ruler-and-compasses', 'solid-shapes', 'pythagoras-from-zero', 'base-two', 'collecting-data', 'chance', 'logic-and-truth-tables', 'functions', 'rational-functions-and-partial-fractions', 'the-binomial-theorem', 'sequences-series-and-recurrence', 'linear-transformations', 'compound-and-multiple-angles', 'trigonometric-equations', 'circles-and-parabolas', 'more-differentiation', 'more-integration', 'correlation', 'binomial-and-poisson-distributions', 'vectors', 'forces-and-friction', 'motion-momentum-and-projectiles']
 LIVE_MATHS = [x for x in LIVE_MATHS if __import__('os').path.exists(f'tools/notes/maths/{x}.py')]
 LIVE = ['concord', 'tenses', 'synonyms-and-antonyms', 'vowels', 'consonants', 'word-stress', 'rhymes-and-emphatic-stress', 'comprehension', 'cloze', 'sentence-interpretation', 'prepositions', 'question-tags-and-reported-speech', 'conditionals', 'comparison', 'spelling-and-punctuation', 'nouns-pronouns-and-articles', 'adjectives-adverbs-and-conjunctions', 'verbs-and-voice', 'clauses-and-sentences', 'figures-of-speech', 'essay-writing', 'letters-and-speeches', 'summary-writing', 'word-building', 'common-mistakes', 'intonation', 'reading-from-zero', 'first-sentences', 'jamb-english-guide']
 MATH = False  # True while a mathematics page is being built
-SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞', 'int': '<span class="ig">∫</span>', 'sum': 'Σ', 'sigma': 'σ', 'delta': 'δ'}
+SYM = {'times': '×', 'div': '÷', 'le': '≤', 'ge': '≥', 'ne': '≠', 'cup': '∪', 'cap': '∩', 'in': '∈', 'notin': '∉', 'sub': '⊂', 'nsub': '⊄', 'empty': '∅', 'equiv': '≡', 'approx': '≈', 'pm': '±', 'dots': '…', 'so': '∴', 'deg': '°', 'pi': 'π', 'xi': 'ξ', 'U': '𝒰', 'N': '₦', 'to': '→', 'quad': '&emsp;', '%': '%', 'x': '×', 'dot': '·', '{': '{', '}': '}', 'inf': '∞', 'int': '<span class="ig">∫</span>', 'sum': 'Σ', 'sigma': 'σ', 'delta': 'δ', 'mu': 'μ', 'lambda': 'λ', 'phi': 'φ', 'and': '∧', 'or': '∨', 'then': '⇒', 'iff': '⇔', 'circ': '∘', 'ln': 'ln', 'sec': 'sec', 'cosec': 'cosec', 'cot': 'cot', 'R': 'ℝ', 'Z': 'ℤ'}
 def tex(s):
     """A small maths writer: \\frac{a}{b}, \\sqrt{x}, \\sqrt[3]{x}, x^2, x^{-1}, a_2, \\times and so on."""
     out, i = '', 0
@@ -26,7 +26,7 @@ def tex(s):
         c = s[i]
         if c == '\\':
             k = re.match(r'\\([a-zA-Z]+|.)', s[i:])[1]; i += len(k) + 1
-            if k in ('pi', 'theta', 'alpha', 'beta', 'delta') and re.match(r' [a-zA-Z]', s[i:]): i += 1
+            if k in ('pi', 'theta', 'alpha', 'beta', 'delta', 'mu', 'lambda', 'phi', 'sigma') and re.match(r' [a-zA-Z]', s[i:]): i += 1
             if k == 'frac': a, i = group(i); b, i = group(i); out += f'<span class="fr"><span>{a}</span><span>{b}</span></span>'
             elif k == 'sqrt':
                 n = ''
@@ -40,18 +40,25 @@ def tex(s):
             elif k == 'dint': a, i = group(i); b, i = group(i); out += f'<span class="ig">∫</span><span class="lm"><span>{b}</span><span>{a}</span></span>'
             elif k == 'br': c, i = group(i); a, i = group(i); b, i = group(i); out += f'<span class="nw"><span class="sb">[</span>{c}<span class="sb">]</span><span class="lm"><span>{b}</span><span>{a}</span></span></span>'
             elif k == 'lim': a, i = group(i); out += f'<span class="li"><span>lim</span><span>{a}</span></span> '
+            elif k == 'sum' and s[i:i + 2] == '_{':
+                a, i = group(i + 1); b = ''
+                if s[i:i + 1] == '^': b, i = group(i + 1)
+                out += f'<span class="sg"><span>{b}</span><b>Σ</b><span>{a}</span></span>'
+            elif k == 'vec': a, i = group(i); out += f'<b class="ve">{plain(a)}</b>'
+            elif k == 'hat': a, i = group(i); out += f'<b class="ve hv">{plain(a)}</b>'
             elif k == 'bar': a, i = group(i); out += f'<span class="ov">{a}</span>'
             elif k == 'text': j = s.index('}', i); out += s[i + 1:j].replace('\\%', '%'); i = j + 1
-            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
+            else: out += ('\u2009' if k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out[-1:].isalnum() or k in ('sin', 'cos', 'tan', 'log', 'ln', 'sec', 'cosec', 'cot') and out.endswith(('</i>', '</sup>', '</span>')) else '') + (SYM.get(k) or {' ': '&nbsp;', ',': ' ', 'log': 'log', 'alpha': 'α', 'beta': 'β', 'Delta': 'Δ', 'propto': '∝', 'ast': '∗', 'oplus': '⊕', 'theta': 'θ', 'sin': 'sin', 'cos': 'cos', 'tan': 'tan'}[k])
+            if k in ('sin', 'cos', 'tan', 'sec', 'cosec', 'cot', 'ln') and s[i:i + 1] == ' ': out += '\u00a0\u2060'; i += 1
         elif c == '(' and '\\frac' in s[i:close(s, i)]:
             j = close(s, i); out += f'<span class="pb">(</span>{tex(s[i + 1:j - 1])}<span class="pb">)</span>'; i = j
-        elif c in '^_': a, i = group(i + 1); out += f'<{"sup" if c == "^" else "sub"}>{a}</{"sup" if c == "^" else "sub"}>'
+        elif c in '^_': a, i = group(i + 1); out += f'{chr(0x2060) if c == "^" and out else ""}<{"sup" if c == "^" else "sub"}>{chr(0x2060) if c == "^" and out and "fr" in a else ""}{a}</{"sup" if c == "^" else "sub"}>'
         elif c == '-': out += '−'; i += 1
         elif c == "'": out += '′'; i += 1
         elif c == '*': out += '×'; i += 1
         elif c == '<': out += '&lt;'; i += 1
         elif c == '>': out += '&gt;'; i += 1
-        elif c.isalpha():
+        elif c.isascii() and c.isalpha():
             w = re.match(r'[a-zA-Z]+', s[i:])[0]; i += len(w); out += f'<i>{w}</i>' if len(w) < 4 and w not in ('in', 'of', 'or', 'is', 'to', 'and', 'mod', 'for', 'but', 'two', 'ten', 'six', 'log', 'cm', 'kg', 'km') else w
         elif c in '{}': i += 1
         else: out += c; i += 1
@@ -66,7 +73,7 @@ def mathed(fn):
     """Keeps $...$ away from the other marks, then puts the finished maths back."""
     def g(t):
         t = t.replace("\\'", "'"); box = []
-        if MATH: t = re.sub(r'\b([xy])-axis', r'<span class="nw">\1-axis</span>', t); t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
+        if MATH: t = re.sub(r'\(([−-]?[\d.a-z]{1,4}), ([−-]?[\d.a-z]{1,4})\)', '(\\1,\u00a0\\2)', t); t = re.sub(r'\b([xy])-axis', r'<span class="nw">\1-axis</span>', t); t = re.sub(r'(\d) (?=\d{3}(?!\d))', '\\1\u00a0', t); t = re.sub(r'(\d) (?=(?:cm|m|km|mm|g|kg)\b)', '\\1\u00a0', t); t = re.sub(r'\b(\d) × (?=\d\b)', '\\1\u00a0×\u00a0', re.sub(r'\b([A-Z]|\d+) : (?=[A-Z]\b|\d)', '\\1\u00a0:\u00a0', t))
         def take(k): h = tex(k[1]); box.append(f'<span class="mx{" nw" if len(plain(h)) < 20 else ""}">{h}</span>'); return f'\x00{len(box) - 1}\x01'
         r = fn(re.sub(r'\$([^$]+)\$', take, t)); return re.sub('\x00(\\d+)\x01', lambda k: box[int(k[1])], r)
     return g

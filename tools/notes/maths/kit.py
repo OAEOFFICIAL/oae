@@ -18,7 +18,7 @@ def nline(lo, hi, parts, label):
         for v, c in ((a, ca), (b, cb)):
             if v is not None: h += f'<circle class="pt{"" if c else " op"}" cx="{X(v):.1f}" cy="40" r="8"/>'
     return f'<div class="gf"><svg viewBox="0 0 400 74" role="img" aria-label="{label}"><line class="ax" x1="6" y1="40" x2="394" y2="40"/>{h}</svg></div>'
-def graph(x0, x1, y0, y1, curves, pts=(), shade=(), label='', sx=1, sy=1):
+def graph(x0, x1, y0, y1, curves, pts=(), shade=(), label='', sx=1, sy=1, dash=(), main=1):
     """A graph. curves = functions of x. pts = (x, y, text). shade = corners of a coloured region."""
     X = lambda v: 20 + (v - x0) * 360 / (x1 - x0); Y = lambda v: 300 - (v - y0) * 280 / (y1 - y0); h = ''
     for v in range(x0, x1 + 1, sx): h += f'<line class="gd" x1="{X(v):.1f}" y1="20" x2="{X(v):.1f}" y2="300"/>' + (f'<text x="{X(v):.1f}" y="{Y(0) + 17:.1f}">{str(v).replace("-", "−")}</text>' if v else '')
@@ -28,10 +28,13 @@ def graph(x0, x1, y0, y1, curves, pts=(), shade=(), label='', sx=1, sy=1):
     h += f'<line class="ax" x1="20" y1="{Y(0):.1f}" x2="380" y2="{Y(0):.1f}"/><line class="ax" x1="{X(0):.1f}" y1="20" x2="{X(0):.1f}" y2="300"/>'
     for i, f in enumerate(curves):
         P = []
+        if isinstance(f, tuple):
+            u, v, a, b = f; h += f'<path class="cv{" c2" if i >= main else ""}" d="M' + 'L'.join(f'{X(u(t)):.1f} {Y(v(t)):.1f}' for t in (a + (b - a) * j / 120 for j in range(121))) + '"/>'; continue
         for k in range(241):
             x = x0 + (x1 - x0) * k / 240; y = f(x)
             if y0 <= y <= y1: P.append(f'{X(x):.1f} {Y(y):.1f}')
-        h += f'<path class="cv{" c2" if i else ""}" d="M{"L".join(P)}"/>'
+        h += f'<path class="cv{" c2" if i >= main else ""}" d="M{"L".join(P)}"/>'
+    for a, b, c, d in dash: h += f'<line x1="{X(a):.1f}" y1="{Y(b):.1f}" x2="{X(c):.1f}" y2="{Y(d):.1f}" stroke="#a3201a" stroke-width="2" stroke-dasharray="7 6"/>'
     h += tx
     for a, b, t in pts: h += f'<circle class="pt" cx="{X(a):.1f}" cy="{Y(b):.1f}" r="6"/>' + (f'<text x="{X(a):.1f}" y="{Y(b) - 13:.1f}">{t}</text>' if t else '')
     return f'<div class="gf"><svg viewBox="0 0 400 320" role="img" aria-label="{label}">{h}</svg></div>'
@@ -47,6 +50,9 @@ def fig(label, *parts, w=340, h=220):
     for k, *a in parts:
         if k == 'L': o += f'<polyline class="fl" points="{s(a)}"/>'
         elif k == 'P': o += f'<polygon class="fp" points="{s(a)}"/>'
+        elif k == 'V':
+            p, q, *c = a; c = c[0] if c else '#008000'; l = math.hypot(q[0] - p[0], q[1] - p[1]); u = ((q[0] - p[0]) / l, (q[1] - p[1]) / l); b = (q[0] - 11 * u[0], q[1] - 11 * u[1])
+            o += f'<path d="M{n(p[0])} {n(p[1])}L{n(b[0])} {n(b[1])}" stroke="{c}" stroke-width="3.5" stroke-linecap="round"/><path d="M{n(q[0])} {n(q[1])}L{n(b[0] - 6 * u[1])} {n(b[1] + 6 * u[0])}L{n(b[0] + 6 * u[1])} {n(b[1] - 6 * u[0])}z" fill="{c}"/>'
         elif k == 'D': o += f'<polyline class="fd" points="{s(a)}"/>'
         elif k == 'C': o += f'<circle class="fc" cx="{n(a[0][0])}" cy="{n(a[0][1])}" r="{a[1]}"/>'
         elif k == 'S':
@@ -123,3 +129,9 @@ def maker(seed):
     a = asker(seed); return lambda s, right, others, why, ok: a(s, right, others, why, bool(ok))
 def N(*x): return ['₦' + (f'{i:,}'.replace(',', ' ') if isinstance(i, int) else str(i)) for i in x]
 def U(u, *x): return [f'{i} {u}' for i in x]
+# ---- for the further mathematics pages ----
+def fhead(name, slug, title, what, lead, nx, nslug):
+    import os
+    if nslug and not os.path.exists(f'tools/notes/maths/{nslug}.py'): nx, nslug = 'choose another topic', ''
+    return (name, slug, title + ', with 45 questions', f'{what}, explained in very simple English for WAEC and NECO Further Mathematics. With drawings, worked examples and 45 Easy, Medium and Hard questions with full solutions.', lead, f'<a href="/quizzes/study-notes/mathematics/{nslug + '/' if nslug else ''}">Next: {nx}</a>', ' in the style of WAEC and NECO Further Mathematics')
+G, B, R_ = '#008000', '#b06f00', '#a3201a'
